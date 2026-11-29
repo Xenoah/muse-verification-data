@@ -90,5 +90,6 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 027 | schedule-definitions-audit | https://note.com/xenoah_memo/n/n347a988afdea |
 | 028 | workspace-followup | https://note.com/xenoah_memo/n/na3f264631261 |
 | 029 | local-git-repos-audit | https://note.com/xenoah_memo/n/n33b48bd617c6 |
+| 030 | space-inventory-followup | https://note.com/xenoah_memo/n/n9bb465f4df8c |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
