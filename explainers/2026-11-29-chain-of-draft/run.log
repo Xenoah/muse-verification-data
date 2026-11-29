@@ -1,0 +1,54 @@
+T1 A correct extracted 5.0 fmt True words 71 gold 5
+T1 B correct extracted 5.0 fmt False words 15 gold 5
+T2 A correct extracted 530.0 fmt False words 63 gold 530
+T2 B correct extracted 530.0 fmt False words 9 gold 530
+T3 A correct extracted 730.0 fmt True words 74 gold 730
+T3 B WRONG extracted 820.0 fmt False words 9 gold 730
+T4 A correct extracted 29.0 fmt False words 71 gold 29
+T4 B correct extracted 29.0 fmt False words 15 gold 29
+T5 A correct extracted 207.0 fmt False words 49 gold 207
+T5 B WRONG extracted 543.0 fmt False words 7 gold 207
+T6 A correct extracted 3000.0 fmt False words 73 gold 3000
+T6 B WRONG extracted 2400.0 fmt False words 9 gold 3000
+T7 A correct extracted 680.0 fmt False words 78 gold 680
+T7 B correct extracted 680.0 fmt False words 10 gold 680
+T8 A correct extracted 84.0 fmt False words 89 gold 84
+T8 B WRONG extracted 31.5 fmt False words 20 gold 84
+T9 A correct extracted 12150.0 fmt False words 58 gold 12150
+T9 B WRONG extracted 425500.0 fmt False words 16 gold 12150
+T10 A WRONG extracted 126.0 fmt False words 105 gold 162
+T10 B WRONG extracted 154.0 fmt False words 15 gold 162
+T11 A WRONG extracted 80.0 fmt False words 190 gold 95
+T11 B correct extracted 95.0 fmt False words 30 gold 95
+T12 A correct extracted 3660.0 fmt False words 67 gold 3660
+T12 B correct extracted 3660.0 fmt False words 18 gold 3660
+T2 stab 0 A correct words 63
+T2 stab 0 B correct words 9
+T2 stab 1 A correct words 63
+T2 stab 1 B correct words 9
+T9 stab 0 A correct words 58
+T9 stab 0 B WRONG words 16
+T9 stab 1 A correct words 58
+T9 stab 1 B WRONG words 16
+T2 sens 0 A correct words 71
+T2 sens 0 B WRONG words 9
+T2 sens 1 A correct words 70
+T2 sens 1 B WRONG words 7
+T2 sens 2 A correct words 67
+T2 sens 2 B WRONG words 9
+T2 sens 3 A correct words 66
+T2 sens 3 B WRONG words 7
+T2 sens 4 A correct words 75
+T2 sens 4 B correct words 9
+T9 sens 0 A WRONG words 57
+T9 sens 0 B WRONG words 16
+T9 sens 1 A correct words 68
+T9 sens 1 B WRONG words 16
+T9 sens 2 A WRONG words 53
+T9 sens 2 B WRONG words 15
+T9 sens 3 A correct words 60
+T9 sens 3 B WRONG words 17
+T9 sens 4 A correct words 71
+T9 sens 4 B WRONG words 16
+SUMMARY main A 10/12 avg_words 82.3
+SUMMARY main B 6/12 avg_words 14.4
