@@ -93,5 +93,6 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 029 | local-git-repos-audit | https://note.com/xenoah_memo/n/n33b48bd617c6 |
 | 030 | space-inventory-followup | https://note.com/xenoah_memo/n/n9bb465f4df8c |
 | 031 | ocria-nano-verification | https://note.com/xenoah_memo/n/nf8b00f0d16a3 |
+| 032 | claude-duet-audit | https://note.com/xenoah_memo/n/n330fe81e1c83 |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
