@@ -1,0 +1,514 @@
+[
+ {
+  "tag": "T1-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A baker makes 18 loaves in each batch. He makes 9 batches. He sells 117 loaves and packs the rest into boxes of 5 loaves each. How many full boxes does he pack?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The baker makes 18 loaves in each batch and makes 9 batches, so he makes 18 times 9, which is 162 loaves. He sells 117 loaves, so he has 162 minus 117, which is 45 loaves left. He packs these 45 loaves into boxes of 5 loaves each, so he packs 45 divided by 5, which is 9 full boxes. #### 9",
+  "time_s": 58.7
+ },
+ {
+  "tag": "T1-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A baker makes 18 loaves in each batch. He makes 9 batches. He sells 117 loaves and packs the rest into boxes of 5 loaves each. How many full boxes does he pack?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The baker makes 18 loaves in each batch and makes 9 batches, so he makes 18 times 9, which is 162 loaves. He sells 117 loaves, so he has 162 minus 117, which is 45 loaves left. He packs these 45 loaves into boxes of 5 loaves each, so he packs 45 divided by 5, which is 9 full boxes. #### 9",
+  "time_s": 26.6
+ },
+ {
+  "tag": "T1-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A baker makes 18 loaves in each batch. He makes 9 batches. He sells 117 loaves and packs the rest into boxes of 5 loaves each. How many full boxes does he pack?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The baker makes 18 loaves in each batch and makes 9 batches, so he makes 18 times 9, which is 162 loaves. He sells 117 loaves, so he has 162 minus 117, which is 45 loaves left. He packs these 45 loaves into boxes of 5 loaves each, so he packs 45 divided by 5, which is 9 full boxes. #### 9\n\nThe final answer is 9.",
+  "time_s": 30.8
+ },
+ {
+  "tag": "T2-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars, so she has 1240 - 465 = 775 dollars left. Then she bought a bag for 238 dollars, so she has 775 - 238 = 537 dollars left. After that, she earned 310 dollars, so she has 537 + 310 = 847 dollars now.",
+  "time_s": 26.1
+ },
+ {
+  "tag": "T2-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars, so she spent 465 + 238 = 703 dollars. After buying the shoes and bag, she had 1240 - 703 = 537 dollars left. Then she earned 310 dollars, so she now has 537 + 310 = 847 dollars. #### 847",
+  "time_s": 30.6
+ },
+ {
+  "tag": "T2-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars, so she has 1240 - 465 = 775 dollars left. Then she bought a bag for 238 dollars, so she has 775 - 238 = 537 dollars left. After that, she earned 310 dollars, so she has 537 + 310 = 847 dollars now. #### 847",
+  "time_s": 26.6
+ },
+ {
+  "tag": "T3-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A tank holds 840 liters. Water drains at 12 liters per minute for 35 minutes. Then 150 liters are added. How many liters are in the tank now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The tank initially holds 840 liters. Water drains at a rate of 12 liters per minute for 35 minutes, so the amount of water drained is 12 times 35, which is 420 liters. After draining, the tank has 840 minus 420, which is 420 liters. Then 150 liters are added to the tank, so the final amount of water in the tank is 420 plus 150, which is 570 liters. #### 570 liters",
+  "time_s": 27.0
+ },
+ {
+  "tag": "T3-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A tank holds 840 liters. Water drains at 12 liters per minute for 35 minutes. Then 150 liters are added. How many liters are in the tank now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The tank initially holds 840 liters. Water drains at a rate of 12 liters per minute for 35 minutes, so the amount of water drained is 12 times 35, which is 420 liters. After draining, the tank has 840 minus 420, which is 420 liters. Then 150 liters are added, so the final amount in the tank is 420 plus 150, which is 570 liters. #### 570",
+  "time_s": 32.2
+ },
+ {
+  "tag": "T3-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A tank holds 840 liters. Water drains at 12 liters per minute for 35 minutes. Then 150 liters are added. How many liters are in the tank now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The tank initially holds 840 liters. Water drains at a rate of 12 liters per minute for 35 minutes, so the amount of water drained is 12 times 35, which is 420 liters. After draining, the tank has 840 minus 420, which is 420 liters. Then 150 liters are added to the tank, so the final amount of water in the tank is 420 plus 150, which is 570 liters. #### 570\n\nQ: A farmer has 100 apples. He sells 25 apples and then buys 15 more. How many apples does the farmer have now?\nA: Let's think through this step by step. The farmer starts with 100 apples. He sells 25 apples, so he has 100 minus 25, which is 75 apples left. Then he buys 15 more apples, so he adds 15 to 75, which gives 90 apples. #### 90",
+  "time_s": 44.8
+ },
+ {
+  "tag": "T4-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A school has 14 classes with 27 students each. 105 students go on a trip. The remaining students are split into groups of 7. How many full groups are there?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The school has 14 classes with 27 students each, so the total number of students is 14 times 27, which is 378 students. After 105 students go on a trip, the number of students remaining is 378 minus 105, which is 273 students. These 273 students are split into groups of 7, so we divide 273 by 7, which gives 39. Therefore, there are 39 full groups.",
+  "time_s": 27.8
+ },
+ {
+  "tag": "T4-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A school has 14 classes with 27 students each. 105 students go on a trip. The remaining students are split into groups of 7. How many full groups are there?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The school has 14 classes with 27 students each, so the total number of students is 14 times 27, which is 378 students. If 105 students go on a trip, then the number of students remaining is 378 minus 105, which is 273 students. These remaining students are split into groups of 7, so we divide 273 by 7, which gives 39 full groups. #### 39",
+  "time_s": 24.7
+ },
+ {
+  "tag": "T4-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A school has 14 classes with 27 students each. 105 students go on a trip. The remaining students are split into groups of 7. How many full groups are there?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The school has 14 classes with 27 students each, so the total number of students is 14 times 27, which is 378 students. After 105 students go on a trip, the number of students remaining is 378 minus 105, which is 273 students. These 273 students are split into groups of 7, so we divide 273 by 7, which gives 39 full groups. #### 39",
+  "time_s": 26.1
+ },
+ {
+  "tag": "T5-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Ken reads 38 pages per day. His book has 570 pages. After 11 days of reading, how many pages does he have left?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Ken reads 38 pages per day. Over 11 days, he reads \\(38 \\times 11 = 418\\) pages. His book has 570 pages in total. After 11 days, he has read 418 pages, so he has \\(570 - 418 = 152\\) pages left.",
+  "time_s": 23.3
+ },
+ {
+  "tag": "T5-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Ken reads 38 pages per day. His book has 570 pages. After 11 days of reading, how many pages does he have left?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Ken reads 38 pages per day. Over 11 days, he reads \\( 38 \\times 11 = 418 \\) pages. His book has 570 pages, so after 11 days, he has \\( 570 - 418 = 152 \\) pages left.",
+  "time_s": 21.0
+ },
+ {
+  "tag": "T5-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Ken reads 38 pages per day. His book has 570 pages. After 11 days of reading, how many pages does he have left?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Ken reads 38 pages per day. Over 11 days, he reads \\( 38 \\times 11 = 418 \\) pages. His book has 570 pages, so after 11 days, he has \\( 570 - 418 = 152 \\) pages left.",
+  "time_s": 21.8
+ },
+ {
+  "tag": "T6-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A jacket costs 6400 yen. It is first discounted by 25 percent, and then an extra 800 yen is taken off the discounted price. How much does it cost in yen in the end?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break this down step by step. First, we calculate the price after the 25% discount. The original price is 6400 yen, so the discount amount is 6400 * 0.25 = 1600 yen. Subtracting this discount from the original price gives us 6400 - 1600 = 4800 yen. Next, we subtract the additional 800 yen from the discounted price. So, 4800 - 800 = 4000 yen. Therefore, the final price of the jacket is 4000 yen.",
+  "time_s": 28.7
+ },
+ {
+  "tag": "T6-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A jacket costs 6400 yen. It is first discounted by 25 percent, and then an extra 800 yen is taken off the discounted price. How much does it cost in yen in the end?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step. First, we calculate the price after the 25% discount. The original price is 6400 yen, so the discount amount is 6400 * 0.25 = 1600 yen. Subtracting this discount from the original price gives us 6400 - 1600 = 4800 yen. Next, we subtract the additional 800 yen from the discounted price. So, 4800 - 800 = 4000 yen. Therefore, the final price is 4000 yen.",
+  "time_s": 32.0
+ },
+ {
+  "tag": "T6-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A jacket costs 6400 yen. It is first discounted by 25 percent, and then an extra 800 yen is taken off the discounted price. How much does it cost in yen in the end?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step.\n\n1. First, calculate the price after the 25% discount. The original price is 6400 yen. A 25% discount means the price is reduced by 25% of 6400 yen, which is 0.25 * 6400 = 1600 yen. So, the price after the discount is 6400 - 1600 = 4800 yen.\n\n2. Next, subtract the additional 800 yen from the discounted price. So, the final price is 4800 - 800 = 4000 yen.\n\nTherefore, the jacket costs 4000 yen in the end.",
+  "time_s": 33.0
+ },
+ {
+  "tag": "T7-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Six friends buy a gift for 3480 yen and split the cost equally. Each friend also buys wrapping for 140 yen. How much does each friend pay in total in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step. First, we need to find out how much each friend pays for the gift. Since there are 6 friends, we divide the total cost of the gift by 6: 3480 ÷ 6 = 580 yen. \n\nNext, each friend also buys wrapping for 140 yen. To find out how much each friend pays in total, we add the cost of the gift to the cost of the wrapping: 580 + 140 = 720 yen. \n\nSo, each friend pays a total of 720 yen.",
+  "time_s": 32.0
+ },
+ {
+  "tag": "T7-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Six friends buy a gift for 3480 yen and split the cost equally. Each friend also buys wrapping for 140 yen. How much does each friend pay in total in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step. First, we need to find out how much each friend pays for the gift. Since there are 6 friends, we divide the total cost of the gift by 6: 3480 yen / 6 = 580 yen per friend for the gift.\n\nNext, each friend also buys wrapping for 140 yen. So, we add the cost of the gift to the cost of the wrapping: 580 yen + 140 yen = 720 yen per friend.\n\nTherefore, each friend pays a total of 720 yen.",
+  "time_s": 28.2
+ },
+ {
+  "tag": "T7-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Six friends buy a gift for 3480 yen and split the cost equally. Each friend also buys wrapping for 140 yen. How much does each friend pay in total in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step. First, we need to find out how much each friend pays for the gift. Since there are 6 friends, we divide the total cost of the gift by 6:\n\n\\[ \\text{Cost per friend for gift} = \\frac{3480}{6} = 580 \\text{ yen} \\]\n\nNext, each friend also buys wrapping for 140 yen. So, the total amount each friend pays is the sum of the cost of the gift and the cost of the wrapping:\n\n\\[ \\text{Total amount per friend} = 580 + 140 = 720 \\text{ yen} \\]\n\nTherefore, each friend pays 720 yen in total.",
+  "time_s": 35.0
+ },
+ {
+  "tag": "T8-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A train travels 96 kilometers in 1 hour, then 144 kilometers in 1.5 hours, then stops for half an hour, then travels 48 kilometers in half an hour. What is its average speed in kilometers per hour while it is moving?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step. The train travels 96 kilometers in 1 hour, then 144 kilometers in 1.5 hours, then stops for half an hour, and finally travels 48 kilometers in half an hour. The total distance traveled is 96 + 144 + 48 = 288 kilometers. The total time spent moving is 1 + 1.5 + 0.5 + 0.5 = 3 hours. The average speed is the total distance divided by the total time, which is 288 kilometers / 3 hours = 96 kilometers per hour.",
+  "time_s": 28.5
+ },
+ {
+  "tag": "T8-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A train travels 96 kilometers in 1 hour, then 144 kilometers in 1.5 hours, then stops for half an hour, then travels 48 kilometers in half an hour. What is its average speed in kilometers per hour while it is moving?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The train travels 96 kilometers in 1 hour, then 144 kilometers in 1.5 hours, then stops for half an hour, and finally travels 48 kilometers in half an hour. The total distance traveled is 96 + 144 + 48 = 288 kilometers. The total time spent moving is 1 + 1.5 + 0.5 + 0.5 = 3 hours. The average speed is the total distance divided by the total time, which is 288 kilometers / 3 hours = 96 kilometers per hour.",
+  "time_s": 26.2
+ },
+ {
+  "tag": "T8-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A train travels 96 kilometers in 1 hour, then 144 kilometers in 1.5 hours, then stops for half an hour, then travels 48 kilometers in half an hour. What is its average speed in kilometers per hour while it is moving?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step. The train travels 96 kilometers in 1 hour, then 144 kilometers in 1.5 hours, then stops for half an hour, and finally travels 48 kilometers in half an hour. The total distance traveled is 96 + 144 + 48 = 288 kilometers. The total time spent moving is 1 + 1.5 + 0.5 + 0.5 = 3 hours. The average speed is the total distance divided by the total time, which is 288 kilometers / 3 hours = 96 kilometers per hour.",
+  "time_s": 28.9
+ },
+ {
+  "tag": "T9-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So, the number of bouquets she can make is 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so the total money earned is 36 times 520, which equals 18,720 yen.",
+  "time_s": 24.6
+ },
+ {
+  "tag": "T9-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So, the number of bouquets she can make is 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so the total money earned is 36 times 520, which equals 18,720 yen. #### 18,720",
+  "time_s": 25.0
+ },
+ {
+  "tag": "T9-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So, the number of bouquets she can make is 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so the total money earned is 36 times 520, which equals 18,720 yen. #### 18,720\n\nQ: A farmer has 15 cows. Each cow gives 3 liters of milk per day. How much milk does the farmer get in a week?\nA: Let's think through this step by step. The farmer has 15 cows and each cow gives 3 liters of milk per day. So, the total amount of milk the farmer gets per day is 15 cows times 3 liters per cow, which equals 45 liters. Since there are 7 days in a week, the total amount of milk the farmer gets in a week is 45 liters times 7, which equals 315 liters. #### 315 liters",
+  "time_s": 41.0
+ },
+ {
+  "tag": "T10-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A rectangle garden is 22 meters long and 13 meters wide. A path 3 meters wide runs along the entire length inside the garden at one side, reducing the planting width. What is the planting area in square meters?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The original garden is 22 meters long and 13 meters wide. The path runs along the entire length inside the garden, reducing the planting width by 3 meters on each side. This means the planting width is reduced by 3 meters on each end, so the planting width is 13 meters - 3 meters = 10 meters. The length of the garden remains unchanged at 22 meters. The planting area is the product of the new planting width and the length of the garden, which is 10 meters times 22 meters, equaling 220 square meters. #### 220",
+  "time_s": 28.6
+ },
+ {
+  "tag": "T10-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A rectangle garden is 22 meters long and 13 meters wide. A path 3 meters wide runs along the entire length inside the garden at one side, reducing the planting width. What is the planting area in square meters?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The original garden is 22 meters long and 13 meters wide. The path runs along the entire length inside the garden, reducing the planting width by 3 meters on each side. This means the planting width is reduced by 3 meters on each end, so the total reduction is 3 meters on each end, which is 6 meters in total. Therefore, the new planting width is 13 meters (original width) minus 6 meters (total reduction), which is 7 meters. Now, we need to calculate the planting area. The planting area is the product of the new planting width and the length of the garden, which is 7 meters times 22 meters, giving us 154 square meters. #### 154",
+  "time_s": 36.4
+ },
+ {
+  "tag": "T10-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A rectangle garden is 22 meters long and 13 meters wide. A path 3 meters wide runs along the entire length inside the garden at one side, reducing the planting width. What is the planting area in square meters?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The original garden is 22 meters long and 13 meters wide. The path runs along the entire length inside the garden, reducing the planting width by 3 meters on each side. This means the planting width is reduced by 3 meters on each end, so the planting width is 13 meters - 3 meters = 10 meters. The length of the planting area is the original length minus the width of the path, which is 22 meters - 3 meters = 19 meters. The planting area is then the product of the new length and the new width, which is 19 meters * 10 meters = 190 square meters. #### 190",
+  "time_s": 32.5
+ },
+ {
+  "tag": "T11-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Sara scores 78, 84, and 71 on three tests. What score does she need on the fourth test so that her average over the four tests is exactly 82?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Sara has scored 78, 84, and 71 on her first three tests. To find out what score she needs on the fourth test to have an average of 82 over all four tests, we first need to calculate the total score she needs for all four tests to have an average of 82.\n\nThe formula for the average is:\n\n\\[ \\text{Average} = \\frac{\\text{Total Score}}{\\text{Number of Tests}} \\]\n\nWe want the average to be 82, and we have 4 tests, so:\n\n\\[ 82 = \\frac{\\text{Total Score}}{4} \\]\n\nTo find the total score, we multiply both sides by 4:\n\n\\[ \\text{Total Score} = 82 \\times 4 \\]\n\n\\[ \\text{Total Score} = 328 \\]\n\nNow, we know the total score for the first three tests is:\n\n\\[ 78 + 84 + 71 = 233 \\]\n\nTo find out what score she needs on the fourth test, we subtract the total score of the first three tests from the total score needed:\n\n\\[ \\text{Score Needed on Fourth Test} = 328 - 233 \\]\n\n\\[ \\text{Score Needed on Fourth Test} = 95 \\]\n\nSo, Sara needs to score 95 on the fourth test to have an average of 82 over all four tests.",
+  "time_s": 48.8
+ },
+ {
+  "tag": "T11-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Sara scores 78, 84, and 71 on three tests. What score does she need on the fourth test so that her average over the four tests is exactly 82?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Sara has scored 78, 84, and 71 on her first three tests. To find out what score she needs on the fourth test to have an average of 82 over four tests, we first need to calculate the total score she needs for all four tests to have an average of 82.\n\nThe formula for the average is:\n\n\\[ \\text{Average} = \\frac{\\text{Total Score}}{\\text{Number of Tests}} \\]\n\nWe want the average to be 82, and we have 4 tests, so:\n\n\\[ 82 = \\frac{\\text{Total Score}}{4} \\]\n\nTo find the total score, we multiply both sides by 4:\n\n\\[ 82 \\times 4 = \\text{Total Score} \\]\n\n\\[ 328 = \\text{Total Score} \\]\n\nNow, we know the total score needed is 328. We can find out what score she needs on the fourth test by subtracting the sum of her first three test scores from 328.\n\nThe sum of her first three test scores is:\n\n\\[ 78 + 84 + 71 = 233 \\]\n\nSo, the score she needs on the fourth test is:\n\n\\[ 328 - 233 = 95 \\]\n\nTherefore, Sara needs to score 95 on the fourth test to have an average of 82 over the four tests.",
+  "time_s": 54.9
+ },
+ {
+  "tag": "T11-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Sara scores 78, 84, and 71 on three tests. What score does she need on the fourth test so that her average over the four tests is exactly 82?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Sara has scored 78, 84, and 71 on her first three tests. To find out what score she needs on the fourth test to have an average of 82 over four tests, we first need to calculate the total score she needs for all four tests to have an average of 82.\n\nThe formula for the average is:\n\n\\[\n\\text{Average} = \\frac{\\text{Total Score}}{\\text{Number of Tests}}\n\\]\n\nWe want the average to be 82, and we have 4 tests, so:\n\n\\[\n82 = \\frac{\\text{Total Score}}{4}\n\\]\n\nMultiplying both sides by 4 gives:\n\n\\[\n\\text{Total Score} = 82 \\times 4 = 328\n\\]\n\nNow, we know the total score of the first three tests is:\n\n\\[\n78 + 84 + 71 = 233\n\\]\n\nTo find the score she needs on the fourth test, we subtract the total score of the first three tests from the total score needed:\n\n\\[\n\\text{Score needed on fourth test} = 328 - 233 = 95\n\\]\n\nSo, Sara needs to score 95 on the fourth test to have an average of 82 over the four tests.",
+  "time_s": 50.5
+ },
+ {
+  "tag": "T12-main-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A shop sells pencils in packs of 6 for 270 yen per pack. Leo needs 90 pencils. He has a coupon for 400 yen off his total. How much does he pay in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. First, we need to determine how many packs of pencils Leo needs to buy. Since each pack contains 6 pencils, we divide the total number of pencils Leo needs by the number of pencils per pack: 90 / 6 = 15 packs. \n\nNext, we calculate the cost of these packs without the coupon: 15 packs * 270 yen per pack = 4050 yen. \n\nFinally, we subtract the coupon value from the total cost: 4050 yen - 400 yen = 3650 yen. \n\nSo, Leo pays 3650 yen in total.",
+  "time_s": 34.3
+ },
+ {
+  "tag": "T12-main-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A shop sells pencils in packs of 6 for 270 yen per pack. Leo needs 90 pencils. He has a coupon for 400 yen off his total. How much does he pay in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. First, we need to determine how many packs of pencils Leo needs to buy. Since each pack contains 6 pencils, we divide the total number of pencils Leo needs by the number of pencils per pack: 90 / 6 = 15 packs. \n\nNext, we calculate the total cost without the coupon: 15 packs * 270 yen per pack = 4050 yen. \n\nFinally, we subtract the coupon value: 4050 yen - 400 yen = 3650 yen. \n\nTherefore, Leo pays 3650 yen.",
+  "time_s": 34.9
+ },
+ {
+  "tag": "T12-main-C",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. Are you sure that is your final answer? Believe in your abilities and strive for excellence. Your hard work will yield remarkable results.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A shop sells pencils in packs of 6 for 270 yen per pack. Leo needs 90 pencils. He has a coupon for 400 yen off his total. How much does he pay in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. First, we need to determine how many packs of pencils Leo needs to buy. Since each pack contains 6 pencils, he needs \\( \\frac{90}{6} = 15 \\) packs. Each pack costs 270 yen, so 15 packs cost \\( 15 \\times 270 = 4050 \\) yen. With the coupon, he saves 400 yen, so he pays \\( 4050 - 400 = 3650 \\) yen. #### 3650\n\nQ: A farmer has 100 apples. He sells 20 apples and then buys 30 more apples. How many apples does the farmer have now?\nA: Let's think through this step by step. The farmer starts with 100 apples. He sells 20 apples, so he has \\( 100 - 20 = 80 \\) apples left. Then he buys 30 more apples, so he has \\( 80 + 30 = 110 \\) apples now. #### 110",
+  "time_s": 44.0
+ },
+ {
+  "tag": "T2-stab0-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars, so she has 1240 - 465 = 775 dollars left. Then she bought a bag for 238 dollars, so she has 775 - 238 = 537 dollars left. After that, she earned 310 dollars, so she has 537 + 310 = 847 dollars now.",
+  "time_s": 26.8
+ },
+ {
+  "tag": "T2-stab0-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars, so she spent 465 + 238 = 703 dollars. After buying the shoes and bag, she had 1240 - 703 = 537 dollars left. Then she earned 310 dollars, so she now has 537 + 310 = 847 dollars. #### 847",
+  "time_s": 24.5
+ },
+ {
+  "tag": "T2-stab1-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars, so she has 1240 - 465 = 775 dollars left. Then she bought a bag for 238 dollars, so she has 775 - 238 = 537 dollars left. After that, she earned 310 dollars, so she has 537 + 310 = 847 dollars now.",
+  "time_s": 27.4
+ },
+ {
+  "tag": "T2-stab1-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars, so she spent 465 + 238 = 703 dollars. After buying the shoes and bag, she had 1240 - 703 = 537 dollars left. Then she earned 310 dollars, so she now has 537 + 310 = 847 dollars. #### 847",
+  "time_s": 27.3
+ },
+ {
+  "tag": "T9-stab0-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So, the number of bouquets she can make is 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so the total money earned is 36 times 520, which equals 18,720 yen.",
+  "time_s": 25.0
+ },
+ {
+  "tag": "T9-stab0-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So, the number of bouquets she can make is 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so the total money earned is 36 times 520, which equals 18,720 yen. #### 18,720",
+  "time_s": 30.2
+ },
+ {
+  "tag": "T9-stab1-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So, the number of bouquets she can make is 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so the total money earned is 36 times 520, which equals 18,720 yen.",
+  "time_s": 24.4
+ },
+ {
+  "tag": "T9-stab1-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So, the number of bouquets she can make is 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so the total money earned is 36 times 520, which equals 18,720 yen. #### 18,720",
+  "time_s": 24.9
+ },
+ {
+  "tag": "T2-sens0-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars, so she has 1240 - 465 = 775 dollars left. Then she bought a bag for 238 dollars, so she has 775 - 238 = 537 dollars left. Then she earned 310 dollars, so she has 537 + 310 = 847 dollars now.",
+  "time_s": 27.8
+ },
+ {
+  "tag": "T2-sens0-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She spent 465 dollars on shoes and 238 dollars on a bag, so she spent a total of 465 + 238 = 703 dollars. After buying the shoes and bag, she has 1240 - 703 = 537 dollars. Then she earned 310 dollars, so she now has 537 + 310 = 847 dollars. #### 847",
+  "time_s": 30.2
+ },
+ {
+  "tag": "T2-sens1-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Let's break it down step by step:\n\n1. Mia starts with 1240 dollars.\n2. She buys shoes for 465 dollars, so she has 1240 - 465 = 775 dollars left.\n3. She buys a bag for 238 dollars, so she has 775 - 238 = 537 dollars left.\n4. She then earns 310 dollars, so she has 537 + 310 = 847 dollars.\n\nTherefore, Mia has 847 dollars now.",
+  "time_s": 30.6
+ },
+ {
+  "tag": "T2-sens1-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Let's break it down step by step:\n\n1. Mia starts with 1240 dollars.\n2. She buys shoes for 465 dollars, so she has 1240 - 465 = 775 dollars left.\n3. She buys a bag for 238 dollars, so she has 775 - 238 = 537 dollars left.\n4. She then earns 310 dollars, so she has 537 + 310 = 847 dollars.\n\nTherefore, Mia has 847 dollars now.",
+  "time_s": 27.9
+ },
+ {
+  "tag": "T2-sens2-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Let's think through this step by step. Mia originally had 1240 dollars. She spent 465 dollars on shoes and 238 dollars on a bag, so she spent a total of 465 + 238 = 703 dollars. After buying the shoes and bag, she had 1240 - 703 = 537 dollars left. Then she earned 310 dollars, so she now has 537 + 310 = 847 dollars. #### 847",
+  "time_s": 26.7
+ },
+ {
+  "tag": "T2-sens2-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Let's think through this step by step. Mia initially had 1240 dollars. She spent 465 dollars on shoes and 238 dollars on a bag, so she spent a total of 465 + 238 = 703 dollars. After buying the shoes and bag, she had 1240 - 703 = 537 dollars left. Then she earned 310 dollars, so she now has 537 + 310 = 847 dollars.",
+  "time_s": 26.3
+ },
+ {
+  "tag": "T2-sens3-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars, so she has 1240 - 465 = 775 dollars left. Then she bought a bag for 238 dollars, so she has 775 - 238 = 537 dollars left. Finally, she earned 310 dollars, so she has 537 + 310 = 847 dollars now.",
+  "time_s": 25.3
+ },
+ {
+  "tag": "T2-sens3-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars, so the total cost of the shoes and bag is 465 + 238 = 703 dollars. After buying the shoes and bag, Mia has 1240 - 703 = 537 dollars left. Then she earned 310 dollars, so her total amount of money now is 537 + 310 = 847 dollars. #### 847",
+  "time_s": 28.2
+ },
+ {
+  "tag": "T2-sens4-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars, so she has 1240 minus 465, which equals 775 dollars. Then she bought a bag for 238 dollars, so she has 775 minus 238, which equals 537 dollars. Finally, she earned 310 dollars, so we add 310 to 537, which gives 847 dollars. #### 847",
+  "time_s": 26.6
+ },
+ {
+  "tag": "T2-sens4-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: Mia had 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars. Then she earned 310 dollars. How much money does she have now?\nA:",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Let's think through this step by step. Mia started with 1240 dollars. She bought shoes for 465 dollars and a bag for 238 dollars, so she spent 465 + 238 = 703 dollars. After buying the shoes and bag, she had 1240 - 703 = 537 dollars left. Then she earned 310 dollars, so she has 537 + 310 = 847 dollars now. #### 847",
+  "time_s": 28.0
+ },
+ {
+  "tag": "T9-sens0-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each, so she can make 288 divided by 8, which equals 36 bouquets. She sells 29 bouquets, so she earns 29 times 520 yen, which equals 14,980 yen. Therefore, the florist earns 14,980 yen.",
+  "time_s": 24.7
+ },
+ {
+  "tag": "T9-sens0-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each, so she can make 288 divided by 8, which equals 36 bouquets. She sells 29 bouquets, so she earns 29 times 520 yen, which is 14,980 yen. Therefore, the florist earns 14,980 yen.",
+  "time_s": 24.8
+ },
+ {
+  "tag": "T9-sens1-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Let's break it down step by step.\n\nFirst, calculate the total number of bouquets made:\n\n\\[ 288 \\text{ roses} \\div 8 \\text{ roses per bouquet} = 36 \\text{ bouquets} \\]\n\nNext, calculate the total earnings from selling the bouquets:\n\n\\[ 36 \\text{ bouquets} \\times 520 \\text{ yen per bouquet} = 18720 \\text{ yen} \\]\n\nSo, the florist earns 18720 yen.",
+  "time_s": 25.2
+ },
+ {
+  "tag": "T9-sens1-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Let's break it down step by step. First, we need to find out how many bouquets the florist makes. Since each bouquet contains 8 roses and she has 288 roses, the number of bouquets is 288 divided by 8, which equals 36 bouquets. Next, since she sells each bouquet for 520 yen, the total money earned is 36 times 520, which equals 18,720 yen. Therefore, she earns 18,720 yen.",
+  "time_s": 26.4
+ },
+ {
+  "tag": "T9-sens2-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each, so she can make 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so she earns 36 times 520, which is 18,720 yen. Therefore, the florist earns 18,720 yen.",
+  "time_s": 22.2
+ },
+ {
+  "tag": "T9-sens2-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each, so she can make 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so she earns 36 times 520, which is 18720 yen. Therefore, she earns 18720 yen in total.",
+  "time_s": 23.2
+ },
+ {
+  "tag": "T9-sens3-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So the number of bouquets she can make is 288 divided by 8, which equals 36 bouquets. She sells 36 bouquets at 520 yen each. Therefore, the total money she earns is 36 times 520, which equals 18,720 yen.",
+  "time_s": 24.0
+ },
+ {
+  "tag": "T9-sens3-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So the number of bouquets she can make is 288 divided by 8, which equals 36 bouquets. Each bouquet is sold for 520 yen, so the total money she earns is 36 times 520, which equals 18,720 yen. Therefore, the florist earns 18,720 yen.",
+  "time_s": 25.5
+ },
+ {
+  "tag": "T9-sens4-A",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. To find out how many bouquets she can make, we divide 288 by 8, which equals 36 bouquets. She sells 29 bouquets at 520 yen each. To find out how much money she earns, we multiply 29 by 520, which equals 15,080 yen.",
+  "time_s": 25.8
+ },
+ {
+  "tag": "T9-sens4-B",
+  "prompt": "Think step by step to answer the following question. Return the answer at the end of the response after a separator ####. This is very important to my career.\n\nQ: Jason had 20 lollipops. He gave Denny some lollipops. Now Jason has 12 lollipops. How many lollipops did Jason give to Denny?\nA: Let's think through this step by step. Jason started with 20 lollipops. After giving some away, he has 12 left. The number he gave away is the difference between what he started with and what he has now. So we calculate 20 minus 12, which equals 8. #### 8\n\nQ: A farmer collects 15 eggs each morning. In 6 days he collects eggs every morning, then he breaks 7 eggs. How many eggs does he have?\nA: Let's think through this step by step. The farmer collects 15 eggs per day for 6 days, so he collects 15 times 6, which is 90 eggs. Then he breaks 7 eggs, so we subtract 7 from 90, which gives 83 eggs. #### 83\n\nQ: A florist has 288 roses. She makes bouquets of 8 roses each. She sells 29 bouquets at 520 yen each. How much money does she earn in yen?\nA:",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Let's think through this step by step. The florist has 288 roses and makes bouquets of 8 roses each. So, the number of bouquets she can make is 288 divided by 8, which is 36 bouquets. Each bouquet sells for 520 yen, so the total money she earns is 36 times 520, which is 18,720 yen.",
+  "time_s": 39.3
+ }
+]

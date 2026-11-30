@@ -45,6 +45,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-11-27 | Weston & Sukhbaatar 2023, System 2 Attention (arXiv:2311.11829) | https://note.com/xenoah_memo/n/n3dca801643f7 |
 | 2026-11-28 | Yasunaga et al. 2023, Large Language Models as Analogical Reasoners (arXiv:2310.01714) | https://note.com/xenoah_memo/n/n9c14dbf6f777 |
 | 2026-11-29 | Xu et al. 2025, Chain of Draft: Thinking Faster by Writing Less (arXiv:2502.18600) | https://note.com/xenoah_memo/n/n16a7565b9630 |
+| 2026-11-30 | Li et al. 2023, Large Language Models Understand and Can be Enhanced by Emotional Stimuli (arXiv:2307.11760) | https://note.com/xenoah_memo/n/nc0df0d686680 |
 
 新しい記事の検証は、公開に合わせて順次追加されます。
 
@@ -91,5 +92,6 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 028 | workspace-followup | https://note.com/xenoah_memo/n/na3f264631261 |
 | 029 | local-git-repos-audit | https://note.com/xenoah_memo/n/n33b48bd617c6 |
 | 030 | space-inventory-followup | https://note.com/xenoah_memo/n/n9bb465f4df8c |
+| 031 | ocria-nano-verification | https://note.com/xenoah_memo/n/nf8b00f0d16a3 |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
