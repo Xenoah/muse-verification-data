@@ -1,0 +1,75 @@
+1 1000 250 6s
+2 1001 89 9s
+3 1005 1 9s
+4 1012 8 9s
+5 1019 11 10s
+6 102 1 10s
+7 1021 73 13s
+8 1040 99 16s
+9 1051 126 21s
+10 1069 114 25s
+11 1072 815 52s
+12 1075 511 64s
+13 1082 178 68s
+14 1087 57 69s
+15 1092 212 74s
+16 1094 49 75s
+17 1098 24 76s
+18 1107 37 77s
+19 1108 17 77s
+20 1122 42 79s
+21 1127 125 81s
+22 1128 7 82s
+23 1129 172 86s
+24 1130 41 87s
+25 1131 546 100s
+26 1132 418 110s
+27 1137 146 114s
+28 1139 1 114s
+29 1147 43 116s
+30 1148 132 119s
+31 1153 111 122s
+32 1154 1024 146s
+33 1162 31 147s
+34 1174 79 149s
+35 1180 19 150s
+36 1187 48 151s
+37 1203 58 153s
+38 1216 1024 191s
+39 1217 104 193s
+40 1219 28 194s
+41 122 659 209s
+42 1220 159 212s
+43 1233 39 213s
+44 1236 241 219s
+45 1237 375 227s
+46 1242 19 227s
+ERR 1246 timed out
+47 1246 None 828s
+ERR 1248 <urlopen error [Errno 111] Connection refused>
+48 1248 None 828s
+ERR 1251 <urlopen error [Errno 111] Connection refused>
+49 1251 None 828s
+ERR 1258 <urlopen error [Errno 111] Connection refused>
+50 1258 None 828s
+ERR 1259 <urlopen error [Errno 111] Connection refused>
+51 1259 None 828s
+ERR 1262 <urlopen error [Errno 111] Connection refused>
+52 1262 None 828s
+ERR 1265 <urlopen error [Errno 111] Connection refused>
+53 1265 None 828s
+ERR 1268 <urlopen error [Errno 111] Connection refused>
+54 1268 None 828s
+ERR 127 <urlopen error [Errno 111] Connection refused>
+55 127 None 828s
+ERR 1281 <urlopen error [Errno 111] Connection refused>
+56 1281 None 828s
+ERR 1286 <urlopen error [Errno 111] Connection refused>
+57 1286 None 828s
+ERR 1287 <urlopen error [Errno 111] Connection refused>
+58 1287 None 828s
+ERR 13 <urlopen error [Errno 111] Connection refused>
+59 13 None 828s
+ERR 1300 <urlopen error [Errno 111] Connection refused>
+60 1300 None 828s
+done 827.562252998352

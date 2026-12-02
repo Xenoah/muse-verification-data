@@ -46,6 +46,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-11-28 | Yasunaga et al. 2023, Large Language Models as Analogical Reasoners (arXiv:2310.01714) | https://note.com/xenoah_memo/n/n9c14dbf6f777 |
 | 2026-11-29 | Xu et al. 2025, Chain of Draft: Thinking Faster by Writing Less (arXiv:2502.18600) | https://note.com/xenoah_memo/n/n16a7565b9630 |
 | 2026-11-30 | Li et al. 2023, Large Language Models Understand and Can be Enhanced by Emotional Stimuli (arXiv:2307.11760) | https://note.com/xenoah_memo/n/nc0df0d686680 |
+| 2026-12-01 | Liu et al. 2022, Generated Knowledge Prompting for Commonsense Reasoning (arXiv:2110.08387) | https://note.com/xenoah_memo/n/nabca399c0675 |
 
 新しい記事の検証は、公開に合わせて順次追加されます。
 
@@ -94,5 +95,10 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 030 | space-inventory-followup | https://note.com/xenoah_memo/n/n9bb465f4df8c |
 | 031 | ocria-nano-verification | https://note.com/xenoah_memo/n/nf8b00f0d16a3 |
 | 032 | claude-duet-audit | https://note.com/xenoah_memo/n/n330fe81e1c83 |
+| 033 | tiny-voca-verification | https://note.com/xenoah_memo/n/n986773651c64 |
+| 034 | lfm25-350m-verification | https://note.com/xenoah_memo/n/na70a1039975a |
+| 035 | olala-claim-audit | https://note.com/xenoah_memo/n/n30bfca076175 |
+| 036 | gemma-3-270m-verification | https://note.com/xenoah_memo/n/n43491218d8c6 |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
+| 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |

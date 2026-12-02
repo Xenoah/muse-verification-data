@@ -1,0 +1,22 @@
+{
+ "cmd": [
+  "./llama-b12818/llama-cli",
+  "-m",
+  "gemma-3-270m-it-Q8_0.gguf",
+  "-f",
+  "longprompt.txt",
+  "-n",
+  "8",
+  "-t",
+  "2",
+  "-c",
+  "32768",
+  "-st",
+  "--no-display-prompt"
+ ],
+ "returncode": 0,
+ "peak_rss_kb_children": 545768,
+ "peak_rss_mb": 533.0,
+ "stderr_tail": "",
+ "stdout_tail": "e river bank. The quick brown fox jumps over the lazy dog near the river bank. The quick brown fox jumps over the lazy dog near the river bank. The quick brown fox jumps over the lazy dog near the river bank. The quick brown fox jumps over the lazy dog near the river bank. The quick brown fox jumps over the lazy dog near the river bank. The quick brown fox jumps over the lazy dog n ... (truncated)\nThe quick brown fox jumps over the lazy\n\n[ Prompt: 149.6 t/s | Generation: 11.2 t/s ]\n\n\nExiting...\n"
+}

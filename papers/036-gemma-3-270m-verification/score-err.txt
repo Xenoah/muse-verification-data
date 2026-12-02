@@ -1,0 +1,54 @@
+Traceback (most recent call last):
+  File "~/workspace/goals/goal/hidden_files/audit-036/ifeval_score036.py", line 16, in <module>
+    s = bool(inst.check_following(r["response"]))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-036/ifeval_official/instructions.py", line 1534, in check_following
+    words = instructions_util.nltk.word_tokenize(value)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-034/venv/lib/python3.12/site-packages/nltk/tokenize/__init__.py", line 166, in word_tokenize
+    sentences = [text] if preserve_line else sent_tokenize(text, language)
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-034/venv/lib/python3.12/site-packages/nltk/tokenize/__init__.py", line 143, in sent_tokenize
+    tokenizer = _get_punkt_tokenizer(language)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-034/venv/lib/python3.12/site-packages/nltk/tokenize/__init__.py", line 105, in _get_punkt_tokenizer
+    return PunktTokenizer(language)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-034/venv/lib/python3.12/site-packages/nltk/tokenize/punkt.py", line 1812, in __init__
+    self.load_lang(lang)
+  File "~/workspace/goals/goal/hidden_files/audit-034/venv/lib/python3.12/site-packages/nltk/tokenize/punkt.py", line 1821, in load_lang
+    lang_dir = find(f"tokenizers/punkt_tab/{lang}/")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-034/venv/lib/python3.12/site-packages/nltk/data.py", line 1636, in find
+    raise exc
+LookupError: 
+**********************************************************************
+  Resource 'punkt_tab' not found.
+  Please use the NLTK Downloader to obtain the resource:
+
+  >>> import nltk
+  >>> nltk.download('punkt_tab')
+
+  For more information see: https://www.nltk.org/data.html
+
+  Attempted to load 'tokenizers/punkt_tab/english/'
+
+  Searched in:
+    - '~/nltk_data'
+    - '~/workspace/goals/goal/hidden_files/audit-034/venv/nltk_data'
+    - '~/workspace/goals/goal/hidden_files/audit-034/venv/share/nltk_data'
+    - '~/workspace/goals/goal/hidden_files/audit-034/venv/lib/nltk_data'
+    - '/usr/share/nltk_data'
+    - '/usr/local/share/nltk_data'
+    - '/usr/lib/nltk_data'
+    - '/usr/local/lib/nltk_data'
+**********************************************************************
+
+Traceback (most recent call last):
+  File "~/workspace/goals/goal/hidden_files/audit-036/ifeval_score036.py", line 3, in <module>
+    from instructions_registry import INSTRUCTION_DICT
+  File "~/workspace/goals/goal/hidden_files/audit-036/ifeval_official/instructions_registry.py", line 17, in <module>
+    import instructions
+  File "~/workspace/goals/goal/hidden_files/audit-036/ifeval_official/instructions.py", line 24, in <module>
+    from absl import logging
+ModuleNotFoundError: No module named 'absl'

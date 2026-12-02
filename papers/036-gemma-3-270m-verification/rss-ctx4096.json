@@ -1,0 +1,22 @@
+{
+ "cmd": [
+  "./llama-b12818/llama-cli",
+  "-m",
+  "gemma-3-270m-it-Q8_0.gguf",
+  "-p",
+  "Hello, my name is",
+  "-n",
+  "32",
+  "-t",
+  "2",
+  "-c",
+  "4096",
+  "-st",
+  "--no-display-prompt"
+ ],
+ "returncode": 0,
+ "peak_rss_kb_children": 387528,
+ "peak_rss_mb": 378.4,
+ "stderr_tail": "",
+ "stdout_tail": "                    \u2580\u2580    \u2580\u2580\n\nbuild      : b12818-a38695013\nmodel      : gemma-3-270m-it-Q8_0.gguf\nftype      : Q8_0\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> Hello, my name is\nHello! How can I help you today?\n\n[ Prompt: 185.7 t/s | Generation: 33.1 t/s ]\n\n\nExiting...\n"
+}

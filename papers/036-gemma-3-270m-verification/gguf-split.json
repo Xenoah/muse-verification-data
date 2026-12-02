@@ -1,0 +1,11 @@
+{
+ "total_elements": 268098176,
+ "token_embd_elements": 167772160,
+ "non_embedding_elements": 100326016,
+ "n_tensors": 236,
+ "context_length": 32768,
+ "block_count": 18,
+ "embedding_length": 640
+}
+{'name': 'output_norm.weight', 'shape': [640], 'elements': 640, 'type': '0'}
+{'name': 'token_embd.weight', 'shape': [640, 262144], 'elements': 167772160, 'type': '8'}
