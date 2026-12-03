@@ -1,0 +1,338 @@
+{
+ "kalyan-ks/Ammu-1.0-FactCheck-Need-tiny-ONNX-INT8": {
+  "id": "kalyan-ks/Ammu-1.0-FactCheck-Need-tiny-ONNX-INT8",
+  "sha": "09ed0610579687449ab284c46488e9a5822156ae",
+  "downloads": 54,
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 1519,
+    "lfs_sha256": null
+   },
+   {
+    "path": "README.md",
+    "size": 12028,
+    "lfs_sha256": null
+   },
+   {
+    "path": "config.json",
+    "size": 1954,
+    "lfs_sha256": null
+   },
+   {
+    "path": "model_quantized.onnx",
+    "size": 94661332,
+    "lfs_sha256": null
+   },
+   {
+    "path": "special_tokens_map.json",
+    "size": 694,
+    "lfs_sha256": null
+   },
+   {
+    "path": "tokenizer.json",
+    "size": 3583485,
+    "lfs_sha256": null
+   },
+   {
+    "path": "tokenizer_config.json",
+    "size": 21025,
+    "lfs_sha256": null
+   }
+  ],
+  "cardData": {
+   "library_name": "optimum",
+   "tags": [
+    "text-classification",
+    "fact-check-need",
+    "semantic-router",
+    "guardrails",
+    "retrieval-augmented-generation",
+    "rag",
+    "modernbert",
+    "onnx",
+    "onnxruntime",
+    "int8",
+    "quantization"
+   ],
+   "license": "mit",
+   "language": [
+    "en"
+   ],
+   "metrics": [
+    "f1"
+   ],
+   "base_model": [
+    "kalyan-ks/Ammu-1.0-FactCheck-Need-tiny"
+   ],
+   "pipeline_tag": "text-classification",
+   "model-index": [
+    {
+     "name": "kalyan-ks/Ammu-1.0-FactCheck-Need-tiny-ONNX-INT8",
+     "results": [
+      {
+       "task": {
+        "type": "text-classification",
+        "name": "Fact-Check Need Classification"
+       },
+       "dataset": {
+        "name": "Fact-Check Need Benchmark Test Set",
+        "type": "fact-check-need-classification",
+        "split": "test (4,214 instances)"
+       },
+       "metrics": [
+        {
+         "type": "f1",
+         "value": 0.9544,
+         "name": "Macro-F1 (Overall)",
+         "verified": false
+        },
+        {
+         "type": "f1",
+         "value": 0.9879,
+         "name": "Macro-F1 (Easy)",
+         "verified": false
+        },
+        {
+         "type": "f1",
+         "value": 0.9579,
+         "name": "Macro-F1 (Medium)",
+         "verified": false
+        },
+        {
+         "type": "f1",
+         "value": 0.9347,
+         "name": "Macro-F1 (Hard)",
+         "verified": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "datasets": [
+    "kalyan-ks/fact-check-need-classification"
+   ]
+  }
+ },
+ "kalyan-ks/Ammu-1.0-FactCheck-Need-tiny": {
+  "id": "kalyan-ks/Ammu-1.0-FactCheck-Need-tiny",
+  "sha": "abe5e27ad0cd0733077890a2466469423fec7619",
+  "downloads": 42,
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 1519,
+    "lfs_sha256": null
+   },
+   {
+    "path": "README.md",
+    "size": 5851,
+    "lfs_sha256": null
+   },
+   {
+    "path": "config.json",
+    "size": 1886,
+    "lfs_sha256": null
+   },
+   {
+    "path": "model.safetensors",
+    "size": 128133624,
+    "lfs_sha256": null
+   },
+   {
+    "path": "tokenizer.json",
+    "size": 3583327,
+    "lfs_sha256": null
+   },
+   {
+    "path": "tokenizer_config.json",
+    "size": 488,
+    "lfs_sha256": null
+   }
+  ],
+  "cardData": {
+   "library_name": "transformers",
+   "tags": [
+    "text-classification",
+    "fact-checking",
+    "semantic-router",
+    "modernbert"
+   ],
+   "license": "mit",
+   "language": [
+    "en"
+   ],
+   "metrics": [
+    "f1"
+   ],
+   "base_model": [
+    "jhu-clsp/ettin-encoder-32m"
+   ],
+   "pipeline_tag": "text-classification",
+   "model-index": [
+    {
+     "name": "Ammu-1.0-FactCheck-base",
+     "results": [
+      {
+       "task": {
+        "type": "text-classification",
+        "name": "FactCheck Need Classification"
+       },
+       "dataset": {
+        "name": "FactCheck Benchmark Test Set",
+        "type": "fact-check-benchmark",
+        "split": "test (4,214 instances)"
+       },
+       "metrics": [
+        {
+         "type": "f1",
+         "value": 0.9635,
+         "name": "Macro-F1 (Overall)",
+         "verified": false
+        },
+        {
+         "type": "f1",
+         "value": 0.9927,
+         "name": "Macro-F1 (Easy)",
+         "verified": false
+        },
+        {
+         "type": "f1",
+         "value": 0.9633,
+         "name": "Macro-F1 (Medium)",
+         "verified": false
+        },
+        {
+         "type": "f1",
+         "value": 0.9494,
+         "name": "Macro-F1 (Hard)",
+         "verified": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "datasets": [
+    "kalyan-ks/fact-check-need-classification"
+   ]
+  }
+ },
+ "kalyan-ks/Ammu-1.0-FactCheck-Need-base-ONNX-INT8": {
+  "id": "kalyan-ks/Ammu-1.0-FactCheck-Need-base-ONNX-INT8",
+  "sha": "6a81c56986d33414827a989976f32672d35a6c27",
+  "downloads": 43,
+  "files": [
+   {
+    "path": ".gitattributes",
+    "size": 1519,
+    "lfs_sha256": null
+   },
+   {
+    "path": "README.md",
+    "size": 12019,
+    "lfs_sha256": null
+   },
+   {
+    "path": "config.json",
+    "size": 2244,
+    "lfs_sha256": null
+   },
+   {
+    "path": "model_quantized.onnx",
+    "size": 298479770,
+    "lfs_sha256": null
+   },
+   {
+    "path": "special_tokens_map.json",
+    "size": 694,
+    "lfs_sha256": null
+   },
+   {
+    "path": "tokenizer.json",
+    "size": 3583485,
+    "lfs_sha256": null
+   },
+   {
+    "path": "tokenizer_config.json",
+    "size": 21025,
+    "lfs_sha256": null
+   }
+  ],
+  "cardData": {
+   "library_name": "optimum",
+   "tags": [
+    "text-classification",
+    "fact-check-need",
+    "semantic-router",
+    "guardrails",
+    "retrieval-augmented-generation",
+    "rag",
+    "modernbert",
+    "onnx",
+    "onnxruntime",
+    "int8",
+    "quantization"
+   ],
+   "license": "mit",
+   "language": [
+    "en"
+   ],
+   "metrics": [
+    "f1"
+   ],
+   "base_model": [
+    "kalyan-ks/Ammu-1.0-FactCheck-Need-base"
+   ],
+   "pipeline_tag": "text-classification",
+   "model-index": [
+    {
+     "name": "kalyan-ks/Ammu-1.0-FactCheck-Need-base-ONNX-INT8",
+     "results": [
+      {
+       "task": {
+        "type": "text-classification",
+        "name": "Fact-Check Need Classification"
+       },
+       "dataset": {
+        "name": "Fact-Check Need Benchmark Test Set",
+        "type": "fact-check-need-classification",
+        "split": "test (4,214 instances)"
+       },
+       "metrics": [
+        {
+         "type": "f1",
+         "value": 0.9513,
+         "name": "Macro-F1 (Overall)",
+         "verified": false
+        },
+        {
+         "type": "f1",
+         "value": 0.9879,
+         "name": "Macro-F1 (Easy)",
+         "verified": false
+        },
+        {
+         "type": "f1",
+         "value": 0.9514,
+         "name": "Macro-F1 (Medium)",
+         "verified": false
+        },
+        {
+         "type": "f1",
+         "value": 0.9335,
+         "name": "Macro-F1 (Hard)",
+         "verified": false
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "datasets": [
+    "kalyan-ks/fact-check-need-classification"
+   ]
+  }
+ }
+}

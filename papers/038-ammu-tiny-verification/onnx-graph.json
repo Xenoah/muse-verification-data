@@ -1,0 +1,52 @@
+{
+ "nodes": {
+  "Constant": 523,
+  "Shape": 58,
+  "Gather": 46,
+  "Unsqueeze": 77,
+  "ReduceSum": 2,
+  "LayerNormalization": 22,
+  "Cast": 117,
+  "DynamicQuantizeLinear": 37,
+  "Concat": 45,
+  "Range": 2,
+  "Mul": 194,
+  "MatMulInteger": 37,
+  "Reshape": 23,
+  "ConstantOfShape": 3,
+  "Transpose": 33,
+  "Equal": 3,
+  "Split": 10,
+  "Where": 5,
+  "Squeeze": 30,
+  "Expand": 3,
+  "Sub": 2,
+  "Div": 52,
+  "Slice": 70,
+  "Neg": 20,
+  "MatMul": 27,
+  "Cos": 2,
+  "Sin": 2,
+  "Abs": 1,
+  "LessOrEqual": 1,
+  "Add": 72,
+  "Not": 1,
+  "Sqrt": 30,
+  "Softmax": 10,
+  "Erf": 11
+ },
+ "num_nodes": 1571,
+ "initializer_total_elements": 32031820,
+ "elements_by_dtype": {
+  "1": 20750631,
+  "3": 11281189
+ },
+ "initializer_bytes_est": 94283713,
+ "inputs": [
+  "input_ids",
+  "attention_mask"
+ ],
+ "outputs": [
+  "logits"
+ ]
+}

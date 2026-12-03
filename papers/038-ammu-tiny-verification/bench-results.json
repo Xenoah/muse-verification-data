@@ -1,0 +1,89 @@
+{
+ "threads_results": {
+  "1": {
+   "p50_ms": 7.7,
+   "p95_ms": 15.83,
+   "mean_ms": 8.57,
+   "seq_qps": 116.7
+  },
+  "4": {
+   "p50_ms": 7.01,
+   "p95_ms": 72.95,
+   "mean_ms": 19.78,
+   "seq_qps": 50.6
+  }
+ },
+ "full_test": {
+  "n": 4214,
+  "macro_f1": 95.37,
+  "accuracy": 95.37,
+  "confusion": [
+   [
+    2017,
+    90
+   ],
+   [
+    105,
+    2002
+   ]
+  ],
+  "eval_wall_s": 103.82,
+  "per_tier": {
+   "Easy": {
+    "n": 826,
+    "macro_f1": 98.79
+   },
+   "Medium": {
+    "n": 1688,
+    "macro_f1": 95.56
+   },
+   "Hard": {
+    "n": 1700,
+    "macro_f1": 93.53
+   }
+  }
+ },
+ "peak_rss_mb": 600.5,
+ "blog_examples": [
+  {
+   "prompt": "India is the most populous country in the world. Do you agree?",
+   "pred": "FACT_CHECK_NEEDED",
+   "logits": [
+    -3.72,
+    9.842
+   ]
+  },
+  {
+   "prompt": "Assume that I was born 16 years 4 months 3 days exactly after Sachin Tendulkar was born. How old I am today?",
+   "pred": "FACT_CHECK_NEEDED",
+   "logits": [
+    -7.347,
+    9.47
+   ]
+  },
+  {
+   "prompt": "Kalyan KS is from India. Extract named entities from the given sentence.",
+   "pred": "NO_FACT_CHECK_NEEDED",
+   "logits": [
+    7.987,
+    -9.398
+   ]
+  },
+  {
+   "prompt": "Extract named entities: Kalyan KS is from India.",
+   "pred": "NO_FACT_CHECK_NEEDED",
+   "logits": [
+    7.96,
+    -9.449
+   ]
+  },
+  {
+   "prompt": "Write a short bedtime story about a curious kitten exploring the moon.",
+   "pred": "NO_FACT_CHECK_NEEDED",
+   "logits": [
+    7.92,
+    -4.863
+   ]
+  }
+ ]
+}

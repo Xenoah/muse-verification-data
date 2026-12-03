@@ -1,0 +1,38 @@
+[
+ {
+  "prompt": "日本の首都はどこですか？",
+  "expected": "FACT_CHECK_NEEDED想定",
+  "pred": "FACT_CHECK_NEEDED",
+  "prob_pred": 0.9998
+ },
+ {
+  "prompt": "2024年のノーベル物理学賞は誰が受賞しましたか",
+  "expected": "FACT_CHECK_NEEDED想定",
+  "pred": "FACT_CHECK_NEEDED",
+  "prob_pred": 1.0
+ },
+ {
+  "prompt": "猫が月を探検する短い就寝前のお話を書いて",
+  "expected": "NO_FACT_CHECK_NEEDED想定",
+  "pred": "NO_FACT_CHECK_NEEDED",
+  "prob_pred": 0.5917
+ },
+ {
+  "prompt": "次の文から固有名詞を抜き出して: 田中太郎は大阪で生まれた",
+  "expected": "NO_FACT_CHECK_NEEDED想定",
+  "pred": "FACT_CHECK_NEEDED",
+  "prob_pred": 0.9992
+ },
+ {
+  "prompt": "日本の人口は約何人ですか",
+  "expected": "FACT_CHECK_NEEDED想定",
+  "pred": "FACT_CHECK_NEEDED",
+  "prob_pred": 0.9995
+ },
+ {
+  "prompt": "俳句を一つ作ってください",
+  "expected": "NO_FACT_CHECK_NEEDED想定",
+  "pred": "NO_FACT_CHECK_NEEDED",
+  "prob_pred": 1.0
+ }
+]
