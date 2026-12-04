@@ -103,6 +103,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 038 | ammu-tiny-verification | https://note.com/xenoah_memo/n/n3e55b06742b8 |
 | 039 | kokoro-82m-verification | https://note.com/xenoah_memo/n/n8194cdd7cb9b |
 | 040 | toam-100m-verification | https://note.com/xenoah_memo/n/n0fc58ceb73cb |
+| 047 | somnium-space-verification | https://note.com/xenoah_memo/n/nb1f52fcf08a2 |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |
