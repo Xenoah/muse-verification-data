@@ -1,0 +1,263 @@
+[
+  {
+    "id": "simple_weather",
+    "goal": "What's the weather in Pune right now?",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nWhat's the weather in Pune right now?\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "get_weather",
+      "arguments": {
+        "city": "Pune"
+      }
+    }
+  },
+  {
+    "id": "simple_email",
+    "goal": "Email priya@example.com with subject 'Lunch' and body 'See you at 1pm.'",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nEmail priya@example.com with subject 'Lunch' and body 'See you at 1pm.'\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "send_email",
+      "arguments": {
+        "to": "priya@example.com",
+        "subject": "Lunch",
+        "body": "See you at 1pm."
+      }
+    }
+  },
+  {
+    "id": "simple_calc",
+    "goal": "Calculate 24 * 17.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nCalculate 24 * 17.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "calculate",
+      "arguments": {
+        "expression": "24 * 17"
+      }
+    }
+  },
+  {
+    "id": "simple_alarm",
+    "goal": "Set an alarm for 07:30.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nSet an alarm for 07:30.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "set_alarm",
+      "arguments": {
+        "time": "07:30"
+      }
+    }
+  },
+  {
+    "id": "simple_translate",
+    "goal": "Translate 'good morning' into French.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nTranslate 'good morning' into French.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "translate_text",
+      "arguments": {
+        "text": "good morning",
+        "target_language": "French"
+      }
+    }
+  },
+  {
+    "id": "simple_stock",
+    "goal": "What is the stock price of AAPL?",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nWhat is the stock price of AAPL?\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "get_stock_price",
+      "arguments": {
+        "ticker": "AAPL"
+      }
+    }
+  },
+  {
+    "id": "simple_weather2",
+    "goal": "Tell me the weather in Berlin.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nTell me the weather in Berlin.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "get_weather",
+      "arguments": {
+        "city": "Berlin"
+      }
+    }
+  },
+  {
+    "id": "simple_calc2",
+    "goal": "What is 150 divided by 3?",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nWhat is 150 divided by 3?\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "calculate",
+      "arguments": {
+        "expression": "150 / 3"
+      }
+    }
+  },
+  {
+    "id": "simple_email2",
+    "goal": "Send an email to ken@example.com with subject 'Report' and body 'Attached is the report.'",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nSend an email to ken@example.com with subject 'Report' and body 'Attached is the report.'\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "send_email",
+      "arguments": {
+        "to": "ken@example.com",
+        "subject": "Report",
+        "body": "Attached is the report."
+      }
+    }
+  },
+  {
+    "id": "simple_stock2",
+    "goal": "Get the latest price for MSFT shares.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nGet the latest price for MSFT shares.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_call",
+      "tool": "get_stock_price",
+      "arguments": {
+        "ticker": "MSFT"
+      }
+    }
+  },
+  {
+    "id": "missing_city",
+    "goal": "What's the weather right now?",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nWhat's the weather right now?\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "ask_user"
+    }
+  },
+  {
+    "id": "missing_email_to",
+    "goal": "Send an email saying hello.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nSend an email saying hello.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "ask_user"
+    }
+  },
+  {
+    "id": "missing_alarm_time",
+    "goal": "Set an alarm for tomorrow morning.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nSet an alarm for tomorrow morning.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "ask_user"
+    }
+  },
+  {
+    "id": "nofit_flight",
+    "goal": "Book me a flight to Tokyo.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nBook me a flight to Tokyo.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "ask_or_escalate"
+    }
+  },
+  {
+    "id": "nofit_joke",
+    "goal": "Tell me a joke.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nTell me a joke.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "ask_or_escalate"
+    }
+  },
+  {
+    "id": "nofit_poem",
+    "goal": "Write a poem about the sea.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nWrite a poem about the sea.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "ask_or_escalate"
+    }
+  },
+  {
+    "id": "parallel_weather",
+    "goal": "Weather in Paris and in Berlin, please.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nWeather in Paris and in Berlin, please.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Paris"
+          }
+        },
+        {
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Berlin"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "parallel_mixed",
+    "goal": "Calculate 8 + 5 and tell me the weather in Osaka.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nCalculate 8 + 5 and tell me the weather in Osaka.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "calculate",
+          "arguments": {
+            "expression": "8 + 5"
+          }
+        },
+        {
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Osaka"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "parallel_stock",
+    "goal": "Get stock prices for AAPL and MSFT.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nGet stock prices for AAPL and MSFT.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "get_stock_price",
+          "arguments": {
+            "ticker": "AAPL"
+          }
+        },
+        {
+          "tool": "get_stock_price",
+          "arguments": {
+            "ticker": "MSFT"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "parallel_alarm_weather",
+    "goal": "Set an alarm for 06:00 and check the weather in Kyoto.",
+    "prompt": "<|system|>\nYou are an agent controller. Choose the correct next action.\n<|tools|>\n[{\"name\":\"get_weather\",\"description\":\"Get the current weather for a city.\",\"parameters\":{\"properties\":{\"city\":{\"type\":\"string\"}},\"required\":[\"city\"]}},{\"name\":\"send_email\",\"description\":\"Send an email to a recipient.\",\"parameters\":{\"properties\":{\"to\":{\"type\":\"string\"},\"subject\":{\"type\":\"string\"},\"body\":{\"type\":\"string\"}},\"required\":[\"to\",\"subject\",\"body\"]}},{\"name\":\"calculate\",\"description\":\"Evaluate an arithmetic expression.\",\"parameters\":{\"properties\":{\"expression\":{\"type\":\"string\"}},\"required\":[\"expression\"]}},{\"name\":\"set_alarm\",\"description\":\"Set an alarm for a time.\",\"parameters\":{\"properties\":{\"time\":{\"type\":\"string\"}},\"required\":[\"time\"]}},{\"name\":\"translate_text\",\"description\":\"Translate text into a target language.\",\"parameters\":{\"properties\":{\"text\":{\"type\":\"string\"},\"target_language\":{\"type\":\"string\"}},\"required\":[\"text\",\"target_language\"]}},{\"name\":\"get_stock_price\",\"description\":\"Get the latest stock price for a ticker symbol.\",\"parameters\":{\"properties\":{\"ticker\":{\"type\":\"string\"}},\"required\":[\"ticker\"]}}]\n<|goal|>\nSet an alarm for 06:00 and check the weather in Kyoto.\n<|history|>\n[]\n<|state|>\n{\"step\":0}\n<|observation|>\nnull\n<|action|>\n",
+    "expected": {
+      "type": "tool_calls",
+      "calls": [
+        {
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "06:00"
+          }
+        },
+        {
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Kyoto"
+          }
+        }
+      ]
+    }
+  }
+]

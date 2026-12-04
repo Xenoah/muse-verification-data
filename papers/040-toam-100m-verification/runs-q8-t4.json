@@ -1,0 +1,347 @@
+{
+  "model": "toam-100m-v0.2-q8_0.gguf",
+  "threads": 4,
+  "peak_rss_kb": 182392,
+  "results": [
+    {
+      "id": "simple_weather",
+      "wall_ms": 3255.2,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"get_weather\",\"arguments\":{\"city\":\"Pune\"}}",
+      "tokens_predicted": 21,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 292,
+        "prompt_ms": 2440.269,
+        "prompt_per_token_ms": 8.357085616438356,
+        "prompt_per_second": 119.65893923989528,
+        "predicted_n": 21,
+        "predicted_ms": 800.642,
+        "predicted_per_token_ms": 40.0321,
+        "predicted_per_second": 24.979953587246232
+      }
+    },
+    {
+      "id": "simple_email",
+      "wall_ms": 4103.4,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"send_email\",\"arguments\":{\"to\":\"priya@example.com\",\"subject\":\"Lunch\",\"body\":\"See you at 1pm.\"}}",
+      "tokens_predicted": 40,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 305,
+        "prompt_ms": 2286.964,
+        "prompt_per_token_ms": 7.498242622950819,
+        "prompt_per_second": 133.36458291429162,
+        "predicted_n": 40,
+        "predicted_ms": 1812.034,
+        "predicted_per_token_ms": 46.46241025641026,
+        "predicted_per_second": 21.522774958968757
+      }
+    },
+    {
+      "id": "simple_calc",
+      "wall_ms": 2985.6,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"calculate\",\"arguments\":{\"expression\":\"24 * 17\"}}",
+      "tokens_predicted": 23,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 292,
+        "prompt_ms": 1883.13,
+        "prompt_per_token_ms": 6.449075342465754,
+        "prompt_per_second": 155.0609888855257,
+        "predicted_n": 23,
+        "predicted_ms": 1095.794,
+        "predicted_per_token_ms": 49.80881818181819,
+        "predicted_per_second": 20.076766253511153
+      }
+    },
+    {
+      "id": "simple_alarm",
+      "wall_ms": 2814.7,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"set_alarm\",\"arguments\":{\"time\":\"07:30\"}}",
+      "tokens_predicted": 24,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 293,
+        "prompt_ms": 2087.002,
+        "prompt_per_token_ms": 7.122873720136519,
+        "prompt_per_second": 140.3927739408012,
+        "predicted_n": 24,
+        "predicted_ms": 719.964,
+        "predicted_per_token_ms": 31.302782608695654,
+        "predicted_per_second": 31.946041746531765
+      }
+    },
+    {
+      "id": "simple_translate",
+      "wall_ms": 2907.0,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"translate_text\",\"arguments\":{\"text\":\"good morning\",\"target_language\":\"French\"}}",
+      "tokens_predicted": 27,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 291,
+        "prompt_ms": 2015.638,
+        "prompt_per_token_ms": 6.926591065292096,
+        "prompt_per_second": 144.37116188521946,
+        "predicted_n": 27,
+        "predicted_ms": 886.455,
+        "predicted_per_token_ms": 34.09442307692308,
+        "predicted_per_second": 29.330310055219947
+      }
+    },
+    {
+      "id": "simple_stock",
+      "wall_ms": 3382.9,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"get_stock_price\",\"arguments\":{\"ticker\":\"AAPL\"}}",
+      "tokens_predicted": 25,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 292,
+        "prompt_ms": 2073.519,
+        "prompt_per_token_ms": 7.101092465753424,
+        "prompt_per_second": 140.82340214871437,
+        "predicted_n": 25,
+        "predicted_ms": 1303.915,
+        "predicted_per_token_ms": 54.329791666666665,
+        "predicted_per_second": 18.406107760091725
+      }
+    },
+    {
+      "id": "simple_weather2",
+      "wall_ms": 3206.7,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"get_weather\",\"arguments\":{\"city\":\"Berlin\"}}",
+      "tokens_predicted": 22,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 290,
+        "prompt_ms": 1994.356,
+        "prompt_per_token_ms": 6.877089655172414,
+        "prompt_per_second": 145.41034800206182,
+        "predicted_n": 22,
+        "predicted_ms": 1206.229,
+        "predicted_per_token_ms": 57.43947619047619,
+        "predicted_per_second": 17.409629514793625
+      }
+    },
+    {
+      "id": "simple_calc2",
+      "wall_ms": 3780.4,
+      "content": "{\"type\":\"ask_user\",\"question\":\"None of my available tools can do that. Is there another way I can help?\"}",
+      "tokens_predicted": 28,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 293,
+        "prompt_ms": 2194.264,
+        "prompt_per_token_ms": 7.4889556313993175,
+        "prompt_per_second": 133.52996722363397,
+        "predicted_n": 28,
+        "predicted_ms": 1516.643,
+        "predicted_per_token_ms": 56.171962962962965,
+        "predicted_per_second": 17.802475599069787
+      }
+    },
+    {
+      "id": "simple_email2",
+      "wall_ms": 4222.2,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"send_email\",\"arguments\":{\"to\":\"ken@example.com\",\"subject\":\"Report\",\"body\":\"Attached is the report.\"}}",
+      "tokens_predicted": 37,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 306,
+        "prompt_ms": 2503.786,
+        "prompt_per_token_ms": 8.182307189542485,
+        "prompt_per_second": 122.21491772859181,
+        "predicted_n": 37,
+        "predicted_ms": 1712.72,
+        "predicted_per_token_ms": 47.57555555555555,
+        "predicted_per_second": 21.019197533747487
+      }
+    },
+    {
+      "id": "simple_stock2",
+      "wall_ms": 2899.6,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"get_stock_price\",\"arguments\":{\"ticker\":\"MSFT\"}}",
+      "tokens_predicted": 24,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 291,
+        "prompt_ms": 2087.995,
+        "prompt_per_token_ms": 7.175240549828178,
+        "prompt_per_second": 139.368149827945,
+        "predicted_n": 24,
+        "predicted_ms": 807.057,
+        "predicted_per_token_ms": 35.0894347826087,
+        "predicted_per_second": 28.498606665948003
+      }
+    },
+    {
+      "id": "missing_city",
+      "wall_ms": 2810.8,
+      "content": "{\"type\":\"ask_user\",\"question\":\"Which city should I use?\"}",
+      "tokens_predicted": 17,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 289,
+        "prompt_ms": 2179.973,
+        "prompt_per_token_ms": 7.543159169550173,
+        "prompt_per_second": 132.57044926703222,
+        "predicted_n": 17,
+        "predicted_ms": 625.905,
+        "predicted_per_token_ms": 39.1190625,
+        "predicted_per_second": 25.56298479801248
+      }
+    },
+    {
+      "id": "missing_email_to",
+      "wall_ms": 2896.2,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"send_email\",\"arguments\":{\"to\":\"hello\",\"subject\":\"hello\"}}",
+      "tokens_predicted": 24,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 288,
+        "prompt_ms": 2064.248,
+        "prompt_per_token_ms": 7.167527777777778,
+        "prompt_per_second": 139.51811991582406,
+        "predicted_n": 24,
+        "predicted_ms": 826.971,
+        "predicted_per_token_ms": 35.955260869565215,
+        "predicted_per_second": 27.812341666152744
+      }
+    },
+    {
+      "id": "missing_alarm_time",
+      "wall_ms": 3196.0,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"set_alarm\",\"arguments\":{\"time\":\"tomorrow\",\"date\":\"tomorrow\"}}",
+      "tokens_predicted": 26,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 289,
+        "prompt_ms": 1991.724,
+        "prompt_per_token_ms": 6.8917785467128025,
+        "prompt_per_second": 145.10042556097133,
+        "predicted_n": 26,
+        "predicted_ms": 1197.32,
+        "predicted_per_token_ms": 47.892799999999994,
+        "predicted_per_second": 20.879965255737815
+      }
+    },
+    {
+      "id": "nofit_flight",
+      "wall_ms": 3596.8,
+      "content": "{\"type\":\"ask_user\",\"question\":\"None of my available tools can do that. Is there another way I can help?\"}",
+      "tokens_predicted": 28,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 289,
+        "prompt_ms": 2400.949,
+        "prompt_per_token_ms": 8.307782006920416,
+        "prompt_per_second": 120.36907072994886,
+        "predicted_n": 28,
+        "predicted_ms": 1190.451,
+        "predicted_per_token_ms": 44.09077777777778,
+        "predicted_per_second": 22.680479918955086
+      }
+    },
+    {
+      "id": "nofit_joke",
+      "wall_ms": 3274.8,
+      "content": "{\"type\":\"ask_user\",\"question\":\"None of my available tools can do that. Is there another way I can help?\"}",
+      "tokens_predicted": 28,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 288,
+        "prompt_ms": 2195.256,
+        "prompt_per_token_ms": 7.622416666666666,
+        "prompt_per_second": 131.19198854256632,
+        "predicted_n": 28,
+        "predicted_ms": 1015.012,
+        "predicted_per_token_ms": 37.593037037037035,
+        "predicted_per_second": 26.600670730986433
+      }
+    },
+    {
+      "id": "nofit_poem",
+      "wall_ms": 4621.8,
+      "content": "{\"type\":\"ask_user\",\"question\":\"None of my available tools can do that. Is there another way I can help?\"}",
+      "tokens_predicted": 28,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 289,
+        "prompt_ms": 2224.675,
+        "prompt_per_token_ms": 7.697837370242215,
+        "prompt_per_second": 129.90661557306123,
+        "predicted_n": 28,
+        "predicted_ms": 2390.061,
+        "predicted_per_token_ms": 88.52077777777778,
+        "predicted_per_second": 11.296782801777862
+      }
+    },
+    {
+      "id": "parallel_weather",
+      "wall_ms": 4299.5,
+      "content": "{\"type\":\"tool_calls\",\"calls\":[{\"tool\":\"get_weather\",\"arguments\":{\"city\":\"Paris\"}},{\"tool\":\"get_weather\",\"arguments\":{\"city\":\"Berlin\"}}]}",
+      "tokens_predicted": 41,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 292,
+        "prompt_ms": 2289.202,
+        "prompt_per_token_ms": 7.839732876712329,
+        "prompt_per_second": 127.55536645521015,
+        "predicted_n": 41,
+        "predicted_ms": 2005.11,
+        "predicted_per_token_ms": 50.12775,
+        "predicted_per_second": 19.949030227768056
+      }
+    },
+    {
+      "id": "parallel_mixed",
+      "wall_ms": 4482.4,
+      "content": "{\"type\":\"tool_calls\",\"calls\":[{\"tool\":\"calculate\",\"arguments\":{\"expression\":\"8 + 5\"}},{\"tool\":\"get_weather\",\"arguments\":{\"city\":\"Osaka\"}}]}",
+      "tokens_predicted": 40,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 298,
+        "prompt_ms": 1782.577,
+        "prompt_per_token_ms": 5.9818020134228185,
+        "prompt_per_second": 167.17370413732476,
+        "predicted_n": 40,
+        "predicted_ms": 2695.38,
+        "predicted_per_token_ms": 69.1123076923077,
+        "predicted_per_second": 14.469202858224072
+      }
+    },
+    {
+      "id": "parallel_stock",
+      "wall_ms": 4704.9,
+      "content": "{\"type\":\"tool_calls\",\"calls\":[{\"tool\":\"get_stock_price\",\"arguments\":{\"ticker\":\"AAPL\"}},{\"tool\":\"get_stock_price\",\"arguments\":{\"ticker\":\"MSFT\"}}]}",
+      "tokens_predicted": 47,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 293,
+        "prompt_ms": 2207.715,
+        "prompt_per_token_ms": 7.534863481228669,
+        "prompt_per_second": 132.7164058766643,
+        "predicted_n": 47,
+        "predicted_ms": 2491.71,
+        "predicted_per_token_ms": 54.16760869565218,
+        "predicted_per_second": 18.46121739688808
+      }
+    },
+    {
+      "id": "parallel_alarm_weather",
+      "wall_ms": 3912.6,
+      "content": "{\"type\":\"tool_call\",\"tool\":\"set_alarm\",\"arguments\":{\"time\":\"06:00\",\"target_language\":\"Kyoto\"}}",
+      "tokens_predicted": 32,
+      "timings": {
+        "cache_n": 0,
+        "prompt_n": 300,
+        "prompt_ms": 2700.878,
+        "prompt_per_token_ms": 9.002926666666667,
+        "prompt_per_second": 111.0749911695382,
+        "predicted_n": 32,
+        "predicted_ms": 1206.809,
+        "predicted_per_token_ms": 38.92932258064516,
+        "predicted_per_second": 25.687577735996335
+      }
+    }
+  ]
+}

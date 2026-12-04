@@ -1,0 +1,34 @@
+{
+  "README.md": {
+    "bytes": 14486,
+    "sha256": "d32eafd24657b36b2decb4065b0f8fe19c54a52ca80877c57b337b805fae1b91"
+  },
+  "config.json": {
+    "bytes": 769,
+    "sha256": "ba94849bdd29f98d5a6cad9fb4c91a32cd4f7bea92b449629cf8dff340968823"
+  },
+  "generation_config.json": {
+    "bytes": 226,
+    "sha256": "3618d7e791e6cc30f85a7313d8eaa5def07c11d5341bf8a5d116f17b0c6f3fbc"
+  },
+  "model.safetensors": {
+    "bytes": 204916096,
+    "sha256": "08c05608bd7248c6a07a4390b8a72a868d5e5fca297027212261cb2f43fbc56e"
+  },
+  "toam-100m-v0.2-f16.gguf": {
+    "bytes": 206094272,
+    "sha256": "b10fb1c22688bb9e4db56fe9a0afbd7e9156ceb99e8135b74f23a85b5994f459"
+  },
+  "toam-100m-v0.2-q8_0.gguf": {
+    "bytes": 110063552,
+    "sha256": "f80089fe5fd8e1558836b17b19fcb3c5caa6da3a38f6a40621b9f8e1f67c55d3"
+  },
+  "tiny_agent.py": {
+    "bytes": 12055,
+    "sha256": "57b25567a87d209090b69167308a3c75227f84d7921981657f420ac03fbb747e"
+  },
+  "tokenizer_config.json": {
+    "bytes": 264,
+    "sha256": "e9732273c110618984c84fbd36f3d56bdc5844c50ac1ddac3e69c59037eb9d38"
+  }
+}

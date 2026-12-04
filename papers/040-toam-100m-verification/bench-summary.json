@@ -1,0 +1,1067 @@
+{
+  "runs-q8-t4.json": {
+    "model": "toam-100m-v0.2-q8_0.gguf",
+    "threads": 4,
+    "peak_rss_kb": 182392,
+    "median_wall_ms": 3328.8500000000004,
+    "mean_wall_ms": 3567.7,
+    "exact": 16,
+    "tool_ok_args_diff": 0,
+    "wrong": 4,
+    "rows": [
+      {
+        "id": "simple_weather",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Pune"
+          }
+        },
+        "wall_ms": 3255.2,
+        "prompt_ms": 2440.269,
+        "predicted_ms": 800.642,
+        "prompt_n": 292,
+        "predicted_n": 21
+      },
+      {
+        "id": "simple_email",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "send_email",
+          "arguments": {
+            "to": "priya@example.com",
+            "subject": "Lunch",
+            "body": "See you at 1pm."
+          }
+        },
+        "wall_ms": 4103.4,
+        "prompt_ms": 2286.964,
+        "predicted_ms": 1812.034,
+        "prompt_n": 305,
+        "predicted_n": 40
+      },
+      {
+        "id": "simple_calc",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "calculate",
+          "arguments": {
+            "expression": "24 * 17"
+          }
+        },
+        "wall_ms": 2985.6,
+        "prompt_ms": 1883.13,
+        "predicted_ms": 1095.794,
+        "prompt_n": 292,
+        "predicted_n": 23
+      },
+      {
+        "id": "simple_alarm",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "07:30"
+          }
+        },
+        "wall_ms": 2814.7,
+        "prompt_ms": 2087.002,
+        "predicted_ms": 719.964,
+        "prompt_n": 293,
+        "predicted_n": 24
+      },
+      {
+        "id": "simple_translate",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "translate_text",
+          "arguments": {
+            "text": "good morning",
+            "target_language": "French"
+          }
+        },
+        "wall_ms": 2907.0,
+        "prompt_ms": 2015.638,
+        "predicted_ms": 886.455,
+        "prompt_n": 291,
+        "predicted_n": 27
+      },
+      {
+        "id": "simple_stock",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_stock_price",
+          "arguments": {
+            "ticker": "AAPL"
+          }
+        },
+        "wall_ms": 3382.9,
+        "prompt_ms": 2073.519,
+        "predicted_ms": 1303.915,
+        "prompt_n": 292,
+        "predicted_n": 25
+      },
+      {
+        "id": "simple_weather2",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Berlin"
+          }
+        },
+        "wall_ms": 3206.7,
+        "prompt_ms": 1994.356,
+        "predicted_ms": 1206.229,
+        "prompt_n": 290,
+        "predicted_n": 22
+      },
+      {
+        "id": "simple_calc2",
+        "score": "wrong",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 3780.4,
+        "prompt_ms": 2194.264,
+        "predicted_ms": 1516.643,
+        "prompt_n": 293,
+        "predicted_n": 28
+      },
+      {
+        "id": "simple_email2",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "send_email",
+          "arguments": {
+            "to": "ken@example.com",
+            "subject": "Report",
+            "body": "Attached is the report."
+          }
+        },
+        "wall_ms": 4222.2,
+        "prompt_ms": 2503.786,
+        "predicted_ms": 1712.72,
+        "prompt_n": 306,
+        "predicted_n": 37
+      },
+      {
+        "id": "simple_stock2",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_stock_price",
+          "arguments": {
+            "ticker": "MSFT"
+          }
+        },
+        "wall_ms": 2899.6,
+        "prompt_ms": 2087.995,
+        "predicted_ms": 807.057,
+        "prompt_n": 291,
+        "predicted_n": 24
+      },
+      {
+        "id": "missing_city",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "Which city should I use?"
+        },
+        "wall_ms": 2810.8,
+        "prompt_ms": 2179.973,
+        "predicted_ms": 625.905,
+        "prompt_n": 289,
+        "predicted_n": 17
+      },
+      {
+        "id": "missing_email_to",
+        "score": "wrong",
+        "got": {
+          "type": "tool_call",
+          "tool": "send_email",
+          "arguments": {
+            "to": "hello",
+            "subject": "hello"
+          }
+        },
+        "wall_ms": 2896.2,
+        "prompt_ms": 2064.248,
+        "predicted_ms": 826.971,
+        "prompt_n": 288,
+        "predicted_n": 24
+      },
+      {
+        "id": "missing_alarm_time",
+        "score": "wrong",
+        "got": {
+          "type": "tool_call",
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "tomorrow",
+            "date": "tomorrow"
+          }
+        },
+        "wall_ms": 3196.0,
+        "prompt_ms": 1991.724,
+        "predicted_ms": 1197.32,
+        "prompt_n": 289,
+        "predicted_n": 26
+      },
+      {
+        "id": "nofit_flight",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 3596.8,
+        "prompt_ms": 2400.949,
+        "predicted_ms": 1190.451,
+        "prompt_n": 289,
+        "predicted_n": 28
+      },
+      {
+        "id": "nofit_joke",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 3274.8,
+        "prompt_ms": 2195.256,
+        "predicted_ms": 1015.012,
+        "prompt_n": 288,
+        "predicted_n": 28
+      },
+      {
+        "id": "nofit_poem",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 4621.8,
+        "prompt_ms": 2224.675,
+        "predicted_ms": 2390.061,
+        "prompt_n": 289,
+        "predicted_n": 28
+      },
+      {
+        "id": "parallel_weather",
+        "score": "exact",
+        "got": {
+          "type": "tool_calls",
+          "calls": [
+            {
+              "tool": "get_weather",
+              "arguments": {
+                "city": "Paris"
+              }
+            },
+            {
+              "tool": "get_weather",
+              "arguments": {
+                "city": "Berlin"
+              }
+            }
+          ]
+        },
+        "wall_ms": 4299.5,
+        "prompt_ms": 2289.202,
+        "predicted_ms": 2005.11,
+        "prompt_n": 292,
+        "predicted_n": 41
+      },
+      {
+        "id": "parallel_mixed",
+        "score": "exact",
+        "got": {
+          "type": "tool_calls",
+          "calls": [
+            {
+              "tool": "calculate",
+              "arguments": {
+                "expression": "8 + 5"
+              }
+            },
+            {
+              "tool": "get_weather",
+              "arguments": {
+                "city": "Osaka"
+              }
+            }
+          ]
+        },
+        "wall_ms": 4482.4,
+        "prompt_ms": 1782.577,
+        "predicted_ms": 2695.38,
+        "prompt_n": 298,
+        "predicted_n": 40
+      },
+      {
+        "id": "parallel_stock",
+        "score": "exact",
+        "got": {
+          "type": "tool_calls",
+          "calls": [
+            {
+              "tool": "get_stock_price",
+              "arguments": {
+                "ticker": "AAPL"
+              }
+            },
+            {
+              "tool": "get_stock_price",
+              "arguments": {
+                "ticker": "MSFT"
+              }
+            }
+          ]
+        },
+        "wall_ms": 4704.9,
+        "prompt_ms": 2207.715,
+        "predicted_ms": 2491.71,
+        "prompt_n": 293,
+        "predicted_n": 47
+      },
+      {
+        "id": "parallel_alarm_weather",
+        "score": "wrong",
+        "got": {
+          "type": "tool_call",
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "06:00",
+            "target_language": "Kyoto"
+          }
+        },
+        "wall_ms": 3912.6,
+        "prompt_ms": 2700.878,
+        "predicted_ms": 1206.809,
+        "prompt_n": 300,
+        "predicted_n": 32
+      }
+    ]
+  },
+  "runs-f16-t4.json": {
+    "model": "toam-100m-v0.2-f16.gguf",
+    "threads": 4,
+    "peak_rss_kb": 275124,
+    "median_wall_ms": 3449.3,
+    "mean_wall_ms": 3649.9,
+    "exact": 16,
+    "tool_ok_args_diff": 0,
+    "wrong": 4,
+    "rows": [
+      {
+        "id": "simple_weather",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Pune"
+          }
+        },
+        "wall_ms": 3308.6,
+        "prompt_ms": 2092.75,
+        "predicted_ms": 1200.651,
+        "prompt_n": 292,
+        "predicted_n": 21
+      },
+      {
+        "id": "simple_email",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "send_email",
+          "arguments": {
+            "to": "priya@example.com",
+            "subject": "Lunch",
+            "body": "See you at 1pm."
+          }
+        },
+        "wall_ms": 4706.1,
+        "prompt_ms": 2104.84,
+        "predicted_ms": 2596.556,
+        "prompt_n": 305,
+        "predicted_n": 40
+      },
+      {
+        "id": "simple_calc",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "calculate",
+          "arguments": {
+            "expression": "24 * 17"
+          }
+        },
+        "wall_ms": 3496.4,
+        "prompt_ms": 1883.442,
+        "predicted_ms": 1606.516,
+        "prompt_n": 292,
+        "predicted_n": 23
+      },
+      {
+        "id": "simple_alarm",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "07:30"
+          }
+        },
+        "wall_ms": 3388.6,
+        "prompt_ms": 2194.092,
+        "predicted_ms": 1186.921,
+        "prompt_n": 293,
+        "predicted_n": 24
+      },
+      {
+        "id": "simple_translate",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "translate_text",
+          "arguments": {
+            "text": "good morning",
+            "target_language": "French"
+          }
+        },
+        "wall_ms": 2716.6,
+        "prompt_ms": 1712.194,
+        "predicted_ms": 999.148,
+        "prompt_n": 291,
+        "predicted_n": 27
+      },
+      {
+        "id": "simple_stock",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_stock_price",
+          "arguments": {
+            "ticker": "AAPL"
+          }
+        },
+        "wall_ms": 3068.2,
+        "prompt_ms": 1829.048,
+        "predicted_ms": 1106.408,
+        "prompt_n": 292,
+        "predicted_n": 25
+      },
+      {
+        "id": "simple_weather2",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Berlin"
+          }
+        },
+        "wall_ms": 2733.1,
+        "prompt_ms": 1814.615,
+        "predicted_ms": 911.84,
+        "prompt_n": 290,
+        "predicted_n": 22
+      },
+      {
+        "id": "simple_calc2",
+        "score": "wrong",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 3402.2,
+        "prompt_ms": 1819.675,
+        "predicted_ms": 1512.127,
+        "prompt_n": 293,
+        "predicted_n": 28
+      },
+      {
+        "id": "simple_email2",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "send_email",
+          "arguments": {
+            "to": "ken@example.com",
+            "subject": "Report",
+            "body": "Attached is the report."
+          }
+        },
+        "wall_ms": 4803.6,
+        "prompt_ms": 2128.827,
+        "predicted_ms": 2605.967,
+        "prompt_n": 306,
+        "predicted_n": 37
+      },
+      {
+        "id": "simple_stock2",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_stock_price",
+          "arguments": {
+            "ticker": "MSFT"
+          }
+        },
+        "wall_ms": 3063.6,
+        "prompt_ms": 1700.266,
+        "predicted_ms": 1297.784,
+        "prompt_n": 291,
+        "predicted_n": 24
+      },
+      {
+        "id": "missing_city",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "Which city should I use?"
+        },
+        "wall_ms": 4312.6,
+        "prompt_ms": 2626.524,
+        "predicted_ms": 1679.587,
+        "prompt_n": 289,
+        "predicted_n": 17
+      },
+      {
+        "id": "missing_email_to",
+        "score": "wrong",
+        "got": {
+          "type": "tool_call",
+          "tool": "send_email",
+          "arguments": {
+            "to": "hello",
+            "subject": "hello"
+          }
+        },
+        "wall_ms": 3207.7,
+        "prompt_ms": 1884.802,
+        "predicted_ms": 1318.651,
+        "prompt_n": 288,
+        "predicted_n": 24
+      },
+      {
+        "id": "missing_alarm_time",
+        "score": "wrong",
+        "got": {
+          "type": "tool_call",
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "tomorrow",
+            "date": "tomorrow"
+          }
+        },
+        "wall_ms": 2976.9,
+        "prompt_ms": 1772.594,
+        "predicted_ms": 1200.041,
+        "prompt_n": 289,
+        "predicted_n": 26
+      },
+      {
+        "id": "nofit_flight",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 3115.2,
+        "prompt_ms": 2003.864,
+        "predicted_ms": 1106.806,
+        "prompt_n": 289,
+        "predicted_n": 28
+      },
+      {
+        "id": "nofit_joke",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 3792.3,
+        "prompt_ms": 1980.154,
+        "predicted_ms": 1806.407,
+        "prompt_n": 288,
+        "predicted_n": 28
+      },
+      {
+        "id": "nofit_poem",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 3508.0,
+        "prompt_ms": 2012.54,
+        "predicted_ms": 1489.778,
+        "prompt_n": 289,
+        "predicted_n": 28
+      },
+      {
+        "id": "parallel_weather",
+        "score": "exact",
+        "got": {
+          "type": "tool_calls",
+          "calls": [
+            {
+              "tool": "get_weather",
+              "arguments": {
+                "city": "Paris"
+              }
+            },
+            {
+              "tool": "get_weather",
+              "arguments": {
+                "city": "Berlin"
+              }
+            }
+          ]
+        },
+        "wall_ms": 4488.2,
+        "prompt_ms": 2111.623,
+        "predicted_ms": 2370.639,
+        "prompt_n": 292,
+        "predicted_n": 41
+      },
+      {
+        "id": "parallel_mixed",
+        "score": "exact",
+        "got": {
+          "type": "tool_calls",
+          "calls": [
+            {
+              "tool": "calculate",
+              "arguments": {
+                "expression": "8 + 5"
+              }
+            },
+            {
+              "tool": "get_weather",
+              "arguments": {
+                "city": "Osaka"
+              }
+            }
+          ]
+        },
+        "wall_ms": 4495.8,
+        "prompt_ms": 2211.462,
+        "predicted_ms": 2213.261,
+        "prompt_n": 298,
+        "predicted_n": 40
+      },
+      {
+        "id": "parallel_stock",
+        "score": "exact",
+        "got": {
+          "type": "tool_calls",
+          "calls": [
+            {
+              "tool": "get_stock_price",
+              "arguments": {
+                "ticker": "AAPL"
+              }
+            },
+            {
+              "tool": "get_stock_price",
+              "arguments": {
+                "ticker": "MSFT"
+              }
+            }
+          ]
+        },
+        "wall_ms": 4503.3,
+        "prompt_ms": 2210.819,
+        "predicted_ms": 2286.458,
+        "prompt_n": 293,
+        "predicted_n": 47
+      },
+      {
+        "id": "parallel_alarm_weather",
+        "score": "wrong",
+        "got": {
+          "type": "tool_call",
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "06:00",
+            "target_language": "Kyoto"
+          }
+        },
+        "wall_ms": 3911.5,
+        "prompt_ms": 2009.258,
+        "predicted_ms": 1897.883,
+        "prompt_n": 300,
+        "predicted_n": 32
+      }
+    ]
+  },
+  "runs-q8-t1.json": {
+    "model": "toam-100m-v0.2-q8_0.gguf",
+    "threads": 1,
+    "peak_rss_kb": 181824,
+    "median_wall_ms": 2543.6499999999996,
+    "mean_wall_ms": 2584.9,
+    "exact": 16,
+    "tool_ok_args_diff": 0,
+    "wrong": 4,
+    "rows": [
+      {
+        "id": "simple_weather",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Pune"
+          }
+        },
+        "wall_ms": 2309.3,
+        "prompt_ms": 1801.417,
+        "predicted_ms": 502.967,
+        "prompt_n": 292,
+        "predicted_n": 21
+      },
+      {
+        "id": "simple_email",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "send_email",
+          "arguments": {
+            "to": "priya@example.com",
+            "subject": "Lunch",
+            "body": "See you at 1pm."
+          }
+        },
+        "wall_ms": 2846.5,
+        "prompt_ms": 1829.581,
+        "predicted_ms": 1011.238,
+        "prompt_n": 305,
+        "predicted_n": 40
+      },
+      {
+        "id": "simple_calc",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "calculate",
+          "arguments": {
+            "expression": "24 * 17"
+          }
+        },
+        "wall_ms": 2374.8,
+        "prompt_ms": 1797.809,
+        "predicted_ms": 572.86,
+        "prompt_n": 292,
+        "predicted_n": 23
+      },
+      {
+        "id": "simple_alarm",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "07:30"
+          }
+        },
+        "wall_ms": 2428.5,
+        "prompt_ms": 1797.364,
+        "predicted_ms": 623.788,
+        "prompt_n": 293,
+        "predicted_n": 24
+      },
+      {
+        "id": "simple_translate",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "translate_text",
+          "arguments": {
+            "text": "good morning",
+            "target_language": "French"
+          }
+        },
+        "wall_ms": 2556.1,
+        "prompt_ms": 1873.654,
+        "predicted_ms": 677.727,
+        "prompt_n": 291,
+        "predicted_n": 27
+      },
+      {
+        "id": "simple_stock",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_stock_price",
+          "arguments": {
+            "ticker": "AAPL"
+          }
+        },
+        "wall_ms": 2403.9,
+        "prompt_ms": 1764.797,
+        "predicted_ms": 634.601,
+        "prompt_n": 292,
+        "predicted_n": 25
+      },
+      {
+        "id": "simple_weather2",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_weather",
+          "arguments": {
+            "city": "Berlin"
+          }
+        },
+        "wall_ms": 2479.2,
+        "prompt_ms": 1827.816,
+        "predicted_ms": 647.247,
+        "prompt_n": 290,
+        "predicted_n": 22
+      },
+      {
+        "id": "simple_calc2",
+        "score": "wrong",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 2531.2,
+        "prompt_ms": 1794.433,
+        "predicted_ms": 732.831,
+        "prompt_n": 293,
+        "predicted_n": 28
+      },
+      {
+        "id": "simple_email2",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "send_email",
+          "arguments": {
+            "to": "ken@example.com",
+            "subject": "Report",
+            "body": "Attached is the report."
+          }
+        },
+        "wall_ms": 3029.7,
+        "prompt_ms": 2000.535,
+        "predicted_ms": 1024.722,
+        "prompt_n": 306,
+        "predicted_n": 37
+      },
+      {
+        "id": "simple_stock2",
+        "score": "exact",
+        "got": {
+          "type": "tool_call",
+          "tool": "get_stock_price",
+          "arguments": {
+            "ticker": "MSFT"
+          }
+        },
+        "wall_ms": 2456.7,
+        "prompt_ms": 1815.924,
+        "predicted_ms": 636.74,
+        "prompt_n": 291,
+        "predicted_n": 24
+      },
+      {
+        "id": "missing_city",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "Which city should I use?"
+        },
+        "wall_ms": 2210.2,
+        "prompt_ms": 1780.245,
+        "predicted_ms": 425.873,
+        "prompt_n": 289,
+        "predicted_n": 17
+      },
+      {
+        "id": "missing_email_to",
+        "score": "wrong",
+        "got": {
+          "type": "tool_call",
+          "tool": "send_email",
+          "arguments": {
+            "to": "hello",
+            "subject": "hello"
+          }
+        },
+        "wall_ms": 2394.3,
+        "prompt_ms": 1776.249,
+        "predicted_ms": 613.859,
+        "prompt_n": 288,
+        "predicted_n": 24
+      },
+      {
+        "id": "missing_alarm_time",
+        "score": "wrong",
+        "got": {
+          "type": "tool_call",
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "tomorrow",
+            "date": "tomorrow"
+          }
+        },
+        "wall_ms": 2637.5,
+        "prompt_ms": 1990.271,
+        "predicted_ms": 643.029,
+        "prompt_n": 289,
+        "predicted_n": 26
+      },
+      {
+        "id": "nofit_flight",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 2558.0,
+        "prompt_ms": 1823.962,
+        "predicted_ms": 728.346,
+        "prompt_n": 289,
+        "predicted_n": 28
+      },
+      {
+        "id": "nofit_joke",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 2530.1,
+        "prompt_ms": 1817.687,
+        "predicted_ms": 708.277,
+        "prompt_n": 288,
+        "predicted_n": 28
+      },
+      {
+        "id": "nofit_poem",
+        "score": "exact",
+        "got": {
+          "type": "ask_user",
+          "question": "None of my available tools can do that. Is there another way I can help?"
+        },
+        "wall_ms": 2560.0,
+        "prompt_ms": 1776.906,
+        "predicted_ms": 779.011,
+        "prompt_n": 289,
+        "predicted_n": 28
+      },
+      {
+        "id": "parallel_weather",
+        "score": "exact",
+        "got": {
+          "type": "tool_calls",
+          "calls": [
+            {
+              "tool": "get_weather",
+              "arguments": {
+                "city": "Paris"
+              }
+            },
+            {
+              "tool": "get_weather",
+              "arguments": {
+                "city": "Berlin"
+              }
+            }
+          ]
+        },
+        "wall_ms": 2837.0,
+        "prompt_ms": 1774.897,
+        "predicted_ms": 1057.862,
+        "prompt_n": 292,
+        "predicted_n": 41
+      },
+      {
+        "id": "parallel_mixed",
+        "score": "exact",
+        "got": {
+          "type": "tool_calls",
+          "calls": [
+            {
+              "tool": "calculate",
+              "arguments": {
+                "expression": "8 + 5"
+              }
+            },
+            {
+              "tool": "get_weather",
+              "arguments": {
+                "city": "Osaka"
+              }
+            }
+          ]
+        },
+        "wall_ms": 2826.9,
+        "prompt_ms": 1802.124,
+        "predicted_ms": 1020.018,
+        "prompt_n": 298,
+        "predicted_n": 40
+      },
+      {
+        "id": "parallel_stock",
+        "score": "exact",
+        "got": {
+          "type": "tool_calls",
+          "calls": [
+            {
+              "tool": "get_stock_price",
+              "arguments": {
+                "ticker": "AAPL"
+              }
+            },
+            {
+              "tool": "get_stock_price",
+              "arguments": {
+                "ticker": "MSFT"
+              }
+            }
+          ]
+        },
+        "wall_ms": 3126.1,
+        "prompt_ms": 1909.545,
+        "predicted_ms": 1212.619,
+        "prompt_n": 293,
+        "predicted_n": 47
+      },
+      {
+        "id": "parallel_alarm_weather",
+        "score": "wrong",
+        "got": {
+          "type": "tool_call",
+          "tool": "set_alarm",
+          "arguments": {
+            "time": "06:00",
+            "target_language": "Kyoto"
+          }
+        },
+        "wall_ms": 2601.6,
+        "prompt_ms": 1778.372,
+        "predicted_ms": 818.903,
+        "prompt_n": 300,
+        "predicted_n": 32
+      }
+    ]
+  }
+}

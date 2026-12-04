@@ -102,7 +102,9 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 037 | bonsai-2-27b-verification | https://note.com/xenoah_memo/n/n961053f3f4cc |
 | 038 | ammu-tiny-verification | https://note.com/xenoah_memo/n/n3e55b06742b8 |
 | 039 | kokoro-82m-verification | https://note.com/xenoah_memo/n/n8194cdd7cb9b |
+| 040 | toam-100m-verification | https://note.com/xenoah_memo/n/n0fc58ceb73cb |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |
 | 2026-12-03 | Liu et al. 2023, Lost in the Middle (arXiv:2307.03172) | https://note.com/xenoah_memo/n/ned8bbc217b63 |
+| 2026-12-04 | Zhou et al. 2022, Large Language Models Are Human-Level Prompt Engineers (arXiv:2211.01910) | https://note.com/xenoah_memo/n/n9f510e42af90 |
