@@ -1,0 +1,163 @@
+{
+ "model.onnx": {
+  "file_bytes": 325532232,
+  "n_initializers": 554,
+  "total_elements": 81153032,
+  "by_dtype": {
+   "1": 81151936,
+   "7": 1094,
+   "6": 2
+  },
+  "top15": [
+   [
+    "/decoder/decoder/decode.0/Mul_output_0",
+    3348480
+   ],
+   [
+    "/decoder/decoder/decode.1/Mul_output_0",
+    3348480
+   ],
+   [
+    "/decoder/decoder/decode.2/Mul_output_0",
+    3348480
+   ],
+   [
+    "/decoder/decoder/encode/Mul_1_output_0",
+    3145728
+   ],
+   [
+    "/decoder/decoder/decode.0/Mul_1_output_0",
+    3145728
+   ],
+   [
+    "/decoder/decoder/decode.1/Mul_1_output_0",
+    3145728
+   ],
+   [
+    "/decoder/decoder/decode.2/Mul_1_output_0",
+    3145728
+   ],
+   [
+    "/decoder/decoder/generator/Mul_output_0",
+    2621440
+   ],
+   [
+    "/decoder/decoder/decode.3/Mul_1_output_0",
+    1674240
+   ],
+   [
+    "/decoder/decoder/encode/Mul_output_0",
+    1579008
+   ],
+   [
+    "onnx::MatMul_6559",
+    1572864
+   ],
+   [
+    "onnx::MatMul_6560",
+    1572864
+   ],
+   [
+    "/encoder/text_encoder/cnn.0/Mul_output_0",
+    1310720
+   ],
+   [
+    "/encoder/text_encoder/cnn.1/Mul_output_0",
+    1310720
+   ],
+   [
+    "/encoder/text_encoder/cnn.2/Mul_output_0",
+    1310720
+   ]
+  ],
+  "n_nodes": 2463,
+  "opset": [
+   "ai.onnx:20"
+  ]
+ },
+ "model_quantized.onnx": {
+  "file_bytes": 92361116,
+  "n_initializers": 775,
+  "total_elements": 81217957,
+  "by_dtype": {
+   "3": 23317181,
+   "7": 1104,
+   "1": 3233133,
+   "2": 54666537,
+   "6": 2
+  },
+  "top15": [
+   [
+    "/decoder/decoder/decode.0/Mul_output_0_quantized",
+    3348480
+   ],
+   [
+    "/decoder/decoder/decode.1/Mul_output_0_quantized",
+    3348480
+   ],
+   [
+    "/decoder/decoder/decode.2/Mul_output_0_quantized",
+    3348480
+   ],
+   [
+    "/decoder/decoder/encode/Mul_1_output_0_quantized",
+    3145728
+   ],
+   [
+    "/decoder/decoder/decode.0/Mul_1_output_0_quantized",
+    3145728
+   ],
+   [
+    "/decoder/decoder/decode.1/Mul_1_output_0_quantized",
+    3145728
+   ],
+   [
+    "/decoder/decoder/decode.2/Mul_1_output_0_quantized",
+    3145728
+   ],
+   [
+    "/decoder/decoder/generator/Mul_output_0",
+    2621440
+   ],
+   [
+    "/decoder/decoder/decode.3/Mul_1_output_0_quantized",
+    1674240
+   ],
+   [
+    "/decoder/decoder/encode/Mul_output_0_quantized",
+    1579008
+   ],
+   [
+    "onnx::MatMul_6559_3_quantized",
+    1572864
+   ],
+   [
+    "onnx::MatMul_6560_3_quantized",
+    1572864
+   ],
+   [
+    "/encoder/text_encoder/cnn.0/Mul_output_0_quantized",
+    1310720
+   ],
+   [
+    "/encoder/text_encoder/cnn.1/Mul_output_0_quantized",
+    1310720
+   ],
+   [
+    "/encoder/text_encoder/cnn.2/Mul_output_0_quantized",
+    1310720
+   ]
+  ],
+  "n_nodes": 3613,
+  "opset": [
+   "ai.onnx:20",
+   "com.microsoft.experimental:1",
+   "ai.onnx.ml:5",
+   "ai.onnx.training:1",
+   "com.microsoft:1",
+   "ai.onnx.preview.training:1",
+   "com.microsoft.nchwc:1",
+   "org.pytorch.aten:1"
+  ]
+ }
+}

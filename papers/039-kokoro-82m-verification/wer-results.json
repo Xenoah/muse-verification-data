@@ -1,0 +1,72 @@
+{
+ "asr": "faster-whisper tiny.en (int8, cpu)",
+ "total_errors": 10,
+ "total_words": 100,
+ "wer": 0.1,
+ "rows": [
+  {
+   "idx": 0,
+   "ref": "The quick brown fox jumps over the lazy dog.",
+   "hyp": "The quick brown fox jumps over the lazy dog.",
+   "errors": 0,
+   "words": 9,
+   "wer": 0.0
+  },
+  {
+   "idx": 1,
+   "ref": "Artificial intelligence systems are now running on ordinary laptop computers.",
+   "hyp": "Artificial intelligence systems are now running on ordinary laptop computers.",
+   "errors": 0,
+   "words": 10,
+   "wer": 0.0
+  },
+  {
+   "idx": 2,
+   "ref": "In November, the research team published its measurements for everyone to check.",
+   "hyp": "In November, the research team published its measurements for everyone to check.",
+   "errors": 0,
+   "words": 12,
+   "wer": 0.0
+  },
+  {
+   "idx": 3,
+   "ref": "Please remember to water the plants while I am away next week.",
+   "hyp": "Please remember to water the plants while I am away next week.",
+   "errors": 0,
+   "words": 12,
+   "wer": 0.0
+  },
+  {
+   "idx": 4,
+   "ref": "The train to the city centre leaves from platform four at nine fifteen.",
+   "hyp": "The train to the city center leaves from Platform 4 at 915.",
+   "errors": 4,
+   "words": 13,
+   "wer": 0.3077
+  },
+  {
+   "idx": 5,
+   "ref": "She sells seashells by the seashore, and the shells she sells are surely seashells.",
+   "hyp": "She sells seashells by the seashore, and the shells she sells are surely seashells.",
+   "errors": 0,
+   "words": 14,
+   "wer": 0.0
+  },
+  {
+   "idx": 6,
+   "ref": "Our quarterly report shows that revenue grew by twelve percent compared with last year.",
+   "hyp": "A quarterly report shows that revenue grew by 12% compared with last year.",
+   "errors": 3,
+   "words": 14,
+   "wer": 0.2143
+  },
+  {
+   "idx": 7,
+   "ref": "To bake the bread, preheat the oven to two hundred degrees and wait for thirty minutes.",
+   "hyp": "To bake the bread, preheat the oven to 200 degrees and wait for 30 minutes.",
+   "errors": 3,
+   "words": 16,
+   "wer": 0.1875
+  }
+ ]
+}

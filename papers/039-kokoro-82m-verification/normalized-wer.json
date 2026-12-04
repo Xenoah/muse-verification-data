@@ -1,0 +1,55 @@
+{
+ "normalization_map": {
+  "4": "four",
+  "915": "nine fifteen",
+  "12": "twelve percent",
+  "200": "two hundred",
+  "30": "thirty",
+  "center": "centre"
+ },
+ "total_errors": 1,
+ "total_words": 100,
+ "wer": 0.01,
+ "rows": [
+  {
+   "idx": 0,
+   "errors": 0,
+   "words": 9
+  },
+  {
+   "idx": 1,
+   "errors": 0,
+   "words": 10
+  },
+  {
+   "idx": 2,
+   "errors": 0,
+   "words": 12
+  },
+  {
+   "idx": 3,
+   "errors": 0,
+   "words": 12
+  },
+  {
+   "idx": 4,
+   "errors": 0,
+   "words": 13
+  },
+  {
+   "idx": 5,
+   "errors": 0,
+   "words": 14
+  },
+  {
+   "idx": 6,
+   "errors": 1,
+   "words": 14
+  },
+  {
+   "idx": 7,
+   "errors": 0,
+   "words": 16
+  }
+ ]
+}
