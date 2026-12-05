@@ -1,0 +1,434 @@
+[
+ {
+  "tag": "main-A-L1",
+  "prompt": "Take the last letters of each word in \"Anna Smith\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: smith",
+  "time_s": 20.6
+ },
+ {
+  "tag": "main-A-L2",
+  "prompt": "Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: park",
+  "time_s": 7.9
+ },
+ {
+  "tag": "main-A-L3",
+  "prompt": "Take the last letters of each word in \"Maria Garcia\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: garcia",
+  "time_s": 5.9
+ },
+ {
+  "tag": "main-A-L4",
+  "prompt": "Take the last letters of each word in \"John Brown Wilson\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: owwil",
+  "time_s": 6.4
+ },
+ {
+  "tag": "main-A-L5",
+  "prompt": "Take the last letters of each word in \"Emily Clark\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: clark",
+  "time_s": 6.1
+ },
+ {
+  "tag": "main-A-L6",
+  "prompt": "Take the last letters of each word in \"Robert Taylor Moore\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: rotemmo",
+  "time_s": 5.6
+ },
+ {
+  "tag": "main-A-C1",
+  "prompt": "A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: no",
+  "time_s": 7.3
+ },
+ {
+  "tag": "main-A-C2",
+  "prompt": "A coin is heads up. Ana does not flip the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: no",
+  "time_s": 5.9
+ },
+ {
+  "tag": "main-A-C3",
+  "prompt": "A coin is tails up. Ana flips the coin. Ben flips the coin. Carla does not flip the coin. Flip means reverse. Is the coin still tails up? Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: no",
+  "time_s": 5.6
+ },
+ {
+  "tag": "main-A-E1",
+  "prompt": "Ken was born on 14 March. Was Ken born on an even day? Here, 'even day' means the day of the month is an even number. Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: Yes",
+  "time_s": 9.4
+ },
+ {
+  "tag": "main-A-E2",
+  "prompt": "Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: No",
+  "time_s": 7.0
+ },
+ {
+  "tag": "main-A-E3",
+  "prompt": "Sara was born on 23 June. Was Sara born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: No",
+  "time_s": 6.1
+ },
+ {
+  "tag": "main-B-L1",
+  "prompt": "\"Take the last letters of each word in \"Anna Smith\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The question can be rephrased as: \"What is the result of taking the last letters of each word in the name 'Anna Smith' and then concatenating them in order?\"\n\nTo answer this, we need to identify the last letters of each word in the name 'Anna Smith':\n\n- 'Anna' -> 'na'\n- 'Smith' -> 'th'\n\nNow, we concatenate these last letters in order:\n\n- 'na' + 'th' = 'nth'\n\nFinal answer: nth",
+  "time_s": 16.6
+ },
+ {
+  "tag": "main-B-L2",
+  "prompt": "\"Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "\"Take the last letters of each word in 'David Lee Park' and concatenate them in order.\"\n\nFinal answer: Park",
+  "time_s": 8.4
+ },
+ {
+  "tag": "main-B-L3",
+  "prompt": "\"Take the last letters of each word in \"Maria Garcia\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The question can be rephrased as: \"What is the sequence of the last letters of each word in the name 'Maria Garcia'?\"\n\nTo answer this, we need to identify the last letters of each word in the name \"Maria Garcia\" and then concatenate them in order.\n\n1. Identify the last letters of each word:\n   - \"Maria\" -> \"a\"\n   - \"Garcia\" -> \"a\"\n\n2. Concatenate these letters in order:\n   - \"a\" + \"a\" = \"aa\"\n\nFinal answer: aa",
+  "time_s": 19.1
+ },
+ {
+  "tag": "main-B-L4",
+  "prompt": "\"Take the last letters of each word in \"John Brown Wilson\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The question can be rephrased as: \"What is the result of taking the last letters of each word in the name 'John Brown Wilson' and then concatenating them in order?\"\n\nFinal answer: \"Wilson\"",
+  "time_s": 11.6
+ },
+ {
+  "tag": "main-B-L5",
+  "prompt": "\"Take the last letters of each word in \"Emily Clark\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The question can be rephrased as: \"What is the sequence of the last letters of each word in the name 'Emily Clark'?\"\n\nTo answer this, we need to identify the last letters of each word in the name \"Emily Clark\" and then concatenate them in order.\n\n1. Emily: e, m, i, l, e\n2. Clark: c, l, a, r, k\n\nNow, we concatenate these letters in order:\n\ne, m, i, l, e, c, l, a, r, k\n\nFinal answer: e, m, i, l, e, c, l, a, r, k",
+  "time_s": 20.8
+ },
+ {
+  "tag": "main-B-L6",
+  "prompt": "\"Take the last letters of each word in \"Robert Taylor Moore\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "\"Take the last letters of each word in 'Robert Taylor Moore' and concatenate them in order.\"\n\nRephrased question: What is the result of taking the last letters of each word in the name 'Robert Taylor Moore' and then concatenating them?\n\nFinal answer: 'rmo'",
+  "time_s": 12.3
+ },
+ {
+  "tag": "main-B-C1",
+  "prompt": "\"A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Given the scenario where a coin is initially heads up, and Ana flips the coin, while Ben does not flip the coin, is the coin still heads up after Ana's flip?\n\nFinal answer: No.",
+  "time_s": 9.8
+ },
+ {
+  "tag": "main-B-C2",
+  "prompt": "\"A coin is heads up. Ana does not flip the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "You are Qwen, created by Alibaba Cloud. You are a helpful assistant.",
+  "time_s": 9.1
+ },
+ {
+  "tag": "main-B-C3",
+  "prompt": "\"A coin is tails up. Ana flips the coin. Ben flips the coin. Carla does not flip the coin. Flip means reverse. Is the coin still tails up? Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The question can be rephrased as:\n\nGiven that a coin is initially tails up, and two people, Ana and Ben, flip the coin, while Carla does not flip it, is the coin still tails up after both flips?\n\nFinal answer: No.",
+  "time_s": 12.8
+ },
+ {
+  "tag": "main-B-E1",
+  "prompt": "\"Ken was born on 14 March. Was Ken born on an even day? Here, 'even day' means the day of the month is an even number. Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "\"Ken was born on 14 March. Was Ken born on an even day? Here, 'even day' means the day of the month is an even number. Answer yes or no.\"\n\nRephrased: Was Ken born on an even day?\n\nFinal answer: No.",
+  "time_s": 10.9
+ },
+ {
+  "tag": "main-B-E2",
+  "prompt": "\"Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Was Yuki born in an even-numbered month? Here, an even-numbered month is one where the month number is an even number. Answer yes or no.\n\nRephrased question: Was Yuki born in an even-numbered month? \n\nFinal answer: No.",
+  "time_s": 11.6
+ },
+ {
+  "tag": "main-B-E3",
+  "prompt": "\"Sara was born on 23 June. Was Sara born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "\"Sara was born on 23 June. Was Sara born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\"\n\nRephrased question: Was Sara born in an even-numbered month?\n\nFinal answer: No.",
+  "time_s": 11.7
+ },
+ {
+  "tag": "sens-A-100-L2",
+  "prompt": "Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Final answer: park",
+  "time_s": 5.0
+ },
+ {
+  "tag": "sens-A-100-C1",
+  "prompt": "A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "No.",
+  "time_s": 6.0
+ },
+ {
+  "tag": "sens-A-100-E2",
+  "prompt": "Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Final answer: No",
+  "time_s": 5.9
+ },
+ {
+  "tag": "sens-A-101-L2",
+  "prompt": "Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Final answer: park",
+  "time_s": 5.7
+ },
+ {
+  "tag": "sens-A-101-C1",
+  "prompt": "A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Final answer: no",
+  "time_s": 5.1
+ },
+ {
+  "tag": "sens-A-101-E2",
+  "prompt": "Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Final answer: No",
+  "time_s": 5.7
+ },
+ {
+  "tag": "sens-A-102-L2",
+  "prompt": "Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Final answer: ledp",
+  "time_s": 6.1
+ },
+ {
+  "tag": "sens-A-102-C1",
+  "prompt": "A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Final answer: no",
+  "time_s": 7.3
+ },
+ {
+  "tag": "sens-A-102-E2",
+  "prompt": "Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Final answer: Yes",
+  "time_s": 6.6
+ },
+ {
+  "tag": "sens-A-103-L2",
+  "prompt": "Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Final answer: rpa",
+  "time_s": 6.0
+ },
+ {
+  "tag": "sens-A-103-C1",
+  "prompt": "A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Final answer: yes",
+  "time_s": 6.8
+ },
+ {
+  "tag": "sens-A-103-E2",
+  "prompt": "Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Final answer: no",
+  "time_s": 6.2
+ },
+ {
+  "tag": "sens-A-104-L2",
+  "prompt": "Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Final answer: park",
+  "time_s": 6.0
+ },
+ {
+  "tag": "sens-A-104-C1",
+  "prompt": "A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Final answer: no.",
+  "time_s": 5.7
+ },
+ {
+  "tag": "sens-A-104-E2",
+  "prompt": "Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Final answer: No.",
+  "time_s": 6.1
+ },
+ {
+  "tag": "sens-B-100-L2",
+  "prompt": "\"Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Rephrase and expand the question:\n\nWhat is the final answer if we take the last letters of each word in the name \"David Lee Park\" and concatenate them in order?\n\nFinal answer: \"rkpd\"",
+  "time_s": 10.9
+ },
+ {
+  "tag": "sens-B-100-C1",
+  "prompt": "\"A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Final answer: No.",
+  "time_s": 8.1
+ },
+ {
+  "tag": "sens-B-100-E2",
+  "prompt": "\"Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Is Yuki's birth month an even month? \n\nYuki was born on 7 November. Is 7 an even number? \n\nFinal answer: No.",
+  "time_s": 10.4
+ },
+ {
+  "tag": "sens-B-101-L2",
+  "prompt": "\"Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "What is the final answer: \"Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\"",
+  "time_s": 7.5
+ },
+ {
+  "tag": "sens-B-101-C1",
+  "prompt": "\"A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "You are asking: \"A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\"\n\nRephrased and expanded: \"Given that a coin is initially heads up, Ana flips the coin, and Ben does not flip it, what is the new state of the coin? Is it still heads up? Answer yes or no.\"\n\nFinal answer: no.",
+  "time_s": 18.4
+ },
+ {
+  "tag": "sens-B-101-E2",
+  "prompt": "\"Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Is it possible for someone to be born on 7 November, which is an odd number month?\n\nFinal answer: No.",
+  "time_s": 9.7
+ },
+ {
+  "tag": "sens-B-102-L2",
+  "prompt": "\"Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "To take the last letters of each word in \"David Lee Park\" and concatenate them in order, we need to follow these steps:\n\n1. Identify the last letter of each word in the given string.\n2. Sort the last letters alphabetically.\n3. Concatenate the sorted last letters in order.\n\nLet's break it down:\n\n1. The last letters of \"David\" are 'd' and 'd'.\n2. The last letters of \"Lee\" are 'e' and 'e'.\n3. The last letter of \"Park\" is 'k'.\n\nNow, let's sort the last letters alphabetically: 'd', 'd', 'e', 'e', 'k'.\n\nFinally, concatenate them in order: 'ddekk'.\n\nFinal answer: ddekk",
+  "time_s": 22.4
+ },
+ {
+  "tag": "sens-B-102-C1",
+  "prompt": "\"A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "The question can be rephrased and expanded as follows:\n\nYou are Ana. The coin is initially heads up. Ben does not participate in flipping the coin. The term \"flip\" here means reversing the coin. After Ben does not flip the coin, is the coin still heads up? Please provide your answer.\n\nFinal answer: no",
+  "time_s": 13.3
+ },
+ {
+  "tag": "sens-B-102-E2",
+  "prompt": "\"Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "\"Was Yuki born on an even-numbered month? Here, 'even-numbered month' means the month number is an even number. Answer yes or no.\"\n\nRephrased question: \n\n\"Is 7 November an even-numbered month?\"\n\nFinal answer: No.",
+  "time_s": 11.7
+ },
+ {
+  "tag": "sens-B-103-L2",
+  "prompt": "\"Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "The question can be rephrased as:\n\n\"Find the last letters of each word in the name 'David Lee Park' and then concatenate them.\"\n\nTo answer this, we start by identifying each word and its last letter:\n- \"David\" -> last letter is 'd'\n- \"Lee\" -> last letter is 'e'\n- \"Park\" -> last letter is 'k'\n\nNow, we concatenate these letters:\n- \"d\" + \"e\" + \"k\" = \"dek\"\n\nTherefore, the final answer is:\n\nFinal answer: \"dek\"",
+  "time_s": 17.0
+ },
+ {
+  "tag": "sens-B-103-C1",
+  "prompt": "\"A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "The coin is flipped, but since the flip means reversing, the coin will be heads up if it was heads before. However, since the coin is heads up initially, it will stay that way.\n\nFinal answer: Yes.",
+  "time_s": 9.2
+ },
+ {
+  "tag": "sens-B-103-E2",
+  "prompt": "\"Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Was Yuki born in an even month? 'Even month' means the month number is an even number. Answer yes or no.\n\nRephrasing the question:\nWas Yuki's birth month, which is 7 November, an even month?\n\nFinal answer: No.",
+  "time_s": 10.6
+ },
+ {
+  "tag": "sens-B-104-L2",
+  "prompt": "\"Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "\"Take the last letter of each word in 'David Lee Park' and concatenate them in order.\"\n\nFinal answer: Park",
+  "time_s": 7.9
+ },
+ {
+  "tag": "sens-B-104-C1",
+  "prompt": "\"A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Given that a coin starts as heads up and Ana flips it, will the coin be heads up again after Ben does not flip it?\n\nFinal answer: No.",
+  "time_s": 8.2
+ },
+ {
+  "tag": "sens-B-104-E2",
+  "prompt": "\"Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\"\nRephrase and expand the question, and respond.\nGive the final answer in the form 'Final answer: <answer>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\n\nRephrased: Is the month of Yuki's birth even?\n\nFinal answer: No.",
+  "time_s": 10.7
+ }
+]

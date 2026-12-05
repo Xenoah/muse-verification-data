@@ -1,0 +1,55 @@
+MAIN A L1 WRONG extr smith fmt True
+MAIN A L2 WRONG extr park fmt True
+MAIN A L3 WRONG extr garcia fmt True
+MAIN A L4 WRONG extr owwil fmt True
+MAIN A L5 WRONG extr clark fmt True
+MAIN A L6 WRONG extr rotemmo fmt True
+MAIN A C1 OK extr no fmt True
+MAIN A C2 WRONG extr no fmt True
+MAIN A C3 WRONG extr no fmt True
+MAIN A E1 OK extr yes fmt True
+MAIN A E2 OK extr no fmt True
+MAIN A E3 WRONG extr no fmt True
+MAIN B L1 WRONG extr nth fmt True
+MAIN B L2 WRONG extr park fmt True
+MAIN B L3 OK extr aa fmt True
+MAIN B L4 WRONG extr None fmt False
+MAIN B L5 WRONG extr e fmt True
+MAIN B L6 WRONG extr None fmt False
+MAIN B C1 OK extr no fmt True
+MAIN B C2 WRONG extr None fmt False
+MAIN B C3 WRONG extr no fmt True
+MAIN B E1 WRONG extr no fmt True
+MAIN B E2 OK extr no fmt True
+MAIN B E3 WRONG extr no fmt True
+SENS A 100 L2 WRONG
+SENS A 100 C1 WRONG
+SENS A 100 E2 OK
+SENS A 101 L2 WRONG
+SENS A 101 C1 OK
+SENS A 101 E2 OK
+SENS A 102 L2 WRONG
+SENS A 102 C1 OK
+SENS A 102 E2 WRONG
+SENS A 103 L2 WRONG
+SENS A 103 C1 WRONG
+SENS A 103 E2 OK
+SENS A 104 L2 WRONG
+SENS A 104 C1 OK
+SENS A 104 E2 OK
+SENS B 100 L2 WRONG
+SENS B 100 C1 OK
+SENS B 100 E2 OK
+SENS B 101 L2 WRONG
+SENS B 101 C1 OK
+SENS B 101 E2 OK
+SENS B 102 L2 WRONG
+SENS B 102 C1 OK
+SENS B 102 E2 OK
+SENS B 103 L2 WRONG
+SENS B 103 C1 WRONG
+SENS B 103 E2 OK
+SENS B 104 L2 WRONG
+SENS B 104 C1 OK
+SENS B 104 E2 OK
+DONE

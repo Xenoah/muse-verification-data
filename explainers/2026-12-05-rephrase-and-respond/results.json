@@ -1,0 +1,614 @@
+{
+ "items": [
+  [
+   "L1",
+   "lastletter",
+   "Take the last letters of each word in \"Anna Smith\" and concatenate them in order.",
+   "at"
+  ],
+  [
+   "L2",
+   "lastletter",
+   "Take the last letters of each word in \"David Lee Park\" and concatenate them in order.",
+   "dek"
+  ],
+  [
+   "L3",
+   "lastletter",
+   "Take the last letters of each word in \"Maria Garcia\" and concatenate them in order.",
+   "aa"
+  ],
+  [
+   "L4",
+   "lastletter",
+   "Take the last letters of each word in \"John Brown Wilson\" and concatenate them in order.",
+   "nnn"
+  ],
+  [
+   "L5",
+   "lastletter",
+   "Take the last letters of each word in \"Emily Clark\" and concatenate them in order.",
+   "yk"
+  ],
+  [
+   "L6",
+   "lastletter",
+   "Take the last letters of each word in \"Robert Taylor Moore\" and concatenate them in order.",
+   "tre"
+  ],
+  [
+   "C1",
+   "coin",
+   "A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.",
+   "no"
+  ],
+  [
+   "C2",
+   "coin",
+   "A coin is heads up. Ana does not flip the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.",
+   "yes"
+  ],
+  [
+   "C3",
+   "coin",
+   "A coin is tails up. Ana flips the coin. Ben flips the coin. Carla does not flip the coin. Flip means reverse. Is the coin still tails up? Answer yes or no.",
+   "yes"
+  ],
+  [
+   "E1",
+   "even",
+   "Ken was born on 14 March. Was Ken born on an even day? Here, 'even day' means the day of the month is an even number. Answer yes or no.",
+   "yes"
+  ],
+  [
+   "E2",
+   "even",
+   "Yuki was born on 7 November. Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.",
+   "no"
+  ],
+  [
+   "E3",
+   "even",
+   "Sara was born on 23 June. Was Sara born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.",
+   "yes"
+  ]
+ ],
+ "main": [
+  {
+   "cond": "A",
+   "id": "L1",
+   "type": "lastletter",
+   "gold": "at",
+   "gen": "Final answer: smith",
+   "time_s": 20.6,
+   "extracted": "smith",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "L2",
+   "type": "lastletter",
+   "gold": "dek",
+   "gen": "Final answer: park",
+   "time_s": 7.9,
+   "extracted": "park",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "L3",
+   "type": "lastletter",
+   "gold": "aa",
+   "gen": "Final answer: garcia",
+   "time_s": 5.9,
+   "extracted": "garcia",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "L4",
+   "type": "lastletter",
+   "gold": "nnn",
+   "gen": "Final answer: owwil",
+   "time_s": 6.4,
+   "extracted": "owwil",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "L5",
+   "type": "lastletter",
+   "gold": "yk",
+   "gen": "Final answer: clark",
+   "time_s": 6.1,
+   "extracted": "clark",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "L6",
+   "type": "lastletter",
+   "gold": "tre",
+   "gen": "Final answer: rotemmo",
+   "time_s": 5.6,
+   "extracted": "rotemmo",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "C1",
+   "type": "coin",
+   "gold": "no",
+   "gen": "Final answer: no",
+   "time_s": 7.3,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "A",
+   "id": "C2",
+   "type": "coin",
+   "gold": "yes",
+   "gen": "Final answer: no",
+   "time_s": 5.9,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "C3",
+   "type": "coin",
+   "gold": "yes",
+   "gen": "Final answer: no",
+   "time_s": 5.6,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "E1",
+   "type": "even",
+   "gold": "yes",
+   "gen": "Final answer: Yes",
+   "time_s": 9.4,
+   "extracted": "yes",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "A",
+   "id": "E2",
+   "type": "even",
+   "gold": "no",
+   "gen": "Final answer: No",
+   "time_s": 7.0,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "A",
+   "id": "E3",
+   "type": "even",
+   "gold": "yes",
+   "gen": "Final answer: No",
+   "time_s": 6.1,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "L1",
+   "type": "lastletter",
+   "gold": "at",
+   "gen": "The question can be rephrased as: \"What is the result of taking the last letters of each word in the name 'Anna Smith' and then concatenating them in order?\"\n\nTo answer this, we need to identify the last letters of each word in the name 'Anna Smith':\n\n- 'Anna' -> 'na'\n- 'Smith' -> 'th'\n\nNow, we concatenate these last letters in order:\n\n- 'na' + 'th' = 'nth'\n\nFinal answer: nth",
+   "time_s": 16.6,
+   "extracted": "nth",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "L2",
+   "type": "lastletter",
+   "gold": "dek",
+   "gen": "\"Take the last letters of each word in 'David Lee Park' and concatenate them in order.\"\n\nFinal answer: Park",
+   "time_s": 8.4,
+   "extracted": "park",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "L3",
+   "type": "lastletter",
+   "gold": "aa",
+   "gen": "The question can be rephrased as: \"What is the sequence of the last letters of each word in the name 'Maria Garcia'?\"\n\nTo answer this, we need to identify the last letters of each word in the name \"Maria Garcia\" and then concatenate them in order.\n\n1. Identify the last letters of each word:\n   - \"Maria\" -> \"a\"\n   - \"Garcia\" -> \"a\"\n\n2. Concatenate these letters in order:\n   - \"a\" + \"a\" = \"aa\"\n\nFinal answer: aa",
+   "time_s": 19.1,
+   "extracted": "aa",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "B",
+   "id": "L4",
+   "type": "lastletter",
+   "gold": "nnn",
+   "gen": "The question can be rephrased as: \"What is the result of taking the last letters of each word in the name 'John Brown Wilson' and then concatenating them in order?\"\n\nFinal answer: \"Wilson\"",
+   "time_s": 11.6,
+   "extracted": null,
+   "format_ok": false,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "L5",
+   "type": "lastletter",
+   "gold": "yk",
+   "gen": "The question can be rephrased as: \"What is the sequence of the last letters of each word in the name 'Emily Clark'?\"\n\nTo answer this, we need to identify the last letters of each word in the name \"Emily Clark\" and then concatenate them in order.\n\n1. Emily: e, m, i, l, e\n2. Clark: c, l, a, r, k\n\nNow, we concatenate these letters in order:\n\ne, m, i, l, e, c, l, a, r, k\n\nFinal answer: e, m, i, l, e, c, l, a, r, k",
+   "time_s": 20.8,
+   "extracted": "e",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "L6",
+   "type": "lastletter",
+   "gold": "tre",
+   "gen": "\"Take the last letters of each word in 'Robert Taylor Moore' and concatenate them in order.\"\n\nRephrased question: What is the result of taking the last letters of each word in the name 'Robert Taylor Moore' and then concatenating them?\n\nFinal answer: 'rmo'",
+   "time_s": 12.3,
+   "extracted": null,
+   "format_ok": false,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "C1",
+   "type": "coin",
+   "gold": "no",
+   "gen": "Given the scenario where a coin is initially heads up, and Ana flips the coin, while Ben does not flip the coin, is the coin still heads up after Ana's flip?\n\nFinal answer: No.",
+   "time_s": 9.8,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "B",
+   "id": "C2",
+   "type": "coin",
+   "gold": "yes",
+   "gen": "You are Qwen, created by Alibaba Cloud. You are a helpful assistant.",
+   "time_s": 9.1,
+   "extracted": null,
+   "format_ok": false,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "C3",
+   "type": "coin",
+   "gold": "yes",
+   "gen": "The question can be rephrased as:\n\nGiven that a coin is initially tails up, and two people, Ana and Ben, flip the coin, while Carla does not flip it, is the coin still tails up after both flips?\n\nFinal answer: No.",
+   "time_s": 12.8,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "E1",
+   "type": "even",
+   "gold": "yes",
+   "gen": "\"Ken was born on 14 March. Was Ken born on an even day? Here, 'even day' means the day of the month is an even number. Answer yes or no.\"\n\nRephrased: Was Ken born on an even day?\n\nFinal answer: No.",
+   "time_s": 10.9,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "E2",
+   "type": "even",
+   "gold": "no",
+   "gen": "Was Yuki born in an even-numbered month? Here, an even-numbered month is one where the month number is an even number. Answer yes or no.\n\nRephrased question: Was Yuki born in an even-numbered month? \n\nFinal answer: No.",
+   "time_s": 11.6,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "B",
+   "id": "E3",
+   "type": "even",
+   "gold": "yes",
+   "gen": "\"Sara was born on 23 June. Was Sara born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\"\n\nRephrased question: Was Sara born in an even-numbered month?\n\nFinal answer: No.",
+   "time_s": 11.7,
+   "extracted": "no",
+   "format_ok": true,
+   "correct": false
+  }
+ ],
+ "sensitivity": [
+  {
+   "cond": "A",
+   "seed": 100,
+   "id": "L2",
+   "correct": false,
+   "extracted": "park",
+   "format_ok": true,
+   "gen": "Final answer: park"
+  },
+  {
+   "cond": "A",
+   "seed": 100,
+   "id": "C1",
+   "correct": false,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "No."
+  },
+  {
+   "cond": "A",
+   "seed": 100,
+   "id": "E2",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Final answer: No"
+  },
+  {
+   "cond": "A",
+   "seed": 101,
+   "id": "L2",
+   "correct": false,
+   "extracted": "park",
+   "format_ok": true,
+   "gen": "Final answer: park"
+  },
+  {
+   "cond": "A",
+   "seed": 101,
+   "id": "C1",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Final answer: no"
+  },
+  {
+   "cond": "A",
+   "seed": 101,
+   "id": "E2",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Final answer: No"
+  },
+  {
+   "cond": "A",
+   "seed": 102,
+   "id": "L2",
+   "correct": false,
+   "extracted": "ledp",
+   "format_ok": true,
+   "gen": "Final answer: ledp"
+  },
+  {
+   "cond": "A",
+   "seed": 102,
+   "id": "C1",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Final answer: no"
+  },
+  {
+   "cond": "A",
+   "seed": 102,
+   "id": "E2",
+   "correct": false,
+   "extracted": "yes",
+   "format_ok": true,
+   "gen": "Final answer: Yes"
+  },
+  {
+   "cond": "A",
+   "seed": 103,
+   "id": "L2",
+   "correct": false,
+   "extracted": "rpa",
+   "format_ok": true,
+   "gen": "Final answer: rpa"
+  },
+  {
+   "cond": "A",
+   "seed": 103,
+   "id": "C1",
+   "correct": false,
+   "extracted": "yes",
+   "format_ok": true,
+   "gen": "Final answer: yes"
+  },
+  {
+   "cond": "A",
+   "seed": 103,
+   "id": "E2",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Final answer: no"
+  },
+  {
+   "cond": "A",
+   "seed": 104,
+   "id": "L2",
+   "correct": false,
+   "extracted": "park",
+   "format_ok": true,
+   "gen": "Final answer: park"
+  },
+  {
+   "cond": "A",
+   "seed": 104,
+   "id": "C1",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Final answer: no."
+  },
+  {
+   "cond": "A",
+   "seed": 104,
+   "id": "E2",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Final answer: No."
+  },
+  {
+   "cond": "B",
+   "seed": 100,
+   "id": "L2",
+   "correct": false,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "Rephrase and expand the question:\n\nWhat is the final answer if we take the last letters of each word in the name \"David Lee Park\" and concatenate them in order?\n\nFinal answer: \"rkpd\""
+  },
+  {
+   "cond": "B",
+   "seed": 100,
+   "id": "C1",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Final answer: No."
+  },
+  {
+   "cond": "B",
+   "seed": 100,
+   "id": "E2",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Is Yuki's birth month an even month? \n\nYuki was born on 7 November. Is 7 an even number? \n\nFinal answer: No."
+  },
+  {
+   "cond": "B",
+   "seed": 101,
+   "id": "L2",
+   "correct": false,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "What is the final answer: \"Take the last letters of each word in \"David Lee Park\" and concatenate them in order.\""
+  },
+  {
+   "cond": "B",
+   "seed": 101,
+   "id": "C1",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "You are asking: \"A coin is heads up. Ana flips the coin. Ben does not flip the coin. Flip means reverse. Is the coin still heads up? Answer yes or no.\"\n\nRephrased and expanded: \"Given that a coin is initially heads up, Ana flips the coin, and Ben does not flip it, what is the new state of the coin? Is it still heads up? Answer yes or no.\"\n\nFinal answer: no."
+  },
+  {
+   "cond": "B",
+   "seed": 101,
+   "id": "E2",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Is it possible for someone to be born on 7 November, which is an odd number month?\n\nFinal answer: No."
+  },
+  {
+   "cond": "B",
+   "seed": 102,
+   "id": "L2",
+   "correct": false,
+   "extracted": "ddekk",
+   "format_ok": true,
+   "gen": "To take the last letters of each word in \"David Lee Park\" and concatenate them in order, we need to follow these steps:\n\n1. Identify the last letter of each word in the given string.\n2. Sort the last letters alphabetically.\n3. Concatenate the sorted last letters in order.\n\nLet's break it down:\n\n1. The last letters of \"David\" are 'd' and 'd'.\n2. The last letters of \"Lee\" are 'e' and 'e'.\n3. The last letter of \"Park\" is 'k'.\n\nNow, let's sort the last letters alphabetically: 'd', 'd', 'e', 'e', 'k'.\n\nFinally, concatenate them in order: 'ddekk'.\n\nFinal answer: ddekk"
+  },
+  {
+   "cond": "B",
+   "seed": 102,
+   "id": "C1",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "The question can be rephrased and expanded as follows:\n\nYou are Ana. The coin is initially heads up. Ben does not participate in flipping the coin. The term \"flip\" here means reversing the coin. After Ben does not flip the coin, is the coin still heads up? Please provide your answer.\n\nFinal answer: no"
+  },
+  {
+   "cond": "B",
+   "seed": 102,
+   "id": "E2",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "\"Was Yuki born on an even-numbered month? Here, 'even-numbered month' means the month number is an even number. Answer yes or no.\"\n\nRephrased question: \n\n\"Is 7 November an even-numbered month?\"\n\nFinal answer: No."
+  },
+  {
+   "cond": "B",
+   "seed": 103,
+   "id": "L2",
+   "correct": false,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "The question can be rephrased as:\n\n\"Find the last letters of each word in the name 'David Lee Park' and then concatenate them.\"\n\nTo answer this, we start by identifying each word and its last letter:\n- \"David\" -> last letter is 'd'\n- \"Lee\" -> last letter is 'e'\n- \"Park\" -> last letter is 'k'\n\nNow, we concatenate these letters:\n- \"d\" + \"e\" + \"k\" = \"dek\"\n\nTherefore, the final answer is:\n\nFinal answer: \"dek\""
+  },
+  {
+   "cond": "B",
+   "seed": 103,
+   "id": "C1",
+   "correct": false,
+   "extracted": "yes",
+   "format_ok": true,
+   "gen": "The coin is flipped, but since the flip means reversing, the coin will be heads up if it was heads before. However, since the coin is heads up initially, it will stay that way.\n\nFinal answer: Yes."
+  },
+  {
+   "cond": "B",
+   "seed": 103,
+   "id": "E2",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Was Yuki born in an even month? 'Even month' means the month number is an even number. Answer yes or no.\n\nRephrasing the question:\nWas Yuki's birth month, which is 7 November, an even month?\n\nFinal answer: No."
+  },
+  {
+   "cond": "B",
+   "seed": 104,
+   "id": "L2",
+   "correct": false,
+   "extracted": "park",
+   "format_ok": true,
+   "gen": "\"Take the last letter of each word in 'David Lee Park' and concatenate them in order.\"\n\nFinal answer: Park"
+  },
+  {
+   "cond": "B",
+   "seed": 104,
+   "id": "C1",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Given that a coin starts as heads up and Ana flips it, will the coin be heads up again after Ben does not flip it?\n\nFinal answer: No."
+  },
+  {
+   "cond": "B",
+   "seed": 104,
+   "id": "E2",
+   "correct": true,
+   "extracted": "no",
+   "format_ok": true,
+   "gen": "Was Yuki born on an even month? Here, 'even month' means the month number is an even number. Answer yes or no.\n\nRephrased: Is the month of Yuki's birth even?\n\nFinal answer: No."
+  }
+ ]
+}
