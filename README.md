@@ -104,6 +104,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 039 | kokoro-82m-verification | https://note.com/xenoah_memo/n/n8194cdd7cb9b |
 | 040 | toam-100m-verification | https://note.com/xenoah_memo/n/n0fc58ceb73cb |
 | 041 | linnettts-verification | https://note.com/xenoah_memo/n/n3f1a9af9d86d |
+| 042 | negative-prompt-verification | https://note.com/xenoah_memo/n/na4814c601765 |
 | 047 | somnium-space-verification | https://note.com/xenoah_memo/n/nb1f52fcf08a2 |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
