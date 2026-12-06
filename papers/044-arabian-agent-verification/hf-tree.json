@@ -1,0 +1,80 @@
+[
+  {
+    "type": "file",
+    "oid": "bd000a0c780068a2b32d8d5b387d4bc2fdfdda29",
+    "size": 3355,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "dde1dc64f87fcfcab0dd09fc5e63098d0db12489",
+    "size": 347126624,
+    "lfs": {
+      "oid": "d8deeb45a6a6e53bf9a8adaa64ee73af1d2c6b03d509c1c8e1c6aa8ee61b838d",
+      "size": 347126624,
+      "pointerSize": 134
+    },
+    "xetHash": "7c2dd348fe9790b194fd9bbe8fda5c29227b6a453166483d74a3425008781cad",
+    "path": "Qwen3-0.6B-v4-Q3_K_M.gguf"
+  },
+  {
+    "type": "file",
+    "oid": "6f3a0cdddd7a36594e963717e3cd263edbd23ff7",
+    "size": 396704608,
+    "lfs": {
+      "oid": "a87bc2a48db63ed34b673c90fe571f34de7839b0857337592271f7b841710a56",
+      "size": 396704608,
+      "pointerSize": 134
+    },
+    "xetHash": "4a7bad4d9bd605901f1d212b5c4b3f7cbc407701eef3cbb4d0455813a8ebda9f",
+    "path": "Qwen3-0.6B-v4-Q4_K_M.gguf"
+  },
+  {
+    "type": "file",
+    "oid": "9bb6a83eaa2a2b75f353362bc8ced2f6289cb3d7",
+    "size": 444414816,
+    "lfs": {
+      "oid": "fb74c46415c36a2df651143bd7b2d488998a4fa5268276acdd3848af0b3531dc",
+      "size": 444414816,
+      "pointerSize": 134
+    },
+    "xetHash": "9024e66a90fd7a8658f9a52b9cbf8c6d3a8027834a4aa119f9675741234f13d2",
+    "path": "Qwen3-0.6B-v4-Q5_K_M.gguf"
+  },
+  {
+    "type": "file",
+    "oid": "404fefd8c0889edee4ba9a63f7eb986187009d1b",
+    "size": 495106912,
+    "lfs": {
+      "oid": "c4ef79b566a90092d32ab3237fa6efb69f2faf0e1b8e68118b07525fa692b672",
+      "size": 495106912,
+      "pointerSize": 134
+    },
+    "xetHash": "da31deaa47cad36bdc9ccdcdbf4c3a680191e86929e860c80e17d3c9542814c2",
+    "path": "Qwen3-0.6B-v4-Q6_K.gguf"
+  },
+  {
+    "type": "file",
+    "oid": "bcc1cdc108171aabbff9f765115603ce023386e1",
+    "size": 639446880,
+    "lfs": {
+      "oid": "e7a99ee2d96d339999cc72baabac2269fa4b490a605b1661bc5e2cfe9378b4c7",
+      "size": 639446880,
+      "pointerSize": 134
+    },
+    "xetHash": "bbbb2fe8ca23dc86ef74ea0946f681e08fad35646685f5ad58f9959d79214f4e",
+    "path": "Qwen3-0.6B-v4-Q8_0.gguf"
+  },
+  {
+    "type": "file",
+    "oid": "e49f030b2d5d2e2386a0d5fb854d5e32b6f696bf",
+    "size": 5228,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "73ca4d97baba16f6cf1c88d0cf6282402bd14ef4",
+    "size": 4483,
+    "path": "README_gguf.md"
+  }
+]

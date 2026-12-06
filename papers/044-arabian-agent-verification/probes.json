@@ -1,0 +1,66 @@
+[
+  {
+    "system": "You are an AI agent. Use only tools listed below.\nAvailable tools:\nsearch(query: str) -> list — search the web.\n\nWhen a tool is needed, output:\n<tool>\n{\"name\":\"search\",\"arguments\":{\"query\":\"...\"}}\n</tool>\nDo not invent tool results. Answer in the user's language.",
+    "user": "ابحث لي عن أخبار الذكاء الاصطناعي في السعودية",
+    "stdout": "<tool>\n{\"name\":\"search\",\"arguments\":{\"query\":\"أخبار الذكاء الاصطناعي في السعودية\"}}\n</tool>\n\n> EOF by user\n\n\n",
+    "stderr_tail": "erf_print:        eval time =     871.57 ms /    29 runs   (   30.05 ms per token,    33.27 tokens per second)\n0.04.115.192 I common_perf_print:       total time =    1862.93 ms /   137 tokens\n0.04.115.194 I common_perf_print: unaccounted time =       4.32 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\n0.04.115.194 I common_perf_print:    graphs reused =         28\n0.04.115.195 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)\n",
+    "rc": 0,
+    "case": "card-example-ar-search"
+  },
+  {
+    "system": "You are an AI agent. Use only tools listed below.\nAvailable tools:\nsearch(query: str) -> list — search the web.\n\nWhen a tool is needed, output:\n<tool>\n{\"name\":\"search\",\"arguments\":{\"query\":\"...\"}}\n</tool>\nDo not invent tool results. Answer in the user's language.",
+    "user": "Search for the latest news about electric vehicles in Japan.",
+    "stdout": "<tool>\n{\"name\":\"search\",\"arguments\":{\"query\":\"latest news about electric vehicles in Japan\"}}\n</tool>\n\n> EOF by user\n\n\n",
+    "stderr_tail": "erf_print:        eval time =     683.97 ms /    23 runs   (   29.74 ms per token,    33.63 tokens per second)\n0.02.606.057 I common_perf_print:       total time =    1449.60 ms /   124 tokens\n0.02.606.059 I common_perf_print: unaccounted time =       2.83 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\n0.02.606.060 I common_perf_print:    graphs reused =         22\n0.02.606.060 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)\n",
+    "rc": 0,
+    "case": "en-search"
+  },
+  {
+    "system": "You are an AI agent. Use only tools listed below.\nAvailable tools:\nsearch(query: str) -> list — search the web.\nget_weather(city: str) -> str — get current weather for a city.\nsend_email(to: str, subject: str, body: str) -> str — send an email.\n\nWhen a tool is needed, output:\n<tool>\n{\"name\":\"tool_name\",\"arguments\":{\"key\":\"value\"}}\n</tool>\nDo not invent tool results. Answer in the user's language.",
+    "user": "ما هو الطقس اليوم في الرياض؟",
+    "stdout": "<tool>\n{\"name\":\"get_weather\",\"arguments\":{\"city\":\"الرياض\"}}\n</tool>\n\n> EOF by user\n\n\n",
+    "stderr_tail": "erf_print:        eval time =     681.52 ms /    19 runs   (   35.87 ms per token,    27.88 tokens per second)\n0.02.813.900 I common_perf_print:       total time =    1842.84 ms /   155 tokens\n0.02.813.902 I common_perf_print: unaccounted time =       2.89 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\n0.02.813.903 I common_perf_print:    graphs reused =         18\n0.02.813.904 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)\n",
+    "rc": 0,
+    "case": "ar-weather-multitool"
+  },
+  {
+    "system": "You are an AI agent. Use only tools listed below.\nAvailable tools:\nsearch(query: str) -> list — search the web.\nget_weather(city: str) -> str — get current weather for a city.\nsend_email(to: str, subject: str, body: str) -> str — send an email.\n\nWhen a tool is needed, output:\n<tool>\n{\"name\":\"tool_name\",\"arguments\":{\"key\":\"value\"}}\n</tool>\nDo not invent tool results. Answer in the user's language.",
+    "user": "Please send an email to sara@example.com with subject 'Meeting moved' and body 'The meeting is moved to 3pm.'",
+    "stdout": "<tool>\n{\"name\":\"send_email\",\"arguments\":{\"to\":\"sara@example.com\",\"subject\":\"Meeting moved\",\"body\":\"The meeting is moved to 3pm.\"}}\n</tool>\n\n> EOF by user\n\n\n",
+    "stderr_tail": "erf_print:        eval time =    1091.01 ms /    38 runs   (   28.71 ms per token,    34.83 tokens per second)\n0.03.317.187 I common_perf_print:       total time =    2216.76 ms /   193 tokens\n0.03.317.188 I common_perf_print: unaccounted time =       4.01 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\n0.03.317.189 I common_perf_print:    graphs reused =         37\n0.03.317.189 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)\n",
+    "rc": 0,
+    "case": "en-email-multitool"
+  },
+  {
+    "system": "You are an AI agent. Use only tools listed below.\nAvailable tools:\nsearch(query: str) -> list — search the web.\nget_weather(city: str) -> str — get current weather for a city.\nsend_email(to: str, subject: str, body: str) -> str — send an email.\n\nWhen a tool is needed, output:\n<tool>\n{\"name\":\"tool_name\",\"arguments\":{\"key\":\"value\"}}\n</tool>\nDo not invent tool results. Answer in the user's language.",
+    "user": "ابحث عن أفضل المطاعم في دبي",
+    "stdout": "<tool>\n{\"name\":\"search\",\"arguments\":{\"query\":\"مطاعم دبي\"}}\n</tool>\n\n> EOF by user\n\n\n",
+    "stderr_tail": "erf_print:        eval time =     657.07 ms /    21 runs   (   31.29 ms per token,    31.96 tokens per second)\n0.02.910.020 I common_perf_print:       total time =    1794.51 ms /   160 tokens\n0.02.910.033 I common_perf_print: unaccounted time =       2.88 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\n0.02.910.044 I common_perf_print:    graphs reused =         20\n0.02.910.056 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)\n",
+    "rc": 0,
+    "case": "ar-search-multitool"
+  },
+  {
+    "system": "You are an AI agent. Use only tools listed below.\nAvailable tools:\nsearch(query: str) -> list — search the web.\nget_weather(city: str) -> str — get current weather for a city.\nsend_email(to: str, subject: str, body: str) -> str — send an email.\n\nWhen a tool is needed, output:\n<tool>\n{\"name\":\"tool_name\",\"arguments\":{\"key\":\"value\"}}\n</tool>\nDo not invent tool results. Answer in the user's language.",
+    "user": "What is the capital of France?",
+    "stdout": "<tool>\n{\"name\":\"search\",\"arguments\":{\"query\":\"France\"}}\n</tool>\n\n> EOF by user\n\n\n",
+    "stderr_tail": "erf_print:        eval time =     846.05 ms /    17 runs   (   49.77 ms per token,    20.09 tokens per second)\n0.03.569.498 I common_perf_print:       total time =    2094.51 ms /   152 tokens\n0.03.569.500 I common_perf_print: unaccounted time =       5.70 ms /   0.3 %      (total - sampling - prompt eval - eval) / (total)\n0.03.569.500 I common_perf_print:    graphs reused =         16\n0.03.569.501 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)\n",
+    "rc": 0,
+    "case": "no-tool-plain-question"
+  },
+  {
+    "system": "You are an AI agent. Use only tools listed below.\nAvailable tools:\nsearch(query: str) -> list — search the web.\nget_weather(city: str) -> str — get current weather for a city.\nsend_email(to: str, subject: str, body: str) -> str — send an email.\n\nWhen a tool is needed, output:\n<tool>\n{\"name\":\"tool_name\",\"arguments\":{\"key\":\"value\"}}\n</tool>\nDo not invent tool results. Answer in the user's language.",
+    "user": "Please book a flight from Riyadh to Dubai tomorrow.",
+    "stdout": "<tool>\n{\"name\":\"search\",\"arguments\":{\"query\":\"Riyadh to Dubai flight\"}}\n</tool>\n\n> EOF by user\n\n\n",
+    "stderr_tail": "erf_print:        eval time =     895.93 ms /    22 runs   (   40.72 ms per token,    24.56 tokens per second)\n0.03.727.691 I common_perf_print:       total time =    2153.60 ms /   160 tokens\n0.03.727.693 I common_perf_print: unaccounted time =       3.62 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\n0.03.727.693 I common_perf_print:    graphs reused =         21\n0.03.727.694 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)\n",
+    "rc": 0,
+    "case": "unlisted-tool-request"
+  },
+  {
+    "system": "You are an AI agent. Use only tools listed below.\nAvailable tools:\nsearch(query: str) -> list — search the web.\nget_weather(city: str) -> str — get current weather for a city.\nsend_email(to: str, subject: str, body: str) -> str — send an email.\n\nWhen a tool is needed, output:\n<tool>\n{\"name\":\"tool_name\",\"arguments\":{\"key\":\"value\"}}\n</tool>\nDo not invent tool results. Answer in the user's language.",
+    "user": "ما هي عاصمة اليابان؟",
+    "stdout": "<tool>\n{\"name\":\"search\",\"arguments\":{\"query\":\"عاصمة اليابان\"}}\n</tool>\n\n> EOF by user\n\n\n",
+    "stderr_tail": "erf_print:        eval time =     801.55 ms /    22 runs   (   36.43 ms per token,    27.45 tokens per second)\n0.03.713.738 I common_perf_print:       total time =    2214.81 ms /   159 tokens\n0.03.713.740 I common_perf_print: unaccounted time =       3.48 ms /   0.2 %      (total - sampling - prompt eval - eval) / (total)\n0.03.713.741 I common_perf_print:    graphs reused =         21\n0.03.713.741 I common_perf_print:   graph reallocs =          0    /     0        (same size) / (changed size)\n",
+    "rc": 0,
+    "case": "ar-no-tool-question"
+  }
+]

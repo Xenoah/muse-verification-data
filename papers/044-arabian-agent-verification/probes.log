@@ -1,0 +1,72 @@
+=== card-example-ar-search rc 0
+<tool>
+{"name":"search","arguments":{"query":"أخبار الذكاء الاصطناعي في السعودية"}}
+</tool>
+
+> EOF by user
+
+
+
+=== en-search rc 0
+<tool>
+{"name":"search","arguments":{"query":"latest news about electric vehicles in Japan"}}
+</tool>
+
+> EOF by user
+
+
+
+=== ar-weather-multitool rc 0
+<tool>
+{"name":"get_weather","arguments":{"city":"الرياض"}}
+</tool>
+
+> EOF by user
+
+
+
+=== en-email-multitool rc 0
+<tool>
+{"name":"send_email","arguments":{"to":"sara@example.com","subject":"Meeting moved","body":"The meeting is moved to 3pm."}}
+</tool>
+
+> EOF by user
+
+
+
+=== ar-search-multitool rc 0
+<tool>
+{"name":"search","arguments":{"query":"مطاعم دبي"}}
+</tool>
+
+> EOF by user
+
+
+
+=== no-tool-plain-question rc 0
+<tool>
+{"name":"search","arguments":{"query":"France"}}
+</tool>
+
+> EOF by user
+
+
+
+=== unlisted-tool-request rc 0
+<tool>
+{"name":"search","arguments":{"query":"Riyadh to Dubai flight"}}
+</tool>
+
+> EOF by user
+
+
+
+=== ar-no-tool-question rc 0
+<tool>
+{"name":"search","arguments":{"query":"عاصمة اليابان"}}
+</tool>
+
+> EOF by user
+
+
+

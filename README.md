@@ -106,6 +106,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 041 | linnettts-verification | https://note.com/xenoah_memo/n/n3f1a9af9d86d |
 | 042 | negative-prompt-verification | https://note.com/xenoah_memo/n/na4814c601765 |
 | 043 | irx-mini-verification | https://note.com/xenoah_memo/n/ne28abd0adb59 |
+| 044 | arabian-agent-verification | https://note.com/xenoah_memo/n/na6545a154a70 |
 | 047 | somnium-space-verification | https://note.com/xenoah_memo/n/nb1f52fcf08a2 |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
