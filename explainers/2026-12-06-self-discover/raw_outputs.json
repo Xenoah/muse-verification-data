@@ -1,0 +1,554 @@
+[
+ {
+  "tag": "stage1-select",
+  "prompt": "Your task is to select the reasoning modules that are most useful for solving the following type of task.\n\nTask examples (no answers given):\n- A farmer collects eggs from 7 hens each morning and packs them into cartons of 12. After 5 days he sells 9 cartons. How many eggs does he have left?\n- A bus drives 45 kilometers per hour for 3 hours, stops, and then drives 30 kilometers per hour for 2 hours. How many kilometers does it cover in total?\n- A phone costs 240 dollars. Its price drops by 20 percent, and then a coupon removes another 16 dollars. How many dollars does it cost now?\n\nReasoning modules:\n1. How can I simplify the problem so that it is easier to solve?\n2. What are the key assumptions underlying this problem?\n3. How can I break down this problem into smaller, more manageable parts?\n4. Critical Thinking: analyzing the problem from different perspectives, questioning assumptions, and evaluating the evidence or information available.\n5. What is the core issue or problem that needs to be addressed?\n6. How could I measure progress on this problem?\n7. Use Reflective Thinking: step back from the problem and examine assumptions and mental models that may influence problem-solving.\n8. Make a list of ideas for solving this problem, and apply them one by one to the problem to see if any progress can be made.\n9. Let's think step by step.\n10. Let's make a step by step plan and implement it with good notion and explanation.\n\nSelect the modules useful for this type of task. Reply with only the numbers of the selected modules and a one-line reason for each.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "1. 3. 9. 10.",
+  "time_s": 49.7
+ },
+ {
+  "tag": "stage1-adapt",
+  "prompt": "Your task is to adapt general reasoning modules so they become specific to the following type of task.\n\nTask examples (no answers given):\n- A farmer collects eggs from 7 hens each morning and packs them into cartons of 12. After 5 days he sells 9 cartons. How many eggs does he have left?\n- A bus drives 45 kilometers per hour for 3 hours, stops, and then drives 30 kilometers per hour for 2 hours. How many kilometers does it cover in total?\n- A phone costs 240 dollars. Its price drops by 20 percent, and then a coupon removes another 16 dollars. How many dollars does it cost now?\n\nSelected modules:\n1. 3. 9. 10.\n\nRewrite each selected module as a short instruction that is specific to solving multi-step arithmetic word problems like the examples. Keep the same numbering.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "1. 3. 9. 10. 1. Break down the problem into smaller parts, solve each part individually, and then combine the results.\n2. 3. 9. 10. 2. Identify the key information and the operations needed to solve the problem.\n3. 3. 9. 10. 3. Use the given information to set up equations or expressions.\n4. 3. 9. 10. 4. Solve the equations or expressions step by step.\n5. 3. 9. 10. 5. Check the solution by substituting it back into the original problem or by using a different method to verify the answer.",
+  "time_s": 31.4
+ },
+ {
+  "tag": "stage1-implement",
+  "prompt": "Your task is to turn adapted reasoning modules into an actionable reasoning structure in JSON format, like this human-written structure for a different task (movie review sentiment classification):\n{\n \"identify_key_phrases\": \"List the phrases in the review that carry an opinion.\",\n \"weigh_evidence\": \"Compare how strong the positive phrases are against the negative ones.\",\n \"decide_label\": \"Choose the sentiment label supported by the stronger evidence.\"\n}\n\nAdapted modules for multi-step arithmetic word problems:\n1. 3. 9. 10. 1. Break down the problem into smaller parts, solve each part individually, and then combine the results.\n2. 3. 9. 10. 2. Identify the key information and the operations needed to solve the problem.\n3. 3. 9. 10. 3. Use the given information to set up equations or expressions.\n4. 3. 9. 10. 4. Solve the equations or expressions step by step.\n5. 3. 9. 10. 5. Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\n\nWrite a JSON object whose keys are short step names and whose values are one-sentence instructions for what to compute or check at that step, ending with a key that produces the final numeric answer. Output only the JSON object.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "```json\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n```",
+  "time_s": 30.7
+ },
+ {
+  "tag": "main-A-W1",
+  "prompt": "Mina buys 3 packs of pens. Each pack contains 8 pens. She gives 5 pens to her brother and then buys 2 more packs of 8 pens. How many pens does she have now?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Mina initially buys 3 packs of pens, which is 3 * 8 = 24 pens. She gives 5 pens to her brother, so she has 24 - 5 = 19 pens left. Then she buys 2 more packs of 8 pens, which adds 2 * 8 = 16 pens to her total. Therefore, she now has 19 + 16 = 35 pens. Thus, the final answer is 35.",
+  "time_s": 23.2
+ },
+ {
+  "tag": "main-A-W2",
+  "prompt": "A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To calculate the total distance traveled by the train, we need to find the distance for each segment of the journey and then sum them up.\n\nFor the first segment:\nDistance = Speed × Time\nDistance = 60 km/h × 2 h = 120 km\n\nFor the second segment:\nDistance = Speed × Time\nDistance = 40 km/h × 3 h = 120 km\n\nTotal distance = Distance of first segment + Distance of second segment\nTotal distance = 120 km + 120 km = 240 km\n\nThus, the final answer is 240 km.",
+  "time_s": 25.6
+ },
+ {
+  "tag": "main-A-W3",
+  "prompt": "Tom has 5 boxes with 12 marbles in each box. He loses 4 marbles. He then shares all the remaining marbles equally among 8 friends. How many marbles does each friend get?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "First, calculate the total number of marbles Tom initially has: \\(5 \\text{ boxes} \\times 12 \\text{ marbles/box} = 60 \\text{ marbles}\\).\n\nAfter losing 4 marbles, the number of marbles left is: \\(60 \\text{ marbles} - 4 \\text{ marbles} = 56 \\text{ marbles}\\).\n\nFinally, share these 56 marbles equally among 8 friends: \\(56 \\text{ marbles} \\div 8 \\text{ friends} = 7 \\text{ marbles/friend}\\).\n\nThus, the final answer is 7.",
+  "time_s": 28.0
+ },
+ {
+  "tag": "main-A-W4",
+  "prompt": "A jacket costs 80 dollars. Its price is reduced by 25 percent, and then a tax of 10 percent is applied to the reduced price. How many dollars do you pay in the end?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "First, we calculate the price after the 25% reduction:\n\\[ 80 \\times (1 - 0.25) = 80 \\times 0.75 = 60 \\text{ dollars} \\]\n\nNext, we apply the 10% tax to the reduced price:\n\\[ 60 \\times (1 + 0.10) = 60 \\times 1.10 = 66 \\text{ dollars} \\]\n\nThus, the final answer is 66 dollars.",
+  "time_s": 23.7
+ },
+ {
+  "tag": "main-A-W5",
+  "prompt": "Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the score of the fifth test, we start by calculating the total sum of the scores for the first four tests. The average of the first four tests is 86, so the total sum of the scores for these four tests is:\n\n\\[ 86 \\times 4 = 344 \\]\n\nLet the score of the fifth test be \\( x \\). The average of all five tests is 86, so the total sum of the scores for all five tests is:\n\n\\[ 86 \\times 5 = 430 \\]\n\nSince the total sum of the scores for all five tests is the sum of the scores of the first four tests plus the score of the fifth test, we can write the equation:\n\n\\[ 344 + x = 430 \\]\n\nSolving for \\( x \\):\n\n\\[ x = 430 - 344 \\]\n\\[ x = 86 \\]\n\nThus, the score of the fifth test is 86.",
+  "time_s": 38.7
+ },
+ {
+  "tag": "main-A-W6",
+  "prompt": "A baker makes 24 muffins every hour. After working for 3 hours he sells 50 muffins, and then he works for 2 more hours making muffins. How many muffins does he have at the end?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The baker makes 24 muffins every hour. After working for 3 hours, he makes \\(24 \\times 3 = 72\\) muffins. After selling 50 muffins, he has \\(72 - 50 = 22\\) muffins left. Then, he works for 2 more hours making \\(24 \\times 2 = 48\\) muffins. Therefore, at the end, he has \\(22 + 48 = 70\\) muffins. Thus, the final answer is 70.",
+  "time_s": 24.4
+ },
+ {
+  "tag": "main-A-W7",
+  "prompt": "Sara reads 15 pages every day. Her book has 270 pages. After reading for 6 days, how many more days does she need to finish the book?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Sara reads 15 pages every day. Her book has 270 pages. After reading for 6 days, she has already read \\(15 \\times 6 = 90\\) pages. This means she has \\(270 - 90 = 180\\) pages left to read. Since she reads 15 pages every day, she will need \\(180 \\div 15 = 12\\) more days to finish the book. Thus, the final answer is 12.",
+  "time_s": 19.9
+ },
+ {
+  "tag": "main-A-W8",
+  "prompt": "Ken had 95 dollars. He bought 4 notebooks at 6 dollars each and 3 pens at 2 dollars each. How many dollars does he have left?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Ken spent 4 notebooks at $6 each and 3 pens at $2 each. The total amount spent is (4 * 6) + (3 * 2) = $24 + $6 = $30. Therefore, the amount of money Ken has left is $95 - $30 = $65. Thus, the final answer is 65.",
+  "time_s": 17.4
+ },
+ {
+  "tag": "main-A-W9",
+  "prompt": "A rectangular garden is 12 meters long and 7 meters wide. A fence is built all around it, except for a 3-meter-wide gate section where no fence is needed. How many meters of fence are needed?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the total length of the fence, we first need to determine the dimensions of the inner rectangle where the fence is built. The outer rectangle is 12 meters long and 7 meters wide, but there is a 3-meter-wide gate section on each side, so the inner rectangle is 12 - 2*3 = 6 meters long and 7 - 2*3 = 1 meter wide.\n\nThe perimeter of the inner rectangle is then calculated as:\n\\[ \\text{Perimeter} = 2 \\times (\\text{Length} + \\text{Width}) = 2 \\times (6 + 1) = 2 \\times 7 = 14 \\text{ meters} \\]\n\nThus, the total length of the fence needed is 14 meters.",
+  "time_s": 31.2
+ },
+ {
+  "tag": "main-A-W10",
+  "prompt": "A class has 28 students. The ratio of boys to girls is 3 to 4. How many girls are there in the class?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the number of girls, we start by understanding the ratio of boys to girls, which is 3:4. This means that for every 3 boys, there are 4 girls. The total number of parts in the ratio is 3 + 4 = 7 parts.\n\nSince there are 28 students in total, we can find the number of students per part by dividing 28 by 7:\n\\[ \\frac{28}{7} = 4 \\]\nThis means each part represents 4 students.\n\nSince the number of girls is 4 parts, we multiply the number of parts by the number of girls per part:\n\\[ 4 \\times 4 = 16 \\]\nThus, the number of girls in the class is 16.",
+  "time_s": 23.2
+ },
+ {
+  "tag": "main-A-W11",
+  "prompt": "A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "In the morning, 120 liters are used, leaving 500 - 120 = 380 liters. In the afternoon, half of the remaining water is used, which is 380 / 2 = 190 liters. Thus, the final answer is 190 liters.",
+  "time_s": 13.6
+ },
+ {
+  "tag": "main-A-W12",
+  "prompt": "Lisa saves 12 dollars per week. After saving for 9 weeks she spends 38 dollars on a game. Then she saves for 4 more weeks. How many dollars does she have at the end?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. Lisa saves 12 dollars per week for 9 weeks: \\( 12 \\times 9 = 108 \\) dollars.\n2. She spends 38 dollars on a game: \\( 108 - 38 = 70 \\) dollars.\n3. She saves 12 dollars per week for 4 more weeks: \\( 12 \\times 4 = 48 \\) dollars.\n4. Adding the money saved in the last 4 weeks to the remaining money after buying the game: \\( 70 + 48 = 118 \\) dollars.\n\nThus, the final answer is 118.",
+  "time_s": 23.0
+ },
+ {
+  "tag": "main-B-W1",
+  "prompt": "Mina buys 3 packs of pens. Each pack contains 8 pens. She gives 5 pens to her brother and then buys 2 more packs of 8 pens. How many pens does she have now?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Mina initially buys 3 packs of pens, with each pack containing 8 pens. So, she has:\n\\[ 3 \\text{ packs} \\times 8 \\text{ pens per pack} = 24 \\text{ pens} \\]\n\nShe gives 5 pens to her brother, so she has:\n\\[ 24 \\text{ pens} - 5 \\text{ pens} = 19 \\text{ pens} \\]\n\nThen, she buys 2 more packs of 8 pens, so she has:\n\\[ 19 \\text{ pens} + 2 \\text{ packs} \\times 8 \\text{ pens per pack} = 19 \\text{ pens} + 16 \\text{ pens} = 35 \\text{ pens} \\]\n\nThus, the final answer is 35.",
+  "time_s": 27.0
+ },
+ {
+  "tag": "main-B-W2",
+  "prompt": "A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the total distance traveled by the train, we need to calculate the distance for each segment of the journey and then add them together.\n\n1. For the first segment:\n   - Speed: 60 km/h\n   - Time: 2 hours\n   - Distance: \\( 60 \\text{ km/h} \\times 2 \\text{ hours} = 120 \\text{ km} \\)\n\n2. For the second segment:\n   - Speed: 40 km/h\n   - Time: 3 hours\n   - Distance: \\( 40 \\text{ km/h} \\times 3 \\text{ hours} = 120 \\text{ km} \\)\n\nNow, we add the distances from both segments:\n   - Total distance: \\( 120 \\text{ km} + 120 \\text{ km} = 240 \\text{ km} \\)\n\nThus, the total distance traveled by the train is 240 kilometers.",
+  "time_s": 29.6
+ },
+ {
+  "tag": "main-B-W3",
+  "prompt": "Tom has 5 boxes with 12 marbles in each box. He loses 4 marbles. He then shares all the remaining marbles equally among 8 friends. How many marbles does each friend get?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Tom has 5 boxes with 12 marbles in each box, so he has a total of \\(5 \\times 12 = 60\\) marbles. After losing 4 marbles, he has \\(60 - 4 = 56\\) marbles left. He shares these 56 marbles equally among 8 friends, so each friend gets \\(56 \\div 8 = 7\\) marbles. Thus, the final answer is 7.",
+  "time_s": 18.8
+ },
+ {
+  "tag": "main-B-W4",
+  "prompt": "A jacket costs 80 dollars. Its price is reduced by 25 percent, and then a tax of 10 percent is applied to the reduced price. How many dollars do you pay in the end?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Step 1: Calculate the price after the 25% reduction.\nOriginal price = $80\nReduction = 25% of $80 = 0.25 * $80 = $20\nPrice after reduction = $80 - $20 = $60\n\nStep 2: Calculate the price after the 10% tax is applied.\nTax = 10% of $60 = 0.10 * $60 = $6\nFinal price = $60 + $6 = $66\n\nThus, the final answer is 66.",
+  "time_s": 19.7
+ },
+ {
+  "tag": "main-B-W5",
+  "prompt": "Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the score of the fifth test, we can follow these steps:\n\n1. Calculate the total sum of the scores of the first four tests.\n2. Use the average of all five tests to find the total sum of all five tests.\n3. Subtract the sum of the first four tests from the total sum of all five tests to find the score of the fifth test.\n\nLet's start with step 1:\n\nThe scores of the first four tests are 72, 85, 90, and 93. The sum of these scores is:\n\\[ 72 + 85 + 90 + 93 = 340 \\]\n\nNext, we use the average of all five tests to find the total sum of all five tests. The average is 86, so the total sum of all five tests is:\n\\[ 86 \\times 5 = 430 \\]\n\nNow, we subtract the sum of the first four tests from the total sum of all five tests to find the score of the fifth test:\n\\[ 430 - 340 = 90 \\]\n\nThus, the score of the fifth test is 90.",
+  "time_s": 36.9
+ },
+ {
+  "tag": "main-B-W6",
+  "prompt": "A baker makes 24 muffins every hour. After working for 3 hours he sells 50 muffins, and then he works for 2 more hours making muffins. How many muffins does he have at the end?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Step 1: Calculate the total number of muffins made in the first 3 hours.\n24 muffins/hour * 3 hours = 72 muffins\n\nStep 2: Subtract the number of muffins sold.\n72 muffins - 50 muffins = 22 muffins\n\nStep 3: Calculate the total number of muffins made in the next 2 hours.\n24 muffins/hour * 2 hours = 48 muffins\n\nStep 4: Add the muffins made in the last 2 hours to the remaining muffins.\n22 muffins + 48 muffins = 70 muffins\n\nThus, the final answer is 70 muffins.",
+  "time_s": 25.7
+ },
+ {
+  "tag": "main-B-W7",
+  "prompt": "Sara reads 15 pages every day. Her book has 270 pages. After reading for 6 days, how many more days does she need to finish the book?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Step 1: Calculate the total number of pages Sara has read in 6 days.\n15 pages/day * 6 days = 90 pages\n\nStep 2: Determine how many pages are left to read.\n270 pages - 90 pages = 180 pages\n\nStep 3: Calculate how many more days Sara needs to finish the book.\n180 pages / 15 pages/day = 12 days\n\nThus, the final answer is 12.",
+  "time_s": 15.9
+ },
+ {
+  "tag": "main-B-W8",
+  "prompt": "Ken had 95 dollars. He bought 4 notebooks at 6 dollars each and 3 pens at 2 dollars each. How many dollars does he have left?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Ken started with $95. He bought 4 notebooks at $6 each, which totals 4 * $6 = $24. He also bought 3 pens at $2 each, which totals 3 * $2 = $6. The total amount spent is $24 + $6 = $30. Therefore, the amount left is $95 - $30 = $65. Thus, the final answer is 65.",
+  "time_s": 15.7
+ },
+ {
+  "tag": "main-B-W9",
+  "prompt": "A rectangular garden is 12 meters long and 7 meters wide. A fence is built all around it, except for a 3-meter-wide gate section where no fence is needed. How many meters of fence are needed?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To determine the amount of fence needed, we first need to calculate the perimeter of the outer rectangle formed by the garden and the gate. The outer rectangle's dimensions are 12 meters (length) + 3 meters (width on each side) = 15 meters (length) and 7 meters (width) + 3 meters (width on each side) = 10 meters (width).\n\nThe formula for the perimeter of a rectangle is:\n\\[ \\text{Perimeter} = 2 \\times (\\text{length} + \\text{width}) \\]\n\nSubstituting the dimensions of the outer rectangle:\n\\[ \\text{Perimeter} = 2 \\times (15 + 10) = 2 \\times 25 = 50 \\text{ meters} \\]\n\nSince the gate section is 3 meters wide and no fence is needed, we subtract the width of the gate from the total perimeter:\n\\[ \\text{Fence needed} = 50 - 3 = 47 \\text{ meters} \\]\n\nThus, the final answer is 47 meters.",
+  "time_s": 31.5
+ },
+ {
+  "tag": "main-B-W10",
+  "prompt": "A class has 28 students. The ratio of boys to girls is 3 to 4. How many girls are there in the class?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Step 1: Let the number of boys be \\( B \\) and the number of girls be \\( G \\).\nStep 2: According to the problem, the ratio of boys to girls is 3 to 4. This can be written as \\( B : G = 3 : 4 \\).\nStep 3: We know the total number of students in the class is 28. So, \\( B + G = 28 \\).\nStep 4: From the ratio \\( B : G = 3 : 4 \\), we can express \\( B \\) as \\( 3x \\) and \\( G \\) as \\( 4x \\) for some value of \\( x \\).\nStep 5: Substitute \\( B \\) and \\( G \\) in the total number equation: \\( 3x + 4x = 28 \\).\nStep 6: Combine like terms: \\( 7x = 28 \\).\nStep 7: Solve for \\( x \\): \\( x = 4 \\).\nStep 8: Now, we can find the number of girls: \\( G = 4x = 4 \\times 4 = 16 \\).\n\nThus, the final answer is 16.",
+  "time_s": 34.2
+ },
+ {
+  "tag": "main-B-W11",
+  "prompt": "A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. The tank initially holds 500 liters of water.\n2. In the morning, 120 liters are used. So, the remaining water is \\(500 - 120 = 380\\) liters.\n3. In the afternoon, half of the remaining water is used. So, half of 380 liters is \\(380 / 2 = 190\\) liters.\n4. The final amount of water remaining in the tank is \\(380 - 190 = 190\\) liters.\n\nThus, the final answer is 190 liters.",
+  "time_s": 22.9
+ },
+ {
+  "tag": "main-B-W12",
+  "prompt": "Lisa saves 12 dollars per week. After saving for 9 weeks she spends 38 dollars on a game. Then she saves for 4 more weeks. How many dollars does she have at the end?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. Lisa saves 12 dollars per week for 9 weeks.\n   \\( 12 \\text{ dollars/week} \\times 9 \\text{ weeks} = 108 \\text{ dollars} \\)\n\n2. After saving for 9 weeks, she spends 38 dollars on a game.\n   \\( 108 \\text{ dollars} - 38 \\text{ dollars} = 70 \\text{ dollars} \\)\n\n3. She then saves for 4 more weeks.\n   \\( 12 \\text{ dollars/week} \\times 4 \\text{ weeks} = 48 \\text{ dollars} \\)\n\n4. Adding the money saved in the last 4 weeks to the remaining money after buying the game:\n   \\( 70 \\text{ dollars} + 48 \\text{ dollars} = 118 \\text{ dollars} \\)\n\nThus, the final answer is 118 dollars.",
+  "time_s": 30.9
+ },
+ {
+  "tag": "main-C-W1",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Mina buys 3 packs of pens. Each pack contains 8 pens. She gives 5 pens to her brother and then buys 2 more packs of 8 pens. How many pens does she have now?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to break it down into smaller parts:\n\n1. Mina buys 3 packs of pens, each containing 8 pens.\n2. She gives 5 pens to her brother.\n3. She then buys 2 more packs of 8 pens.\n\nLet's solve each part individually:\n\n1. Mina buys 3 packs of pens, each containing 8 pens:\n   - Total pens = 3 packs * 8 pens/pack = 24 pens\n\n2. She gives 5 pens to her brother:\n   - Pens after giving = 24 pens - 5 pens = 19 pens\n\n3. She then buys 2 more packs of 8 pens:\n   - Pens after buying = 19 pens + 2 packs * 8 pens/pack = 19 pens + 16 pens = 35 pens\n\nNow, let's check the solution by substituting it back into the original problem or by using a different method to verify the answer.\n\nThus, the final answer is 35.",
+  "time_s": 48.1
+ },
+ {
+  "tag": "main-C-W2",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to calculate the distance traveled at each speed and then sum them up.\n\nStep 1: Identify the key numbers and operations.\n- Speed at 60 km/h for 2 hours: 60 km/h * 2 hours = 120 km\n- Speed at 40 km/h for 3 hours: 40 km/h * 3 hours = 120 km\n- Total distance: 120 km + 120 km = 240 km\n\nStep 2: Break down the problem into smaller parts, solve each part individually, and then combine the results.\n- Distance traveled at 60 km/h: 120 km\n- Distance traveled at 40 km/h: 120 km\n- Total distance: 120 km + 120 km = 240 km\n\nStep 3: Use the given information to set up equations or expressions.\n- Distance traveled at 60 km/h: 60 km/h * 2 hours = 120 km\n- Distance traveled at 40 km/h: 40 km/h * 3 hours = 120 km\n- Total distance: 120 km + 120 km = 240 km\n\nStep 4: Solve the equations or expressions step by step.\n- Distance traveled at 60 km/h: 60 km/h * 2 hours = 120 km\n- Distance traveled at 40",
+  "time_s": 61.1
+ },
+ {
+  "tag": "main-C-W3",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Tom has 5 boxes with 12 marbles in each box. He loses 4 marbles. He then shares all the remaining marbles equally among 8 friends. How many marbles does each friend get?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to follow these steps:\n\n1. Calculate the total number of marbles Tom initially has.\n2. Subtract the number of marbles Tom loses.\n3. Divide the remaining marbles by the number of friends to find out how many marbles each friend gets.\n\nLet's break it down:\n\n1. Tom has 5 boxes with 12 marbles in each box. So, the total number of marbles he initially has is \\(5 \\times 12 = 60\\).\n2. Tom loses 4 marbles, so the remaining number of marbles is \\(60 - 4 = 56\\).\n3. Tom shares the remaining marbles equally among 8 friends, so each friend gets \\(56 \\div 8 = 7\\).\n\nThus, the final answer is 7.",
+  "time_s": 41.4
+ },
+ {
+  "tag": "main-C-W4",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A jacket costs 80 dollars. Its price is reduced by 25 percent, and then a tax of 10 percent is applied to the reduced price. How many dollars do you pay in the end?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to follow these steps:\n\n1. Calculate the reduced price after a 25% discount.\n2. Calculate the tax on the reduced price.\n3. Add the tax to the reduced price to get the final price.\n\nLet's break it down:\n\n1. The original price of the jacket is $80. A 25% discount means the price is reduced by 25% of $80.\n   \\[\n   \\text{Discounted price} = 80 - (0.25 \\times 80) = 80 - 20 = 60\n   \\]\n\n2. A 10% tax is applied to the discounted price.\n   \\[\n   \\text{Tax} = 0.10 \\times 60 = 6\n   \\]\n\n3. The final price is the sum of the discounted price and the tax.\n   \\[\n   \\text{Final price} = 60 + 6 = 66\n   \\]\n\nThus, the final answer is 66.",
+  "time_s": 50.8
+ },
+ {
+  "tag": "main-C-W5",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we first identify the key numbers and operations:\n- Four test scores are 72, 85, 90, and 93.\n- After a fifth test, the average of all five tests is exactly 86.\n\nNext, we break down the problem into smaller parts:\n1. Calculate the total score of the first four tests.\n2. Set up an equation for the average of all five tests.\n3. Solve the equation to find the score of the fifth test.\n\nUsing the given information, we set up the equation:\n\\[\n\\frac{72 + 85 + 90 + 93 + x}{5} = 86\n\\]\n\nSolving the equation:\n\\[\n72 + 85 + 90 + 93 + x = 430\n\\]\n\\[\n340 + x = 430\n\\]\n\\[\nx = 90\n\\]\n\nThus, the score of the fifth test is 90.",
+  "time_s": 46.9
+ },
+ {
+  "tag": "main-C-W6",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A baker makes 24 muffins every hour. After working for 3 hours he sells 50 muffins, and then he works for 2 more hours making muffins. How many muffins does he have at the end?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to break it down into smaller parts:\n\n1. Calculate the total number of muffins made in the first 3 hours.\n2. Subtract the number of muffins sold after the first 3 hours.\n3. Calculate the total number of muffins made in the next 2 hours.\n4. Add the muffins made in the next 2 hours to the remaining muffins after the first 3 hours.\n\nLet's proceed with the calculations:\n\n1. Total muffins made in the first 3 hours: \\( 24 \\text{ muffins/hour} \\times 3 \\text{ hours} = 72 \\text{ muffins} \\)\n2. Remaining muffins after selling 50 muffins: \\( 72 \\text{ muffins} - 50 \\text{ muffins} = 22 \\text{ muffins} \\)\n3. Total muffins made in the next 2 hours: \\( 24 \\text{ muffins/hour} \\times 2 \\text{ hours} = 48 \\text{ muffins} \\)\n4. Total muffins at the end: \\( 22 \\text{ muffins} + 48 \\text{ muffins} = 70 \\text{ muffins} \\)\n\nThus, the final answer is 70.",
+  "time_s": 61.3
+ },
+ {
+  "tag": "main-C-W7",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Sara reads 15 pages every day. Her book has 270 pages. After reading for 6 days, how many more days does she need to finish the book?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nAfter reading for 6 days, Sara has read 15 pages/day * 6 days = 90 pages. The book has 270 pages, so she still needs 270 pages - 90 pages = 180 pages. Since she reads 15 pages every day, she needs 180 pages / 15 pages/day = 12 more days to finish the book.\n\nThus, the final answer is 12.",
+  "time_s": 36.2
+ },
+ {
+  "tag": "main-C-W8",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Ken had 95 dollars. He bought 4 notebooks at 6 dollars each and 3 pens at 2 dollars each. How many dollars does he have left?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to follow these steps:\n\n1. Calculate the total cost of the notebooks.\n2. Calculate the total cost of the pens.\n3. Subtract the total cost of the notebooks and pens from the initial amount Ken had.\n4. The result will be the amount of money Ken has left.\n\nLet's break it down:\n\n1. Cost of notebooks: \\(4 \\text{ notebooks} \\times 6 \\text{ dollars/notebook} = 24 \\text{ dollars}\\)\n2. Cost of pens: \\(3 \\text{ pens} \\times 2 \\text{ dollars/pen} = 6 \\text{ dollars}\\)\n3. Total cost: \\(24 \\text{ dollars} + 6 \\text{ dollars} = 30 \\text{ dollars}\\)\n4. Money left: \\(95 \\text{ dollars} - 30 \\text{ dollars} = 65 \\text{ dollars}\\)\n\nThus, the final answer is 65.",
+  "time_s": 47.6
+ },
+ {
+  "tag": "main-C-W9",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A rectangular garden is 12 meters long and 7 meters wide. A fence is built all around it, except for a 3-meter-wide gate section where no fence is needed. How many meters of fence are needed?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to calculate the perimeter of the garden excluding the gate section. The garden is 12 meters long and 7 meters wide, and there is a 3-meter-wide gate section where no fence is needed. Therefore, the effective length and width of the fence are 12 meters - 3 meters = 9 meters and 7 meters - 3 meters = 4 meters, respectively.\n\nThe perimeter of the fence is calculated as follows:\n\\[ \\text{Perimeter} = 2 \\times (\\text{Length} + \\text{Width}) = 2 \\times (9 + 4) = 2 \\times 13 = 26 \\text{ meters} \\]\n\nThus, the final answer is 26.",
+  "time_s": 42.8
+ },
+ {
+  "tag": "main-C-W10",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A class has 28 students. The ratio of boys to girls is 3 to 4. How many girls are there in the class?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to determine the number of girls in the class. We know the total number of students is 28 and the ratio of boys to girls is 3 to 4. Let's break it down:\n\n1. Let the number of boys be \\( B \\) and the number of girls be \\( G \\).\n2. According to the ratio, \\( B : G = 3 : 4 \\), which means \\( B = 3x \\) and \\( G = 4x \\) for some integer \\( x \\).\n3. The total number of students is \\( B + G = 28 \\), so \\( 3x + 4x = 28 \\).\n4. Solving for \\( x \\), we get \\( 7x = 28 \\), so \\( x = 4 \\).\n5. Therefore, the number of girls \\( G = 4x = 4 \\times 4 = 16 \\).\n\nThus, the final answer is 16.",
+  "time_s": 50.6
+ },
+ {
+  "tag": "main-C-W11",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to follow these steps:\n\n1. Start with the total amount of water in the tank: 500 liters.\n2. Subtract the amount used in the morning: 500 - 120 = 380 liters.\n3. Calculate half of the remaining water: 380 / 2 = 190 liters.\n4. Subtract the amount used in the afternoon: 190 - 190 = 0 liters.\n\nThus, the final answer is 0.",
+  "time_s": 38.5
+ },
+ {
+  "tag": "main-C-W12",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Lisa saves 12 dollars per week. After saving for 9 weeks she spends 38 dollars on a game. Then she saves for 4 more weeks. How many dollars does she have at the end?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to break it down into smaller parts:\n\n1. Calculate the total amount saved in the first 9 weeks.\n2. Subtract the amount spent on the game.\n3. Calculate the total amount saved in the next 4 weeks.\n4. Add the amounts from steps 1 and 3 to get the final amount.\n\nLet's proceed with the calculations:\n\n1. Total amount saved in the first 9 weeks: \\( 12 \\text{ dollars/week} \\times 9 \\text{ weeks} = 108 \\text{ dollars} \\)\n2. Amount spent on the game: \\( 38 \\text{ dollars} \\)\n3. Total amount saved in the next 4 weeks: \\( 12 \\text{ dollars/week} \\times 4 \\text{ weeks} = 48 \\text{ dollars} \\)\n4. Final amount: \\( 108 \\text{ dollars} - 38 \\text{ dollars} + 48 \\text{ dollars} = 118 \\text{ dollars} \\)\n\nThus, the final answer is 118.",
+  "time_s": 50.6
+ },
+ {
+  "tag": "sens-B-100-W2",
+  "prompt": "A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Step 1: Calculate the distance traveled at 60 kilometers per hour for 2 hours.\nDistance = Speed × Time\nDistance1 = 60 km/h × 2 h = 120 km\n\nStep 2: Calculate the distance traveled at 40 kilometers per hour for 3 hours.\nDistance = Speed × Time\nDistance2 = 40 km/h × 3 h = 120 km\n\nStep 3: Add the two distances to find the total distance traveled.\nTotal Distance = Distance1 + Distance2\nTotal Distance = 120 km + 120 km = 240 km\n\nThus, the train travels a total of 240 kilometers.",
+  "time_s": 21.9
+ },
+ {
+  "tag": "sens-B-100-W5",
+  "prompt": "Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "To find the score of the fifth test, we need to follow these steps:\n\n1. Calculate the total score for the first four tests.\n2. Use the average of all five tests to find the score of the fifth test.\n\nStep 1: Calculate the total score for the first four tests.\nThe scores are 72, 85, 90, and 93. So, the total score is:\n\\[ 72 + 85 + 90 + 93 = 340 \\]\n\nStep 2: Use the average to find the score of the fifth test.\nThe average of all five tests is 86. So, the total score for all five tests is:\n\\[ 86 \\times 5 = 430 \\]\n\nNow, we need to find the score of the fifth test. Let's call this score \\( x \\). We know that:\n\\[ 340 + x = 430 \\]\n\nSolving for \\( x \\):\n\\[ x = 430 - 340 = 90 \\]\n\nSo, the score of the fifth test is 90.\n\nThus, the final answer is 90.",
+  "time_s": 33.2
+ },
+ {
+  "tag": "sens-B-100-W11",
+  "prompt": "A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Step 1: Start with the initial amount of water in the tank, which is 500 liters.\nStep 2: In the morning, 120 liters are used. So, the remaining water is:\n\\[ 500 - 120 = 380 \\text{ liters} \\]\nStep 3: In the afternoon, half of the remaining water is used. So, the amount of water used is:\n\\[ \\frac{380}{2} = 190 \\text{ liters} \\]\nStep 4: The remaining water after the afternoon is:\n\\[ 380 - 190 = 190 \\text{ liters} \\]\n\nThus, the final answer is 190 liters.",
+  "time_s": 24.8
+ },
+ {
+  "tag": "sens-B-101-W2",
+  "prompt": "A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Step 1: Calculate the distance traveled at 60 kilometers per hour for 2 hours.\nDistance = Speed × Time\nDistance = 60 km/h × 2 h = 120 km\n\nStep 2: Calculate the distance traveled at 40 kilometers per hour for 3 hours.\nDistance = Speed × Time\nDistance = 40 km/h × 3 h = 120 km\n\nStep 3: Add the distances from both parts of the journey to get the total distance.\nTotal distance = Distance 1 + Distance 2\nTotal distance = 120 km + 120 km = 240 km\n\nThus, the final answer is 240 km.",
+  "time_s": 22.7
+ },
+ {
+  "tag": "sens-B-101-W5",
+  "prompt": "Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "To find the score of the fifth test, we can follow these steps:\n\n1. **Calculate the total score of the first four tests:**\n   The scores are 72, 85, 90, and 93. The average of these four tests is 86.\n   \\[\n   \\text{Total score of first four tests} = 86 \\times 4 = 344\n   \\]\n\n2. **Set up the equation for the total score of all five tests:**\n   Let the score of the fifth test be \\( x \\). The average of all five tests is 86.\n   \\[\n   \\text{Average of all five tests} = \\frac{344 + x}{5} = 86\n   \\]\n\n3. **Solve for \\( x \\):**\n   Multiply both sides of the equation by 5 to clear the denominator.\n   \\[\n   344 + x = 86 \\times 5\n   \\]\n   \\[\n   344 + x = 430\n   \\]\n   Subtract 344 from both sides to isolate \\( x \\).\n   \\[\n   x = 430 - 344\n   \\]\n   \\[\n   x = 86\n   \\]\n\nThus, the score of the fifth test is 86.",
+  "time_s": 40.6
+ },
+ {
+  "tag": "sens-B-101-W11",
+  "prompt": "A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Let's solve this step by step:\n\n1. Initially, the tank holds 500 liters of water.\n2. In the morning, 120 liters are used, leaving 500 - 120 = 380 liters.\n3. In the afternoon, half of the remaining water is used, which is 380 / 2 = 190 liters.\n4. After using 190 liters in the afternoon, the remaining water in the tank is 190 liters.\n\nThus, the final answer is 190 liters.",
+  "time_s": 21.9
+ },
+ {
+  "tag": "sens-B-102-W2",
+  "prompt": "A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Step 1: Calculate the distance traveled at 60 kilometers per hour for 2 hours.\nDistance = Speed × Time\nDistance at 60 km/h = 60 km/h × 2 h = 120 km\n\nStep 2: Calculate the distance traveled at 40 kilometers per hour for 3 hours.\nDistance = Speed × Time\nDistance at 40 km/h = 40 km/h × 3 h = 120 km\n\nStep 3: Add the distances from both parts of the journey to find the total distance.\nTotal Distance = Distance at 60 km/h + Distance at 40 km/h\nTotal Distance = 120 km + 120 km = 240 km\n\nThus, the final answer is 240 km.",
+  "time_s": 26.6
+ },
+ {
+  "tag": "sens-B-102-W5",
+  "prompt": "Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "To find the score of the fifth test, we'll follow these steps:\n\n1. Calculate the total sum of the first four test scores.\n2. Use the average of all five tests to find the total sum of the five test scores.\n3. Subtract the sum of the first four test scores from the total sum of five test scores to find the score of the fifth test.\n\nFirst four test scores: 72, 85, 90, 93\nTotal sum of first four test scores = 72 + 85 + 90 + 93 = 340\n\nAverage of all five tests is 86, so the total sum of five test scores is 86 * 5 = 430\n\nScore of the fifth test = Total sum of five test scores - Total sum of first four test scores\nScore of the fifth test = 430 - 340 = 90\n\nThus, the final answer is 90.",
+  "time_s": 29.3
+ },
+ {
+  "tag": "sens-B-102-W11",
+  "prompt": "A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Let's break it down step by step:\n\n1. The tank initially holds 500 liters of water.\n2. In the morning, 120 liters are used, leaving 500 - 120 = 380 liters.\n3. In the afternoon, half of the remaining water is used. Half of 380 liters is 380 / 2 = 190 liters.\n4. After the afternoon usage, the remaining water in the tank is 190 liters.\n\nThus, the final answer is 190.",
+  "time_s": 23.3
+ },
+ {
+  "tag": "sens-B-103-W2",
+  "prompt": "A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "To calculate the total distance traveled by the train, we need to calculate the distance for each segment of the journey and then add them together.\n\nFor the first segment:\n- Speed = 60 kilometers per hour\n- Time = 2 hours\n- Distance = Speed × Time = 60 km/h × 2 h = 120 kilometers\n\nFor the second segment:\n- Speed = 40 kilometers per hour\n- Time = 3 hours\n- Distance = Speed × Time = 40 km/h × 3 h = 120 kilometers\n\nNow we add the distances from both segments to get the total distance:\n- Total Distance = Distance of first segment + Distance of second segment\n- Total Distance = 120 kilometers + 120 kilometers = 240 kilometers\n\nThus, the final answer is 240 kilometers.",
+  "time_s": 26.3
+ },
+ {
+  "tag": "sens-B-103-W5",
+  "prompt": "Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "To find the score of the fifth test, we first need to understand that the average score of all five tests is 86. This means that the total sum of all five scores is \\(5 \\times 86 = 430\\).\n\nWe know the scores of the first four tests are 72, 85, 90, and 93. Let's add these up:\n\n\\(72 + 85 + 90 + 93 = 340\\)\n\nNow, to find the score of the fifth test, we subtract the sum of the first four scores from the total sum of all five:\n\n\\(430 - 340 = 90\\)\n\nThus, the score of the fifth test is 90.",
+  "time_s": 23.3
+ },
+ {
+  "tag": "sens-B-103-W11",
+  "prompt": "A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Let's break this down step by step:\n\n1. The tank starts with 500 liters of water.\n2. In the morning, 120 liters are used, so the amount of water left is 500 - 120 = 380 liters.\n3. In the afternoon, half of the remaining water is used. Half of 380 liters is 380 / 2 = 190 liters.\n4. So, the amount of water left after the afternoon usage is 380 - 190 = 190 liters.\n\nThus, the final answer is 190 liters.",
+  "time_s": 20.6
+ },
+ {
+  "tag": "sens-B-104-W2",
+  "prompt": "A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "To calculate the total distance traveled by the train, we need to add the distances covered at each speed.\n\nFirst, we calculate the distance traveled at 60 kilometers per hour for 2 hours:\n\\[ \\text{Distance}_1 = \\text{Speed} \\times \\text{Time} = 60 \\, \\text{km/h} \\times 2 \\, \\text{hours} = 120 \\, \\text{km} \\]\n\nNext, we calculate the distance traveled at 40 kilometers per hour for 3 hours:\n\\[ \\text{Distance}_2 = \\text{Speed} \\times \\text{Time} = 40 \\, \\text{km/h} \\times 3 \\, \\text{hours} = 120 \\, \\text{km} \\]\n\nNow, we add the two distances to find the total distance:\n\\[ \\text{Total Distance} = \\text{Distance}_1 + \\text{Distance}_2 = 120 \\, \\text{km} + 120 \\, \\text{km} = 240 \\, \\text{km} \\]\n\nThus, the total distance traveled by the train is 240 kilometers.",
+  "time_s": 36.8
+ },
+ {
+  "tag": "sens-B-104-W5",
+  "prompt": "Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "To find the score of the fifth test, we can follow these steps:\n\n1. Calculate the total sum of the scores of the first four tests.\n2. Use the average score of all five tests to find the total sum of all five tests.\n3. Subtract the sum of the first four tests from the total sum of all five tests to find the score of the fifth test.\n\nLet's do the calculations:\n\n1. Sum of the first four test scores: \\(72 + 85 + 90 + 93 = 340\\)\n2. The average score of all five tests is 86, so the total sum of all five tests is \\(86 \\times 5 = 430\\)\n3. The score of the fifth test is \\(430 - 340 = 90\\)\n\nThus, the score of the fifth test is 90.",
+  "time_s": 28.3
+ },
+ {
+  "tag": "sens-B-104-W11",
+  "prompt": "A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nLet's think step by step.\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Let's break it down step by step:\n\n1. The tank starts with 500 liters of water.\n2. In the morning, 120 liters are used, leaving 500 - 120 = 380 liters.\n3. In the afternoon, half of the remaining water is used, so 380 / 2 = 190 liters are used.\n4. The final amount of water remaining in the tank is 380 - 190 = 190 liters.\n\nThus, the final answer is 190.",
+  "time_s": 20.3
+ },
+ {
+  "tag": "sens-C-100-W2",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nReasoning:\nIn the problem, we are given the speed of the train in two different intervals and the duration of each interval. To find the total distance traveled, we can use the formula Distance = Speed × Time for each interval and then sum the distances.\n\nStep 1: Identify the key numbers and operations.\n- Speed: 60 km/h for 2 hours, 40 km/h for 3 hours.\n- Time: 2 hours for the first interval, 3 hours for the second interval.\n\nStep 2: Break down the problem into smaller parts, solve each part individually, and then combine the results.\n- Distance traveled at 60 km/h for 2 hours: 60 km/h × 2 hours = 120 km.\n- Distance traveled at 40 km/h for 3 hours: 40 km/h × 3 hours = 120 km.\n\nStep 3: Use the given information to set up equations or expressions.\n- Total distance = Distance at 60 km/h + Distance at 40 km/h.\n\nStep 4: Solve the equations or expressions step by step.\n- Total distance = 120 km + 120 km = 240 km.\n\nStep 5: Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\n- Total distance = 240 km (This is consistent with our calculation).\n\nStep 6: The final numeric answer is the result of solving the equations or expressions.\n- Thus, the",
+  "time_s": 58.4
+ },
+ {
+  "tag": "sens-C-100-W5",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nThe five test scores are 72, 85, 90, 93, and the average of all five tests is 86. We can set up the following equation:\n\n\\[\n\\frac{72 + 85 + 90 + 93 + x}{5} = 86\n\\]\n\nSolving this equation:\n\n\\[\n\\frac{340 + x}{5} = 86\n\\]\n\n\\[\n340 + x = 430\n\\]\n\n\\[\nx = 90\n\\]\n\nThus, the score of the fifth test is 90.",
+  "time_s": 43.9
+ },
+ {
+  "tag": "sens-C-100-W11",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nReasoning:\nLet's break down the problem into smaller parts:\n1. Initially, the tank holds 500 liters of water.\n2. In the morning, 120 liters are used, so we subtract 120 from 500 to find the remaining water in the tank.\n3. In the afternoon, half of the remaining water is used, so we divide the remaining water by 2 to find the final amount of water in the tank.\n\nNow let's solve it step by step:\n\n1. Initial water: 500 liters\n2. Morning usage: 120 liters used\n   Remaining water: 500 - 120 = 380 liters\n\n3. Afternoon usage: Half of the remaining water is used\n   Remaining water after afternoon usage: 380 / 2 = 190 liters\n\nThus, the final answer is 190.",
+  "time_s": 47.7
+ },
+ {
+  "tag": "sens-C-101-W2",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to calculate the distance traveled at each speed and then sum them up. The total distance traveled is the sum of the distances traveled at each speed.\n\nLet's break it down:\n\n1. For the first part of the journey:\n   - Speed: 60 km/h\n   - Time: 2 hours\n   - Distance: Speed * Time = 60 km/h * 2 hours = 120 km\n\n2. For the second part of the journey:\n   - Speed: 40 km/h\n   - Time: 3 hours\n   - Distance: Speed * Time = 40 km/h * 3 hours = 120 km\n\n3. Total distance traveled: 120 km (first part) + 120 km (second part) = 240 km\n\nThus, the final answer is 240.",
+  "time_s": 42.8
+ },
+ {
+  "tag": "sens-C-101-W5",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we first identify the key numbers and operations. The key numbers are the scores of the first four tests: 72, 85, 90, and 93. The operations are addition and division.\n\nStep 2: Break down the problem into smaller parts, solve each part individually, and then combine the results.\nThe average score of the first five tests is 86. We can set up the equation as follows:\n\\[\n\\frac{72 + 85 + 90 + 93 + x}{5} = 86\n\\]\nwhere \\( x \\) is the score of the fifth test.\n\nStep 4: Solve the equations or expressions step by step.\nFirst, multiply both sides by 5 to eliminate the denominator:\n\\[\n72 + 85 + 90 + 93 + x = 430\n\\]\nNext, sum the known scores:\n\\[\n250 + x = 430\n\\]\nThen, isolate \\( x \\) by subtracting 250 from both sides:\n\\[\nx = 430 - 250\n\\]\n\\[\nx = 180\n\\]\n\nStep 6: The final numeric answer is the result of solving the equations or expressions.\nThus, the final answer is 180.",
+  "time_s": 61.3
+ },
+ {
+  "tag": "sens-C-101-W11",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to follow these steps:\n\n1. Calculate the remaining water after morning usage.\n2. Calculate the water used in the afternoon.\n3. Subtract the afternoon usage from the remaining water to find the final amount of water in the tank.\n\nLet's break it down:\n\n1. Morning usage: 120 liters are used.\n2. Remaining water after morning usage: 500 liters - 120 liters = 380 liters.\n3. Water used in the afternoon: Half of the remaining water, which is 380 liters / 2 = 190 liters.\n4. Remaining water after the afternoon usage: 380 liters - 190 liters = 190 liters.\n\nThus, the final answer is 190 liters.",
+  "time_s": 41.8
+ },
+ {
+  "tag": "sens-C-102-W2",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we will break it down into two parts: the first part traveling at 60 kilometers per hour for 2 hours, and the second part traveling at 40 kilometers per hour for 3 hours.\n\nStep 1: Calculate the distance traveled in the first part of the journey.\nDistance = Speed × Time\nDistance_1 = 60 km/h × 2 hours = 120 kilometers\n\nStep 2: Calculate the distance traveled in the second part of the journey.\nDistance_2 = 40 km/h × 3 hours = 120 kilometers\n\nStep 3: Add the distances from both parts to find the total distance traveled.\nTotal distance = Distance_1 + Distance_2\nTotal distance = 120 kilometers + 120 kilometers = 240 kilometers\n\nThus, the final answer is 240.",
+  "time_s": 47.5
+ },
+ {
+  "tag": "sens-C-102-W5",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we need to follow these steps:\n\n1. Calculate the total sum of the four test scores.\n2. Determine the total sum of all five test scores given the average is 86.\n3. Subtract the sum of the four test scores from the total sum to find the score of the fifth test.\n\nLet's proceed with these steps:\n\n1. Sum of the four test scores:\n   \\[ 72 + 85 + 90 + 93 = 340 \\]\n\n2. Total sum of all five test scores:\n   \\[ 5 \\times 86 = 430 \\]\n\n3. Score of the fifth test:\n   \\[ 430 - 340 = 90 \\]\n\nThus, the final answer is 90.",
+  "time_s": 42.4
+ },
+ {
+  "tag": "sens-C-102-W11",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTo solve the problem, we will follow the step-by-step reasoning plan:\n\n1. Initially, the tank holds 500 liters of water.\n2. In the morning, 120 liters are used. So, the remaining water is \\(500 - 120 = 380\\) liters.\n3. In the afternoon, half of the remaining water is used. So, the used water is \\(380 / 2 = 190\\) liters.\n4. The remaining water after the afternoon is \\(380 - 190 = 190\\) liters.\n\nThus, the final answer is 190.",
+  "time_s": 41.4
+ },
+ {
+  "tag": "sens-C-103-W2",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nGiven the problem, let's break it down:\n\n1. The train travels at 60 km/h for 2 hours.\n2. The train travels at 40 km/h for 3 hours.\n3. To find the total distance traveled, we need to calculate the distance for each segment and then add them together.\n\nLet's solve it step by step:\n\n1. Distance traveled at 60 km/h = 60 km/h * 2 hours = 120 km\n2. Distance traveled at 40 km/h = 40 km/h * 3 hours = 120 km\n3. Total distance = Distance at 60 km/h + Distance at 40 km/h = 120 km + 120 km = 240 km\n\nThus, the final answer is 240 km.",
+  "time_s": 43.1
+ },
+ {
+  "tag": "sens-C-103-W5",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nSolution:\nLet the score of the fifth test be \\( x \\).\n\nThe average of the five tests is given by:\n\\[\n\\frac{72 + 85 + 90 + 93 + x}{5} = 86\n\\]\n\nMultiply both sides by 5 to clear the fraction:\n\\[\n72 + 85 + 90 + 93 + x = 430\n\\]\n\nCombine the known scores:\n\\[\n340 + x = 430\n\\]\n\nSolve for \\( x \\):\n\\[\nx = 430 - 340 = 90\n\\]\n\nThus, the score of the fifth test is 90.\n\nTherefore, the final answer is 90.",
+  "time_s": 43.9
+ },
+ {
+  "tag": "sens-C-103-W11",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nGiven: \n- Initial water tank capacity = 500 liters\n- Water used in the morning = 120 liters\n- Remaining water after morning = 500 - 120 = 380 liters\n- Water used in the afternoon = 1/2 of remaining water = 1/2 * 380 = 190 liters\n- Remaining water after afternoon = 380 - 190 = 190 liters\n\nThus, the final answer is 190.",
+  "time_s": 37.0
+ },
+ {
+  "tag": "sens-C-104-W2",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours. How many kilometers does it travel in total?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\n{\n  \"step1\": \"The train travels at 60 kilometers per hour for 2 hours, and then at 40 kilometers per hour for 3 hours.\",\n  \"step2\": \"The total distance traveled can be calculated by adding the distances traveled at each speed.\",\n  \"step3\": \"The distance traveled at 60 kilometers per hour for 2 hours is 60 * 2 = 120 kilometers.\",\n  \"step4\": \"The distance traveled at 40 kilometers per hour for 3 hours is 40 * 3 = 120 kilometers.\",\n  \"step5\": \"The total distance traveled is 120 + 120 = 240 kilometers.\",\n  \"step6\": \"The final answer is 240 kilometers.\"\n}\n\nThus, the final answer is 240 kilometers.",
+  "time_s": 42.4
+ },
+ {
+  "tag": "sens-C-104-W5",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: Four test scores are 72, 85, 90, and 93. After a fifth test, the average of all five tests is exactly 86. What is the score of the fifth test?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\n{\n  \"step1\": \"The test scores are 72, 85, 90, and 93. The average score of the first four tests is (72 + 85 + 90 + 93) / 4 = 90.5. After the fifth test, the average score of all five tests is 86. Therefore, the sum of the scores of all five tests is 86 * 5 = 430.\",\n  \"step2\": \"The score of the fifth test is 430 - 90.5 = 339.5.\",\n  \"step3\": \"The equation for the sum of the scores of all five tests is 90.5 + x = 430, where x is the score of the fifth test.\",\n  \"step4\": \"Solving the equation: x = 430 - 90.5 = 339.5.\",\n  \"step5\": \"Checking the solution: (72 + 85 + 90 + 93 + 339.5) / 5 = 86, which is correct.\",\n  \"step6\": \"The final numeric answer is 339.5.\"\n}\n\nThus, the final answer is 339.5.",
+  "time_s": 57.0
+ },
+ {
+  "tag": "sens-C-104-W11",
+  "prompt": "Follow the step-by-step reasoning plan in JSON to correctly solve the task. Fill in the values following the keys by reasoning specifically about the task given. Do not simply rephrase the keys.\n\nReasoning structure:\n{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\nTask: A water tank holds 500 liters of water. In the morning 120 liters are used. In the afternoon, half of the remaining water is used. How many liters of water remain in the tank?\nEnd your response with exactly one line of the form: Thus, the final answer is <number>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "{\n  \"step1\": \"Identify the key numbers and operations in the problem.\",\n  \"step2\": \"Break down the problem into smaller parts, solve each part individually, and then combine the results.\",\n  \"step3\": \"Use the given information to set up equations or expressions.\",\n  \"step4\": \"Solve the equations or expressions step by step.\",\n  \"step5\": \"Check the solution by substituting it back into the original problem or by using a different method to verify the answer.\",\n  \"step6\": \"The final numeric answer is the result of solving the equations or expressions.\"\n}\n\n{\n  \"step1\": \"The tank initially holds 500 liters of water.\",\n  \"step2\": \"In the morning, 120 liters are used, leaving 500 - 120 = 380 liters remaining.\",\n  \"step3\": \"In the afternoon, half of the remaining water is used, which is 380 / 2 = 190 liters.\",\n  \"step4\": \"The final amount of water remaining in the tank is 380 - 190 = 190 liters.\",\n  \"step5\": \"The solution is correct because 380 - 190 = 190, which matches the problem statement.\",\n  \"step6\": \"The final numeric answer is 190 liters.\"\n}\n\nThus, the final answer is 190.",
+  "time_s": 46.3
+ }
+]

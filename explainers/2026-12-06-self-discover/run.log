@@ -1,0 +1,76 @@
+STAGE1 DONE structure chars 558
+{
+  "step1": "Identify the key numbers and operations in the problem.",
+  "step2": "Break down the problem into smaller parts, solve each part individually, and then combine the results.",
+  "step3": "Use the given information to set up equations or expressions.",
+  "step4": "Solve the equations or expressions step by step.",
+  "step5": "Check the solution by substituting it back into the original problem or by using a different method to verify the answer.",
+  "step6": "The final numeric answer is the result of solving the equations or expressions."
+}
+MAIN A W1 OK extr 35.0 fmt True 23.2 s
+MAIN A W2 OK extr 240.0 fmt True 25.6 s
+MAIN A W3 OK extr 7.0 fmt True 28.0 s
+MAIN A W4 OK extr 66.0 fmt True 23.7 s
+MAIN A W5 WRONG extr None fmt False 38.7 s
+MAIN A W6 OK extr 70.0 fmt True 24.4 s
+MAIN A W7 OK extr 12.0 fmt True 19.9 s
+MAIN A W8 OK extr 65.0 fmt True 17.4 s
+MAIN A W9 WRONG extr None fmt False 31.2 s
+MAIN A W10 WRONG extr None fmt False 23.2 s
+MAIN A W11 OK extr 190.0 fmt True 13.6 s
+MAIN A W12 OK extr 118.0 fmt True 23.0 s
+MAIN B W1 OK extr 35.0 fmt True 27.0 s
+MAIN B W2 WRONG extr None fmt False 29.6 s
+MAIN B W3 OK extr 7.0 fmt True 18.8 s
+MAIN B W4 OK extr 66.0 fmt True 19.7 s
+MAIN B W5 WRONG extr None fmt False 36.9 s
+MAIN B W6 OK extr 70.0 fmt True 25.7 s
+MAIN B W7 OK extr 12.0 fmt True 15.9 s
+MAIN B W8 OK extr 65.0 fmt True 15.7 s
+MAIN B W9 WRONG extr 47.0 fmt True 31.5 s
+MAIN B W10 OK extr 16.0 fmt True 34.2 s
+MAIN B W11 OK extr 190.0 fmt True 22.9 s
+MAIN B W12 OK extr 118.0 fmt True 30.9 s
+MAIN C W1 OK extr 35.0 fmt True 48.1 s
+MAIN C W2 WRONG extr None fmt False 61.1 s
+MAIN C W3 OK extr 7.0 fmt True 41.4 s
+MAIN C W4 OK extr 66.0 fmt True 50.8 s
+MAIN C W5 WRONG extr None fmt False 46.9 s
+MAIN C W6 OK extr 70.0 fmt True 61.3 s
+MAIN C W7 OK extr 12.0 fmt True 36.2 s
+MAIN C W8 OK extr 65.0 fmt True 47.6 s
+MAIN C W9 WRONG extr 26.0 fmt True 42.8 s
+MAIN C W10 OK extr 16.0 fmt True 50.6 s
+MAIN C W11 WRONG extr 0.0 fmt True 38.5 s
+MAIN C W12 OK extr 118.0 fmt True 50.6 s
+SENS B 100 W2 WRONG
+SENS B 100 W5 OK
+SENS B 100 W11 OK
+SENS B 101 W2 OK
+SENS B 101 W5 WRONG
+SENS B 101 W11 OK
+SENS B 102 W2 OK
+SENS B 102 W5 OK
+SENS B 102 W11 OK
+SENS B 103 W2 OK
+SENS B 103 W5 WRONG
+SENS B 103 W11 OK
+SENS B 104 W2 WRONG
+SENS B 104 W5 WRONG
+SENS B 104 W11 OK
+SENS C 100 W2 WRONG
+SENS C 100 W5 WRONG
+SENS C 100 W11 OK
+SENS C 101 W2 OK
+SENS C 101 W5 WRONG
+SENS C 101 W11 OK
+SENS C 102 W2 OK
+SENS C 102 W5 OK
+SENS C 102 W11 OK
+SENS C 103 W2 OK
+SENS C 103 W5 OK
+SENS C 103 W11 OK
+SENS C 104 W2 OK
+SENS C 104 W5 WRONG
+SENS C 104 W11 OK
+DONE

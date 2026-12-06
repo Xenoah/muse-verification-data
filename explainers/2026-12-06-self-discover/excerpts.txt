@@ -1,0 +1,36 @@
+A W1 gold=35 extr=35.0 OK time=23.2 excerpt: Mina initially buys 3 packs of pens, which is 3 * 8 = 24 pens. She gives 5 pens to her brother, so she has 24 
+A W2 gold=240 extr=240.0 OK time=25.6 excerpt: To calculate the total distance traveled by the train, we need to find the distance for each segment of the jo
+A W3 gold=7 extr=7.0 OK time=28.0 excerpt: First, calculate the total number of marbles Tom initially has: \(5 \text{ boxes} \times 12 \text{ marbles/box
+A W4 gold=66 extr=66.0 OK time=23.7 excerpt: First, we calculate the price after the 25% reduction: \[ 80 \times (1 - 0.25) = 80 \times 0.75 = 60 \text{ do
+A W5 gold=90 extr=None FMT time=38.7 excerpt: To find the score of the fifth test, we start by calculating the total sum of the scores for the first four te
+A W6 gold=70 extr=70.0 OK time=24.4 excerpt: The baker makes 24 muffins every hour. After working for 3 hours, he makes \(24 \times 3 = 72\) muffins. After
+A W7 gold=12 extr=12.0 OK time=19.9 excerpt: Sara reads 15 pages every day. Her book has 270 pages. After reading for 6 days, she has already read \(15 \ti
+A W8 gold=65 extr=65.0 OK time=17.4 excerpt: Ken spent 4 notebooks at $6 each and 3 pens at $2 each. The total amount spent is (4 * 6) + (3 * 2) = $24 + $6
+A W9 gold=35 extr=None FMT time=31.2 excerpt: To find the total length of the fence, we first need to determine the dimensions of the inner rectangle where 
+A W10 gold=16 extr=None FMT time=23.2 excerpt: To find the number of girls, we start by understanding the ratio of boys to girls, which is 3:4. This means th
+A W11 gold=190 extr=190.0 OK time=13.6 excerpt: In the morning, 120 liters are used, leaving 500 - 120 = 380 liters. In the afternoon, half of the remaining w
+A W12 gold=118 extr=118.0 OK time=23.0 excerpt: Let's break it down step by step: 1. Lisa saves 12 dollars per week for 9 weeks: \( 12 \times 9 = 108 \) dolla
+B W1 gold=35 extr=35.0 OK time=27.0 excerpt: Mina initially buys 3 packs of pens, with each pack containing 8 pens. So, she has: \[ 3 \text{ packs} \times 
+B W2 gold=240 extr=None FMT time=29.6 excerpt: To find the total distance traveled by the train, we need to calculate the distance for each segment of the jo
+B W3 gold=7 extr=7.0 OK time=18.8 excerpt: Tom has 5 boxes with 12 marbles in each box, so he has a total of \(5 \times 12 = 60\) marbles. After losing 4
+B W4 gold=66 extr=66.0 OK time=19.7 excerpt: Step 1: Calculate the price after the 25% reduction. Original price = $80 Reduction = 25% of $80 = 0.25 * $80 
+B W5 gold=90 extr=None FMT time=36.9 excerpt: To find the score of the fifth test, we can follow these steps: 1. Calculate the total sum of the scores of th
+B W6 gold=70 extr=70.0 OK time=25.7 excerpt: Step 1: Calculate the total number of muffins made in the first 3 hours. 24 muffins/hour * 3 hours = 72 muffin
+B W7 gold=12 extr=12.0 OK time=15.9 excerpt: Step 1: Calculate the total number of pages Sara has read in 6 days. 15 pages/day * 6 days = 90 pages Step 2: 
+B W8 gold=65 extr=65.0 OK time=15.7 excerpt: Ken started with $95. He bought 4 notebooks at $6 each, which totals 4 * $6 = $24. He also bought 3 pens at $2
+B W9 gold=35 extr=47.0 WRONG time=31.5 excerpt: To determine the amount of fence needed, we first need to calculate the perimeter of the outer rectangle forme
+B W10 gold=16 extr=16.0 OK time=34.2 excerpt: Step 1: Let the number of boys be \( B \) and the number of girls be \( G \). Step 2: According to the problem
+B W11 gold=190 extr=190.0 OK time=22.9 excerpt: Let's break it down step by step: 1. The tank initially holds 500 liters of water. 2. In the morning, 120 lite
+B W12 gold=118 extr=118.0 OK time=30.9 excerpt: Let's break it down step by step: 1. Lisa saves 12 dollars per week for 9 weeks. \( 12 \text{ dollars/week} \t
+C W1 gold=35 extr=35.0 OK time=48.1 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W2 gold=240 extr=None FMT time=61.1 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W3 gold=7 extr=7.0 OK time=41.4 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W4 gold=66 extr=66.0 OK time=50.8 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W5 gold=90 extr=None FMT time=46.9 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W6 gold=70 extr=70.0 OK time=61.3 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W7 gold=12 extr=12.0 OK time=36.2 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W8 gold=65 extr=65.0 OK time=47.6 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W9 gold=35 extr=26.0 WRONG time=42.8 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W10 gold=16 extr=16.0 OK time=50.6 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W11 gold=190 extr=0.0 WRONG time=38.5 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
+C W12 gold=118 extr=118.0 OK time=50.6 excerpt: { "step1": "Identify the key numbers and operations in the problem.", "step2": "Break down the problem into sm
