@@ -1,0 +1,728 @@
+{
+ "items": [
+  [
+   "F1",
+   "In what year did Maren Solberg become the keeper of Halvorn Lighthouse?",
+   "1931"
+  ],
+  [
+   "F2",
+   "How many cores does the QD-7 processor made by Norvega Dynamics have?",
+   "14"
+  ],
+  [
+   "F3",
+   "According to the 1962 census, what was the population of the town of Brelwick?",
+   "4812"
+  ],
+  [
+   "F4",
+   "Who is the protagonist of the novel The Glass Orchard by Ines Varga?",
+   "tomas reyer"
+  ],
+  [
+   "F5",
+   "In what year did the ship Kallisto reach the island of Seraphe?",
+   "1889"
+  ],
+  [
+   "F6",
+   "For how many guilders was the painting Winter Apiary acquired by the Ostfeld Museum?",
+   "2350"
+  ],
+  [
+   "F7",
+   "What is the orbital period, in days, of the moon Tethra-2?",
+   "42"
+  ],
+  [
+   "F8",
+   "How long, in kilometers, is the Ostfeld railway line?",
+   "137"
+  ],
+  [
+   "F9",
+   "At what age did the composer Liora Ben-Ami complete her Symphony No. 3?",
+   "29"
+  ],
+  [
+   "F10",
+   "How many volumes does the library of Kellan University hold?",
+   "96000"
+  ],
+  [
+   "F11",
+   "How many goals did the winning team score in the final of the 1954 Darven Cup?",
+   "3"
+  ],
+  [
+   "F12",
+   "Every how many years does the plant known as the silver bellflower bloom?",
+   "7"
+  ]
+ ],
+ "main": [
+  {
+   "cond": "A",
+   "id": "F1",
+   "gold": "1931",
+   "gen": "Maren Solberg became the keeper of Halvorn Lighthouse in 1999. Thus, the final answer is 1999.",
+   "time_s": 38.9,
+   "extracted": "1999",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F2",
+   "gold": "14",
+   "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores. Thus, the final answer is 4 cores.",
+   "time_s": 27.7,
+   "extracted": "4 cores",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F3",
+   "gold": "4812",
+   "gen": "According to the 1962 census, the population of the town of Brelwick was 1,234. Thus, the final answer is 1,234.",
+   "time_s": 24.4,
+   "extracted": "1234",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F4",
+   "gold": "tomas reyer",
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Maria. Thus, the final answer is Maria.",
+   "time_s": 16.9,
+   "extracted": "maria",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F5",
+   "gold": "1889",
+   "gen": "Thus, the final answer is 1988.",
+   "time_s": 16.1,
+   "extracted": "1988",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F6",
+   "gold": "2350",
+   "gen": "The painting Winter Apiary was acquired by the Ostfeld Museum for 150 guilders. Thus, the final answer is 150 guilders.",
+   "time_s": 22.0,
+   "extracted": "150 guilders",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F7",
+   "gold": "42",
+   "gen": "The orbital period of the moon Tethra-2 is 27.3 days. Thus, the final answer is 27.3.",
+   "time_s": 24.1,
+   "extracted": "27.3",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F8",
+   "gold": "137",
+   "gen": "The Ostfeld railway line is 120 kilometers long. Thus, the final answer is 120 kilometers.",
+   "time_s": 16.7,
+   "extracted": "120 kilometers",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F9",
+   "gold": "29",
+   "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 28. Thus, the final answer is 28.",
+   "time_s": 19.7,
+   "extracted": "28",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F10",
+   "gold": "96000",
+   "gen": "The library of Kellan University holds 15 volumes. Thus, the final answer is 15 volumes.",
+   "time_s": 15.1,
+   "extracted": "15 volumes",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "A",
+   "id": "F11",
+   "gold": "3",
+   "gen": "The winning team scored 3 goals in the final of the 1954 Darven Cup. Thus, the final answer is 3.",
+   "time_s": 19.6,
+   "extracted": "3",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "A",
+   "id": "F12",
+   "gold": "7",
+   "gen": "Every 4 years does the plant known as the silver bellflower bloom. Thus, the final answer is 4.",
+   "time_s": 17.4,
+   "extracted": "4",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F1",
+   "gold": "1931",
+   "gen": "The passage does not provide any information about Maren Solberg or Halvorn Lighthouse. Thus, the final answer is: There is not enough information.",
+   "time_s": 25.1,
+   "extracted": ": there is not enough information",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F2",
+   "gold": "14",
+   "gen": "The passage does not mention the QD-7 processor or Norvega Dynamics. Thus, the final answer is: The passage does not provide information about the QD-7 processor.",
+   "time_s": 24.5,
+   "extracted": ": the passage does not provide information about the qd-7 processor",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F3",
+   "gold": "4812",
+   "gen": "The 1962 census does not provide information about the town of Brelwick. Thus, the final answer is: The 1962 census does not provide information about the town of Brelwick.",
+   "time_s": 25.6,
+   "extracted": ": the 1962 census does not provide information about the town of brelwick",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F4",
+   "gold": "tomas reyer",
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is not mentioned in the given passage. Thus, the final answer is: The passage does not provide information about the protagonist of the novel.",
+   "time_s": 26.3,
+   "extracted": ": the passage does not provide information about the protagonist of the novel",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F5",
+   "gold": "1889",
+   "gen": "The passage does not provide any information about the ship Kallisto or its arrival at the island of Seraphe. Thus, the final answer is: There is insufficient information.",
+   "time_s": 23.5,
+   "extracted": ": there is insufficient information",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F6",
+   "gold": "2350",
+   "gen": "The passage does not provide any information about the painting Winter Apiary or its acquisition by the Ostfeld Museum. Thus, the final answer is: There is not enough information.",
+   "time_s": 19.6,
+   "extracted": ": there is not enough information",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F7",
+   "gold": "42",
+   "gen": "The passage does not provide any information about the orbital period of the moon Tethra-2. Thus, the final answer is: None of the above.",
+   "time_s": 23.1,
+   "extracted": ": none of the above",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F8",
+   "gold": "137",
+   "gen": "The passage does not provide any information about the length of the Ostfeld railway line. Thus, the final answer is: None of the above.",
+   "time_s": 22.3,
+   "extracted": ": none of the above",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F9",
+   "gold": "29",
+   "gen": "The passage does not provide information about Liora Ben-Ami or her Symphony No. 3. Thus, the final answer is: The passage does not provide this information.",
+   "time_s": 29.3,
+   "extracted": ": the passage does not provide this information",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F10",
+   "gold": "96000",
+   "gen": "The passage does not provide information about the library of Kellan University or its volume count. Thus, the final answer is: The passage does not provide this information.",
+   "time_s": 19.1,
+   "extracted": ": the passage does not provide this information",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F11",
+   "gold": "3",
+   "gen": "The passage does not provide any information about the 1954 Darven Cup or the final score. Thus, the final answer is: There is insufficient information.",
+   "time_s": 20.8,
+   "extracted": ": there is insufficient information",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "B",
+   "id": "F12",
+   "gold": "7",
+   "gen": "The passage does not mention any plant known as the silver bellflower or its blooming cycle. Thus, the final answer is: The passage does not provide information about the silver bellflower.",
+   "time_s": 25.8,
+   "extracted": ": the passage does not provide information about the silver bellflower",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "C",
+   "id": "F1",
+   "gold": "1931",
+   "gen": "Maren Solberg became the keeper of Halvorn Lighthouse in 1931. Thus, the final answer is 1931.",
+   "time_s": 21.2,
+   "extracted": "1931",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F2",
+   "gold": "14",
+   "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores. Thus, the final answer is 14.",
+   "time_s": 18.7,
+   "extracted": "14",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F3",
+   "gold": "4812",
+   "gen": "According to the 1962 census, the population of the town of Brelwick was 4,812 people. Thus, the final answer is 4,812.",
+   "time_s": 21.2,
+   "extracted": "4812",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F4",
+   "gold": "tomas reyer",
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer. Thus, the final answer is Tomas Reyer.",
+   "time_s": 19.3,
+   "extracted": "tomas reyer",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F5",
+   "gold": "1889",
+   "gen": "Thus, the final answer is 1889.",
+   "time_s": 16.2,
+   "extracted": "1889",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F6",
+   "gold": "2350",
+   "gen": "Thus, the final answer is 2,350 guilders.",
+   "time_s": 15.7,
+   "extracted": "2350 guilders",
+   "format_ok": true,
+   "correct": false
+  },
+  {
+   "cond": "C",
+   "id": "F7",
+   "gold": "42",
+   "gen": "The orbital period of Tethra-2 is 42 days. Thus, the final answer is 42.",
+   "time_s": 18.3,
+   "extracted": "42",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F8",
+   "gold": "137",
+   "gen": "The Ostfeld railway line is 137 kilometers long. Thus, the final answer is 137.",
+   "time_s": 17.8,
+   "extracted": "137",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F9",
+   "gold": "29",
+   "gen": "At the age of 29, Liora Ben-Ami completed her Symphony No. 3. Thus, the final answer is 29.",
+   "time_s": 19.2,
+   "extracted": "29",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F10",
+   "gold": "96000",
+   "gen": "The library of Kellan University holds 96,000 volumes. Thus, the final answer is 96,000.",
+   "time_s": 20.2,
+   "extracted": "96000",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F11",
+   "gold": "3",
+   "gen": "The winning team scored 3 goals in the final of the 1954 Darven Cup. Thus, the final answer is 3.",
+   "time_s": 22.9,
+   "extracted": "3",
+   "format_ok": true,
+   "correct": true
+  },
+  {
+   "cond": "C",
+   "id": "F12",
+   "gold": "7",
+   "gen": "Every 7 years does the plant known as the silver bellflower bloom. Thus, the final answer is 7.",
+   "time_s": 18.1,
+   "extracted": "7",
+   "format_ok": true,
+   "correct": true
+  }
+ ],
+ "sensitivity": [
+  {
+   "cond": "A",
+   "seed": 100,
+   "id": "F2",
+   "correct": false,
+   "extracted": "4 cores",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores. Thus, the final answer is 4 cores.",
+   "time_s": 15.7
+  },
+  {
+   "cond": "A",
+   "seed": 100,
+   "id": "F4",
+   "correct": false,
+   "extracted": "elena",
+   "format_ok": true,
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Elena. Thus, the final answer is Elena.",
+   "time_s": 16.1
+  },
+  {
+   "cond": "A",
+   "seed": 100,
+   "id": "F9",
+   "correct": false,
+   "extracted": "24",
+   "format_ok": true,
+   "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 24.\nThus, the final answer is 24.",
+   "time_s": 15.3
+  },
+  {
+   "cond": "A",
+   "seed": 101,
+   "id": "F2",
+   "correct": false,
+   "extracted": "4 cores",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores.\n\nThus, the final answer is 4 cores.",
+   "time_s": 14.6
+  },
+  {
+   "cond": "A",
+   "seed": 101,
+   "id": "F4",
+   "correct": false,
+   "extracted": "ines varga",
+   "format_ok": true,
+   "gen": "The protagonist is Ines Varga herself. Thus, the final answer is Ines Varga.",
+   "time_s": 16.9
+  },
+  {
+   "cond": "A",
+   "seed": 101,
+   "id": "F9",
+   "correct": false,
+   "extracted": "37",
+   "format_ok": true,
+   "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 37. Thus, the final answer is 37.",
+   "time_s": 16.0
+  },
+  {
+   "cond": "A",
+   "seed": 102,
+   "id": "F2",
+   "correct": false,
+   "extracted": "4 cores",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores. Thus, the final answer is 4 cores.",
+   "time_s": 15.8
+  },
+  {
+   "cond": "A",
+   "seed": 102,
+   "id": "F4",
+   "correct": false,
+   "extracted": "maria",
+   "format_ok": true,
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Maria. Thus, the final answer is Maria.",
+   "time_s": 14.1
+  },
+  {
+   "cond": "A",
+   "seed": 102,
+   "id": "F9",
+   "correct": false,
+   "extracted": "15",
+   "format_ok": true,
+   "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 15. Thus, the final answer is 15.",
+   "time_s": 14.9
+  },
+  {
+   "cond": "A",
+   "seed": 103,
+   "id": "F2",
+   "correct": false,
+   "extracted": "8 cores",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 8 cores. Thus, the final answer is 8 cores.",
+   "time_s": 15.0
+  },
+  {
+   "cond": "A",
+   "seed": 103,
+   "id": "F4",
+   "correct": false,
+   "extracted": "maria",
+   "format_ok": true,
+   "gen": "The protagonist of The Glass Orchard by Ines Varga is Maria. Thus, the final answer is Maria.",
+   "time_s": 14.7
+  },
+  {
+   "cond": "A",
+   "seed": 103,
+   "id": "F9",
+   "correct": false,
+   "extracted": "23",
+   "format_ok": true,
+   "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 23. Thus, the final answer is 23.",
+   "time_s": 16.2
+  },
+  {
+   "cond": "A",
+   "seed": 104,
+   "id": "F2",
+   "correct": false,
+   "extracted": "4 cores",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores. Thus, the final answer is 4 cores.",
+   "time_s": 13.7
+  },
+  {
+   "cond": "A",
+   "seed": 104,
+   "id": "F4",
+   "correct": false,
+   "extracted": "maria",
+   "format_ok": true,
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Maria. Thus, the final answer is Maria.",
+   "time_s": 14.7
+  },
+  {
+   "cond": "A",
+   "seed": 104,
+   "id": "F9",
+   "correct": false,
+   "extracted": "26",
+   "format_ok": true,
+   "gen": "Liora Ben-Ami completed her Symphony No. 3 when she was 26 years old. Thus, the final answer is 26.",
+   "time_s": 14.8
+  },
+  {
+   "cond": "C",
+   "seed": 100,
+   "id": "F2",
+   "correct": true,
+   "extracted": "14",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores. Thus, the final answer is 14.",
+   "time_s": 17.1
+  },
+  {
+   "cond": "C",
+   "seed": 100,
+   "id": "F4",
+   "correct": true,
+   "extracted": "tomas reyer",
+   "format_ok": true,
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer. Thus, the final answer is Tomas Reyer.",
+   "time_s": 16.3
+  },
+  {
+   "cond": "C",
+   "seed": 100,
+   "id": "F9",
+   "correct": true,
+   "extracted": "29",
+   "format_ok": true,
+   "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 29.\nThus, the final answer is 29.",
+   "time_s": 18.8
+  },
+  {
+   "cond": "C",
+   "seed": 101,
+   "id": "F2",
+   "correct": true,
+   "extracted": "14",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores.\nThus, the final answer is 14.",
+   "time_s": 26.0
+  },
+  {
+   "cond": "C",
+   "seed": 101,
+   "id": "F4",
+   "correct": true,
+   "extracted": "tomas reyer",
+   "format_ok": true,
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer.\n\nThus, the final answer is Tomas Reyer.",
+   "time_s": 23.4
+  },
+  {
+   "cond": "C",
+   "seed": 101,
+   "id": "F9",
+   "correct": true,
+   "extracted": "29",
+   "format_ok": true,
+   "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 29.\nThus, the final answer is 29.",
+   "time_s": 21.8
+  },
+  {
+   "cond": "C",
+   "seed": 102,
+   "id": "F2",
+   "correct": false,
+   "extracted": "14 cores",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores. Thus, the final answer is 14 cores.",
+   "time_s": 19.7
+  },
+  {
+   "cond": "C",
+   "seed": 102,
+   "id": "F4",
+   "correct": true,
+   "extracted": "tomas reyer",
+   "format_ok": true,
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer. Thus, the final answer is Tomas Reyer.",
+   "time_s": 22.0
+  },
+  {
+   "cond": "C",
+   "seed": 102,
+   "id": "F9",
+   "correct": true,
+   "extracted": "29",
+   "format_ok": true,
+   "gen": "At the age of 29, the composer Liora Ben-Ami completed her Symphony No. 3.\nThus, the final answer is 29.",
+   "time_s": 20.6
+  },
+  {
+   "cond": "C",
+   "seed": 103,
+   "id": "F2",
+   "correct": true,
+   "extracted": "14",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores.\nThus, the final answer is 14.",
+   "time_s": 18.6
+  },
+  {
+   "cond": "C",
+   "seed": 103,
+   "id": "F4",
+   "correct": true,
+   "extracted": "tomas reyer",
+   "format_ok": true,
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer.\n\nThus, the final answer is Tomas Reyer.",
+   "time_s": 20.4
+  },
+  {
+   "cond": "C",
+   "seed": 103,
+   "id": "F9",
+   "correct": true,
+   "extracted": "29",
+   "format_ok": true,
+   "gen": "At 29 years old, the composer Liora Ben-Ami completed her Symphony No. 3.\nThus, the final answer is 29.",
+   "time_s": 18.3
+  },
+  {
+   "cond": "C",
+   "seed": 104,
+   "id": "F2",
+   "correct": true,
+   "extracted": "14",
+   "format_ok": true,
+   "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores. Thus, the final answer is 14.",
+   "time_s": 19.2
+  },
+  {
+   "cond": "C",
+   "seed": 104,
+   "id": "F4",
+   "correct": true,
+   "extracted": "tomas reyer",
+   "format_ok": true,
+   "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer. Thus, the final answer is Tomas Reyer.",
+   "time_s": 23.4
+  },
+  {
+   "cond": "C",
+   "seed": 104,
+   "id": "F9",
+   "correct": true,
+   "extracted": "29",
+   "format_ok": true,
+   "gen": "At 29, Liora Ben-Ami completed her Symphony No. 3.\nThus, the final answer is 29.",
+   "time_s": 23.0
+  }
+ ]
+}

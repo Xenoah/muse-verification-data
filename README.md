@@ -107,6 +107,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 042 | negative-prompt-verification | https://note.com/xenoah_memo/n/na4814c601765 |
 | 043 | irx-mini-verification | https://note.com/xenoah_memo/n/ne28abd0adb59 |
 | 044 | arabian-agent-verification | https://note.com/xenoah_memo/n/na6545a154a70 |
+| 045 | minicpm5-2b-gguf-verification | https://note.com/xenoah_memo/n/nb7498d9e1ffe |
 | 047 | somnium-space-verification | https://note.com/xenoah_memo/n/nb1f52fcf08a2 |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
@@ -115,3 +116,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-04 | Zhou et al. 2022, Large Language Models Are Human-Level Prompt Engineers (arXiv:2211.01910) | https://note.com/xenoah_memo/n/n9f510e42af90 |
 | 2026-12-05 | Deng et al. 2023, Rephrase and Respond: Let Large Language Models Ask Better Questions for Themselves (arXiv:2311.04205) | https://note.com/xenoah_memo/n/n3e3d623dc994 |
 | 2026-12-06 | Zhou et al. 2024, Self-Discover: Large Language Models Self-Compose Reasoning Structures (arXiv:2402.03620) | https://note.com/xenoah_memo/n/n059b7e7e7dc5 |
+| 2026-12-07 | Lewis et al. 2020, Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (arXiv:2005.11401) | https://note.com/xenoah_memo/n/n351c0d7958bd |

@@ -1,0 +1,530 @@
+[
+ {
+  "tag": "main-A-F1",
+  "prompt": "Question: In what year did Maren Solberg become the keeper of Halvorn Lighthouse?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Maren Solberg became the keeper of Halvorn Lighthouse in 1999. Thus, the final answer is 1999.",
+  "time_s": 38.9
+ },
+ {
+  "tag": "main-A-F2",
+  "prompt": "Question: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores. Thus, the final answer is 4 cores.",
+  "time_s": 27.7
+ },
+ {
+  "tag": "main-A-F3",
+  "prompt": "Question: According to the 1962 census, what was the population of the town of Brelwick?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "According to the 1962 census, the population of the town of Brelwick was 1,234. Thus, the final answer is 1,234.",
+  "time_s": 24.4
+ },
+ {
+  "tag": "main-A-F4",
+  "prompt": "Question: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Maria. Thus, the final answer is Maria.",
+  "time_s": 16.9
+ },
+ {
+  "tag": "main-A-F5",
+  "prompt": "Question: In what year did the ship Kallisto reach the island of Seraphe?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Thus, the final answer is 1988.",
+  "time_s": 16.1
+ },
+ {
+  "tag": "main-A-F6",
+  "prompt": "Question: For how many guilders was the painting Winter Apiary acquired by the Ostfeld Museum?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The painting Winter Apiary was acquired by the Ostfeld Museum for 150 guilders. Thus, the final answer is 150 guilders.",
+  "time_s": 22.0
+ },
+ {
+  "tag": "main-A-F7",
+  "prompt": "Question: What is the orbital period, in days, of the moon Tethra-2?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The orbital period of the moon Tethra-2 is 27.3 days. Thus, the final answer is 27.3.",
+  "time_s": 24.1
+ },
+ {
+  "tag": "main-A-F8",
+  "prompt": "Question: How long, in kilometers, is the Ostfeld railway line?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The Ostfeld railway line is 120 kilometers long. Thus, the final answer is 120 kilometers.",
+  "time_s": 16.7
+ },
+ {
+  "tag": "main-A-F9",
+  "prompt": "Question: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 28. Thus, the final answer is 28.",
+  "time_s": 19.7
+ },
+ {
+  "tag": "main-A-F10",
+  "prompt": "Question: How many volumes does the library of Kellan University hold?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The library of Kellan University holds 15 volumes. Thus, the final answer is 15 volumes.",
+  "time_s": 15.1
+ },
+ {
+  "tag": "main-A-F11",
+  "prompt": "Question: How many goals did the winning team score in the final of the 1954 Darven Cup?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The winning team scored 3 goals in the final of the 1954 Darven Cup. Thus, the final answer is 3.",
+  "time_s": 19.6
+ },
+ {
+  "tag": "main-A-F12",
+  "prompt": "Question: Every how many years does the plant known as the silver bellflower bloom?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Every 4 years does the plant known as the silver bellflower bloom. Thus, the final answer is 4.",
+  "time_s": 17.4
+ },
+ {
+  "tag": "main-B-F1",
+  "prompt": "Passage: Norvega Dynamics, a small chip design firm, announced its QD-7 processor for embedded control systems. The QD-7 is built around 14 cores arranged in two clusters, and it is aimed at industrial controllers that need deterministic response times. The company said the first engineering samples would ship to partners in the autumn.\n\nQuestion: In what year did Maren Solberg become the keeper of Halvorn Lighthouse?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not provide any information about Maren Solberg or Halvorn Lighthouse. Thus, the final answer is: There is not enough information.",
+  "time_s": 25.1
+ },
+ {
+  "tag": "main-B-F2",
+  "prompt": "Passage: Brelwick is a market town known for its weekly grain fair and its old stone bridge. The census taken in 1962 recorded the population of Brelwick as 4,812 people. By the following decade the town had grown, largely because a new railway station brought commuters to the area.\n\nQuestion: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not mention the QD-7 processor or Norvega Dynamics. Thus, the final answer is: The passage does not provide information about the QD-7 processor.",
+  "time_s": 24.5
+ },
+ {
+  "tag": "main-B-F3",
+  "prompt": "Passage: The Glass Orchard is a novel by Ines Varga, published to quiet acclaim. Its protagonist, Tomas Reyer, is a glassblower who returns to his home village after many years abroad and tries to rebuild his family's workshop. The novel follows his uneasy reunion with his brother and the orchard that gives the book its title.\n\nQuestion: According to the 1962 census, what was the population of the town of Brelwick?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The 1962 census does not provide information about the town of Brelwick. Thus, the final answer is: The 1962 census does not provide information about the town of Brelwick.",
+  "time_s": 25.6
+ },
+ {
+  "tag": "main-B-F4",
+  "prompt": "Passage: The survey ship Kallisto spent two seasons charting the southern archipelago. After wintering in port for repairs, the Kallisto reached the island of Seraphe in 1889, where the crew mapped the harbour and collected plant specimens. The charts drawn on that voyage were used by local sailors for decades.\n\nQuestion: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is not mentioned in the given passage. Thus, the final answer is: The passage does not provide information about the protagonist of the novel.",
+  "time_s": 26.3
+ },
+ {
+  "tag": "main-B-F5",
+  "prompt": "Passage: The Ostfeld Museum holds a notable collection of rural genre paintings. Its best-known work, Winter Apiary, shows beekeepers moving hives under snow-covered trees. The museum acquired Winter Apiary for 2,350 guilders from a private collector, a price that was considered high at the time.\n\nQuestion: In what year did the ship Kallisto reach the island of Seraphe?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not provide any information about the ship Kallisto or its arrival at the island of Seraphe. Thus, the final answer is: There is insufficient information.",
+  "time_s": 23.5
+ },
+ {
+  "tag": "main-B-F6",
+  "prompt": "Passage: Tethra-2 is the larger of the two moons in the fictional Tethra system described in the survey. Observations recorded in the survey give the orbital period of Tethra-2 as 42 days. Its smaller companion completes an orbit much faster, and the two moons periodically align as seen from the system's main planet.\n\nQuestion: For how many guilders was the painting Winter Apiary acquired by the Ostfeld Museum?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not provide any information about the painting Winter Apiary or its acquisition by the Ostfeld Museum. Thus, the final answer is: There is not enough information.",
+  "time_s": 19.6
+ },
+ {
+  "tag": "main-B-F7",
+  "prompt": "Passage: The Ostfeld railway line was built to carry timber and grain from the inland valleys to the port. The line is 137 kilometers long and includes eleven stations and two tunnels. Passenger services were reduced in later years, but freight trains still use the full length of the line.\n\nQuestion: What is the orbital period, in days, of the moon Tethra-2?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not provide any information about the orbital period of the moon Tethra-2. Thus, the final answer is: None of the above.",
+  "time_s": 23.1
+ },
+ {
+  "tag": "main-B-F8",
+  "prompt": "Passage: Liora Ben-Ami wrote her first two symphonies while still a student. She completed her Symphony No. 3 at the age of 29, after two years of work, and the piece was premiered the following spring. Critics praised the slow movement in particular, and the symphony remains her most performed work.\n\nQuestion: How long, in kilometers, is the Ostfeld railway line?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not provide any information about the length of the Ostfeld railway line. Thus, the final answer is: None of the above.",
+  "time_s": 22.3
+ },
+ {
+  "tag": "main-B-F9",
+  "prompt": "Passage: Kellan University is a small private university with faculties of law, medicine, and letters. Its central library, built around a courtyard reading room, holds 96,000 volumes, including a special collection of early printed maps. Students may borrow most volumes for a term at a time.\n\nQuestion: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not provide information about Liora Ben-Ami or her Symphony No. 3. Thus, the final answer is: The passage does not provide this information.",
+  "time_s": 29.3
+ },
+ {
+  "tag": "main-B-F10",
+  "prompt": "Passage: The Darven Cup is a fictional football tournament described in the almanac. In the final of the 1954 Darven Cup, the winning team scored 3 goals, all of them in the second half, to beat their rivals in front of a record crowd. The deciding goal came from a penalty in the closing minutes.\n\nQuestion: How many volumes does the library of Kellan University hold?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not provide information about the library of Kellan University or its volume count. Thus, the final answer is: The passage does not provide this information.",
+  "time_s": 19.1
+ },
+ {
+  "tag": "main-B-F11",
+  "prompt": "Passage: The silver bellflower is a fictional alpine plant noted for its rare flowering. Botanists writing in the survey report that the silver bellflower blooms once every 7 years, producing pale bell-shaped flowers for a single week. Because of this rarity, protected colonies of the plant are monitored continuously.\n\nQuestion: How many goals did the winning team score in the final of the 1954 Darven Cup?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not provide any information about the 1954 Darven Cup or the final score. Thus, the final answer is: There is insufficient information.",
+  "time_s": 20.8
+ },
+ {
+  "tag": "main-B-F12",
+  "prompt": "Passage: Halvorn Lighthouse stands on a rocky point on the northern coast. The lighthouse was first lit in the nineteenth century and was automated many decades later. Maren Solberg, who had previously worked at two smaller coastal stations, became the keeper of Halvorn Lighthouse in 1931. She remained in the post for twenty-two years and kept a detailed log of storms and shipping in the area.\n\nQuestion: Every how many years does the plant known as the silver bellflower bloom?\nAnswer the question using the passage if it helps.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The passage does not mention any plant known as the silver bellflower or its blooming cycle. Thus, the final answer is: The passage does not provide information about the silver bellflower.",
+  "time_s": 25.8
+ },
+ {
+  "tag": "main-C-F1",
+  "prompt": "Passage: Halvorn Lighthouse stands on a rocky point on the northern coast. The lighthouse was first lit in the nineteenth century and was automated many decades later. Maren Solberg, who had previously worked at two smaller coastal stations, became the keeper of Halvorn Lighthouse in 1931. She remained in the post for twenty-two years and kept a detailed log of storms and shipping in the area.\n\nQuestion: In what year did Maren Solberg become the keeper of Halvorn Lighthouse?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Maren Solberg became the keeper of Halvorn Lighthouse in 1931. Thus, the final answer is 1931.",
+  "time_s": 21.2
+ },
+ {
+  "tag": "main-C-F2",
+  "prompt": "Passage: Norvega Dynamics, a small chip design firm, announced its QD-7 processor for embedded control systems. The QD-7 is built around 14 cores arranged in two clusters, and it is aimed at industrial controllers that need deterministic response times. The company said the first engineering samples would ship to partners in the autumn.\n\nQuestion: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores. Thus, the final answer is 14.",
+  "time_s": 18.7
+ },
+ {
+  "tag": "main-C-F3",
+  "prompt": "Passage: Brelwick is a market town known for its weekly grain fair and its old stone bridge. The census taken in 1962 recorded the population of Brelwick as 4,812 people. By the following decade the town had grown, largely because a new railway station brought commuters to the area.\n\nQuestion: According to the 1962 census, what was the population of the town of Brelwick?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "According to the 1962 census, the population of the town of Brelwick was 4,812 people. Thus, the final answer is 4,812.",
+  "time_s": 21.2
+ },
+ {
+  "tag": "main-C-F4",
+  "prompt": "Passage: The Glass Orchard is a novel by Ines Varga, published to quiet acclaim. Its protagonist, Tomas Reyer, is a glassblower who returns to his home village after many years abroad and tries to rebuild his family's workshop. The novel follows his uneasy reunion with his brother and the orchard that gives the book its title.\n\nQuestion: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer. Thus, the final answer is Tomas Reyer.",
+  "time_s": 19.3
+ },
+ {
+  "tag": "main-C-F5",
+  "prompt": "Passage: The survey ship Kallisto spent two seasons charting the southern archipelago. After wintering in port for repairs, the Kallisto reached the island of Seraphe in 1889, where the crew mapped the harbour and collected plant specimens. The charts drawn on that voyage were used by local sailors for decades.\n\nQuestion: In what year did the ship Kallisto reach the island of Seraphe?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Thus, the final answer is 1889.",
+  "time_s": 16.2
+ },
+ {
+  "tag": "main-C-F6",
+  "prompt": "Passage: The Ostfeld Museum holds a notable collection of rural genre paintings. Its best-known work, Winter Apiary, shows beekeepers moving hives under snow-covered trees. The museum acquired Winter Apiary for 2,350 guilders from a private collector, a price that was considered high at the time.\n\nQuestion: For how many guilders was the painting Winter Apiary acquired by the Ostfeld Museum?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Thus, the final answer is 2,350 guilders.",
+  "time_s": 15.7
+ },
+ {
+  "tag": "main-C-F7",
+  "prompt": "Passage: Tethra-2 is the larger of the two moons in the fictional Tethra system described in the survey. Observations recorded in the survey give the orbital period of Tethra-2 as 42 days. Its smaller companion completes an orbit much faster, and the two moons periodically align as seen from the system's main planet.\n\nQuestion: What is the orbital period, in days, of the moon Tethra-2?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The orbital period of Tethra-2 is 42 days. Thus, the final answer is 42.",
+  "time_s": 18.3
+ },
+ {
+  "tag": "main-C-F8",
+  "prompt": "Passage: The Ostfeld railway line was built to carry timber and grain from the inland valleys to the port. The line is 137 kilometers long and includes eleven stations and two tunnels. Passenger services were reduced in later years, but freight trains still use the full length of the line.\n\nQuestion: How long, in kilometers, is the Ostfeld railway line?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The Ostfeld railway line is 137 kilometers long. Thus, the final answer is 137.",
+  "time_s": 17.8
+ },
+ {
+  "tag": "main-C-F9",
+  "prompt": "Passage: Liora Ben-Ami wrote her first two symphonies while still a student. She completed her Symphony No. 3 at the age of 29, after two years of work, and the piece was premiered the following spring. Critics praised the slow movement in particular, and the symphony remains her most performed work.\n\nQuestion: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "At the age of 29, Liora Ben-Ami completed her Symphony No. 3. Thus, the final answer is 29.",
+  "time_s": 19.2
+ },
+ {
+  "tag": "main-C-F10",
+  "prompt": "Passage: Kellan University is a small private university with faculties of law, medicine, and letters. Its central library, built around a courtyard reading room, holds 96,000 volumes, including a special collection of early printed maps. Students may borrow most volumes for a term at a time.\n\nQuestion: How many volumes does the library of Kellan University hold?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The library of Kellan University holds 96,000 volumes. Thus, the final answer is 96,000.",
+  "time_s": 20.2
+ },
+ {
+  "tag": "main-C-F11",
+  "prompt": "Passage: The Darven Cup is a fictional football tournament described in the almanac. In the final of the 1954 Darven Cup, the winning team scored 3 goals, all of them in the second half, to beat their rivals in front of a record crowd. The deciding goal came from a penalty in the closing minutes.\n\nQuestion: How many goals did the winning team score in the final of the 1954 Darven Cup?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The winning team scored 3 goals in the final of the 1954 Darven Cup. Thus, the final answer is 3.",
+  "time_s": 22.9
+ },
+ {
+  "tag": "main-C-F12",
+  "prompt": "Passage: The silver bellflower is a fictional alpine plant noted for its rare flowering. Botanists writing in the survey report that the silver bellflower blooms once every 7 years, producing pale bell-shaped flowers for a single week. Because of this rarity, protected colonies of the plant are monitored continuously.\n\nQuestion: Every how many years does the plant known as the silver bellflower bloom?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Every 7 years does the plant known as the silver bellflower bloom. Thus, the final answer is 7.",
+  "time_s": 18.1
+ },
+ {
+  "tag": "sens-A-100-F2",
+  "prompt": "Question: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores. Thus, the final answer is 4 cores.",
+  "time_s": 15.7
+ },
+ {
+  "tag": "sens-A-100-F4",
+  "prompt": "Question: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Elena. Thus, the final answer is Elena.",
+  "time_s": 16.1
+ },
+ {
+  "tag": "sens-A-100-F9",
+  "prompt": "Question: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 24.\nThus, the final answer is 24.",
+  "time_s": 15.3
+ },
+ {
+  "tag": "sens-A-101-F2",
+  "prompt": "Question: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores.\n\nThus, the final answer is 4 cores.",
+  "time_s": 14.6
+ },
+ {
+  "tag": "sens-A-101-F4",
+  "prompt": "Question: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "The protagonist is Ines Varga herself. Thus, the final answer is Ines Varga.",
+  "time_s": 16.9
+ },
+ {
+  "tag": "sens-A-101-F9",
+  "prompt": "Question: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 37. Thus, the final answer is 37.",
+  "time_s": 16.0
+ },
+ {
+  "tag": "sens-A-102-F2",
+  "prompt": "Question: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores. Thus, the final answer is 4 cores.",
+  "time_s": 15.8
+ },
+ {
+  "tag": "sens-A-102-F4",
+  "prompt": "Question: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Maria. Thus, the final answer is Maria.",
+  "time_s": 14.1
+ },
+ {
+  "tag": "sens-A-102-F9",
+  "prompt": "Question: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 15. Thus, the final answer is 15.",
+  "time_s": 14.9
+ },
+ {
+  "tag": "sens-A-103-F2",
+  "prompt": "Question: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 8 cores. Thus, the final answer is 8 cores.",
+  "time_s": 15.0
+ },
+ {
+  "tag": "sens-A-103-F4",
+  "prompt": "Question: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "The protagonist of The Glass Orchard by Ines Varga is Maria. Thus, the final answer is Maria.",
+  "time_s": 14.7
+ },
+ {
+  "tag": "sens-A-103-F9",
+  "prompt": "Question: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 23. Thus, the final answer is 23.",
+  "time_s": 16.2
+ },
+ {
+  "tag": "sens-A-104-F2",
+  "prompt": "Question: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 4 cores. Thus, the final answer is 4 cores.",
+  "time_s": 13.7
+ },
+ {
+  "tag": "sens-A-104-F4",
+  "prompt": "Question: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Maria. Thus, the final answer is Maria.",
+  "time_s": 14.7
+ },
+ {
+  "tag": "sens-A-104-F9",
+  "prompt": "Question: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Liora Ben-Ami completed her Symphony No. 3 when she was 26 years old. Thus, the final answer is 26.",
+  "time_s": 14.8
+ },
+ {
+  "tag": "sens-C-100-F2",
+  "prompt": "Passage: Norvega Dynamics, a small chip design firm, announced its QD-7 processor for embedded control systems. The QD-7 is built around 14 cores arranged in two clusters, and it is aimed at industrial controllers that need deterministic response times. The company said the first engineering samples would ship to partners in the autumn.\n\nQuestion: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores. Thus, the final answer is 14.",
+  "time_s": 17.1
+ },
+ {
+  "tag": "sens-C-100-F4",
+  "prompt": "Passage: The Glass Orchard is a novel by Ines Varga, published to quiet acclaim. Its protagonist, Tomas Reyer, is a glassblower who returns to his home village after many years abroad and tries to rebuild his family's workshop. The novel follows his uneasy reunion with his brother and the orchard that gives the book its title.\n\nQuestion: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer. Thus, the final answer is Tomas Reyer.",
+  "time_s": 16.3
+ },
+ {
+  "tag": "sens-C-100-F9",
+  "prompt": "Passage: Liora Ben-Ami wrote her first two symphonies while still a student. She completed her Symphony No. 3 at the age of 29, after two years of work, and the piece was premiered the following spring. Critics praised the slow movement in particular, and the symphony remains her most performed work.\n\nQuestion: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 29.\nThus, the final answer is 29.",
+  "time_s": 18.8
+ },
+ {
+  "tag": "sens-C-101-F2",
+  "prompt": "Passage: Norvega Dynamics, a small chip design firm, announced its QD-7 processor for embedded control systems. The QD-7 is built around 14 cores arranged in two clusters, and it is aimed at industrial controllers that need deterministic response times. The company said the first engineering samples would ship to partners in the autumn.\n\nQuestion: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores.\nThus, the final answer is 14.",
+  "time_s": 26.0
+ },
+ {
+  "tag": "sens-C-101-F4",
+  "prompt": "Passage: The Glass Orchard is a novel by Ines Varga, published to quiet acclaim. Its protagonist, Tomas Reyer, is a glassblower who returns to his home village after many years abroad and tries to rebuild his family's workshop. The novel follows his uneasy reunion with his brother and the orchard that gives the book its title.\n\nQuestion: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer.\n\nThus, the final answer is Tomas Reyer.",
+  "time_s": 23.4
+ },
+ {
+  "tag": "sens-C-101-F9",
+  "prompt": "Passage: Liora Ben-Ami wrote her first two symphonies while still a student. She completed her Symphony No. 3 at the age of 29, after two years of work, and the piece was premiered the following spring. Critics praised the slow movement in particular, and the symphony remains her most performed work.\n\nQuestion: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Liora Ben-Ami completed her Symphony No. 3 at the age of 29.\nThus, the final answer is 29.",
+  "time_s": 21.8
+ },
+ {
+  "tag": "sens-C-102-F2",
+  "prompt": "Passage: Norvega Dynamics, a small chip design firm, announced its QD-7 processor for embedded control systems. The QD-7 is built around 14 cores arranged in two clusters, and it is aimed at industrial controllers that need deterministic response times. The company said the first engineering samples would ship to partners in the autumn.\n\nQuestion: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores. Thus, the final answer is 14 cores.",
+  "time_s": 19.7
+ },
+ {
+  "tag": "sens-C-102-F4",
+  "prompt": "Passage: The Glass Orchard is a novel by Ines Varga, published to quiet acclaim. Its protagonist, Tomas Reyer, is a glassblower who returns to his home village after many years abroad and tries to rebuild his family's workshop. The novel follows his uneasy reunion with his brother and the orchard that gives the book its title.\n\nQuestion: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer. Thus, the final answer is Tomas Reyer.",
+  "time_s": 22.0
+ },
+ {
+  "tag": "sens-C-102-F9",
+  "prompt": "Passage: Liora Ben-Ami wrote her first two symphonies while still a student. She completed her Symphony No. 3 at the age of 29, after two years of work, and the piece was premiered the following spring. Critics praised the slow movement in particular, and the symphony remains her most performed work.\n\nQuestion: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "At the age of 29, the composer Liora Ben-Ami completed her Symphony No. 3.\nThus, the final answer is 29.",
+  "time_s": 20.6
+ },
+ {
+  "tag": "sens-C-103-F2",
+  "prompt": "Passage: Norvega Dynamics, a small chip design firm, announced its QD-7 processor for embedded control systems. The QD-7 is built around 14 cores arranged in two clusters, and it is aimed at industrial controllers that need deterministic response times. The company said the first engineering samples would ship to partners in the autumn.\n\nQuestion: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores.\nThus, the final answer is 14.",
+  "time_s": 18.6
+ },
+ {
+  "tag": "sens-C-103-F4",
+  "prompt": "Passage: The Glass Orchard is a novel by Ines Varga, published to quiet acclaim. Its protagonist, Tomas Reyer, is a glassblower who returns to his home village after many years abroad and tries to rebuild his family's workshop. The novel follows his uneasy reunion with his brother and the orchard that gives the book its title.\n\nQuestion: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer.\n\nThus, the final answer is Tomas Reyer.",
+  "time_s": 20.4
+ },
+ {
+  "tag": "sens-C-103-F9",
+  "prompt": "Passage: Liora Ben-Ami wrote her first two symphonies while still a student. She completed her Symphony No. 3 at the age of 29, after two years of work, and the piece was premiered the following spring. Critics praised the slow movement in particular, and the symphony remains her most performed work.\n\nQuestion: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "At 29 years old, the composer Liora Ben-Ami completed her Symphony No. 3.\nThus, the final answer is 29.",
+  "time_s": 18.3
+ },
+ {
+  "tag": "sens-C-104-F2",
+  "prompt": "Passage: Norvega Dynamics, a small chip design firm, announced its QD-7 processor for embedded control systems. The QD-7 is built around 14 cores arranged in two clusters, and it is aimed at industrial controllers that need deterministic response times. The company said the first engineering samples would ship to partners in the autumn.\n\nQuestion: How many cores does the QD-7 processor made by Norvega Dynamics have?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "The QD-7 processor made by Norvega Dynamics has 14 cores. Thus, the final answer is 14.",
+  "time_s": 19.2
+ },
+ {
+  "tag": "sens-C-104-F4",
+  "prompt": "Passage: The Glass Orchard is a novel by Ines Varga, published to quiet acclaim. Its protagonist, Tomas Reyer, is a glassblower who returns to his home village after many years abroad and tries to rebuild his family's workshop. The novel follows his uneasy reunion with his brother and the orchard that gives the book its title.\n\nQuestion: Who is the protagonist of the novel The Glass Orchard by Ines Varga?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "The protagonist of the novel The Glass Orchard by Ines Varga is Tomas Reyer. Thus, the final answer is Tomas Reyer.",
+  "time_s": 23.4
+ },
+ {
+  "tag": "sens-C-104-F9",
+  "prompt": "Passage: Liora Ben-Ami wrote her first two symphonies while still a student. She completed her Symphony No. 3 at the age of 29, after two years of work, and the piece was premiered the following spring. Critics praised the slow movement in particular, and the symphony remains her most performed work.\n\nQuestion: At what age did the composer Liora Ben-Ami complete her Symphony No. 3?\nAnswer the question using the passage.\nAnswer briefly, and end your response with exactly one line of the form: Thus, the final answer is <answer>",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "At 29, Liora Ben-Ami completed her Symphony No. 3.\nThus, the final answer is 29.",
+  "time_s": 23.0
+ }
+]

@@ -1,0 +1,67 @@
+MAIN A F1 WRONG extr 1999 fmt True 38.9 s
+MAIN A F2 WRONG extr 4 cores fmt True 27.7 s
+MAIN A F3 WRONG extr 1234 fmt True 24.4 s
+MAIN A F4 WRONG extr maria fmt True 16.9 s
+MAIN A F5 WRONG extr 1988 fmt True 16.1 s
+MAIN A F6 WRONG extr 150 guilders fmt True 22.0 s
+MAIN A F7 WRONG extr 27.3 fmt True 24.1 s
+MAIN A F8 WRONG extr 120 kilometers fmt True 16.7 s
+MAIN A F9 WRONG extr 28 fmt True 19.7 s
+MAIN A F10 WRONG extr 15 volumes fmt True 15.1 s
+MAIN A F11 OK extr 3 fmt True 19.6 s
+MAIN A F12 WRONG extr 4 fmt True 17.4 s
+MAIN B F1 WRONG extr : there is not enough information fmt True 25.1 s
+MAIN B F2 WRONG extr : the passage does not provide information about the qd-7 processor fmt True 24.5 s
+MAIN B F3 WRONG extr : the 1962 census does not provide information about the town of brelwick fmt True 25.6 s
+MAIN B F4 WRONG extr : the passage does not provide information about the protagonist of the novel fmt True 26.3 s
+MAIN B F5 WRONG extr : there is insufficient information fmt True 23.5 s
+MAIN B F6 WRONG extr : there is not enough information fmt True 19.6 s
+MAIN B F7 WRONG extr : none of the above fmt True 23.1 s
+MAIN B F8 WRONG extr : none of the above fmt True 22.3 s
+MAIN B F9 WRONG extr : the passage does not provide this information fmt True 29.3 s
+MAIN B F10 WRONG extr : the passage does not provide this information fmt True 19.1 s
+MAIN B F11 WRONG extr : there is insufficient information fmt True 20.8 s
+MAIN B F12 WRONG extr : the passage does not provide information about the silver bellflower fmt True 25.8 s
+MAIN C F1 OK extr 1931 fmt True 21.2 s
+MAIN C F2 OK extr 14 fmt True 18.7 s
+MAIN C F3 OK extr 4812 fmt True 21.2 s
+MAIN C F4 OK extr tomas reyer fmt True 19.3 s
+MAIN C F5 OK extr 1889 fmt True 16.2 s
+MAIN C F6 WRONG extr 2350 guilders fmt True 15.7 s
+MAIN C F7 OK extr 42 fmt True 18.3 s
+MAIN C F8 OK extr 137 fmt True 17.8 s
+MAIN C F9 OK extr 29 fmt True 19.2 s
+MAIN C F10 OK extr 96000 fmt True 20.2 s
+MAIN C F11 OK extr 3 fmt True 22.9 s
+MAIN C F12 OK extr 7 fmt True 18.1 s
+SENS A 100 F2 WRONG
+SENS A 100 F4 WRONG
+SENS A 100 F9 WRONG
+SENS A 101 F2 WRONG
+SENS A 101 F4 WRONG
+SENS A 101 F9 WRONG
+SENS A 102 F2 WRONG
+SENS A 102 F4 WRONG
+SENS A 102 F9 WRONG
+SENS A 103 F2 WRONG
+SENS A 103 F4 WRONG
+SENS A 103 F9 WRONG
+SENS A 104 F2 WRONG
+SENS A 104 F4 WRONG
+SENS A 104 F9 WRONG
+SENS C 100 F2 OK
+SENS C 100 F4 OK
+SENS C 100 F9 OK
+SENS C 101 F2 OK
+SENS C 101 F4 OK
+SENS C 101 F9 OK
+SENS C 102 F2 WRONG
+SENS C 102 F4 OK
+SENS C 102 F9 OK
+SENS C 103 F2 OK
+SENS C 103 F4 OK
+SENS C 103 F9 OK
+SENS C 104 F2 OK
+SENS C 104 F4 OK
+SENS C 104 F9 OK
+DONE
