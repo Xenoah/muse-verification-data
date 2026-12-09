@@ -112,6 +112,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 047 | somnium-space-verification | https://note.com/xenoah_memo/n/nb1f52fcf08a2 |
 | 048 | akal-1b-verification | https://note.com/xenoah_memo/n/n58498b6d9a4e |
 | 049 | kv1-1.2b-verification | https://note.com/xenoah_memo/n/n10a5a1a3b834 |
+| 050 | kanso-koi-verification | https://note.com/xenoah_memo/n/nc8a91e0327ab |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |
@@ -121,3 +122,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-06 | Zhou et al. 2024, Self-Discover: Large Language Models Self-Compose Reasoning Structures (arXiv:2402.03620) | https://note.com/xenoah_memo/n/n059b7e7e7dc5 |
 | 2026-12-07 | Lewis et al. 2020, Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (arXiv:2005.11401) | https://note.com/xenoah_memo/n/n351c0d7958bd |
 | 2026-12-08 | Zhang et al. 2022, Automatic Chain of Thought Prompting in Large Language Models (arXiv:2210.03493) | https://note.com/xenoah_memo/n/nbab49b8beb1a |
+| 2026-12-09 | Yao et al. 2022, ReAct: Synergizing Reasoning and Acting in Language Models (arXiv:2210.03629) | https://note.com/xenoah_memo/n/n052339081c28 |
