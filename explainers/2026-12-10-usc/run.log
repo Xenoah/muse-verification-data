@@ -1,0 +1,21 @@
+Q1 greedy True sc True usc True
+Q2 greedy True sc False usc False
+Q3 greedy True sc False usc False
+Q4 greedy True sc True usc True
+Q5 greedy True sc True usc True
+Q6 greedy False sc True usc True
+Q7 greedy False sc True usc True
+Q8 greedy True sc True usc True
+Q9 greedy True sc True usc True
+Q10 greedy False sc False usc False
+Q11 greedy True sc True usc True
+Q12 greedy False sc False usc True
+sens Q1 {'id': 'Q1', 'letter_rev': 'C', 'chosen_extracted': 29, 'correct': True, 'same_choice_as_forward': True, 'time_s': 24.5, 'gen': 'C'}
+sens Q2 {'id': 'Q2', 'letter_rev': 'A', 'chosen_extracted': 64, 'correct': True, 'same_choice_as_forward': False, 'time_s': 27.5, 'gen': 'A'}
+sens Q3 {'id': 'Q3', 'letter_rev': 'C', 'chosen_extracted': 7, 'correct': False, 'same_choice_as_forward': True, 'time_s': 25.1, 'gen': 'C'}
+sens Q4 {'id': 'Q4', 'letter_rev': 'D', 'chosen_extracted': 20, 'correct': True, 'same_choice_as_forward': True, 'time_s': 24.8, 'gen': 'D'}
+Greedy 8 / 12
+Random 6 / 12
+SC 8 / 12
+USC 9 / 12
+DONE

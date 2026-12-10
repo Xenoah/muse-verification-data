@@ -1,0 +1,852 @@
+{
+ "problems": [
+  {
+   "id": "Q1",
+   "q": "A baker made 6 trays with 8 muffins on each tray. He sold 19 muffins in the morning. How many muffins are left?",
+   "gold": 29,
+   "greedy": {
+    "gen": "To solve this problem, we need to follow these steps:\n\n1. **Calculate the total number of muffins made:**\n   - The baker made 6 trays with 8 muffins on each tray.\n   - Total muffins = Number of trays × Muffins per tray\n   - Total muffins = 6 × 8 = 48 muffins\n\n2. **Subtract the number of muffins sold:**\n   - The baker sold 19 muffins in the morning.\n   - Remaining muffins = Total muffins - Muffins sold\n   - Remaining muffins = 48 - 19 = 29 muffins\n\nTherefore, the number of muffins left is 29.",
+    "extracted": 29,
+    "time_s": 49.4,
+    "correct": true
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "Let's break down the problem step by step:\n\n1. **Calculate the total number of muffins the baker made:**\n   - The baker made 6 trays with 8 muffins on each tray.\n   - To find the total number of muffins, we multiply the number of trays by the number of muffins per tray:\n     \\[\n     6 \\text{ trays} \\times 8 \\text{ muffins per tray} = 48 \\text{ muffins}\n     \\]\n\n2. **Determine how many muffins are left after selling:**\n   - The baker sold 19 muffins.\n   - To find the number of muffins left, we subtract the number of muffins sold from the total number of muffins:\n     \\[\n     48 \\text{ muffins} - 19 \\text{ muffins sold",
+     "extracted": 19,
+     "time_s": 30.0,
+     "correct": false
+    },
+    {
+     "seed": 101,
+     "gen": "Let's solve this step by step:\n\n1. First, we need to find out the total number of muffins the baker made. He made 6 trays with 8 muffins on each tray. So, we multiply the number of trays by the number of muffins per tray:\n   \\[\n   6 \\text{ trays} \\times 8 \\text{ muffins/tray} = 48 \\text{ muffins}\n   \\]\n\n2. Next, we need to find out how many muffins are left after the baker sold 19 muffins in the morning. We subtract the number of muffins sold from the total number of muffins:\n   \\[\n   48 \\text{ muffins} - 19 \\text{ muffins} = 29 \\text{ muffins}\n   \\]\n\nSo, the baker has",
+     "extracted": 29,
+     "time_s": 27.4,
+     "correct": true
+    },
+    {
+     "seed": 102,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. **Calculate the total number of muffins made by the baker:**\n   - The baker made 6 trays with 8 muffins on each tray.\n   - Therefore, the total number of muffins is \\( 6 \\times 8 = 48 \\) muffins.\n\n2. **Subtract the number of muffins sold in the morning:**\n   - The baker sold 19 muffins in the morning.\n   - So, the number of muffins left is \\( 48 - 19 = 29 \\) muffins.\n\nFinal result: The baker has 29 muffins left.",
+     "extracted": 29,
+     "time_s": 27.8,
+     "correct": true
+    },
+    {
+     "seed": 103,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total number of muffins the baker made.\n2. Subtract the number of muffins sold in the morning from the total number of muffins made.\n\nStep 1: Calculate the total number of muffins made.\nThe baker made 6 trays with 8 muffins on each tray. So, we multiply the number of trays by the number of muffins per tray:\n\\[ 6 \\text{ trays} \\times 8 \\text{ muffins/tray} = 48 \\text{ muffins} \\]\n\nStep 2: Subtract the number of muffins sold.\nThe baker sold 19 muffins in the morning. We subtract this number from the total number of muffins made:\n\\[ 48 \\text{ muffins} - 19 \\text{ muffins}",
+     "extracted": 19,
+     "time_s": 28.4,
+     "correct": false
+    },
+    {
+     "seed": 104,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. **Calculate the total number of muffins made:**\n   - The baker made 6 trays with 8 muffins on each tray.\n   - Therefore, the total number of muffins is \\( 6 \\times 8 = 48 \\).\n\n2. **Subtract the number of muffins sold:**\n   - The baker sold 19 muffins in the morning.\n   - To find out how many muffins are left, we subtract the sold muffins from the total muffins: \\( 48 - 19 = 29 \\).\n\nSo, the number of muffins left is 29.",
+     "extracted": 29,
+     "time_s": 23.6,
+     "correct": true
+    }
+   ],
+   "random": {
+    "correct": false,
+    "extracted": 19
+   },
+   "sc": {
+    "extracted": 29,
+    "correct": true,
+    "votes": {
+     "19": 2,
+     "29": 3
+    }
+   },
+   "usc": {
+    "gen": "C",
+    "letter": "C",
+    "chosen_extracted": 29,
+    "time_s": 27.2,
+    "correct": true
+   }
+  },
+  {
+   "id": "Q2",
+   "q": "Sara had 45 stickers. She bought 3 packs with 12 stickers in each pack, then gave 17 stickers to her friend. How many stickers does Sara have now?",
+   "gold": 64,
+   "greedy": {
+    "gen": "Let's break down the problem step by step:\n\n1. **Initial Stickers**: Sara starts with 45 stickers.\n2. **Stickers Bought**: She buys 3 packs, each containing 12 stickers. So, the total number of stickers bought is \\(3 \\times 12 = 36\\).\n3. **Total Stickers After Purchase**: Adding the stickers bought to the initial amount gives \\(45 + 36 = 81\\).\n4. **Stickers Given Away**: Sara gives 17 stickers to her friend.\n5. **Final Stickers**: Subtracting the stickers given away from the total gives \\(81 - 17 = 64\\).\n\nSo, Sara now has 64 stickers.\n\nFinal result: Sara has 64 stickers now.",
+    "extracted": 64,
+    "time_s": 32.7,
+    "correct": true
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "To solve this problem, let's break it down step by step:\n\n1. **Initial Stickers**: Sara started with 45 stickers.\n2. **Stickers Bought**: Sara bought 3 packs with 12 stickers in each pack. To find out how many stickers she bought in total, we multiply the number of packs by the number of stickers per pack: \n   \\[\n   3 \\text{ packs} \\times 12 \\text{ stickers per pack} = 36 \\text{ stickers}\n   \\]\n3. **Total Stickers After Purchase**: To find out how many stickers Sara has after buying the packs, we add the stickers she initially had to the stickers she bought:\n   \\[\n   45 \\text{ stickers} + 36 \\text{ stickers} = 81 \\text{ stickers}\n   \\]\n4",
+     "extracted": 4,
+     "time_s": 27.6,
+     "correct": false
+    },
+    {
+     "seed": 101,
+     "gen": "Let's solve this step by step:\n\n1. Sara originally had 45 stickers.\n\n2. She bought 3 packs with 12 stickers in each pack. To find out how many stickers she got from the packs, we multiply the number of packs by the number of stickers per pack:\n   3 packs * 12 stickers/pack = 36 stickers\n\n3. Now, to find out how many stickers Sara has after buying the packs, we add the stickers from the packs to the original number of stickers she had:\n   45 stickers + 36 stickers = 81 stickers\n\n4. Finally, Sara gave 17 stickers to her friend. To find out how many stickers she has now, we subtract the number of stickers given away from the total she had after buying the packs:\n   81 stickers - 17 stickers =",
+     "extracted": 17,
+     "time_s": 24.1,
+     "correct": false
+    },
+    {
+     "seed": 102,
+     "gen": "Let's break down the problem step by step:\n\n1. **Initial Stickers**: Sara starts with 45 stickers.\n\n2. **Stickers Bought**: Sara buys 3 packs of stickers, with each pack containing 12 stickers. The total number of stickers bought is:\n   \\[\n   3 \\text{ packs} \\times 12 \\text{ stickers per pack} = 36 \\text{ stickers}\n   \\]\n\n3. **Total Stickers After Purchase**: Adding the stickers bought to her initial amount:\n   \\[\n   45 \\text{ initial stickers} + 36 \\text{ stickers bought} = 81 \\text{ stickers}\n   \\]\n\n4. **Stickers Given Away**: Sara gives 17 stickers to her friend. Subtracting the given stickers from her total:\n   \\[\n   81 \\",
+     "extracted": 81,
+     "time_s": 27.4,
+     "correct": false
+    },
+    {
+     "seed": 103,
+     "gen": "Let's break this down step by step:\n\n1. Sara starts with 45 stickers.\n2. She buys 3 packs, each containing 12 stickers. So, we calculate the total number of stickers she gets from the packs:\n   \\[\n   3 \\text{ packs} \\times 12 \\text{ stickers per pack} = 36 \\text{ stickers}\n   \\]\n3. Now, we add the stickers from the packs to her original number of stickers:\n   \\[\n   45 \\text{ stickers} + 36 \\text{ stickers} = 81 \\text{ stickers}\n   \\]\n4. Sara then gives 17 stickers to her friend. We subtract these from the total number of stickers:\n   \\[\n   81 \\text{ stickers} - 17 \\text{ stickers} =",
+     "extracted": 17,
+     "time_s": 28.6,
+     "correct": false
+    },
+    {
+     "seed": 104,
+     "gen": "Let's break down the problem step by step:\n\n1. **Initial Stickers**: Sara starts with 45 stickers.\n2. **Stickers Bought**: She buys 3 packs with 12 stickers each. To find out how many stickers she gets in total, we multiply the number of packs by the number of stickers per pack: \\(3 \\times 12 = 36\\) stickers.\n3. **Total Stickers After Buying**: We add the stickers she bought to her initial amount: \\(45 + 36 = 81\\) stickers.\n4. **Stickers Given Away**: She gives 17 stickers to her friend. To find out how many stickers she has left, we subtract the number of stickers she gave away from the total: \\(81 - 17 = 64\\) stickers.\n\nTherefore, the final result is that Sara",
+     "extracted": 64,
+     "time_s": 25.2,
+     "correct": true
+    }
+   ],
+   "random": {
+    "correct": false,
+    "extracted": 4
+   },
+   "sc": {
+    "extracted": 17,
+    "correct": false,
+    "votes": {
+     "4": 1,
+     "17": 2,
+     "81": 1,
+     "64": 1
+    }
+   },
+   "usc": {
+    "gen": "B",
+    "letter": "B",
+    "chosen_extracted": 17,
+    "time_s": 26.7,
+    "correct": false
+   }
+  },
+  {
+   "id": "Q3",
+   "q": "A train travels 240 kilometers in 4 hours at a constant speed. How many kilometers does it travel in 7 hours at the same speed?",
+   "gold": 420,
+   "greedy": {
+    "gen": "To solve this problem, we need to determine the speed of the train first. We know that the train travels 240 kilometers in 4 hours. We can use this information to find the speed.\n\nStep 1: Calculate the speed of the train.\nSpeed = Distance / Time\nSpeed = 240 kilometers / 4 hours\nSpeed = 60 kilometers per hour\n\nNow that we know the speed is 60 kilometers per hour, we can use this to find out how far the train travels in 7 hours.\n\nStep 2: Calculate the distance traveled in 7 hours.\nDistance = Speed * Time\nDistance = 60 kilometers per hour * 7 hours\nDistance = 420 kilometers\n\nSo, the train travels 420 kilometers in 7 hours at the same speed.\n\nFinal result: The train travels 420",
+    "extracted": 420,
+    "time_s": 26.1,
+    "correct": true
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "To solve this problem, we need to first determine the speed of the train.\n\n1. **Calculate the speed:**\n   - The train travels 240 kilometers in 4 hours.\n   - Speed = Distance / Time = 240 km / 4 hours = 60 km/h.\n\n2. **Calculate the distance for 7 hours:**\n   - Now we know the train's speed is 60 km/h.\n   - Distance = Speed * Time = 60 km/h * 7 hours = 420 km.\n\nSo, the train travels 420 kilometers in 7 hours at the same speed.\n\nFinal result: The train travels 420 kilometers in 7 hours at the same speed.",
+     "extracted": 7,
+     "time_s": 23.0,
+     "correct": false
+    },
+    {
+     "seed": 101,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. **Determine the speed of the train:**\n   - The train travels 240 kilometers in 4 hours.\n   - To find the speed, we use the formula: speed = distance / time.\n   - Speed = 240 kilometers / 4 hours = 60 kilometers per hour.\n\n2. **Calculate the distance traveled in 7 hours:**\n   - Now that we know the train travels at a constant speed of 60 kilometers per hour.\n   - To find the distance traveled in 7 hours, we use the formula: distance = speed * time.\n   - Distance = 60 kilometers per hour * 7 hours = 420 kilometers.\n\nSo, the train travels 420 kilometers in 7 hours at the same speed.\n\nFinal result: 4",
+     "extracted": 4,
+     "time_s": 25.2,
+     "correct": false
+    },
+    {
+     "seed": 102,
+     "gen": "To solve this problem, we need to first determine the speed of the train. We know that the train travels 240 kilometers in 4 hours. We can use this information to find the speed by dividing the distance by the time.\n\n1. **Calculate the speed:**\n   Speed = Distance / Time\n   Speed = 240 km / 4 hours = 60 km/h\n\n2. **Determine the distance traveled in 7 hours:**\n   Using the speed we just calculated, we can now find out how far the train will travel in 7 hours.\n\n   Distance = Speed * Time\n   Distance = 60 km/h * 7 hours = 420 km\n\nTherefore, the train will travel 420 kilometers in 7 hours at the same speed.",
+     "extracted": 7,
+     "time_s": 21.9,
+     "correct": false
+    },
+    {
+     "seed": 103,
+     "gen": "To solve this problem, we need to determine the speed of the train first and then use that speed to find out how far the train travels in 7 hours.\n\n1. **Find the speed of the train:**\n   The train travels 240 kilometers in 4 hours. We can calculate the speed by dividing the distance by the time.\n   \\[\n   \\text{Speed} = \\frac{\\text{Distance}}{\\text{Time}} = \\frac{240 \\text{ kilometers}}{4 \\text{ hours}}\n   \\]\n   Simplifying this gives:\n   \\[\n   \\text{Speed} = 60 \\text{ kilometers per hour}\n   \\]\n\n2. **Use the speed to find the distance for 7 hours:**\n   Now that we know the speed is 60 kilometers per hour, we can calculate how far",
+     "extracted": 60,
+     "time_s": 27.5,
+     "correct": false
+    },
+    {
+     "seed": 104,
+     "gen": "To solve this problem, we need to first determine the speed of the train. We know that the train travels 240 kilometers in 4 hours. We can use this information to find the speed.\n\nSpeed = Distance / Time\nSpeed = 240 km / 4 hours\nSpeed = 60 km/h\n\nNow that we know the speed, we can calculate how many kilometers the train will travel in 7 hours.\n\nDistance = Speed * Time\nDistance = 60 km/h * 7 hours\nDistance = 420 km\n\nSo, the train will travel 420 kilometers in 7 hours at the same speed.",
+     "extracted": 7,
+     "time_s": 20.5,
+     "correct": false
+    }
+   ],
+   "random": {
+    "correct": false,
+    "extracted": 7
+   },
+   "sc": {
+    "extracted": 7,
+    "correct": false,
+    "votes": {
+     "7": 3,
+     "4": 1,
+     "60": 1
+    }
+   },
+   "usc": {
+    "gen": "A",
+    "letter": "A",
+    "chosen_extracted": 7,
+    "time_s": 25.4,
+    "correct": false
+   }
+  },
+  {
+   "id": "Q4",
+   "q": "Tom has 5 boxes with 14 pencils in each box. He needs 90 pencils for his class. How many more pencils does he need to buy?",
+   "gold": 20,
+   "greedy": {
+    "gen": "To solve this problem, we need to follow these steps:\n\n1. **Calculate the total number of pencils Tom currently has:**\n   - Tom has 5 boxes.\n   - Each box contains 14 pencils.\n   - Therefore, the total number of pencils Tom has is \\( 5 \\times 14 = 70 \\) pencils.\n\n2. **Determine how many more pencils Tom needs:**\n   - Tom needs 90 pencils for his class.\n   - He currently has 70 pencils.\n   - The number of additional pencils he needs is \\( 90 - 70 = 20 \\) pencils.\n\nSo, Tom needs to buy 20 more pencils.\n\nFinal result: Tom needs to buy 20 more pencils.",
+    "extracted": 20,
+    "time_s": 25.2,
+    "correct": true
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "Tom has 5 boxes with 14 pencils in each box. First, we need to calculate the total number of pencils he currently has:\n\n\\[ 5 \\text{ boxes} \\times 14 \\text{ pencils per box} = 70 \\text{ pencils} \\]\n\nTom needs 90 pencils in total for his class. To find out how many more pencils he needs to buy, we subtract the number of pencils he has from the total number of pencils needed:\n\n\\[ 90 \\text{ pencils needed} - 70 \\text{ pencils he has} = 20 \\text{ pencils} \\]\n\nSo, Tom needs to buy 20 more pencils.",
+     "extracted": 20,
+     "time_s": 30.2,
+     "correct": true
+    },
+    {
+     "seed": 101,
+     "gen": "First, let's determine the total number of pencils Tom currently has. He has 5 boxes, and each box contains 14 pencils. We can calculate this by multiplying the number of boxes by the number of pencils per box:\n\n\\[ 5 \\text{ boxes} \\times 14 \\text{ pencils/box} = 70 \\text{ pencils} \\]\n\nNext, we need to find out how many more pencils Tom needs to buy to reach 90 pencils. We do this by subtracting the number of pencils he already has from the total number of pencils he needs:\n\n\\[ 90 \\text{ pencils} - 70 \\text{ pencils} = 20 \\text{ pencils} \\]\n\nSo, Tom needs to buy 20 more pencils.",
+     "extracted": 20,
+     "time_s": 31.4,
+     "correct": true
+    },
+    {
+     "seed": 102,
+     "gen": "First, we need to calculate the total number of pencils Tom already has. We do this by multiplying the number of boxes by the number of pencils in each box: 5 boxes * 14 pencils/box = 70 pencils.\n\nNext, we need to find out how many more pencils Tom needs. We do this by subtracting the number of pencils he already has from the total number of pencils he needs: 90 pencils - 70 pencils = 20 pencils.\n\nTherefore, Tom needs to buy 20 more pencils.",
+     "extracted": 20,
+     "time_s": 17.8,
+     "correct": true
+    },
+    {
+     "seed": 103,
+     "gen": "To determine how many more pencils Tom needs to buy, we can follow these steps:\n\n1. Calculate the total number of pencils Tom currently has.\n2. Subtract the number of pencils Tom has from the total number of pencils needed for his class.\n\nStep 1: Calculate the total number of pencils Tom currently has.\nTom has 5 boxes with 14 pencils in each box. So, we multiply the number of boxes by the number of pencils per box:\n\\[ 5 \\text{ boxes} \\times 14 \\text{ pencils/box} = 70 \\text{ pencils} \\]\n\nStep 2: Subtract the number of pencils Tom has from the total number of pencils needed for his class.\nTom needs 90 pencils for his class. We subtract the number of pencils he currently has from the total number of pencils needed:\n\\[ 90 \\text{",
+     "extracted": 90,
+     "time_s": 24.7,
+     "correct": false
+    },
+    {
+     "seed": 104,
+     "gen": "To determine how many more pencils Tom needs to buy, we'll first calculate the total number of pencils he currently has and then subtract that from the number of pencils he needs for his class.\n\n1. **Calculate total pencils Tom has:**\n   - Tom has 5 boxes.\n   - Each box contains 14 pencils.\n   - So, the total number of pencils Tom has is \\(5 \\times 14\\).\n\n2. **Subtract the pencils Tom already has from the total needed:**\n   - Tom needs 90 pencils for his class.\n   - We need to subtract the number of pencils he has from 90 to find out how many more he needs.\n\nLet's do the calculations step by step:\n\n1. **Total pencils Tom has:**\n   \\[\n   5 \\times 14 = 70\n   \\]\n\n2. **",
+     "extracted": 2,
+     "time_s": 26.3,
+     "correct": false
+    }
+   ],
+   "random": {
+    "correct": true,
+    "extracted": 20
+   },
+   "sc": {
+    "extracted": 20,
+    "correct": true,
+    "votes": {
+     "20": 3,
+     "90": 1,
+     "2": 1
+    }
+   },
+   "usc": {
+    "gen": "B",
+    "letter": "B",
+    "chosen_extracted": 20,
+    "time_s": 26.0,
+    "correct": true
+   }
+  },
+  {
+   "id": "Q5",
+   "q": "A shop sold 128 shirts in January and 96 shirts in February. The shirts were packed equally into 8 boxes for storage counting. How many shirts are there per box on average for the two months combined?",
+   "gold": 28,
+   "greedy": {
+    "gen": "To find the average number of shirts per box for the two months combined, we need to follow these steps:\n\n1. **Calculate the total number of shirts sold in both months:**\n   - Shirts sold in January: 128\n   - Shirts sold in February: 96\n   - Total shirts sold: \\( 128 + 96 = 224 \\)\n\n2. **Determine the total number of boxes used:**\n   - Shirts packed equally into 8 boxes.\n   - Total boxes: 8\n\n3. **Calculate the average number of shirts per box:**\n   - Average shirts per box = Total shirts sold / Total boxes\n   - Average shirts per box = \\( \\frac{224}{8} = 28 \\)\n\nTherefore, the average number of shirts per box for the two months combined",
+    "extracted": 28,
+    "time_s": 27.9,
+    "correct": true
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "To find the average number of shirts per box for the two months combined, we need to follow these steps:\n\n1. **Calculate the total number of shirts sold in both months:**\n   - Shirts sold in January: 128\n   - Shirts sold in February: 96\n   - Total shirts = 128 + 96 = 224\n\n2. **Determine the total number of boxes used for storage:**\n   - Number of boxes: 8\n\n3. **Calculate the average number of shirts per box:**\n   - Average shirts per box = Total shirts / Number of boxes\n   - Average shirts per box = 224 / 8 = 28\n\nTherefore, the average number of shirts per box for the two months combined is 28.\n\nFinal result: The average number of shirts per box",
+     "extracted": 28,
+     "time_s": 28.1,
+     "correct": true
+    },
+    {
+     "seed": 101,
+     "gen": "To determine how many shirts are in each box on average for the two months combined, follow these steps:\n\n1. **Calculate the total number of shirts sold in both months:**\n   - Shirts sold in January: 128\n   - Shirts sold in February: 96\n   - Total shirts: \\( 128 + 96 = 224 \\)\n\n2. **Determine the number of boxes used for storage:**\n   - Number of boxes: 8\n\n3. **Calculate the average number of shirts per box:**\n   - Average shirts per box: \\( \\frac{224}{8} = 28 \\)\n\nSo, on average, there are 28 shirts per box for the two months combined.\n\nFinal result: 28 shirts per box.",
+     "extracted": 28,
+     "time_s": 25.0,
+     "correct": true
+    },
+    {
+     "seed": 102,
+     "gen": "To find the average number of shirts per box for both months combined, we first need to calculate the total number of shirts sold over the two months and then divide that by the number of boxes used.\n\n1. Calculate the total number of shirts sold in January and February:\n   - Shirts sold in January: 128\n   - Shirts sold in February: 96\n   - Total shirts sold: 128 + 96 = 224\n\n2. Determine the number of boxes used:\n   - Shirts packed equally into 8 boxes: 8 boxes\n\n3. Calculate the average number of shirts per box:\n   - Average shirts per box = Total shirts / Number of boxes\n   - Average shirts per box = 224 / 8 = 28\n\nTherefore, the average number of shirts per box for the two months",
+     "extracted": 28,
+     "time_s": 25.8,
+     "correct": true
+    },
+    {
+     "seed": 103,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. **Determine the total number of shirts sold in January and February:**\n   - Shirts sold in January: 128\n   - Shirts sold in February: 96\n   - Total shirts = 128 + 96 = 224\n\n2. **Determine the number of boxes used for storage:**\n   - The shirts were packed equally into 8 boxes.\n   - Number of boxes = 8\n\n3. **Calculate the average number of shirts per box:**\n   - Total shirts = 224\n   - Number of boxes = 8\n   - Average shirts per box = Total shirts / Number of boxes = 224 / 8 = 28\n\nTherefore, the average number of shirts per box for the two months combined",
+     "extracted": 28,
+     "time_s": 26.3,
+     "correct": true
+    },
+    {
+     "seed": 104,
+     "gen": "To solve this problem, we need to find the average number of shirts per box over the two months.\n\n1. **Calculate the total number of shirts sold:**\n   - Shirts sold in January: 128\n   - Shirts sold in February: 96\n   - Total shirts sold = 128 + 96 = 224 shirts\n\n2. **Determine the number of boxes used:**\n   - Shirts were packed equally into 8 boxes.\n\n3. **Calculate the average number of shirts per box:**\n   - Total shirts / Number of boxes = 224 shirts / 8 boxes = 28 shirts per box\n\nTherefore, the average number of shirts per box for the two months combined is 28 shirts per box.",
+     "extracted": 28,
+     "time_s": 22.8,
+     "correct": true
+    }
+   ],
+   "random": {
+    "correct": true,
+    "extracted": 28
+   },
+   "sc": {
+    "extracted": 28,
+    "correct": true,
+    "votes": {
+     "28": 5
+    }
+   },
+   "usc": {
+    "gen": "A",
+    "letter": "A",
+    "chosen_extracted": 28,
+    "time_s": 28.0,
+    "correct": true
+   }
+  },
+  {
+   "id": "Q6",
+   "q": "Maria reads 15 pages every day. Her book has 315 pages. After reading for 12 days, how many pages are left unread?",
+   "gold": 135,
+   "greedy": {
+    "gen": "To solve this problem, we need to follow these steps:\n\n1. Determine the total number of pages Maria has read after 12 days.\n2. Subtract the number of pages read from the total number of pages in the book to find out how many pages are left unread.\n\nStep 1: Calculate the total number of pages read.\nMaria reads 15 pages every day. Over 12 days, she reads:\n\\[ 15 \\text{ pages/day} \\times 12 \\text{ days} = 180 \\text{ pages} \\]\n\nStep 2: Subtract the number of pages read from the total number of pages in the book.\nThe book has 315 pages. After reading 180 pages, the number of pages left unread is:\n\\[ 315 \\text{ pages} - 180 \\text",
+    "extracted": 180,
+    "time_s": 28.8,
+    "correct": false
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "Let's break down the problem step by step:\n\n1. **Determine Maria's daily reading rate:**\n   Maria reads 15 pages every day.\n\n2. **Calculate the total number of pages Maria reads in 12 days:**\n   \\[\n   15 \\text{ pages/day} \\times 12 \\text{ days} = 180 \\text{ pages}\n   \\]\n\n3. **Determine the total number of pages in the book:**\n   The book has 315 pages.\n\n4. **Calculate the number of pages left unread after 12 days:**\n   \\[\n   315 \\text{ pages} - 180 \\text{ pages} = 135 \\text{ pages}\n   \\]\n\n**Final Answer:**\nAfter reading for 12 days, Maria has",
+     "extracted": 12,
+     "time_s": 24.4,
+     "correct": false
+    },
+    {
+     "seed": 101,
+     "gen": "To find out how many pages are left unread after Maria has read for 12 days, we can follow these steps:\n\n1. **Determine the total number of pages Maria has read in 12 days**: \n   - Maria reads 15 pages every day.\n   - In 12 days, she will have read \\( 15 \\, \\text{pages/day} \\times 12 \\, \\text{days} = 180 \\, \\text{pages} \\).\n\n2. **Calculate the remaining pages in the book**:\n   - The book has a total of 315 pages.\n   - After reading 180 pages, the remaining pages will be \\( 315 \\, \\text{pages} - 180 \\, \\text{pages} = 135 \\, \\text",
+     "extracted": 135,
+     "time_s": 26.1,
+     "correct": true
+    },
+    {
+     "seed": 102,
+     "gen": "To solve this problem, we need to calculate how many pages Maria has read and then subtract that number from the total number of pages in her book.\n\n1. Maria reads 15 pages every day.\n2. For 12 days, the total number of pages she reads is \\(15 \\text{ pages/day} \\times 12 \\text{ days} = 180 \\text{ pages}\\).\n3. Her book has 315 pages in total.\n4. The number of pages left unread is \\(315 \\text{ pages} - 180 \\text{ pages} = 135 \\text{ pages}\\).\n\nTherefore, after reading for 12 days, there are 135 pages left unread.",
+     "extracted": 135,
+     "time_s": 29.3,
+     "correct": true
+    },
+    {
+     "seed": 103,
+     "gen": "To find out how many pages are left unread after Maria reads for 12 days, we need to follow these steps:\n\n1. **Calculate the total number of pages Maria reads in 12 days:**\n   - Maria reads 15 pages every day.\n   - Over 12 days, she reads \\( 15 \\times 12 \\).\n\n2. **Perform the multiplication:**\n   \\[\n   15 \\times 12 = 180\n   \\]\n\n   So, Maria reads 180 pages in 12 days.\n\n3. **Determine the number of pages left in the book:**\n   - The book has 315 pages.\n   - After reading 180 pages, the number of pages left unread is \\( 315 - 180 \\).\n\n4. **Perform the",
+     "extracted": 4,
+     "time_s": 27.5,
+     "correct": false
+    },
+    {
+     "seed": 104,
+     "gen": "To determine how many pages are left unread, we need to follow these steps:\n\n1. Calculate the total number of pages Maria reads in 12 days.\n2. Subtract the total number of pages read from the total number of pages in the book.\n\nStep 1: Calculate the total number of pages Maria reads in 12 days.\nMaria reads 15 pages every day. So in 12 days, she reads:\n\\[ 15 \\text{ pages/day} \\times 12 \\text{ days} = 180 \\text{ pages} \\]\n\nStep 2: Subtract the total number of pages read from the total number of pages in the book.\nThe book has 315 pages. After reading 180 pages, the number of pages left unread is:\n\\[ 315 \\text{ pages} - 18",
+     "extracted": 18,
+     "time_s": 26.0,
+     "correct": false
+    }
+   ],
+   "random": {
+    "correct": false,
+    "extracted": 12
+   },
+   "sc": {
+    "extracted": 135,
+    "correct": true,
+    "votes": {
+     "12": 1,
+     "135": 2,
+     "4": 1,
+     "18": 1
+    }
+   },
+   "usc": {
+    "gen": "B",
+    "letter": "B",
+    "chosen_extracted": 135,
+    "time_s": 26.2,
+    "correct": true
+   }
+  },
+  {
+   "id": "Q7",
+   "q": "A farmer collects 9 baskets with 16 eggs in each basket. 23 eggs break on the way to market. How many unbroken eggs remain?",
+   "gold": 121,
+   "greedy": {
+    "gen": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total number of eggs collected by the farmer.\n2. Subtract the number of broken eggs from the total number of eggs to find the number of unbroken eggs.\n\nStep 1: Calculate the total number of eggs collected.\nThe farmer collects 9 baskets with 16 eggs in each basket. So, we multiply the number of baskets by the number of eggs per basket:\n\\[ 9 \\text{ baskets} \\times 16 \\text{ eggs per basket} = 144 \\text{ eggs} \\]\n\nStep 2: Subtract the number of broken eggs from the total number of eggs.\nThe problem states that 23 eggs break on the way to market. So, we subtract the number of broken eggs from the total number of eggs:\n\\[ 144 \\text{ eggs",
+    "extracted": 144,
+    "time_s": 24.4,
+    "correct": false
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "Let's break down the problem step by step:\n\n1. **Calculate the total number of eggs collected**: The farmer collects 9 baskets with 16 eggs in each basket. So, we multiply the number of baskets by the number of eggs per basket.\n   \\[\n   9 \\text{ baskets} \\times 16 \\text{ eggs per basket} = 144 \\text{ eggs}\n   \\]\n\n2. **Account for the broken eggs**: The problem states that 23 eggs break on the way to the market. We need to subtract this number from the total number of eggs collected to find out how many eggs remain unbroken.\n   \\[\n   144 \\text{ eggs} - 23 \\text{ broken eggs} = 121 \\text{ unbroken eggs}\n   \\]\n\nTherefore, the number of un",
+     "extracted": 121,
+     "time_s": 25.3,
+     "correct": true
+    },
+    {
+     "seed": 101,
+     "gen": "Let's solve this step by step:\n\n1. First, we need to find out the total number of eggs the farmer collected. There are 9 baskets with 16 eggs in each basket. To find the total, we multiply the number of baskets by the number of eggs per basket:\n   \\[\n   9 \\text{ baskets} \\times 16 \\text{ eggs per basket} = 144 \\text{ eggs}\n   \\]\n\n2. Next, we need to account for the number of broken eggs. The problem states that 23 eggs break on the way to market. To find the number of unbroken eggs, we subtract the number of broken eggs from the total number of eggs:\n   \\[\n   144 \\text{ eggs} - 23 \\text{ broken eggs} = 121 \\text{ un",
+     "extracted": 121,
+     "time_s": 25.3,
+     "correct": true
+    },
+    {
+     "seed": 102,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total number of eggs collected by the farmer.\n2. Determine how many eggs remain after some break on the way to market.\n\nStep 1: Calculate the total number of eggs collected.\nThe farmer collects 9 baskets with 16 eggs in each basket. So, we multiply the number of baskets by the number of eggs in each basket:\n\\[ 9 \\text{ baskets} \\times 16 \\text{ eggs per basket} = 144 \\text{ eggs} \\]\n\nStep 2: Determine how many eggs remain after some break.\nWe know that 23 eggs break on the way to market, so we subtract this number from the total number of eggs collected:\n\\[ 144 \\text{ eggs} - 23 \\text{ broken eggs} = 1",
+     "extracted": 1,
+     "time_s": 23.4,
+     "correct": false
+    },
+    {
+     "seed": 103,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. **Calculate the total number of eggs collected**:\n   - The farmer collects 9 baskets.\n   - Each basket contains 16 eggs.\n   - Total number of eggs = Number of baskets × Number of eggs per basket\n   - Total number of eggs = 9 × 16 = 144 eggs\n\n2. **Subtract the number of broken eggs**:\n   - 23 eggs break on the way to market.\n   - Remaining eggs = Total number of eggs - Number of broken eggs\n   - Remaining eggs = 144 - 23 = 121 eggs\n\nTherefore, the number of unbroken eggs remaining is 121.\n\nFinal result: 121 unbroken eggs remain.",
+     "extracted": 121,
+     "time_s": 22.5,
+     "correct": true
+    },
+    {
+     "seed": 104,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total number of eggs collected by the farmer.\n2. Subtract the number of broken eggs from the total number of eggs to find the number of unbroken eggs.\n\nStep 1: Calculate the total number of eggs collected.\nThe farmer collects 9 baskets with 16 eggs in each basket.\nTotal number of eggs = Number of baskets × Number of eggs per basket\nTotal number of eggs = 9 × 16\nTotal number of eggs = 144\n\nStep 2: Subtract the number of broken eggs from the total number of eggs.\nThe number of broken eggs is 23.\nNumber of unbroken eggs = Total number of eggs - Number of broken eggs\nNumber of unbroken eggs = 144 - 23\nNumber of unbroken eggs = 121",
+     "extracted": 121,
+     "time_s": 24.0,
+     "correct": true
+    }
+   ],
+   "random": {
+    "correct": true,
+    "extracted": 121
+   },
+   "sc": {
+    "extracted": 121,
+    "correct": true,
+    "votes": {
+     "121": 4,
+     "1": 1
+    }
+   },
+   "usc": {
+    "gen": "D",
+    "letter": "D",
+    "chosen_extracted": 121,
+    "time_s": 29.1,
+    "correct": true
+   }
+  },
+  {
+   "id": "Q8",
+   "q": "Leo saved 35 dollars each month for 6 months. He then spent 148 dollars on a bike. How much money does Leo have left?",
+   "gold": 62,
+   "greedy": {
+    "gen": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total amount Leo saved over 6 months.\n2. Subtract the amount Leo spent on the bike from the total savings.\n\nStep 1: Calculate the total amount Leo saved.\nLeo saved $35 each month for 6 months. So, we multiply the monthly savings by the number of months:\n\\[ 35 \\text{ dollars/month} \\times 6 \\text{ months} = 210 \\text{ dollars} \\]\n\nStep 2: Subtract the amount Leo spent on the bike from the total savings.\nLeo spent $148 on a bike. So, we subtract this amount from the total savings:\n\\[ 210 \\text{ dollars} - 148 \\text{ dollars} = 62 \\text{ dollars} \\]\n\nTherefore, the amount",
+    "extracted": 62,
+    "time_s": 30.1,
+    "correct": true
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "Let's break down the problem step by step:\n\n1. **Calculate the total amount saved:**\n   - Leo saved $35 each month for 6 months.\n   - Total savings = $35/month × 6 months = $210.\n\n2. **Subtract the amount spent on the bike:**\n   - Leo spent $148 on a bike.\n   - Money left after buying the bike = $210 - $148 = $62.\n\nFinal result: Leo has $62 left.",
+     "extracted": 62,
+     "time_s": 21.0,
+     "correct": true
+    },
+    {
+     "seed": 101,
+     "gen": "Let's solve this step by step:\n\n1. First, we need to calculate how much Leo saved over 6 months. He saved $35 each month, so we multiply 35 by 6:\n   \\[ 35 \\times 6 = 210 \\]\n   Leo saved $210 over 6 months.\n\n2. Next, we need to subtract the amount Leo spent on the bike from the amount he saved. He spent $148 on the bike, so we subtract $148 from $210:\n   \\[ 210 - 148 = 62 \\]\n   After spending on the bike, Leo has $62 left.\n\n3. The final result is the amount of money Leo has left after all the spending. So, Leo has $62 left.\n\nTherefore, Leo has $",
+     "extracted": 62,
+     "time_s": 25.2,
+     "correct": true
+    },
+    {
+     "seed": 102,
+     "gen": "Let's break down the problem step by step:\n\n1. **Calculate the total amount saved**: Leo saved $35 each month for 6 months. To find the total amount saved, we multiply the monthly savings by the number of months:\n   \\[\n   35 \\text{ dollars/month} \\times 6 \\text{ months} = 210 \\text{ dollars}\n   \\]\n\n2. **Subtract the cost of the bike**: Leo spent $148 on a bike. To find out how much money Leo has left, we subtract the cost of the bike from the total amount saved:\n   \\[\n   210 \\text{ dollars} - 148 \\text{ dollars} = 62 \\text{ dollars}\n   \\]\n\nTherefore, the amount of money Leo has left is $62.\n\nFinal result:",
+     "extracted": 62,
+     "time_s": 24.3,
+     "correct": true
+    },
+    {
+     "seed": 103,
+     "gen": "To determine how much money Leo has left, we need to follow these steps:\n\n1. Calculate the total amount saved over the 6 months.\n   - Leo saved $35 per month.\n   - He saved for 6 months.\n   - Total savings = $35/month * 6 months = $210.\n\n2. Subtract the amount spent on the bike from the total savings.\n   - Leo spent $148 on a bike.\n   - Money left = Total savings - Amount spent on bike = $210 - $148 = $62.\n\nSo, Leo has $62 left after spending on the bike.\n\nTherefore, the final result is $62.",
+     "extracted": 62,
+     "time_s": 22.9,
+     "correct": true
+    },
+    {
+     "seed": 104,
+     "gen": "To determine how much money Leo has left after his savings and the purchase of a bike, we need to follow these steps:\n\n1. Calculate the total amount Leo saved over 6 months.\n2. Subtract the cost of the bike from the total amount saved.\n\nFirst, we calculate the total amount Leo saved:\n\\[ 35 \\text{ dollars/month} \\times 6 \\text{ months} = 210 \\text{ dollars} \\]\n\nNext, we subtract the cost of the bike from the total amount saved:\n\\[ 210 \\text{ dollars} - 148 \\text{ dollars} = 62 \\text{ dollars} \\]\n\nTherefore, Leo has \\(\\boxed{62}\\) dollars left.",
+     "extracted": 62,
+     "time_s": 22.4,
+     "correct": true
+    }
+   ],
+   "random": {
+    "correct": true,
+    "extracted": 62
+   },
+   "sc": {
+    "extracted": 62,
+    "correct": true,
+    "votes": {
+     "62": 5
+    }
+   },
+   "usc": {
+    "gen": "B",
+    "letter": "B",
+    "chosen_extracted": 62,
+    "time_s": 24.2,
+    "correct": true
+   }
+  },
+  {
+   "id": "Q9",
+   "q": "A classroom has 7 rows with 9 chairs in each row. 54 students are seated. How many chairs are empty?",
+   "gold": 9,
+   "greedy": {
+    "gen": "To solve this problem, we need to follow these steps:\n\n1. **Calculate the total number of chairs in the classroom:**\n   - There are 7 rows with 9 chairs in each row.\n   - Total number of chairs = Number of rows × Number of chairs per row\n   - Total number of chairs = 7 × 9 = 63 chairs\n\n2. **Determine the number of empty chairs:**\n   - There are 54 students seated.\n   - Total number of chairs - Number of students seated = Number of empty chairs\n   - Number of empty chairs = 63 - 54 = 9 chairs\n\nTherefore, the number of empty chairs is 9.\n\nFinal result: There are 9 empty chairs in the classroom.",
+    "extracted": 9,
+    "time_s": 23.6,
+    "correct": true
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "To solve this problem, we need to determine the total number of chairs in the classroom and then subtract the number of students seated from that total.\n\n1. **Calculate the total number of chairs:**\n   - There are 7 rows with 9 chairs in each row.\n   - Therefore, the total number of chairs is \\(7 \\times 9 = 63\\).\n\n2. **Determine how many chairs are empty:**\n   - We know that 54 students are seated.\n   - To find the number of empty chairs, we subtract the number of seated students from the total number of chairs: \\(63 - 54 = 9\\).\n\nFinal result: There are 9 empty chairs in the classroom.",
+     "extracted": 9,
+     "time_s": 21.9,
+     "correct": true
+    },
+    {
+     "seed": 101,
+     "gen": "To find out how many chairs are empty, we need to follow these steps:\n\n1. **Calculate the total number of chairs in the classroom:**\n   - There are 7 rows with 9 chairs in each row.\n   - Total number of chairs = 7 rows * 9 chairs/row = 63 chairs.\n\n2. **Determine the number of students seated:**\n   - 54 students are seated.\n\n3. **Calculate the number of empty chairs:**\n   - Total number of chairs = Number of students seated + Number of empty chairs.\n   - 63 chairs = 54 students + Number of empty chairs.\n   - Number of empty chairs = 63 chairs - 54 students = 9 chairs.\n\nTherefore, the number of empty chairs is 9.",
+     "extracted": 9,
+     "time_s": 22.7,
+     "correct": true
+    },
+    {
+     "seed": 102,
+     "gen": "To solve this problem, we need to determine the total number of chairs in the classroom and then subtract the number of students who are seated to find out how many chairs are empty.\n\n1. **Calculate the total number of chairs in the classroom:**\n   - There are 7 rows with 9 chairs in each row.\n   - Therefore, the total number of chairs is \\(7 \\times 9 = 63\\).\n\n2. **Determine the number of empty chairs:**\n   - There are 54 students seated.\n   - The number of empty chairs is the total number of chairs minus the number of students seated.\n   - So, the number of empty chairs is \\(63 - 54 = 9\\).\n\nFinal result: There are 9 empty chairs in the classroom.",
+     "extracted": 9,
+     "time_s": 23.0,
+     "correct": true
+    },
+    {
+     "seed": 103,
+     "gen": "To determine how many chairs are empty, we need to follow these steps:\n\n1. Calculate the total number of chairs in the classroom.\n2. Determine how many students are seated.\n3. Subtract the number of seated students from the total number of chairs to find the number of empty chairs.\n\n**Step 1: Calculate the total number of chairs in the classroom.**\nThe classroom has 7 rows with 9 chairs in each row. So, the total number of chairs is:\n\\[ 7 \\text{ rows} \\times 9 \\text{ chairs per row} = 63 \\text{ chairs} \\]\n\n**Step 2: Determine how many students are seated.**\nWe are given that 54 students are seated.\n\n**Step 3: Subtract the number of seated students from the total number of chairs to find the number of empty chairs.**\nThe number of",
+     "extracted": 3,
+     "time_s": 24.2,
+     "correct": false
+    },
+    {
+     "seed": 104,
+     "gen": "To determine how many chairs are empty, we need to follow these steps:\n\n1. **Calculate the total number of chairs in the classroom:**\n   - There are 7 rows with 9 chairs in each row.\n   - Total number of chairs = Number of rows × Number of chairs per row\n   - Total number of chairs = 7 × 9 = 63 chairs\n\n2. **Determine the number of empty chairs:**\n   - There are 54 students seated.\n   - Since the classroom has 63 chairs in total, the number of empty chairs is:\n   - Number of empty chairs = Total number of chairs - Number of seated students\n   - Number of empty chairs = 63 - 54 = 9 chairs\n\nTherefore, there are 9 empty chairs in the classroom.",
+     "extracted": 9,
+     "time_s": 22.8,
+     "correct": true
+    }
+   ],
+   "random": {
+    "correct": true,
+    "extracted": 9
+   },
+   "sc": {
+    "extracted": 9,
+    "correct": true,
+    "votes": {
+     "9": 4,
+     "3": 1
+    }
+   },
+   "usc": {
+    "gen": "B",
+    "letter": "B",
+    "chosen_extracted": 9,
+    "time_s": 27.2,
+    "correct": true
+   }
+  },
+  {
+   "id": "Q10",
+   "q": "Nina bought 4 notebooks for 6 dollars each and 3 pens for 4 dollars each. She paid with a 50 dollar bill. How much change does she get?",
+   "gold": 14,
+   "greedy": {
+    "gen": "Let's break down the problem step by step:\n\n1. **Calculate the total cost of the notebooks:**\n   - Nina bought 4 notebooks.\n   - Each notebook costs $6.\n   - Total cost for notebooks = 4 notebooks * $6/notebook = $24.\n\n2. **Calculate the total cost of the pens:**\n   - Nina bought 3 pens.\n   - Each pen costs $4.\n   - Total cost for pens = 3 pens * $4/pen = $12.\n\n3. **Calculate the total amount spent:**\n   - Total cost for notebooks = $24.\n   - Total cost for pens = $12.\n   - Total amount spent = $24 + $12 = $36.\n\n4. **Calculate the change:**\n   - Nina paid with a $50 bill.\n   - Amount paid",
+    "extracted": 50,
+    "time_s": 25.4,
+    "correct": false
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total cost of the notebooks.\n2. Calculate the total cost of the pens.\n3. Add the total cost of the notebooks and pens to find the total amount spent.\n4. Subtract the total amount spent from the amount Nina paid to find the change.\n\nLet's do the calculations step by step:\n\n1. Total cost of notebooks = Number of notebooks × Cost per notebook\n   = 4 × $6\n   = $24\n\n2. Total cost of pens = Number of pens × Cost per pen\n   = 3 × $4\n   = $12\n\n3. Total amount spent = Cost of notebooks + Cost of pens\n   = $24 + $12\n   = $36\n\n4. Change = Amount paid - Total amount spent\n   = $50",
+     "extracted": 50,
+     "time_s": 25.1,
+     "correct": false
+    },
+    {
+     "seed": 101,
+     "gen": "To find out how much change Nina gets, let's break down the problem step by step:\n\n1. **Calculate the total cost of the notebooks:**\n   - Nina bought 4 notebooks at $6 each.\n   - Total cost for notebooks = 4 notebooks * $6/notebook = $24.\n\n2. **Calculate the total cost of the pens:**\n   - Nina bought 3 pens at $4 each.\n   - Total cost for pens = 3 pens * $4/pen = $12.\n\n3. **Add the total cost of notebooks and pens:**\n   - Total cost = Cost of notebooks + Cost of pens\n   - Total cost = $24 + $12 = $36.\n\n4. **Subtract the total cost from the amount Nina paid:**\n   - Nina paid with a $50 bill.\n   - Change",
+     "extracted": 50,
+     "time_s": 25.0,
+     "correct": false
+    },
+    {
+     "seed": 102,
+     "gen": "Let's break down the problem step by step:\n\n1. **Calculate the cost of the notebooks:**\n   - Nina bought 4 notebooks at $6 each.\n   - Total cost for notebooks = 4 notebooks × $6/notebook = $24.\n\n2. **Calculate the cost of the pens:**\n   - Nina bought 3 pens at $4 each.\n   - Total cost for pens = 3 pens × $4/pen = $12.\n\n3. **Calculate the total cost:**\n   - Total cost = Cost of notebooks + Cost of pens\n   - Total cost = $24 + $12 = $36.\n\n4. **Calculate the change:**\n   - Nina paid with a $50 bill.\n   - Change = $50 - Total cost\n   - Change = $50 - $36 = $1",
+     "extracted": 1,
+     "time_s": 26.5,
+     "correct": false
+    },
+    {
+     "seed": 103,
+     "gen": "Let's break this down step by step:\n\n1. **Calculate the total cost of notebooks:**\n   - Nina bought 4 notebooks at $6 each.\n   - Total cost of notebooks = \\( 4 \\times 6 = 24 \\) dollars.\n\n2. **Calculate the total cost of pens:**\n   - Nina bought 3 pens at $4 each.\n   - Total cost of pens = \\( 3 \\times 4 = 12 \\) dollars.\n\n3. **Calculate the total amount spent:**\n   - Total amount spent = Total cost of notebooks + Total cost of pens\n   - Total amount spent = \\( 24 + 12 = 36 \\) dollars.\n\n4. **Calculate the change:**\n   - Nina paid with a $50 bill.\n   - Change = Total amount paid - Total amount spent\n   -",
+     "extracted": 50,
+     "time_s": 26.9,
+     "correct": false
+    },
+    {
+     "seed": 104,
+     "gen": "Let's break down Nina's expenses and then calculate her change.\n\n1. **Cost of notebooks:**\n   - Nina bought 4 notebooks.\n   - Each notebook costs $6.\n   - Total cost for notebooks = \\( 4 \\text{ notebooks} \\times \\$6 \\text{ per notebook} = \\$24 \\).\n\n2. **Cost of pens:**\n   - Nina bought 3 pens.\n   - Each pen costs $4.\n   - Total cost for pens = \\( 3 \\text{ pens} \\times \\$4 \\text{ per pen} = \\$12 \\).\n\n3. **Total cost:**\n   - Total cost for notebooks = $24.\n   - Total cost for pens = $12.\n   - Total amount spent = \\( \\$24 + \\$12 = \\$36 \\).\n\n4. **Change calculation:**",
+     "extracted": 4,
+     "time_s": 25.9,
+     "correct": false
+    }
+   ],
+   "random": {
+    "correct": false,
+    "extracted": 50
+   },
+   "sc": {
+    "extracted": 50,
+    "correct": false,
+    "votes": {
+     "50": 3,
+     "1": 1,
+     "4": 1
+    }
+   },
+   "usc": {
+    "gen": "B",
+    "letter": "B",
+    "chosen_extracted": 50,
+    "time_s": 27.3,
+    "correct": false
+   }
+  },
+  {
+   "id": "Q11",
+   "q": "A water tank holds 500 liters. In the morning 137 liters are used, and in the afternoon another 158 liters are used. How many liters remain in the tank?",
+   "gold": 205,
+   "greedy": {
+    "gen": "To find out how many liters remain in the tank, we need to follow these steps:\n\n1. Start with the total amount of water in the tank, which is 500 liters.\n2. Subtract the amount of water used in the morning, which is 137 liters.\n3. Subtract the amount of water used in the afternoon, which is 158 liters.\n\nLet's do the calculations:\n\n1. Total water in the tank: 500 liters\n2. Water used in the morning: 137 liters\n   Remaining water after morning: 500 - 137 = 363 liters\n3. Water used in the afternoon: 158 liters\n   Remaining water after afternoon: 363 - 158 = 205 liters\n\nSo, the amount of water remaining in the",
+    "extracted": 205,
+    "time_s": 23.6,
+    "correct": true
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "Let's solve this step by step:\n\n1. **Initial amount of water**: The tank starts with 500 liters of water.\n\n2. **Water used in the morning**: 137 liters are used in the morning.\n   - Water remaining after the morning: \\( 500 - 137 \\)\n\n3. **Water used in the afternoon**: 158 liters are used in the afternoon.\n   - Water remaining after the afternoon: \\( (500 - 137) - 158 \\)\n\n4. **Calculation**:\n   - \\( 500 - 137 = 363 \\)\n   - \\( 363 - 158 = 205 \\)\n\nTherefore, the number of liters remaining in the tank is 205 liters.",
+     "extracted": 205,
+     "time_s": 23.9,
+     "correct": true
+    },
+    {
+     "seed": 101,
+     "gen": "To determine the remaining liters of water in the tank, we need to follow these steps:\n\n1. **Start with the total volume of the tank:**\n   The tank holds 500 liters of water.\n\n2. **Subtract the amount used in the morning:**\n   In the morning, 137 liters are used. So, we subtract this amount from the total volume:\n   \\[\n   500 \\text{ liters} - 137 \\text{ liters} = 363 \\text{ liters}\n   \\]\n\n3. **Subtract the amount used in the afternoon:**\n   In the afternoon, another 158 liters are used. We subtract this amount from the remaining volume:\n   \\[\n   363 \\text{ liters} - 158 \\text{ liters} = 205",
+     "extracted": 205,
+     "time_s": 24.9,
+     "correct": true
+    },
+    {
+     "seed": 102,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. **Initial Volume**: Start with the total volume of water in the tank, which is 500 liters.\n\n2. **Morning Usage**: Use 137 liters in the morning.\n   - Remaining volume after morning usage: \\( 500 - 137 = 363 \\) liters\n\n3. **Afternoon Usage**: Use another 158 liters in the afternoon.\n   - Remaining volume after afternoon usage: \\( 363 - 158 = 205 \\) liters\n\nSo, the final remaining volume in the tank is 205 liters.\n\n**Final result**: 205 liters remain in the tank.",
+     "extracted": 205,
+     "time_s": 23.5,
+     "correct": true
+    },
+    {
+     "seed": 103,
+     "gen": "To determine how many liters remain in the tank, we need to follow these steps:\n\n1. Start with the initial amount of water in the tank: 500 liters.\n2. Subtract the amount of water used in the morning: 137 liters.\n3. Subtract the amount of water used in the afternoon: 158 liters.\n\nLet's do the calculations step by step:\n\n1. Initial amount: 500 liters\n2. After morning use: 500 liters - 137 liters = 363 liters\n3. After afternoon use: 363 liters - 158 liters = 205 liters\n\nSo, the final amount of water remaining in the tank is 205 liters.\n\nFinal result: 205 liters remain in the tank.",
+     "extracted": 205,
+     "time_s": 27.3,
+     "correct": true
+    },
+    {
+     "seed": 104,
+     "gen": "To solve this problem, we need to follow these steps:\n\n1. **Determine the total amount of water initially in the tank**: The tank holds 500 liters.\n\n2. **Calculate the amount of water used in the morning**: 137 liters are used.\n\n3. **Calculate the amount of water used in the afternoon**: 158 liters are used.\n\n4. **Subtract the total used amount from the initial amount**: \n   \\[\n   500 \\text{ liters} - 137 \\text{ liters} - 158 \\text{ liters}\n   \\]\n\n5. **Perform the subtraction**:\n   \\[\n   500 - 137 = 363 \\text{ liters}\n   \\]\n   \\[\n   363 - 158 = 20",
+     "extracted": 20,
+     "time_s": 24.5,
+     "correct": false
+    }
+   ],
+   "random": {
+    "correct": true,
+    "extracted": 205
+   },
+   "sc": {
+    "extracted": 205,
+    "correct": true,
+    "votes": {
+     "205": 4,
+     "20": 1
+    }
+   },
+   "usc": {
+    "gen": "A",
+    "letter": "A",
+    "chosen_extracted": 205,
+    "time_s": 26.2,
+    "correct": true
+   }
+  },
+  {
+   "id": "Q12",
+   "q": "Ken runs 8 kilometers every day for 13 days, and then 6 kilometers every day for 5 more days. How many kilometers did Ken run in total?",
+   "gold": 134,
+   "greedy": {
+    "gen": "To solve this problem, we need to break it down into two parts: the first part where Ken runs 8 kilometers every day for 13 days, and the second part where he runs 6 kilometers every day for 5 days.\n\n1. **First part:**\n   - Ken runs 8 kilometers every day for 13 days.\n   - To find the total distance for this part, we multiply the distance per day by the number of days:\n     \\[\n     8 \\text{ km/day} \\times 13 \\text{ days} = 104 \\text{ km}\n     \\]\n\n2. **Second part:**\n   - Ken runs 6 kilometers every day for 5 days.\n   - To find the total distance for this part, we multiply the distance per day by the number of days:\n     \\[\n     6 \\",
+    "extracted": 6,
+    "time_s": 24.6,
+    "correct": false
+   },
+   "samples": [
+    {
+     "seed": 100,
+     "gen": "Let's break down the problem step by step:\n\n1. **Calculate the total distance Ken runs in the first part:**\n   - Ken runs 8 kilometers every day for 13 days.\n   - To find the total distance for this part, we multiply the distance per day by the number of days:\n     \\[\n     8 \\text{ km/day} \\times 13 \\text{ days} = 104 \\text{ km}\n     \\]\n\n2. **Calculate the total distance Ken runs in the second part:**\n   - Ken runs 6 kilometers every day for 5 days.\n   - To find the total distance for this part, we multiply the distance per day by the number of days:\n     \\[\n     6 \\text{ km/day} \\times 5 \\text{ days} = 30 \\text{ km}",
+     "extracted": 30,
+     "time_s": 24.6,
+     "correct": false
+    },
+    {
+     "seed": 101,
+     "gen": "To determine how many kilometers Ken ran in total, we'll break down the problem into smaller steps and then combine the results.\n\n1. **Calculate the total distance Ken ran in the first 13 days:**\n   - Ken runs 8 kilometers every day for 13 days.\n   - To find the total distance, we multiply the number of days by the distance run each day:\n     \\[\n     8 \\text{ km/day} \\times 13 \\text{ days} = 104 \\text{ km}\n     \\]\n\n2. **Calculate the total distance Ken ran in the next 5 days:**\n   - Ken runs 6 kilometers every day for 5 days.\n   - To find the total distance, we multiply the number of days by the distance run each day:\n     \\[\n     6 \\text{ km/day} \\times",
+     "extracted": 6,
+     "time_s": 29.5,
+     "correct": false
+    },
+    {
+     "seed": 102,
+     "gen": "To solve this problem, we need to calculate the total distance Ken ran over the given period. \n\n1. **Calculate the distance run for the first 13 days:**\n   - Ken runs 8 kilometers each day for 13 days.\n   - Total distance for the first period = 8 kilometers/day * 13 days = 104 kilometers.\n\n2. **Calculate the distance run for the next 5 days:**\n   - Ken runs 6 kilometers each day for 5 days.\n   - Total distance for the second period = 6 kilometers/day * 5 days = 30 kilometers.\n\n3. **Add the distances from both periods:**\n   - Total distance Ken ran = Distance from the first period + Distance from the second period\n   - Total distance = 104 kilometers + 30 kilometers = 134 kilometers.",
+     "extracted": 134,
+     "time_s": 25.6,
+     "correct": true
+    },
+    {
+     "seed": 103,
+     "gen": "To determine the total distance Ken ran, we need to break the problem into two parts and then add the results together.\n\nFirst, we calculate the total distance Ken ran during the first phase of his running routine. He runs 8 kilometers every day for 13 days. To find the total distance for this phase, we multiply the daily distance by the number of days:\n\\[ 8 \\text{ km/day} \\times 13 \\text{ days} = 104 \\text{ km} \\]\n\nNext, we calculate the total distance Ken ran during the second phase. He runs 6 kilometers every day for 5 more days. To find the total distance for this phase, we multiply the daily distance by the number of days:\n\\[ 6 \\text{ km/day} \\times 5 \\text{ days} = 30 \\text{ km}",
+     "extracted": 30,
+     "time_s": 31.9,
+     "correct": false
+    },
+    {
+     "seed": 104,
+     "gen": "To find out how many kilometers Ken ran in total, we need to break down the problem into two parts: the first part and the second part.\n\n1. **First part:** Ken runs 8 kilometers every day for 13 days.\n   - To calculate the total distance for this part, we multiply the number of kilometers per day by the number of days:\n   \\[\n   8 \\text{ km/day} \\times 13 \\text{ days} = 104 \\text{ km}\n   \\]\n\n2. **Second part:** Ken runs 6 kilometers every day for 5 more days.\n   - Similarly, we multiply the number of kilometers per day by the number of days for this part:\n   \\[\n   6 \\text{ km/day} \\times 5 \\text{ days} = 30 \\text{ km}",
+     "extracted": 30,
+     "time_s": 23.7,
+     "correct": false
+    }
+   ],
+   "random": {
+    "correct": false,
+    "extracted": 30
+   },
+   "sc": {
+    "extracted": 30,
+    "correct": false,
+    "votes": {
+     "30": 3,
+     "6": 1,
+     "134": 1
+    }
+   },
+   "usc": {
+    "gen": "C",
+    "letter": "C",
+    "chosen_extracted": 134,
+    "time_s": 27.5,
+    "correct": true
+   }
+  }
+ ],
+ "sensitivity_reversed": [
+  {
+   "id": "Q1",
+   "letter_rev": "C",
+   "chosen_extracted": 29,
+   "correct": true,
+   "same_choice_as_forward": true,
+   "time_s": 24.5,
+   "gen": "C"
+  },
+  {
+   "id": "Q2",
+   "letter_rev": "A",
+   "chosen_extracted": 64,
+   "correct": true,
+   "same_choice_as_forward": false,
+   "time_s": 27.5,
+   "gen": "A"
+  },
+  {
+   "id": "Q3",
+   "letter_rev": "C",
+   "chosen_extracted": 7,
+   "correct": false,
+   "same_choice_as_forward": true,
+   "time_s": 25.1,
+   "gen": "C"
+  },
+  {
+   "id": "Q4",
+   "letter_rev": "D",
+   "chosen_extracted": 20,
+   "correct": true,
+   "same_choice_as_forward": true,
+   "time_s": 24.8,
+   "gen": "D"
+  }
+ ]
+}
