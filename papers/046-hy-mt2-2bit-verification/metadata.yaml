@@ -1,0 +1,17 @@
+schema_version: 1.0.0
+report_type: llm-generative
+task_type: translation
+title: Hy-MT2 1.8B 2-bit Translation (GGUF) — Compute Flow
+description: >-
+  A compact multilingual translation model using Q2_0C 2-bit per-channel weight quantization and
+  Q8_0 token embeddings for efficient llama.cpp inference on Arm CPUs and edge devices.
+family_name: Hy-MT2
+id: Arm/hy-mt2-1-8b-2bit-translation-gguf
+filename: Hy-MT2-1.8B-2Bit-token-embd-q8_0.gguf
+base_model_id: tencent/Hy-MT2-1.8B
+vendor: Tencent Hunyuan
+base_model_url: https://huggingface.co/tencent/Hy-MT2-1.8B
+profile: Arm-Optimized
+weight_dtype: q2_0c
+model_size_mb: 660.461
+format: gguf

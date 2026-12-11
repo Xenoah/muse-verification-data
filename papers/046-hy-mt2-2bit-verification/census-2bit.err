@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "~/workspace/goals/goal/hidden_files/audit-046/census046.py", line 77, in <module>
+    with open(sys.argv[2], "w") as g:
+              ~~~~~~~~^^^
+IndexError: list index out of range

@@ -1,0 +1,38 @@
+version: 1.2.0
+report_type: llm-generative
+profile: Baseline
+created_at: '2026-09-08T11:23:40Z'
+context:
+  target_ref: vivo-x300
+  runtime:
+    name: llama.cpp
+    execution_backend: cpu
+    config:
+      n_threads: 1
+      optimisations:
+        - KleidiAI
+  dataset:
+    name: Fixed English-to-Chinese translation prompt
+    sample_count: 1
+  benchmark:
+    batch_size: 1
+    num_runs: 30
+    warmup_runs: 5
+    pause_seconds: 60
+    memory_sample_interval_s: 0.2
+    fresh_process_per_run: true
+    max_generation_length_tokens: 64
+    source_language: English
+    destination_language: Chinese
+    input_prompt: >-
+      Artificial intelligence is transforming the way people communicate,
+      work, and access information. Efficient on-device inference improves
+      privacy, reduces latency, and enables useful applications even when a
+      network connection is unavailable.
+accuracy:
+  note: Quality evaluation results will be provided in a future update.
+performance:
+  ttft_ms: 309.5
+  tokens_per_second: 25.06
+  peak_memory_mb: 3796.88
+  average_memory_mb: 2891.52

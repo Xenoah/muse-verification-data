@@ -1,0 +1,29 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b1-2af64dd
+model      : Hy-MT2-2bit-type40.gguf
+ftype      : NVFP4
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> <｜hy_begin▁of▁sentence｜>Translate the text from English into Chinese. Output only the translated text.<｜hy_place▁holder▁no▁3｜><｜hy_User｜>Text:
+Artificial intelligence is transforming the way people communicate, work, and access information. Efficient on-device inference improves privacy, reduces latency, and enables useful applications even when a network connection is unavailable.<｜hy_Assistant｜>
+人工智能正在改变人们交流、工作和获取信息的方式。高效的本地推理提高了隐私性，降低了延迟

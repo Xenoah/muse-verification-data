@@ -1,0 +1,65 @@
+{
+  "brick": {
+    "type": "lm_text",
+    "name": "LMTextGeneric",
+    "version": "1.0"
+  },
+  "models": {
+    "lm_core": {
+      "runner": "llama_cpp",
+      "filename": "Hy-MT2-1.8B-2Bit-token-embd-q8_0.gguf",
+      "inputs": {
+        "token_ids": {
+          "index": 0,
+          "dtype": "int32",
+          "shape": [-1]
+        }
+      },
+      "outputs": {
+        "token_ids": {
+          "index": 0,
+          "dtype": "int32",
+          "shape": [-1]
+        }
+      },
+      "runner_params": {
+        "sampler": {
+          "policy": "distribution",
+          "distribution": {
+            "top_k": 20,
+            "top_k_strategy": "strict_k",
+            "top_p": 0.7,
+            "min_p": 0.0,
+            "temperature": 0.9,
+            "repetition_penalty": 1.05,
+            "seed": 12345,
+            "rng_strategy": "mt19937"
+          },
+          "append_generated_token": true
+        }
+      }
+    }
+  },
+  "configs": {
+    "prompt_template": {
+      "type": "string",
+      "value": "<｜hy_begin▁of▁sentence｜>{{ system_prompt }}<｜hy_place▁holder▁no▁3｜><｜hy_User｜>Text:\n<<USER_TEXT>><｜hy_Assistant｜>{{ assistant_prefix }}"
+    },
+    "system_prompt": {
+      "type": "string",
+      "value": "Translate the text from {{ src_lang }} into {{ dst_lang }}. Output only the translated text."
+    },
+    "src_lang": {
+      "type": "string",
+      "value": "English"
+    },
+    "dst_lang": {
+      "type": "string",
+      "value": "Chinese"
+    },
+    "assistant_prefix": {
+      "type": "string",
+      "value": ""
+    }
+  }
+}

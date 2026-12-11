@@ -1,0 +1,6 @@
+54ee9340b21d2ec54f3dae3020f544084cf94a8a50a72ab6bd8d8e908311f89c  Hy-MT2-1.8B-2Bit-token-embd-q8_0.gguf
+725aae2d1f8120ac04fb6a162ea56ec38a48f7c45e03adba4e176e648ae64aaf  README.md
+bda646fa538978ed1152fba1fc195a8d5cffbcad91b45df144a73705e9f26621  benchmarks/hy-mt2-1-8b-2bit-translation-vivo-x300-baseline.yaml
+3d7619cf8400d8ec20dd923947dc3312dd9b06f347f48b0fc3b814426d2530c1  benchmarks/hy-mt2-1-8b-2bit-translation-vivo-x300.yaml
+457d53adfb6f1e172a6537532ddb1fb4a38fffe752f6f4468e8c5413da37d057  hy_mt2_1_8b_manifest.json
+03728328452ae13904b2620f54bba2f7ae127c40ccc6d58d8a4a387fc5898c9d  metadata.yaml
