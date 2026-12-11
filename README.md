@@ -115,6 +115,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 050 | kanso-koi-verification | https://note.com/xenoah_memo/n/nc8a91e0327ab |
 | 051 | akal-nano-verification | https://note.com/xenoah_memo/n/ne5d88b5a735d |
 | 052 | kavach-pii-verification | https://note.com/xenoah_memo/n/n8734c51845c6 |
+| 053 | akal-embed-verification | https://note.com/xenoah_memo/n/n06403f59d60a |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |
