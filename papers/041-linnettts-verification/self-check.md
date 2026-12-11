@@ -1,0 +1,11 @@
+# Paper 041 self-check (separate pass, 2026-12-02)
+- Total params: census-results.json total 41,425,219 == MANIFEST 41,425,219 OK; lm 31,523,521 + decoder 9,901,698 = 41,425,219 OK
+- Text table: 6001*512 = 3,072,512 OK; 41,425,219-3,072,512 = 38,352,707 OK
+- fp16 bytes 83,075,620 (stat) OK; fp32 165,722,852 OK; tokenizer 102,075 OK; voices [76,48] OK; tensors 223 OK
+- Bench t1 RTF: 0.14570/0.14476/0.15037 -> 14.57/14.48/15.04% OK; RSS 185.246MB -> 185.2 OK
+- Bench t4 RTF: 0.23177/0.18856/0.20938 -> 23.18/18.86/20.94% OK (all > t1, reversal stated correctly)
+- Steps: t1 median 10.54ms mean 10.47; t4 median 4.82 mean 14.30 OK; prime t1 32.53->32.5, first 42.81->42.8; t4 prime 18.20->18.2, first 23.83->23.8 OK
+- MD5: manual44 57f948ad... != b642e8aa... in both 0.2.1 and 0.2.0 runs, identical across versions OK; samples 61,440 OK; 61440/24000=2.56s OK
+- Bit identity: t1_vs_t4 exact true, max diff 0.0 OK; chunks 1200/1920/720-zero OK; stream==synthesize OK
+- Vendor figures quoted (i9 RTF 10.6%, 3.4%@4t, prime 14ms/first 22ms, Pi 75%, RSS 187MB, ~160MB) all traced to README/docs/benchmarks.md read this run OK
+- Email-pattern scan of draft: see grep result in run log (0 expected). Disclaimer block present; chapter headings 第X章; 活用方法 chapter present and grounded in own measurements.

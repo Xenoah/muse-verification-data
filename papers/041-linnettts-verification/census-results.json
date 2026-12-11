@@ -1,0 +1,205 @@
+{
+ "linnet-en-35m.safetensors": {
+  "total": 41425219,
+  "groups": {
+   "decoder": 9901698,
+   "lm": 31523521
+  },
+  "n_tensors": 223,
+  "biggest": [
+   {
+    "tensor": "lm.text_embed.weight",
+    "shape": [
+     6001,
+     512
+    ],
+    "dtype": "F32",
+    "elems": 3072512
+   },
+   {
+    "tensor": "lm.trunk.layers.5.ff_out.weight",
+    "shape": [
+     512,
+     2048
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.5.ff_in.weight",
+    "shape": [
+     2048,
+     512
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.4.ff_out.weight",
+    "shape": [
+     512,
+     2048
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.4.ff_in.weight",
+    "shape": [
+     2048,
+     512
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.3.ff_out.weight",
+    "shape": [
+     512,
+     2048
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.3.ff_in.weight",
+    "shape": [
+     2048,
+     512
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.2.ff_out.weight",
+    "shape": [
+     512,
+     2048
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.2.ff_in.weight",
+    "shape": [
+     2048,
+     512
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.1.ff_out.weight",
+    "shape": [
+     512,
+     2048
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.1.ff_in.weight",
+    "shape": [
+     2048,
+     512
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   },
+   {
+    "tensor": "lm.trunk.layers.0.ff_out.weight",
+    "shape": [
+     512,
+     2048
+    ],
+    "dtype": "F32",
+    "elems": 1048576
+   }
+  ],
+  "all_prefixes": [
+   "decoder.head",
+   "decoder.head_norm",
+   "decoder.high",
+   "decoder.in_proj",
+   "decoder.low",
+   "decoder.up",
+   "lm.bos_latent",
+   "lm.bos_voice",
+   "lm.eos",
+   "lm.head",
+   "lm.latent_in",
+   "lm.latent_mean",
+   "lm.latent_std",
+   "lm.out_norm",
+   "lm.text_embed",
+   "lm.trunk",
+   "lm.voice_proj"
+  ]
+ },
+ "tensor_names_sample": [
+  "decoder.head.bias",
+  "decoder.head.weight",
+  "decoder.head_norm.bias",
+  "decoder.head_norm.weight",
+  "decoder.high.0.dw.bias",
+  "decoder.high.0.dw.weight",
+  "decoder.high.0.gamma",
+  "decoder.high.0.norm.bias",
+  "decoder.high.0.norm.weight",
+  "decoder.high.0.pw1.bias",
+  "decoder.high.0.pw1.weight",
+  "decoder.high.0.pw2.bias",
+  "decoder.high.0.pw2.weight",
+  "decoder.high.1.dw.bias",
+  "decoder.high.1.dw.weight",
+  "decoder.high.1.gamma",
+  "decoder.high.1.norm.bias",
+  "decoder.high.1.norm.weight",
+  "decoder.high.1.pw1.bias",
+  "decoder.high.1.pw1.weight",
+  "decoder.high.1.pw2.bias",
+  "decoder.high.1.pw2.weight",
+  "decoder.high.2.dw.bias",
+  "decoder.high.2.dw.weight",
+  "decoder.high.2.gamma",
+  "decoder.high.2.norm.bias",
+  "decoder.high.2.norm.weight",
+  "decoder.high.2.pw1.bias",
+  "decoder.high.2.pw1.weight",
+  "decoder.high.2.pw2.bias",
+  "decoder.high.2.pw2.weight",
+  "decoder.high.3.dw.bias",
+  "decoder.high.3.dw.weight",
+  "decoder.high.3.gamma",
+  "decoder.high.3.norm.bias",
+  "decoder.high.3.norm.weight",
+  "decoder.high.3.pw1.bias",
+  "decoder.high.3.pw1.weight",
+  "decoder.high.3.pw2.bias",
+  "decoder.high.3.pw2.weight"
+ ],
+ "linnet-en-35m.fp16.safetensors": {
+  "total": 41425219,
+  "groups": {
+   "decoder": 9901698,
+   "lm": 31523521
+  },
+  "n_tensors": 223
+ },
+ "linnet-en-f1": {
+  "shape": [
+   76,
+   48
+  ],
+  "dtype": "float32",
+  "elems": 3648
+ },
+ "linnet-en-m1": {
+  "shape": [
+   76,
+   48
+  ],
+  "dtype": "float32",
+  "elems": 3648
+ }
+}

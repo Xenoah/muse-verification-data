@@ -1,0 +1,12 @@
+{
+ "name": "identity",
+ "prompt": "Who are you, and who created you?",
+ "extra": [
+  "--repeat-penalty",
+  "1.1"
+ ],
+ "n": 128,
+ "stdout_tail": "\n\nLoading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12818-a38695013\nmodel      : irx-mini-Q8_0.gguf\nftype      : Q8_0\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> Who are you, and who created you?\nI'm IRx-mini, made by Ramesh Inampudi from Hyderabad, India. His website is iramesh.com. You can learn more about him at iramesh.com. His work is based on a compact version of GPT-2, fine-tuned for conversational AI. I run offline, so you can use me offline if you have the right hardware and software, which was his goal when he developed it.\n\n[ Prompt: 15.1 t/s | Generation: 5.7 t/s ]\n\n\nExiting...\n",
+ "stderr_tail": "",
+ "peak_rss_bytes_cumulative_max": 1206231040
+}

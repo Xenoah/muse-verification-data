@@ -1,0 +1,133 @@
+=== identity
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b12818-a38695013
+model      : irx-mini-Q8_0.gguf
+ftype      : Q8_0
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Who are you, and who created you?
+I'm IRx-mini, made by Ramesh Inampudi from Hyderabad, India. His website is iramesh.com. You can learn more about him at iramesh.com. His work is based on a compact version of GPT-2, fine-tuned for conversational AI. I run offline, so you can use me offline if you have the right hardware and software, which was his goal when he developed it.
+
+[ Prompt: 15.1 t/s | Generation: 5.7 t/s ]
+
+
+Exiting...
+
+=== maths
+st response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> A shopkeeper buys 24 notebooks for 15 rupees each and sells them for 19 rupees each. How much profit does he make in total? Show your working.
+Here is the step-by-step calculation to find the shopkeeper's total profit:
+
+**Step 1:** Calculate the total cost of the notebooks.
+* The shopkeeper bought 24 notebooks for 15 rupees each, so his cost is 24 × 15 = 360 rupees.
+
+**Step 2:** Calculate the money earned from selling the notebooks.
+* He sold 24 notebooks at 19 rupees each, so he earned 24 × 19 = 456 rupees.
+
+**Step 3:** Find the profit by subtracting the total cost from the total money earned.
+* Profit = 456 - 360 = 96 rupees.
+
+**Answer:** The shopkeeper makes a profit of 96 rupees in total.
+
+**Alternatively, you can find the profit per notebook.**
+
+The shopkeeper sells each notebook for 19 rupees. He bought them for 15 rupees. So he made a profit of:
+Profit = 19 - 15 = 4 rupees per notebook.
+Total profit from selling 24 notebooks is $4 × 24 = 96$.
+
+**Final Answer:**
+
+[ Prompt: 28.8 t/s | Generation: 7.5 t/s ]
+
+
+Exiting...
+
+=== loop
+s**
+- Morning (8:00 AM): Start your journey to Munnar by car (approx. 3-4 hours, including stops along the way).
+- Afternoon (12:30 PM): Check into your hotel in Munnar.
+- Afternoon (2:00 PM): Visit Mattupetty Dam, enjoy boating and take a walk around the lake.
+- Late Afternoon (4:00 PM): Drive to Tea Estates like Eravikulam National Park (home to the Nilgiri Tahr) or Tea Museum.
+- Evening (7:00 PM): Dinner at your hotel or a local restaurant.
+
+-
+
+**Day 3: Alleppey - Backwaters Escape**
+- Morning (9:00 AM): Check out of your Munnar hotel and begin the drive to Alleppey (approx. 3-4 hours).
+- Afternoon (12:30 PM): Arrive in Alleppey and check into your houseboat.
+- Afternoon (2:00 PM): Enjoy a full day on a houseboat. Experience the backwaters, taking in the lush greenery, coconut groves, and villages.
+- Evening (7:00 PM): Enjoy a delicious dinner on the houseboat, often included with the price.
+
+-
+
+**Day 4: Departure**
+- Morning (9:00 AM): Wake up to the sounds of nature and enjoy a leisurely breakfast on the houseboat.
+- Morning (11:00 AM): Return to Alleppey.
+- Morning (1:00 PM): Transfer to Alleppey airport (AKL) for your
+
+[ Prompt: 33.9 t/s | Generation: 6.5 t/s ]
+
+
+Exiting...
+
+=== cutoff
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\| 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b12818-a38695013
+model      : irx-mini-Q8_0.gguf
+ftype      : Q8_0
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> What is the most recent date of the news and events you know about?
+I can't look up a specific, real-time news feed. I work offline on your prompts. My knowledge cut-off is in early 2026 so everything after that is not available to me.
+
+[ Prompt: 7.8 t/s | Generation: 6.3 t/s ]
+
+
+Exiting...
+

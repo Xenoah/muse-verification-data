@@ -1,0 +1,12 @@
+{
+ "name": "maths",
+ "prompt": "A shopkeeper buys 24 notebooks for 15 rupees each and sells them for 19 rupees each. How much profit does he make in total? Show your working.",
+ "extra": [
+  "--repeat-penalty",
+  "1.1"
+ ],
+ "n": 256,
+ "stdout_tail": "\n\nLoading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12818-a38695013\nmodel      : irx-mini-Q8_0.gguf\nftype      : Q8_0\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> A shopkeeper buys 24 notebooks for 15 rupees each and sells them for 19 rupees each. How much profit does he make in total? Show your working.\nHere is the step-by-step calculation to find the shopkeeper's total profit:\n\n**Step 1:** Calculate the total cost of the notebooks.\n* The shopkeeper bought 24 notebooks for 15 rupees each, so his cost is 24 × 15 = 360 rupees.\n\n**Step 2:** Calculate the money earned from selling the notebooks.\n* He sold 24 notebooks at 19 rupees each, so he earned 24 × 19 = 456 rupees.\n\n**Step 3:** Find the profit by subtracting the total cost from the total money earned.\n* Profit = 456 - 360 = 96 rupees.\n\n**Answer:** The shopkeeper makes a profit of 96 rupees in total.\n\n**Alternatively, you can find the profit per notebook.**\n\nThe shopkeeper sells each notebook for 19 rupees. He bought them for 15 rupees. So he made a profit of:\nProfit = 19 - 15 = 4 rupees per notebook.\nTotal profit from selling 24 notebooks is $4 × 24 = 96$.\n\n**Final Answer:**\n\n[ Prompt: 28.8 t/s | Generation: 7.5 t/s ]\n\n\nExiting...\n",
+ "stderr_tail": "",
+ "peak_rss_bytes_cumulative_max": 1210470400
+}

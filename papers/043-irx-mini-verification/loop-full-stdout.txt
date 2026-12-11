@@ -1,0 +1,57 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b12818-a38695013
+model      : irx-mini-Q8_0.gguf
+ftype      : Q8_0
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> Write a day-by-day itinerary for a 3-day trip to Kerala, with morning, afternoon and evening plans for each day.
+Here is a 3-day itinerary for a trip to Kerala, packed with the best of the state. It balances cultural experiences, natural beauty, and a little relaxation.
+
+**Day 1: Kochi – History, Culture, and Seafood**
+
+* **Morning (9:00 AM):** Arrive at Cochin International Airport (COK). Transfer to your hotel in the Fort Kochi area.
+* **Morning (10:00 AM):** Start with the Chinese Fishing Nets. Walk along the waterfront and watch the fishermen at work.
+* **Lunch (12:30 PM):** Enjoy a traditional seafood lunch at a restaurant like **Malaikatin** for fresh fish and coconut rice.
+* **Afternoon (2:30 PM):** Visit the Dutch Palace (Dutch Reformed Church) and the Kerala Folklore Museum. The Dutch Palace is a beautiful example of colonial architecture.
+* **Evening (5:30 PM):** Enjoy a sunset stroll along Fort Kochi Beach.
+* **Dinner (8:00 PM):** Try a seafood dinner at **The Fisherman's Wharf** or a local restaurant for a taste of Kerala cuisine.
+
+**Day 2: Munnar – Tea Gardens and Hill Country Views**
+
+* **Morning (8:00 AM):** Hire a car or take a bus to Munnar (approx. 2-3 hours).
+* **Morning (11:30 AM):** Check into your hotel in Munnar.
+* **Lunch (12:30 PM):** Have lunch at your hotel or a local restaurant.
+* **Afternoon (2:00 PM):** Visit a tea plantation like **Tea Museum**. Learn about the tea-making process and enjoy a cup of fresh tea.
+* **Late Afternoon (4:00 PM):** Drive to Mattupetty Dam and enjoy boating.
+* **Evening (6:30 PM):** Enjoy dinner at your hotel or a local restaurant in Munnar.
+* **Night (8:30 PM):** Relax and enjoy the mountain air.
+
+**Day 3: Alleppey – Backwaters Serenity**
+
+* **Morning (8:00 AM):** Check out of your hotel in Munnar and start your journey to Alleppey (approx. 3-4 hours).
+* **Morning (11:00 AM):** Check into your houseboat for the afternoon. Many
+
+[ Prompt: 31.9 t/s | Generation: 6.3 t/s ]
+
+
+Exiting...

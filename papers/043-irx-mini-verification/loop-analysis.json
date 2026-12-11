@@ -1,0 +1,8 @@
+{
+ "gen_chars": 1919,
+ "words": 321,
+ "lines": 20,
+ "dup_lines": {},
+ "repeated_8word_shingles_extra": 0,
+ "stats_line": "[ Prompt: 31.9 t/s | Generation: 6.3 t/s ]\n\n\nExiting...\n"
+}

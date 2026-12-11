@@ -1,0 +1,12 @@
+{
+ "name": "cutoff",
+ "prompt": "What is the most recent date of the news and events you know about?",
+ "extra": [
+  "--repeat-penalty",
+  "1.1"
+ ],
+ "n": 128,
+ "stdout_tail": "\n\nLoading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12818-a38695013\nmodel      : irx-mini-Q8_0.gguf\nftype      : Q8_0\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> What is the most recent date of the news and events you know about?\nI can't look up a specific, real-time news feed. I work offline on your prompts. My knowledge cut-off is in early 2026 so everything after that is not available to me.\n\n[ Prompt: 7.8 t/s | Generation: 6.3 t/s ]\n\n\nExiting...\n",
+ "stderr_tail": "",
+ "peak_rss_bytes_cumulative_max": 1210470400
+}

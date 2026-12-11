@@ -1,0 +1,48 @@
+{
+ "sample_rate": 24000,
+ "samples_per_step": 1920,
+ "output_delay": 720,
+ "prepared": true,
+ "reference": {
+  "samples": 61440,
+  "md5": "983e9969a2793d88bc6d1fde4be5e843",
+  "expected_md5": "b642e8aa7bbb37bfbd844da7ec38a72b",
+  "expected_samples": 61440,
+  "match": false
+ },
+ "bit_identity": {
+  "t1_vs_t4_exact": true,
+  "t1_repeat_exact": true,
+  "max_abs_diff_t1_t4": 0.0
+ },
+ "stream_t1": {
+  "prime_ms_median": 32.5340879999203,
+  "first_audio_ms_median": 42.807515999811585,
+  "step_ms_median": 10.542051999891555,
+  "step_ms_mean": 10.470873684850329,
+  "n_steps": 33,
+  "chunk_sizes_first3": [
+   1200,
+   1920,
+   1920
+  ],
+  "chunk_size_last": 720,
+  "last_chunk_all_zero": true,
+  "stream_equals_synthesize": true
+ },
+ "stream_t4": {
+  "prime_ms_median": 18.197003999830486,
+  "first_audio_ms_median": 23.82784500014168,
+  "step_ms_median": 4.822916999728477,
+  "step_ms_mean": 14.295295181816044,
+  "n_steps": 33,
+  "chunk_sizes_first3": [
+   1200,
+   1920,
+   1920
+  ],
+  "chunk_size_last": 720,
+  "last_chunk_all_zero": true,
+  "stream_equals_synthesize": true
+ }
+}
