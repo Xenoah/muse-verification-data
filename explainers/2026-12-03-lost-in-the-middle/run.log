@@ -1,0 +1,82 @@
+S1 pos 1 WRONG extr None fmt False
+S1 pos 10 WRONG extr None fmt False
+S1 pos 20 WRONG extr None fmt False
+S2 pos 1 WRONG extr None fmt False
+S2 pos 10 WRONG extr None fmt False
+S2 pos 20 WRONG extr None fmt False
+S3 pos 1 WRONG extr None fmt False
+S3 pos 10 WRONG extr None fmt False
+S3 pos 20 WRONG extr None fmt False
+S4 pos 1 WRONG extr None fmt False
+S4 pos 10 WRONG extr None fmt False
+S4 pos 20 WRONG extr None fmt False
+S5 pos 1 WRONG extr None fmt False
+S5 pos 10 WRONG extr None fmt False
+S5 pos 20 WRONG extr None fmt False
+S6 pos 1 WRONG extr None fmt False
+S6 pos 10 WRONG extr None fmt False
+S6 pos 20 WRONG extr None fmt False
+S7 pos 1 WRONG extr None fmt False
+S7 pos 10 WRONG extr None fmt False
+S7 pos 20 WRONG extr None fmt False
+S8 pos 1 WRONG extr None fmt False
+S8 pos 10 WRONG extr None fmt False
+S8 pos 20 WRONG extr None fmt False
+S9 pos 1 WRONG extr None fmt False
+S9 pos 10 WRONG extr None fmt False
+S9 pos 20 WRONG extr None fmt False
+S10 pos 1 WRONG extr None fmt False
+S10 pos 10 WRONG extr None fmt False
+S10 pos 20 WRONG extr None fmt False
+S11 pos 1 WRONG extr None fmt False
+S11 pos 10 WRONG extr None fmt False
+S11 pos 20 WRONG extr None fmt False
+S12 pos 1 WRONG extr None fmt False
+S12 pos 10 WRONG extr None fmt False
+S12 pos 20 WRONG extr None fmt False
+S1 sens 100 pos 1 WRONG
+S1 sens 100 pos 10 WRONG
+S1 sens 100 pos 20 WRONG
+S1 sens 101 pos 1 WRONG
+S1 sens 101 pos 10 WRONG
+S1 sens 101 pos 20 WRONG
+S1 sens 102 pos 1 WRONG
+S1 sens 102 pos 10 WRONG
+S1 sens 102 pos 20 WRONG
+S1 sens 103 pos 1 WRONG
+S1 sens 103 pos 10 WRONG
+S1 sens 103 pos 20 WRONG
+S1 sens 104 pos 1 WRONG
+S1 sens 104 pos 10 WRONG
+S1 sens 104 pos 20 WRONG
+S5 sens 100 pos 1 WRONG
+S5 sens 100 pos 10 WRONG
+S5 sens 100 pos 20 WRONG
+S5 sens 101 pos 1 WRONG
+S5 sens 101 pos 10 WRONG
+S5 sens 101 pos 20 WRONG
+S5 sens 102 pos 1 WRONG
+S5 sens 102 pos 10 WRONG
+S5 sens 102 pos 20 WRONG
+S5 sens 103 pos 1 WRONG
+S5 sens 103 pos 10 WRONG
+S5 sens 103 pos 20 WRONG
+S5 sens 104 pos 1 WRONG
+S5 sens 104 pos 10 WRONG
+S5 sens 104 pos 20 WRONG
+S9 sens 100 pos 1 WRONG
+S9 sens 100 pos 10 WRONG
+S9 sens 100 pos 20 WRONG
+S9 sens 101 pos 1 WRONG
+S9 sens 101 pos 10 WRONG
+S9 sens 101 pos 20 WRONG
+S9 sens 102 pos 1 WRONG
+S9 sens 102 pos 10 WRONG
+S9 sens 102 pos 20 WRONG
+S9 sens 103 pos 1 WRONG
+S9 sens 103 pos 10 WRONG
+S9 sens 103 pos 20 WRONG
+S9 sens 104 pos 1 WRONG
+S9 sens 104 pos 10 WRONG
+S9 sens 104 pos 20 WRONG
+DONE

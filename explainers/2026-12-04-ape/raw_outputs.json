@@ -1,0 +1,890 @@
+[
+ {
+  "tag": "val-C0-V1",
+  "prompt": "Problem: A shop has 3 bags with 14 candies in each bag. The shopkeeper gives 9 candies to a customer. How many candies are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The shop has 3 bags with 14 candies in each bag, so there are 3 * 14 = 42 candies in total. After giving 9 candies to a customer, there are 42 - 9 = 33 candies left.",
+  "time_s": 32.9
+ },
+ {
+  "tag": "val-C0-V2",
+  "prompt": "Problem: A bus starts with 48 passengers. At the first stop 17 passengers get off and 12 passengers get on. How many passengers are on the bus now?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: 37",
+  "time_s": 8.6
+ },
+ {
+  "tag": "val-C0-V3",
+  "prompt": "Problem: Sara has 5 boxes with 12 pencils in each box. She buys 8 more pencils. How many pencils does she have in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "First, we calculate the total number of pencils Sara has in the 5 boxes. Since each box contains 12 pencils, we multiply the number of boxes by the number of pencils per box:\n\n\\[ 5 \\text{ boxes} \\times 12 \\text{ pencils/box} = 60 \\text{ pencils} \\]\n\nNext, we add the 8 pencils she buys to the 60 pencils she already has:\n\n\\[ 60 \\text{ pencils} + 8 \\text{ pencils} = 68 \\text{ pencils} \\]\n\nTherefore, Sara has a total of 68 pencils.",
+  "time_s": 22.7
+ },
+ {
+  "tag": "val-C0-V4",
+  "prompt": "Problem: Tom reads 15 pages every day for 6 days. His book has 100 pages. How many pages has he not read yet?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "First, we calculate the total number of pages Tom reads in 6 days:\n\\[ 15 \\text{ pages/day} \\times 6 \\text{ days} = 90 \\text{ pages} \\]\n\nNext, we subtract the number of pages Tom has read from the total number of pages in the book to find out how many pages he has not read yet:\n\\[ 100 \\text{ pages} - 90 \\text{ pages} = 10 \\text{ pages} \\]\n\nTherefore, the final answer is:\n\\[ \\text{Final answer: 10} \\]",
+  "time_s": 22.7
+ },
+ {
+  "tag": "val-C0-V5",
+  "prompt": "Problem: A baker makes 24 muffins and packs them into boxes of 6 muffins each. He sells 3 boxes. How many boxes are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The baker originally had 24 muffins, packed into boxes of 6 muffins each. This means he had 24 / 6 = 4 boxes. After selling 3 boxes, he has 4 - 3 = 1 box left.",
+  "time_s": 17.1
+ },
+ {
+  "tag": "val-C0-V6",
+  "prompt": "Problem: Ken runs 4 laps of 400 meters each and then runs 350 more meters. How many meters did he run in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Ken runs 4 laps of 400 meters each, which is 4 * 400 = 1600 meters. Then he runs an additional 350 meters. So in total, he runs 1600 + 350 = 1950 meters. Final answer: 1950.",
+  "time_s": 16.4
+ },
+ {
+  "tag": "val-C1-V1",
+  "prompt": "Let's think step by step.\n\nProblem: A shop has 3 bags with 14 candies in each bag. The shopkeeper gives 9 candies to a customer. How many candies are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. The shop has 3 bags, and each bag contains 14 candies.\n   - Total candies = 3 bags * 14 candies/bag = 42 candies\n\n2. The shopkeeper gives 9 candies to a customer.\n   - Candies left = Total candies - Candies given = 42 candies - 9 candies = 33 candies\n\nFinal answer: 33 candies are left.",
+  "time_s": 21.1
+ },
+ {
+  "tag": "val-C1-V2",
+  "prompt": "Let's think step by step.\n\nProblem: A bus starts with 48 passengers. At the first stop 17 passengers get off and 12 passengers get on. How many passengers are on the bus now?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. The bus starts with 48 passengers.\n2. At the first stop, 17 passengers get off the bus. So, we subtract 17 from 48:\n   \\[\n   48 - 17 = 31\n   \\]\n3. Then, 12 passengers get on the bus. So, we add 12 to 31:\n   \\[\n   31 + 12 = 43\n   \\]\n\nTherefore, the final number of passengers on the bus is 43.\n\nFinal answer: 43",
+  "time_s": 20.7
+ },
+ {
+  "tag": "val-C1-V3",
+  "prompt": "Let's think step by step.\n\nProblem: Sara has 5 boxes with 12 pencils in each box. She buys 8 more pencils. How many pencils does she have in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. Sara has 5 boxes with 12 pencils in each box.\n   - Total pencils in the boxes: \\( 5 \\times 12 = 60 \\) pencils\n\n2. She buys 8 more pencils.\n   - Total pencils after buying: \\( 60 + 8 = 68 \\) pencils\n\nTherefore, the final answer is: \\( \\text{Final answer: 68} \\)",
+  "time_s": 21.0
+ },
+ {
+  "tag": "val-C1-V4",
+  "prompt": "Let's think step by step.\n\nProblem: Tom reads 15 pages every day for 6 days. His book has 100 pages. How many pages has he not read yet?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, let's break it down step by step:\n\n1. **Calculate the total number of pages Tom reads in 6 days:**\n   - Tom reads 15 pages every day.\n   - He reads for 6 days.\n   - Total pages read = 15 pages/day × 6 days = 90 pages.\n\n2. **Determine the total number of pages in the book:**\n   - The book has 100 pages.\n\n3. **Calculate the number of pages Tom has not read yet:**\n   - Total pages in the book = 100 pages.\n   - Pages read = 90 pages.\n   - Pages not read = Total pages in the book - Pages read = 100 pages - 90 pages = 10 pages.\n\nTherefore, the final answer is: Final answer: 10.",
+  "time_s": 26.6
+ },
+ {
+  "tag": "val-C1-V5",
+  "prompt": "Let's think step by step.\n\nProblem: A baker makes 24 muffins and packs them into boxes of 6 muffins each. He sells 3 boxes. How many boxes are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break down the problem step by step:\n\n1. The baker makes 24 muffins.\n2. He packs these muffins into boxes of 6 muffins each.\n3. To find out how many boxes he can make, we divide the total number of muffins by the number of muffins per box:\n   \\[\n   \\frac{24 \\text{ muffins}}{6 \\text{ muffins/box}} = 4 \\text{ boxes}\n   \\]\n4. He sells 3 boxes.\n5. To find out how many boxes are left, we subtract the number of boxes sold from the total number of boxes:\n   \\[\n   4 \\text{ boxes} - 3 \\text{ boxes} = 1 \\text{ box}\n   \\]\n\nFinal answer: 1 box is left.",
+  "time_s": 32.1
+ },
+ {
+  "tag": "val-C1-V6",
+  "prompt": "Let's think step by step.\n\nProblem: Ken runs 4 laps of 400 meters each and then runs 350 more meters. How many meters did he run in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break down the problem step by step:\n\n1. Ken runs 4 laps of 400 meters each.\n   - Number of laps: 4\n   - Distance per lap: 400 meters\n   - Total distance for 4 laps: \\( 4 \\times 400 = 1600 \\) meters\n\n2. Ken then runs an additional 350 meters.\n   - Total distance after the additional run: \\( 1600 + 350 = 1950 \\) meters\n\nTherefore, the total distance Ken ran is 1950 meters.\n\nFinal answer: 1950",
+  "time_s": 31.0
+ },
+ {
+  "tag": "val-C2-V1",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A shop has 3 bags with 14 candies in each bag. The shopkeeper gives 9 candies to a customer. How many candies are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. The shop has 3 bags with 14 candies in each bag.\n   - Total candies = 3 bags * 14 candies/bag = 42 candies\n\n2. The shopkeeper gives 9 candies to a customer.\n   - Candies left = Total candies - Candies given = 42 candies - 9 candies = 33 candies\n\nFinal answer: 33 candies",
+  "time_s": 18.9
+ },
+ {
+  "tag": "val-C2-V2",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A bus starts with 48 passengers. At the first stop 17 passengers get off and 12 passengers get on. How many passengers are on the bus now?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break this down step by step:\n\n1. The bus starts with 48 passengers.\n2. At the first stop, 17 passengers get off the bus. This means we subtract 17 from the initial number of passengers:\n   48 - 17 = 31 passengers remaining.\n3. Then, 12 passengers get on the bus. This means we add 12 to the number of passengers remaining:\n   31 + 12 = 43 passengers on the bus now.\n\nTherefore, the final answer is: Final answer: 43.",
+  "time_s": 21.8
+ },
+ {
+  "tag": "val-C2-V3",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: Sara has 5 boxes with 12 pencils in each box. She buys 8 more pencils. How many pencils does she have in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. Sara has 5 boxes with 12 pencils in each box.\n   - Number of pencils in 5 boxes = 5 boxes * 12 pencils/box = 60 pencils\n\n2. Sara buys 8 more pencils.\n   - Total pencils after buying = 60 pencils + 8 pencils = 68 pencils\n\nTherefore, the final answer is: 68.",
+  "time_s": 18.0
+ },
+ {
+  "tag": "val-C2-V4",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: Tom reads 15 pages every day for 6 days. His book has 100 pages. How many pages has he not read yet?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, let's break it down into steps:\n\n1. **Calculate the total number of pages Tom reads in 6 days:**\n   - Tom reads 15 pages every day.\n   - He reads for 6 days.\n   - Total pages read = 15 pages/day × 6 days = 90 pages.\n\n2. **Determine the total number of pages in the book:**\n   - The book has 100 pages.\n\n3. **Calculate the number of pages Tom has not read yet:**\n   - Total pages in the book = 100 pages.\n   - Pages read = 90 pages.\n   - Pages not read = Total pages in the book - Pages read = 100 pages - 90 pages = 10 pages.\n\nTherefore, the final answer is: **Final answer: 10**.",
+  "time_s": 29.1
+ },
+ {
+  "tag": "val-C2-V5",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A baker makes 24 muffins and packs them into boxes of 6 muffins each. He sells 3 boxes. How many boxes are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break this down step by step:\n\n1. The baker makes 24 muffins.\n2. He packs them into boxes of 6 muffins each.\n   - To find out how many boxes he can make, we divide the total number of muffins by the number of muffins per box: 24 ÷ 6 = 4 boxes.\n3. He sells 3 boxes.\n4. To find out how many boxes are left, we subtract the number of boxes sold from the total number of boxes: 4 - 3 = 1 box.\n\nFinal answer: 1 box.",
+  "time_s": 24.2
+ },
+ {
+  "tag": "val-C2-V6",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: Ken runs 4 laps of 400 meters each and then runs 350 more meters. How many meters did he run in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break this down step by step:\n\n1. Ken runs 4 laps of 400 meters each.\n   - 4 laps * 400 meters/lap = 1600 meters\n\n2. Ken then runs an additional 350 meters.\n   - 1600 meters + 350 meters = 1950 meters\n\nTherefore, Ken ran a total of 1950 meters.\n\nFinal answer: 1950",
+  "time_s": 17.6
+ },
+ {
+  "tag": "val-C3-V1",
+  "prompt": "Solve this problem carefully, checking each calculation before giving the final answer.\n\nProblem: A shop has 3 bags with 14 candies in each bag. The shopkeeper gives 9 candies to a customer. How many candies are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, we need to follow these steps:\n\n1. Calculate the total number of candies in the 3 bags.\n2. Subtract the number of candies given to the customer from the total number of candies.\n\nLet's start with the first step:\n\n1. Total number of candies in the 3 bags = 3 bags * 14 candies per bag = 42 candies\n\nNow, let's move to the second step:\n\n2. Number of candies left = Total number of candies - Number of candies given to the customer = 42 candies - 9 candies = 33 candies\n\nTherefore, the final answer is:\n\nFinal answer: 33",
+  "time_s": 24.3
+ },
+ {
+  "tag": "val-C3-V2",
+  "prompt": "Solve this problem carefully, checking each calculation before giving the final answer.\n\nProblem: A bus starts with 48 passengers. At the first stop 17 passengers get off and 12 passengers get on. How many passengers are on the bus now?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's solve this step by step:\n\n1. Initially, there are 48 passengers on the bus.\n2. At the first stop, 17 passengers get off the bus. So, we subtract 17 from 48:\n   48 - 17 = 31 passengers remain on the bus.\n3. Then, 12 passengers get on the bus. So, we add 12 to 31:\n   31 + 12 = 43 passengers are now on the bus.\n\nTherefore, the final answer is: Final answer: 43.",
+  "time_s": 23.1
+ },
+ {
+  "tag": "val-C3-V3",
+  "prompt": "Solve this problem carefully, checking each calculation before giving the final answer.\n\nProblem: Sara has 5 boxes with 12 pencils in each box. She buys 8 more pencils. How many pencils does she have in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "First, we calculate the total number of pencils Sara has in the 5 boxes. Since each box contains 12 pencils, we multiply the number of boxes by the number of pencils per box:\n\n\\[ 5 \\text{ boxes} \\times 12 \\text{ pencils/box} = 60 \\text{ pencils} \\]\n\nNext, we add the 8 pencils she buys to the 60 pencils she already has:\n\n\\[ 60 \\text{ pencils} + 8 \\text{ pencils} = 68 \\text{ pencils} \\]\n\nTherefore, the total number of pencils Sara has is 68.",
+  "time_s": 19.5
+ },
+ {
+  "tag": "val-C3-V4",
+  "prompt": "Solve this problem carefully, checking each calculation before giving the final answer.\n\nProblem: Tom reads 15 pages every day for 6 days. His book has 100 pages. How many pages has he not read yet?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "First, we calculate the total number of pages Tom reads in 6 days:\n\n\\[ 15 \\text{ pages/day} \\times 6 \\text{ days} = 90 \\text{ pages} \\]\n\nNext, we subtract the number of pages Tom has read from the total number of pages in the book:\n\n\\[ 100 \\text{ pages} - 90 \\text{ pages} = 10 \\text{ pages} \\]\n\nTherefore, the number of pages Tom has not read yet is:\n\n\\[ \\boxed{10} \\]",
+  "time_s": 18.5
+ },
+ {
+  "tag": "val-C3-V5",
+  "prompt": "Solve this problem carefully, checking each calculation before giving the final answer.\n\nProblem: A baker makes 24 muffins and packs them into boxes of 6 muffins each. He sells 3 boxes. How many boxes are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The baker starts with 24 muffins and packs them into boxes of 6 muffins each. This means he has:\n\n\\[ \\frac{24}{6} = 4 \\text{ boxes} \\]\n\nHe sells 3 boxes, so the number of boxes left is:\n\n\\[ 4 - 3 = 1 \\text{ box} \\]\n\nTherefore, the final answer is:\n\n\\[ \\text{Final answer: 1} \\]",
+  "time_s": 19.5
+ },
+ {
+  "tag": "val-C3-V6",
+  "prompt": "Solve this problem carefully, checking each calculation before giving the final answer.\n\nProblem: Ken runs 4 laps of 400 meters each and then runs 350 more meters. How many meters did he run in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Ken runs 4 laps of 400 meters each, which is 4 * 400 = 1600 meters. Then he runs an additional 350 meters. So in total, he runs 1600 + 350 = 1950 meters. The final answer is 1950.",
+  "time_s": 13.8
+ },
+ {
+  "tag": "val-C4-V1",
+  "prompt": "Break the problem into smaller parts, solve each part in order, then combine the results.\n\nProblem: A shop has 3 bags with 14 candies in each bag. The shopkeeper gives 9 candies to a customer. How many candies are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, we need to break it down into smaller parts:\n\n1. Calculate the total number of candies in the 3 bags.\n2. Subtract the number of candies given to the customer from the total number of candies.\n\nLet's start with the first part:\n\n1. Total number of candies in the 3 bags = 3 bags * 14 candies per bag = 42 candies\n\nNow, let's move to the second part:\n\n2. Number of candies left after giving 9 candies to the customer = Total number of candies - Number of candies given = 42 candies - 9 candies = 33 candies\n\nFinally, we combine the results:\n\nFinal answer: 33 candies",
+  "time_s": 23.6
+ },
+ {
+  "tag": "val-C4-V2",
+  "prompt": "Break the problem into smaller parts, solve each part in order, then combine the results.\n\nProblem: A bus starts with 48 passengers. At the first stop 17 passengers get off and 12 passengers get on. How many passengers are on the bus now?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, we need to break it down into smaller parts and solve each part step by step.\n\n1. **Initial number of passengers on the bus:**\n   The bus starts with 48 passengers.\n\n2. **Passengers getting off at the first stop:**\n   At the first stop, 17 passengers get off the bus.\n   \\[\n   48 - 17 = 31\n   \\]\n   So, after the first stop, there are 31 passengers on the bus.\n\n3. **Passengers getting on at the first stop:**\n   At the first stop, 12 passengers get on the bus.\n   \\[\n   31 + 12 = 43\n   \\]\n   So, after the first stop, there are 43 passengers on the bus.\n\nTherefore, the final number of passengers on the bus is 43.\n\n**Final answer: 43**",
+  "time_s": 29.9
+ },
+ {
+  "tag": "val-C4-V3",
+  "prompt": "Break the problem into smaller parts, solve each part in order, then combine the results.\n\nProblem: Sara has 5 boxes with 12 pencils in each box. She buys 8 more pencils. How many pencils does she have in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, we need to break it down into smaller parts:\n\n1. Calculate the total number of pencils Sara has in the 5 boxes.\n2. Add the number of pencils she buys to the total from step 1.\n\nLet's start with the first part:\n\n1. Sara has 5 boxes with 12 pencils in each box. So, the total number of pencils in the boxes is:\n   \\[\n   5 \\text{ boxes} \\times 12 \\text{ pencils/box} = 60 \\text{ pencils}\n   \\]\n\n2. Sara buys 8 more pencils. So, the total number of pencils she has now is:\n   \\[\n   60 \\text{ pencils} + 8 \\text{ pencils} = 68 \\text{ pencils}\n   \\]\n\nNow, we combine the results from both parts:\n\nFinal answer: 68",
+  "time_s": 28.8
+ },
+ {
+  "tag": "val-C4-V4",
+  "prompt": "Break the problem into smaller parts, solve each part in order, then combine the results.\n\nProblem: Tom reads 15 pages every day for 6 days. His book has 100 pages. How many pages has he not read yet?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, we need to break it down into smaller parts:\n\n1. Calculate the total number of pages Tom reads in 6 days.\n2. Subtract the total number of pages read from the total number of pages in the book.\n\nLet's start with the first part:\n\n1. Tom reads 15 pages every day for 6 days. So, the total number of pages he reads is:\n   \\[\n   15 \\text{ pages/day} \\times 6 \\text{ days} = 90 \\text{ pages}\n   \\]\n\n2. The book has 100 pages in total. To find out how many pages he hasn't read yet, we subtract the number of pages he has read from the total number of pages in the book:\n   \\[\n   100 \\text{ pages} - 90 \\text{ pages} = 10 \\text{ pages}\n   \\]\n\nSo, the final answer is:\n\\[\n\\text{Final answer: 10}\n\\]",
+  "time_s": 28.5
+ },
+ {
+  "tag": "val-C4-V5",
+  "prompt": "Break the problem into smaller parts, solve each part in order, then combine the results.\n\nProblem: A baker makes 24 muffins and packs them into boxes of 6 muffins each. He sells 3 boxes. How many boxes are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, let's break it down into smaller parts:\n\n1. **Determine the total number of boxes the baker initially made:**\n   - The baker makes 24 muffins.\n   - Each box contains 6 muffins.\n   - Therefore, the total number of boxes is \\( \\frac{24}{6} = 4 \\).\n\n2. **Calculate the number of boxes sold:**\n   - The baker sells 3 boxes.\n\n3. **Determine the number of boxes left:**\n   - Initially, there were 4 boxes.\n   - After selling 3 boxes, the number of boxes left is \\( 4 - 3 = 1 \\).\n\n4. **Combine the results:**\n   - The final answer is 1 box left.\n\n**Final answer: 1**",
+  "time_s": 23.6
+ },
+ {
+  "tag": "val-C4-V6",
+  "prompt": "Break the problem into smaller parts, solve each part in order, then combine the results.\n\nProblem: Ken runs 4 laps of 400 meters each and then runs 350 more meters. How many meters did he run in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, we need to break it down into smaller parts and then combine the results.\n\n1. **Calculate the total distance Ken runs in the first part:**\n   - Ken runs 4 laps of 400 meters each.\n   - Total distance for the first part = \\( 4 \\text{ laps} \\times 400 \\text{ meters/lap} = 1600 \\text{ meters} \\).\n\n2. **Add the distance from the second part:**\n   - Ken runs an additional 350 meters.\n   - Total distance for the second part = \\( 350 \\text{ meters} \\).\n\n3. **Combine the results from both parts:**\n   - Total distance = \\( 1600 \\text{ meters} + 350 \\text{ meters} = 1950 \\text{ meters} \\).\n\nTherefore, Ken runs a total of 1950 meters.\n\n**Final answer: 1950**",
+  "time_s": 29.1
+ },
+ {
+  "tag": "test-C0-T1",
+  "prompt": "Problem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The library originally had 4 shelves * 18 books per shelf = 72 books.\nAfter removing 13 books, there are 72 books - 13 books = 59 books left.\n\nFinal answer: 59",
+  "time_s": 10.1
+ },
+ {
+  "tag": "test-C0-T2",
+  "prompt": "Problem: A hall is set up with 9 rows of 7 chairs. Then 5 chairs are removed because they are broken. How many chairs remain?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The hall initially has 9 rows of 7 chairs each, which means there are 9 * 7 = 63 chairs in total. After removing 5 broken chairs, the number of remaining chairs is 63 - 5 = 58. Therefore, the final answer is 58.",
+  "time_s": 12.9
+ },
+ {
+  "tag": "test-C0-T3",
+  "prompt": "Problem: A farmer collects 120 eggs and packs them into cartons of 12 eggs each. He sells 7 cartons. How many cartons are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "The farmer initially has 120 eggs. He packs them into cartons of 12 eggs each, so the number of cartons he has is 120 / 12 = 10 cartons. After selling 7 cartons, the number of cartons left is 10 - 7 = 3 cartons. Therefore, the final answer is 3.",
+  "time_s": 15.1
+ },
+ {
+  "tag": "test-C0-T4",
+  "prompt": "Problem: A class has 28 students and 4 students are absent today. Each student who is present gets 3 stickers. How many stickers are handed out?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find out how many stickers are handed out, we need to follow these steps:\n\n1. Determine the number of students present.\n2. Calculate the total number of stickers handed out based on the number of students present.\n\nStep 1: Calculate the number of students present.\nTotal students in the class = 28\nStudents absent = 4\nStudents present = Total students - Students absent\nStudents present = 28 - 4 = 24\n\nStep 2: Calculate the total number of stickers handed out.\nEach student who is present gets 3 stickers.\nTotal stickers = Students present × Stickers per student\nTotal stickers = 24 × 3 = 72\n\nTherefore, the final answer is: Final answer: 72",
+  "time_s": 23.0
+ },
+ {
+  "tag": "test-C0-T5",
+  "prompt": "Problem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the total distance traveled by the train, we need to calculate the distance covered during the first part of the journey and then add the distance covered during the second part of the journey.\n\nFirst, we calculate the distance covered during the first part of the journey:\n\\[ \\text{Distance}_1 = \\text{Speed}_1 \\times \\text{Time}_1 = 45 \\, \\text{km/h} \\times 3 \\, \\text{hours} = 135 \\, \\text{km} \\]\n\nNext, we add the distance covered during the second part of the journey:\n\\[ \\text{Distance}_2 = 20 \\, \\text{km} \\]\n\nNow, we add the two distances together to find the total distance traveled:\n\\[ \\text{Total Distance} = \\text{Distance}_1 + \\text{Distance}_2 = 135 \\, \\text{km} + 20 \\, \\text{km} = 155 \\, \\text{km} \\]",
+  "time_s": 29.8
+ },
+ {
+  "tag": "test-C0-T6",
+  "prompt": "Problem: Mia saves 250 coins every week for 4 weeks. She then spends 375 coins. How many coins does she have left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find out how many coins Mia has left, we need to follow these steps:\n\n1. Calculate the total number of coins Mia saves in 4 weeks.\n2. Subtract the number of coins she spends from the total number of coins saved.\n\nFirst, we calculate the total number of coins saved:\n\\[ 250 \\text{ coins/week} \\times 4 \\text{ weeks} = 1000 \\text{ coins} \\]\n\nNext, we subtract the number of coins she spends:\n\\[ 1000 \\text{ coins} - 375 \\text{ coins} = 625 \\text{ coins} \\]\n\nSo, Mia has 625 coins left.",
+  "time_s": 22.2
+ },
+ {
+  "tag": "test-C0-T7",
+  "prompt": "Problem: A theater has 15 rows with 16 seats in each row. At a show, 37 seats are empty. How many seats are occupied?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find out how many seats are occupied, we first need to calculate the total number of seats in the theater and then subtract the number of empty seats.\n\nThe total number of seats in the theater is:\n\\[ 15 \\text{ rows} \\times 16 \\text{ seats per row} = 240 \\text{ seats} \\]\n\nGiven that 37 seats are empty, the number of occupied seats is:\n\\[ 240 \\text{ seats} - 37 \\text{ empty seats} = 203 \\text{ occupied seats} \\]\n\nTherefore, the final answer is:\n\\[ \\text{Final answer: 203} \\]",
+  "time_s": 19.7
+ },
+ {
+  "tag": "test-C0-T8",
+  "prompt": "Problem: A water tank holds 500 liters. In the morning 125 liters are used and in the afternoon 175 liters are used. How many liters are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: 200 liters",
+  "time_s": 6.5
+ },
+ {
+  "tag": "test-C0-T9",
+  "prompt": "Problem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "First, calculate the total number of batteries in the store:\n\n\\[ 6 \\text{ packs} \\times 8 \\text{ batteries per pack} = 48 \\text{ batteries} \\]\n\nNext, subtract the number of batteries bought by the customer from the total number of batteries:\n\n\\[ 48 \\text{ batteries} - 19 \\text{ batteries} = 29 \\text{ batteries} \\]\n\nTherefore, the final answer is:\n\n\\[ \\text{Final answer: 29} \\]",
+  "time_s": 15.9
+ },
+ {
+  "tag": "test-C0-T10",
+  "prompt": "Problem: A party has 8 pizzas cut into 8 slices each. The guests eat 41 slices. How many slices are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Final answer: 3",
+  "time_s": 6.0
+ },
+ {
+  "tag": "test-C0-T11",
+  "prompt": "Problem: A school has three grades with 120, 115 and 90 students. Today 17 students are absent. How many students are present today?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the number of students present today, we first need to calculate the total number of students in the school and then subtract the number of absent students.\n\nTotal number of students in the school:\n\\[ 120 + 115 + 90 = 325 \\]\n\nNumber of students absent today:\n\\[ 17 \\]\n\nNumber of students present today:\n\\[ 325 - 17 = 308 \\]\n\nFinal answer: 308",
+  "time_s": 17.2
+ },
+ {
+  "tag": "test-C0-T12",
+  "prompt": "Problem: A rectangular garden is 12 meters long and 9 meters wide. A path uses up 18 square meters of its area. How many square meters are left for planting?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the area left for planting, we first need to calculate the total area of the garden and then subtract the area used by the path.\n\nThe area of the garden is given by the formula:\n\\[ \\text{Area of the garden} = \\text{length} \\times \\text{width} \\]\n\\[ \\text{Area of the garden} = 12 \\, \\text{meters} \\times 9 \\, \\text{meters} = 108 \\, \\text{square meters} \\]\n\nThe area used by the path is given as 18 square meters.\n\nThe area left for planting is:\n\\[ \\text{Area left for planting} = \\text{Area of the garden} - \\text{Area used by the path} \\]\n\\[ \\text{Area left for planting} = 108 \\, \\text{square meters} - 18 \\, \\text{square meters} = 90 \\, \\text{square meters} \\]\n\nTherefore, the final answer is:\n\\[",
+  "time_s": 27.3
+ },
+ {
+  "tag": "test-C1-T1",
+  "prompt": "Let's think step by step.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. The library has 4 shelves with 18 books on each shelf.\n   - Total number of books initially = 4 shelves * 18 books per shelf = 72 books\n\n2. A librarian removes 13 books.\n   - Number of books left = Total number of books initially - Number of books removed\n   - Number of books left = 72 books - 13 books = 59 books\n\nFinal answer: 59 books",
+  "time_s": 16.2
+ },
+ {
+  "tag": "test-C1-T2",
+  "prompt": "Let's think step by step.\n\nProblem: A hall is set up with 9 rows of 7 chairs. Then 5 chairs are removed because they are broken. How many chairs remain?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the number of chairs remaining, we can follow these steps:\n\n1. Calculate the total number of chairs initially set up.\n2. Subtract the number of broken chairs from the total number of chairs.\n\nStep 1: Calculate the total number of chairs initially set up.\nThere are 9 rows of 7 chairs each, so the total number of chairs is:\n\\[ 9 \\times 7 = 63 \\]\n\nStep 2: Subtract the number of broken chairs from the total number of chairs.\nThere are 5 broken chairs, so the number of remaining chairs is:\n\\[ 63 - 5 = 58 \\]\n\nTherefore, the final answer is:\n\\[ \\text{Final answer: 58} \\]",
+  "time_s": 22.3
+ },
+ {
+  "tag": "test-C1-T3",
+  "prompt": "Let's think step by step.\n\nProblem: A farmer collects 120 eggs and packs them into cartons of 12 eggs each. He sells 7 cartons. How many cartons are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break down the problem step by step:\n\n1. The farmer collects 120 eggs.\n2. He packs these eggs into cartons of 12 eggs each.\n3. To find out how many cartons he has, we divide the total number of eggs by the number of eggs per carton:\n   \\[\n   \\frac{120 \\text{ eggs}}{12 \\text{ eggs/carton}} = 10 \\text{ cartons}\n   \\]\n4. He sells 7 cartons.\n5. To find out how many cartons are left, we subtract the number of cartons sold from the total number of cartons:\n   \\[\n   10 \\text{ cartons} - 7 \\text{ cartons} = 3 \\text{ cartons}\n   \\]\n\nFinal answer: 3 cartons are left.",
+  "time_s": 24.6
+ },
+ {
+  "tag": "test-C1-T4",
+  "prompt": "Let's think step by step.\n\nProblem: A class has 28 students and 4 students are absent today. Each student who is present gets 3 stickers. How many stickers are handed out?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Step 1: Determine the number of students present.\nTotal students = 28\nAbsent students = 4\nPresent students = Total students - Absent students\nPresent students = 28 - 4 = 24\n\nStep 2: Calculate the total number of stickers handed out.\nEach present student gets 3 stickers.\nTotal stickers = Present students * Stickers per student\nTotal stickers = 24 * 3 = 72\n\nFinal answer: 72",
+  "time_s": 16.2
+ },
+ {
+  "tag": "test-C1-T5",
+  "prompt": "Let's think step by step.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the total distance traveled by the train, we need to break down the problem into two parts: the distance traveled at the initial speed and the distance traveled at the increased speed.\n\n1. **Distance traveled at the initial speed:**\n   - The train travels at 45 kilometers per hour for 3 hours.\n   - Distance = Speed × Time\n   - Distance = 45 km/h × 3 h = 135 kilometers\n\n2. **Distance traveled at the increased speed:**\n   - The train then travels an additional 20 kilometers.\n\n3. **Total distance traveled:**\n   - Total distance = Distance at initial speed + Distance at increased speed\n   - Total distance = 135 kilometers + 20 kilometers = 155 kilometers\n\nTherefore, the final answer is: Final answer: 155 kilometers.",
+  "time_s": 26.1
+ },
+ {
+  "tag": "test-C1-T6",
+  "prompt": "Let's think step by step.\n\nProblem: Mia saves 250 coins every week for 4 weeks. She then spends 375 coins. How many coins does she have left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break down the problem step by step:\n\n1. Mia saves 250 coins every week for 4 weeks.\n   - Total coins saved = 250 coins/week × 4 weeks = 1000 coins\n\n2. Mia spends 375 coins.\n   - Coins left after spending = Total coins saved - Coins spent = 1000 coins - 375 coins = 625 coins\n\nFinal answer: 625 coins",
+  "time_s": 16.8
+ },
+ {
+  "tag": "test-C1-T7",
+  "prompt": "Let's think step by step.\n\nProblem: A theater has 15 rows with 16 seats in each row. At a show, 37 seats are empty. How many seats are occupied?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find out how many seats are occupied, we need to follow these steps:\n\n1. Calculate the total number of seats in the theater.\n2. Subtract the number of empty seats from the total number of seats.\n\nStep 1: Calculate the total number of seats.\nThe theater has 15 rows with 16 seats in each row. So, the total number of seats is:\n\\[ 15 \\text{ rows} \\times 16 \\text{ seats per row} = 240 \\text{ seats} \\]\n\nStep 2: Subtract the number of empty seats from the total number of seats.\nThere are 37 empty seats, so the number of occupied seats is:\n\\[ 240 \\text{ seats} - 37 \\text{ empty seats} = 203 \\text{ occupied seats} \\]\n\nTherefore, the final answer is:\n\\[ \\text{Final answer: 203} \\]",
+  "time_s": 34.2
+ },
+ {
+  "tag": "test-C1-T8",
+  "prompt": "Let's think step by step.\n\nProblem: A water tank holds 500 liters. In the morning 125 liters are used and in the afternoon 175 liters are used. How many liters are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. The water tank initially holds 500 liters.\n2. In the morning, 125 liters are used.\n3. In the afternoon, 175 liters are used.\n\nNow, let's calculate the total amount of water used:\n\nMorning usage: 125 liters\nAfternoon usage: 175 liters\n\nTotal usage = 125 liters + 175 liters = 300 liters\n\nNow, subtract the total usage from the initial amount:\n\nInitial amount: 500 liters\nTotal usage: 300 liters\n\nRemaining amount = 500 liters - 300 liters = 200 liters\n\nFinal answer: 200 liters",
+  "time_s": 24.8
+ },
+ {
+  "tag": "test-C1-T9",
+  "prompt": "Let's think step by step.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. The store has 6 packs with 8 batteries in each pack.\n   - Total number of batteries = 6 packs * 8 batteries/pack = 48 batteries\n\n2. A customer buys 19 batteries.\n   - Batteries left = Total number of batteries - Batteries bought\n   - Batteries left = 48 batteries - 19 batteries = 29 batteries\n\nFinal answer: 29 batteries are left.",
+  "time_s": 15.8
+ },
+ {
+  "tag": "test-C1-T10",
+  "prompt": "Let's think step by step.\n\nProblem: A party has 8 pizzas cut into 8 slices each. The guests eat 41 slices. How many slices are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break it down step by step:\n\n1. There are 8 pizzas, and each pizza is cut into 8 slices. So, the total number of slices is:\n   \\[\n   8 \\text{ pizzas} \\times 8 \\text{ slices per pizza} = 64 \\text{ slices}\n   \\]\n\n2. The guests eat 41 slices. To find out how many slices are left, we subtract the number of slices eaten from the total number of slices:\n   \\[\n   64 \\text{ slices} - 41 \\text{ slices eaten} = 23 \\text{ slices left}\n   \\]\n\nTherefore, the final answer is:\n\\[\n\\text{Final answer: 23}\n\\]",
+  "time_s": 22.2
+ },
+ {
+  "tag": "test-C1-T11",
+  "prompt": "Let's think step by step.\n\nProblem: A school has three grades with 120, 115 and 90 students. Today 17 students are absent. How many students are present today?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the number of students present today, we need to follow these steps:\n\n1. Calculate the total number of students in the school.\n2. Subtract the number of absent students from the total number of students.\n\nFirst, let's calculate the total number of students in the school:\n- Grade 1: 120 students\n- Grade 2: 115 students\n- Grade 3: 90 students\n\nTotal number of students = 120 + 115 + 90 = 325 students\n\nNext, we subtract the number of absent students from the total number of students:\n- Total number of students = 325\n- Number of absent students = 17\n\nNumber of students present today = 325 - 17 = 308\n\nTherefore, the final answer is: Final answer: 308",
+  "time_s": 24.7
+ },
+ {
+  "tag": "test-C1-T12",
+  "prompt": "Let's think step by step.\n\nProblem: A rectangular garden is 12 meters long and 9 meters wide. A path uses up 18 square meters of its area. How many square meters are left for planting?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the area left for planting, we need to follow these steps:\n\n1. Calculate the total area of the garden.\n2. Subtract the area used by the path from the total area.\n\nFirst, calculate the total area of the garden:\n\\[ \\text{Total area} = \\text{length} \\times \\text{width} = 12 \\, \\text{meters} \\times 9 \\, \\text{meters} = 108 \\, \\text{square meters} \\]\n\nNext, subtract the area used by the path:\n\\[ \\text{Area left for planting} = \\text{Total area} - \\text{Area used by the path} = 108 \\, \\text{square meters} - 18 \\, \\text{square meters} = 90 \\, \\text{square meters} \\]\n\nTherefore, the final answer is:\n\\[ \\text{Final answer: } 90 \\, \\text{square meters} \\]",
+  "time_s": 29.1
+ },
+ {
+  "tag": "test-C2-T1",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, let's break it down into steps:\n\n1. Calculate the total number of books initially in the library:\n   - There are 4 shelves.\n   - Each shelf has 18 books.\n   - Total number of books = 4 shelves * 18 books per shelf = 72 books\n\n2. Subtract the number of books removed by the librarian:\n   - The librarian removed 13 books.\n   - Number of books left = Total number of books - Number of books removed = 72 books - 13 books = 59 books\n\nTherefore, the final answer is: Final answer: 59.",
+  "time_s": 19.1
+ },
+ {
+  "tag": "test-C2-T2",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A hall is set up with 9 rows of 7 chairs. Then 5 chairs are removed because they are broken. How many chairs remain?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, let's break it down step by step:\n\n1. First, calculate the total number of chairs in the hall:\n   - There are 9 rows of 7 chairs each.\n   - So, the total number of chairs is \\( 9 \\times 7 = 63 \\).\n\n2. Next, account for the 5 broken chairs that need to be removed:\n   - Subtract the 5 broken chairs from the total number of chairs.\n   - This gives us \\( 63 - 5 = 58 \\).\n\nTherefore, the final answer is: Final answer: 58.",
+  "time_s": 18.1
+ },
+ {
+  "tag": "test-C2-T3",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A farmer collects 120 eggs and packs them into cartons of 12 eggs each. He sells 7 cartons. How many cartons are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break this down step by step:\n\n1. The farmer collects 120 eggs.\n2. He packs these eggs into cartons of 12 eggs each.\n3. To find out how many cartons he has, we divide the total number of eggs by the number of eggs per carton:\n   \\[\n   \\frac{120 \\text{ eggs}}{12 \\text{ eggs/carton}} = 10 \\text{ cartons}\n   \\]\n4. The farmer sells 7 cartons.\n5. To find out how many cartons are left, we subtract the number of cartons sold from the total number of cartons:\n   \\[\n   10 \\text{ cartons} - 7 \\text{ cartons} = 3 \\text{ cartons}\n   \\]\n\nFinal answer: 3 cartons are left.",
+  "time_s": 28.0
+ },
+ {
+  "tag": "test-C2-T4",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A class has 28 students and 4 students are absent today. Each student who is present gets 3 stickers. How many stickers are handed out?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, let's break it down step by step:\n\n1. First, we need to find out how many students are present. We know there are 28 students in total and 4 students are absent. So, the number of students present is:\n   \\[\n   28 - 4 = 24\n   \\]\n\n2. Each student who is present gets 3 stickers. Since there are 24 students present, the total number of stickers handed out is:\n   \\[\n   24 \\times 3 = 72\n   \\]\n\nTherefore, the final answer is:\n\\[\n\\text{Final answer: 72}\n\\]",
+  "time_s": 22.1
+ },
+ {
+  "tag": "test-C2-T5",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, we need to break it down into two parts: the distance traveled at the initial speed and the distance traveled at the increased speed.\n\n1. **Distance traveled at the initial speed:**\n   - Speed: 45 kilometers per hour\n   - Time: 3 hours\n   - Distance = Speed × Time = 45 km/h × 3 h = 135 kilometers\n\n2. **Distance traveled at the increased speed:**\n   - Distance: 20 kilometers\n\n3. **Total distance traveled:**\n   - Total distance = Distance at initial speed + Distance at increased speed\n   - Total distance = 135 kilometers + 20 kilometers = 155 kilometers\n\nTherefore, the final answer is: Final answer: 155 kilometers.",
+  "time_s": 22.2
+ },
+ {
+  "tag": "test-C2-T6",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: Mia saves 250 coins every week for 4 weeks. She then spends 375 coins. How many coins does she have left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, let's break it down into steps:\n\n1. **Calculate the total number of coins Mia saves:**\n   Mia saves 250 coins every week for 4 weeks.\n   \\[\n   \\text{Total coins saved} = 250 \\text{ coins/week} \\times 4 \\text{ weeks} = 1000 \\text{ coins}\n   \\]\n\n2. **Subtract the coins Mia spends:**\n   Mia spends 375 coins.\n   \\[\n   \\text{Coins left} = 1000 \\text{ coins} - 375 \\text{ coins} = 625 \\text{ coins}\n   \\]\n\nTherefore, the final answer is:\n\\[\n\\boxed{625}\n\\]",
+  "time_s": 23.5
+ },
+ {
+  "tag": "test-C2-T7",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A theater has 15 rows with 16 seats in each row. At a show, 37 seats are empty. How many seats are occupied?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find out how many seats are occupied, we need to follow these steps:\n\n1. Calculate the total number of seats in the theater.\n2. Subtract the number of empty seats from the total number of seats.\n\nStep 1: Calculate the total number of seats in the theater.\nThe theater has 15 rows with 16 seats in each row. So, the total number of seats is:\n\\[ 15 \\text{ rows} \\times 16 \\text{ seats per row} = 240 \\text{ seats} \\]\n\nStep 2: Subtract the number of empty seats from the total number of seats.\nThere are 37 empty seats, so the number of occupied seats is:\n\\[ 240 \\text{ seats} - 37 \\text{ empty seats} = 203 \\text{ occupied seats} \\]\n\nTherefore, the final answer is:\n\\[ \\text{Final answer: 203} \\]",
+  "time_s": 25.8
+ },
+ {
+  "tag": "test-C2-T8",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A water tank holds 500 liters. In the morning 125 liters are used and in the afternoon 175 liters are used. How many liters are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find out how many liters are left in the water tank, we need to follow these steps:\n\n1. Start with the total amount of water in the tank: 500 liters.\n2. Subtract the amount used in the morning: 500 liters - 125 liters = 375 liters.\n3. Subtract the amount used in the afternoon: 375 liters - 175 liters = 200 liters.\n\nSo, the final answer is: Final answer: 200 liters.",
+  "time_s": 20.0
+ },
+ {
+  "tag": "test-C2-T9",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To solve this problem, let's break it down into steps:\n\n1. Calculate the total number of batteries in the store.\n   - There are 6 packs with 8 batteries in each pack.\n   - Total number of batteries = 6 packs * 8 batteries/pack = 48 batteries\n\n2. Subtract the number of batteries bought by the customer from the total number of batteries.\n   - The customer buys 19 batteries.\n   - Batteries left = Total number of batteries - Batteries bought = 48 - 19 = 29 batteries\n\nTherefore, the final answer is: Final answer: 29.",
+  "time_s": 21.5
+ },
+ {
+  "tag": "test-C2-T10",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A party has 8 pizzas cut into 8 slices each. The guests eat 41 slices. How many slices are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "Let's break this down step by step:\n\n1. There are 8 pizzas, and each pizza is cut into 8 slices. So, the total number of slices is:\n   8 pizzas * 8 slices per pizza = 64 slices\n\n2. The guests eat 41 slices. To find out how many slices are left, we subtract the number of slices eaten from the total number of slices:\n   64 slices - 41 slices = 23 slices\n\nTherefore, the final answer is: Final answer: 23 slices.",
+  "time_s": 18.2
+ },
+ {
+  "tag": "test-C2-T11",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A school has three grades with 120, 115 and 90 students. Today 17 students are absent. How many students are present today?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the number of students present today, we need to follow these steps:\n\n1. Calculate the total number of students in the school.\n2. Subtract the number of absent students from the total number of students.\n\nStep 1: Calculate the total number of students in the school.\n- Grade 1: 120 students\n- Grade 2: 115 students\n- Grade 3: 90 students\n\nTotal number of students = 120 + 115 + 90 = 325 students\n\nStep 2: Subtract the number of absent students from the total number of students.\n- Total number of students: 325\n- Number of absent students: 17\n\nNumber of students present = 325 - 17 = 308 students\n\nFinal answer: 308 students are present today.",
+  "time_s": 26.9
+ },
+ {
+  "tag": "test-C2-T12",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A rectangular garden is 12 meters long and 9 meters wide. A path uses up 18 square meters of its area. How many square meters are left for planting?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To find the area left for planting, we need to follow these steps:\n\n1. Calculate the total area of the garden.\n2. Subtract the area used by the path from the total area.\n\nStep 1: Calculate the total area of the garden.\nThe garden is a rectangle with a length of 12 meters and a width of 9 meters. The area of a rectangle is given by the formula:\n\\[ \\text{Area} = \\text{length} \\times \\text{width} \\]\nSo, the total area of the garden is:\n\\[ \\text{Total area} = 12 \\, \\text{meters} \\times 9 \\, \\text{meters} = 108 \\, \\text{square meters} \\]\n\nStep 2: Subtract the area used by the path from the total area.\nThe path uses up 18 square meters of the garden's area. So, the area left for planting is:\n\\[ \\text{Area left for planting} = \\text{Total area} - \\text{",
+  "time_s": 30.6
+ },
+ {
+  "tag": "sens-C0-100-T1",
+  "prompt": "Problem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "To find out how many books are left after the librarian removes 13 books, we can follow these steps:\n\n1. Calculate the total number of books initially in the library:\n   \\[\n   4 \\text{ shelves} \\times 18 \\text{ books per shelf} = 72 \\text{ books}\n   \\]\n\n2. Subtract the number of books removed by the librarian from the total number of books:\n   \\[\n   72 \\text{ books} - 13 \\text{ books} = 59 \\text{ books}\n   \\]\n\nSo, the final answer is:\n\\[\n\\text{Final answer: } 59\n\\]",
+  "time_s": 21.5
+ },
+ {
+  "tag": "sens-C0-100-T5",
+  "prompt": "Problem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Final answer: 125",
+  "time_s": 6.4
+ },
+ {
+  "tag": "sens-C0-100-T9",
+  "prompt": "Problem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "The store has 6 packs with 8 batteries in each pack, which totals 6 * 8 = 48 batteries. A customer buys 19 batteries, so the number of batteries left is 48 - 19 = 29. The final answer is 29.",
+  "time_s": 11.1
+ },
+ {
+  "tag": "sens-C0-101-T1",
+  "prompt": "Problem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Final answer: 55",
+  "time_s": 6.3
+ },
+ {
+  "tag": "sens-C0-101-T5",
+  "prompt": "Problem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Final answer: 125",
+  "time_s": 6.3
+ },
+ {
+  "tag": "sens-C0-101-T9",
+  "prompt": "Problem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "To determine the number of batteries left after the customer buys some, we can follow these steps:\n\n1. Calculate the total number of batteries the store initially has.\n2. Subtract the number of batteries the customer buys from the total number of batteries.\n\nLet's do the calculations:\n\n1. The store has 6 packs with 8 batteries in each pack, so the total number of batteries is:\n   \\[\n   6 \\text{ packs} \\times 8 \\text{ batteries/pack} = 48 \\text{ batteries}\n   \\]\n\n2. The customer buys 19 batteries, so the number of batteries left is:\n   \\[\n   48 \\text{ batteries} - 19 \\text{ batteries} = 29 \\text{ batteries}\n   \\]\n\nTherefore, the final answer is:\n\nFinal answer: 29",
+  "time_s": 24.3
+ },
+ {
+  "tag": "sens-C0-102-T1",
+  "prompt": "Problem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Final answer: 59",
+  "time_s": 7.4
+ },
+ {
+  "tag": "sens-C0-102-T5",
+  "prompt": "Problem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Final answer: 135",
+  "time_s": 7.4
+ },
+ {
+  "tag": "sens-C0-102-T9",
+  "prompt": "Problem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "To find out how many batteries are left after the customer buys 19 batteries, we need to follow these steps:\n\n1. Calculate the total number of batteries the store has initially.\n2. Subtract the number of batteries bought by the customer from the total number of batteries.\n\nFirst, calculate the total number of batteries:\n\\[ 6 \\text{ packs} \\times 8 \\text{ batteries per pack} = 48 \\text{ batteries} \\]\n\nNext, subtract the number of batteries bought by the customer:\n\\[ 48 \\text{ batteries} - 19 \\text{ batteries} = 29 \\text{ batteries} \\]\n\nSo, the number of batteries left is **29**.",
+  "time_s": 20.5
+ },
+ {
+  "tag": "sens-C0-103-T1",
+  "prompt": "Problem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "The final answer is: 58.",
+  "time_s": 6.9
+ },
+ {
+  "tag": "sens-C0-103-T5",
+  "prompt": "Problem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "To calculate the total distance traveled by the train, we need to first calculate the distance it traveled in the first 3 hours and then add the additional 20 kilometers.\n\nThe first part of the journey: 45 km/h × 3 hours = 135 km\n\nAdding the additional 20 km:\n\n135 km + 20 km = 155 km\n\nFinal answer: 155 km",
+  "time_s": 16.2
+ },
+ {
+  "tag": "sens-C0-103-T9",
+  "prompt": "Problem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "First, calculate the total number of batteries in the store:\n\n\\[ \\text{Total number of batteries} = 6 \\text{ packs} \\times 8 \\text{ batteries/pack} = 48 \\text{ batteries} \\]\n\nThen, subtract the number of batteries the customer bought:\n\n\\[ \\text{Batteries left} = 48 \\text{ batteries} - 19 \\text{ batteries} = 29 \\text{ batteries} \\]\n\nFinal answer: 29",
+  "time_s": 17.9
+ },
+ {
+  "tag": "sens-C0-104-T1",
+  "prompt": "Problem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "The final answer is 64.",
+  "time_s": 6.2
+ },
+ {
+  "tag": "sens-C0-104-T5",
+  "prompt": "Problem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "To calculate the total distance traveled by the train, we need to:\n\n1. Calculate the distance traveled in the first part of the journey:\n   - Speed: 45 kilometers per hour\n   - Time: 3 hours\n   - Distance = Speed * Time = 45 * 3 = 135 kilometers\n\n2. Add the distance traveled in the second part of the journey:\n   - Distance in the second part: 20 kilometers\n\n3. Total distance = Distance in the first part + Distance in the second part\n   - Total distance = 135 + 20 = 155 kilometers\n\nTherefore, the total distance traveled by the train is 155 kilometers.\n\nFinal answer: 155",
+  "time_s": 21.7
+ },
+ {
+  "tag": "sens-C0-104-T9",
+  "prompt": "Problem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "First, calculate the total number of batteries the store has:\n\n6 packs * 8 batteries per pack = 48 batteries\n\nThen, subtract the number of batteries the customer buys:\n\n48 batteries - 19 batteries = 29 batteries\n\nFinal answer: 29 batteries are left.",
+  "time_s": 12.0
+ },
+ {
+  "tag": "sens-C1-100-T1",
+  "prompt": "Let's think step by step.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "To solve this problem, let's break it down step by step:\n\n1. First, we need to find out how many books are on all the shelves combined. Since there are 4 shelves and 18 books on each shelf, we multiply the number of shelves by the number of books per shelf:\n   \\[\n   \\text{Total number of books} = 4 \\text{ shelves} \\times 18 \\text{ books/shelf} = 72 \\text{ books}\n   \\]\n\n2. Next, we need to account for the books that the librarian removes. The librarian removes 13 books, so we subtract this number from the total number of books:\n   \\[\n   \\text{Number of books left} = 72 \\text{ books} - 13 \\text{ books} = 59 \\text{ books}\n   \\]\n\nTherefore, the final answer is:\n\\[\n\\text{Final answer: } 59\n\\]",
+  "time_s": 32.8
+ },
+ {
+  "tag": "sens-C1-100-T5",
+  "prompt": "Let's think step by step.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "To find the total distance traveled by the train, we need to break down the problem into two parts:\n\n1. The train travels at a speed of 45 kilometers per hour for 3 hours.\n2. Then, it travels an additional 20 kilometers.\n\n**Step 1: Calculate the distance traveled at 45 km/h for 3 hours.**\nDistance = Speed × Time\nDistance at 45 km/h = 45 km/h × 3 hours = 135 kilometers\n\n**Step 2: Add the additional 20 kilometers traveled.**\nTotal distance = Distance at 45 km/h + Additional distance\nTotal distance = 135 km + 20 km = 155 kilometers\n\nTherefore, the train traveled a total of **155 kilometers**.",
+  "time_s": 23.9
+ },
+ {
+  "tag": "sens-C1-100-T9",
+  "prompt": "Let's think step by step.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "To solve this problem, let's break it down step by step:\n\n1. Calculate the total number of batteries initially available:\n   - There are 6 packs with 8 batteries in each pack.\n   - Total number of batteries = 6 packs × 8 batteries per pack = 48 batteries\n\n2. Determine how many batteries are used by the customer:\n   - The customer buys 19 batteries.\n\n3. Calculate the number of batteries left:\n   - Number of batteries left = Total number of batteries - Number of batteries used\n   - Number of batteries left = 48 batteries - 19 batteries = 29 batteries\n\nTherefore, the final answer is: Final answer: 29.",
+  "time_s": 20.9
+ },
+ {
+  "tag": "sens-C1-101-T1",
+  "prompt": "Let's think step by step.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "To find out how many books are left in the library after the librarian removes 13 books, we can follow these steps:\n\n1. Calculate the total number of books initially in the library:\n   \\[\n   \\text{Total books} = \\text{Number of shelves} \\times \\text{Books per shelf} = 4 \\times 18 = 72\n   \\]\n\n2. Subtract the number of books removed from the total number of books:\n   \\[\n   \\text{Books left} = \\text{Total books} - \\text{Books removed} = 72 - 13 = 59\n   \\]\n\nTherefore, the final answer is 'Final answer: 59'.",
+  "time_s": 22.5
+ },
+ {
+  "tag": "sens-C1-101-T5",
+  "prompt": "Let's think step by step.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "To determine the total distance traveled by the train, we need to break down the problem into two parts: the distance traveled at a constant speed and the additional distance traveled.\n\n1. The train travels at a constant speed of 45 kilometers per hour for 3 hours. To find the distance traveled during this time, we multiply the speed by the time:\n   \\[\n   \\text{Distance} = \\text{Speed} \\times \\text{Time} = 45 \\, \\text{km/h} \\times 3 \\, \\text{hours} = 135 \\, \\text{km}\n   \\]\n\n2. The train then travels an additional 20 kilometers.\n\nTo find the total distance traveled, we add the two distances together:\n   \\[\n   \\text{Total Distance} = 135 \\, \\text{km} + 20 \\, \\text{km} = 155 \\, \\text{km}\n   \\]\n\nTherefore, the final answer is:\n   \\[\n   \\text",
+  "time_s": 30.4
+ },
+ {
+  "tag": "sens-C1-101-T9",
+  "prompt": "Let's think step by step.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "To find the number of batteries left, we can follow these steps:\n\n1. Calculate the total number of batteries in the store initially.\n2. Subtract the number of batteries bought by the customer from the total number of batteries.\n\nLet's do the calculations:\n\n1. Total number of batteries initially:\n   \\[\n   6 \\text{ packs} \\times 8 \\text{ batteries per pack} = 48 \\text{ batteries}\n   \\]\n\n2. Batteries left after the customer buys 19:\n   \\[\n   48 \\text{ batteries} - 19 \\text{ batteries} = 29 \\text{ batteries}\n   \\]\n\nFinal answer: 29 batteries are left.",
+  "time_s": 23.2
+ },
+ {
+  "tag": "sens-C1-102-T1",
+  "prompt": "Let's think step by step.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Let's break this down step by step:\n\n1. The library has 4 shelves with 18 books on each shelf.\n   \\[\n   4 \\text{ shelves} \\times 18 \\text{ books per shelf} = 72 \\text{ books}\n   \\]\n\n2. A librarian removes 13 books from the shelves.\n   \\[\n   72 \\text{ books} - 13 \\text{ books} = 59 \\text{ books}\n   \\]\n\nSo, the final answer is:\n\\[\n\\text{Final answer: 59}\n\\]",
+  "time_s": 19.9
+ },
+ {
+  "tag": "sens-C1-102-T5",
+  "prompt": "Let's think step by step.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "To find the total distance traveled by the train, let's break it down into steps:\n\n1. **First part of the journey:**\n   - The train travels at 45 kilometers per hour.\n   - The train travels for 3 hours.\n\n   To calculate the distance covered in this part:\n   \\[\n   \\text{Distance} = \\text{Speed} \\times \\text{Time}\n   \\]\n   \\[\n   \\text{Distance}_1 = 45 \\, \\text{km/h} \\times 3 \\, \\text{hours} = 135 \\, \\text{km}\n   \\]\n\n2. **Second part of the journey:**\n   - The train travels 20 kilometers.\n\n   To calculate the distance covered in this part:\n   \\[\n   \\text{Distance}_2 = 20 \\, \\text{km}\n   \\]\n\n3. **Total distance traveled:**\n   - Add the distances from both parts of the journey:\n   \\[\n   \\text{Total Distance} = \\",
+  "time_s": 30.2
+ },
+ {
+  "tag": "sens-C1-102-T9",
+  "prompt": "Let's think step by step.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "Let's break this down step by step:\n\n1. First, we need to calculate the total number of batteries the store has. There are 6 packs with 8 batteries in each pack. So, we multiply:\n   \\[\n   6 \\text{ packs} \\times 8 \\text{ batteries per pack} = 48 \\text{ batteries}\n   \\]\n\n2. Next, we need to determine how many batteries are left after the customer buys 19 batteries. We subtract the number of batteries the customer bought from the total number of batteries:\n   \\[\n   48 \\text{ batteries} - 19 \\text{ batteries} = 29 \\text{ batteries}\n   \\]\n\nSo, the final answer is:\n\\[\n\\boxed{29}\n\\]",
+  "time_s": 25.5
+ },
+ {
+  "tag": "sens-C1-103-T1",
+  "prompt": "Let's think step by step.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Let's break down the problem step by step:\n\n1. The library has 4 shelves with 18 books on each shelf.\n   - Number of books on all shelves: 4 shelves × 18 books per shelf = 72 books\n\n2. A librarian removes 13 books.\n   - Number of books left: 72 books - 13 books = 59 books\n\nFinal answer: 59 books.",
+  "time_s": 15.9
+ },
+ {
+  "tag": "sens-C1-103-T5",
+  "prompt": "Let's think step by step.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "To solve this problem, we need to break it down into two parts: the first part where the train travels 45 kilometers per hour for 3 hours, and the second part where the train travels an additional 20 kilometers.\n\n1. **First part:**\n   - Speed of the train: 45 kilometers per hour\n   - Time traveled: 3 hours\n   - Distance traveled in this part: \\( \\text{Speed} \\times \\text{Time} = 45 \\, \\text{km/h} \\times 3 \\, \\text{hours} = 135 \\, \\text{km} \\)\n\n2. **Second part:**\n   - Distance traveled in this part: 20 kilometers\n\n3. **Total distance traveled:**\n   - Total distance = Distance from first part + Distance from second part\n   - Total distance = 135 km + 20 km = 155 km\n\nSo, the final answer is:\n\n**Final answer: 155 kilometers**",
+  "time_s": 31.6
+ },
+ {
+  "tag": "sens-C1-103-T9",
+  "prompt": "Let's think step by step.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "Let's break down the problem step by step:\n\n1. Calculate the total number of batteries in the store:\n   - There are 6 packs of batteries.\n   - Each pack contains 8 batteries.\n   - Total number of batteries = 6 packs × 8 batteries/pack = 48 batteries\n\n2. The customer buys 19 batteries.\n3. To find out how many batteries are left, subtract the number of batteries bought from the total number of batteries available:\n   - Batteries left = Total number of batteries - Number of batteries bought\n   - Batteries left = 48 batteries - 19 batteries = 29 batteries\n\nTherefore, the final answer is: Final answer: 29.",
+  "time_s": 27.1
+ },
+ {
+  "tag": "sens-C1-104-T1",
+  "prompt": "Let's think step by step.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Let's break it down step by step:\n\n1. The library has 4 shelves with 18 books on each shelf.\n   - Total number of books initially = 4 shelves × 18 books/shelf = 72 books\n\n2. The librarian removes 13 books.\n   - Number of books left = Total number of books initially - 13 books removed\n   - Number of books left = 72 books - 13 books = 59 books\n\nFinal answer: 59 books.",
+  "time_s": 18.3
+ },
+ {
+  "tag": "sens-C1-104-T5",
+  "prompt": "Let's think step by step.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "To solve this problem step by step:\n\n1. First, calculate the distance traveled at 45 kilometers per hour for 3 hours:\n   \\[\n   \\text{Distance}_1 = \\text{Speed} \\times \\text{Time} = 45 \\, \\text{km/h} \\times 3 \\, \\text{h} = 135 \\, \\text{km}\n   \\]\n\n2. Next, add the additional 20 kilometers:\n   \\[\n   \\text{Total Distance} = \\text{Distance}_1 + \\text{Additional Distance} = 135 \\, \\text{km} + 20 \\, \\text{km} = 155 \\, \\text{km}\n   \\]\n\nTherefore, the total distance traveled by the train is 155 kilometers.\n\nFinal answer: 155",
+  "time_s": 25.7
+ },
+ {
+  "tag": "sens-C1-104-T9",
+  "prompt": "Let's think step by step.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "Let's break it down step by step:\n\n1. The store initially has 6 packs with 8 batteries in each pack.\n   - Total number of batteries = 6 packs * 8 batteries/pack = 48 batteries\n\n2. The customer buys 19 batteries.\n   - Batteries left after the purchase = Total batteries - Batteries bought\n     = 48 - 19 = 29 batteries\n\nFinal answer: 29 batteries are left.",
+  "time_s": 16.8
+ },
+ {
+  "tag": "sens-C2-100-T1",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Let's break it down step by step:\n\n1. First, we need to find out how many books are there on all the shelves. There are 4 shelves with 18 books on each shelf. So, we multiply 4 by 18:\n   \\( 4 \\times 18 = 72 \\) books.\n\n2. Now, a librarian removes 13 books from these shelves. We subtract 13 from the total number of books:\n   \\( 72 - 13 = 59 \\) books.\n\nSo, the final answer is: 59 books are left.",
+  "time_s": 20.0
+ },
+ {
+  "tag": "sens-C2-100-T5",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "To solve this problem, we need to calculate the total distance traveled by the train.\n\n1. **Distance traveled at 45 km/h for 3 hours:**\n   - Speed: 45 km/h\n   - Time: 3 hours\n   - Distance = Speed × Time = 45 km/h × 3 hours = 135 kilometers\n\n2. **Distance traveled after the first 3 hours:**\n   - Distance: 20 kilometers\n\n3. **Total distance traveled:**\n   - Total distance = Distance traveled at first speed + Distance traveled after first speed\n   - Total distance = 135 kilometers + 20 kilometers = 155 kilometers\n\nTherefore, the final answer is: **Final answer: 155 kilometers**",
+  "time_s": 25.5
+ },
+ {
+  "tag": "sens-C2-100-T9",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "Let's break this down step by step:\n\n1. Calculate the total number of batteries in the store:\n   - There are 6 packs with 8 batteries in each pack.\n   - Total batteries = 6 packs * 8 batteries/pack = 48 batteries\n\n2. The customer buys 19 batteries.\n   - Batteries left = Total batteries - Batteries bought = 48 batteries - 19 batteries = 29 batteries\n\nTherefore, the final answer is: 29 batteries.",
+  "time_s": 24.0
+ },
+ {
+  "tag": "sens-C2-101-T1",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Let's solve this step by step:\n\n1. First, we need to find out the total number of books on the shelves. There are 4 shelves with 18 books each. So, we multiply the number of shelves by the number of books per shelf:\n   4 shelves * 18 books per shelf = 72 books\n\n2. The librarian then removes 13 books. To find out how many books are left, we subtract the number of books removed from the total number of books:\n   72 books - 13 books = 59 books\n\nTherefore, the final answer is: Final answer: 59 books.",
+  "time_s": 21.5
+ },
+ {
+  "tag": "sens-C2-101-T5",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "To find out how many kilometers the train traveled in total, we need to break this down into steps:\n\n1. Calculate the distance traveled in the first part of the journey:\n   - The train travels 45 kilometers per hour for 3 hours.\n   - Distance = Speed × Time\n   - Distance = 45 km/h × 3 h = 135 kilometers\n\n2. Add the distance traveled in the second part of the journey:\n   - The train then travels an additional 20 kilometers.\n\n3. Add the distances from both parts to get the total distance:\n   - Total distance = Distance from first part + Distance from second part\n   - Total distance = 135 km + 20 km = 155 kilometers\n\nTherefore, the final answer is:\n\nFinal answer: 155 kilometers",
+  "time_s": 24.5
+ },
+ {
+  "tag": "sens-C2-101-T9",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "Let's solve this step by step:\n\n1. First, we need to find out the total number of batteries the store has.\n   - There are 6 packs with 8 batteries in each pack.\n   - Total number of batteries = 6 packs * 8 batteries/pack = 48 batteries\n\n2. Next, we need to determine how many batteries are left after the customer buys 19 batteries.\n   - Total number of batteries left = Total number of batteries - Number of batteries bought\n   - Number of batteries left = 48 batteries - 19 batteries = 29 batteries\n\nTherefore, the final answer is: Final answer: 29.",
+  "time_s": 21.0
+ },
+ {
+  "tag": "sens-C2-102-T1",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "To solve this problem, let's break it down step by step:\n\n1. First, calculate the total number of books in the library.\n   - There are 4 shelves with 18 books on each shelf.\n   - Total number of books = 4 shelves * 18 books per shelf = 72 books\n\n2. Next, subtract the number of books that were removed.\n   - The librarian removed 13 books.\n   - Number of books left = Total number of books - Number of books removed\n   - Number of books left = 72 books - 13 books = 59 books\n\nTherefore, the final answer is: Final answer: 59.",
+  "time_s": 21.4
+ },
+ {
+  "tag": "sens-C2-102-T5",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "To solve this problem, we need to calculate the distance traveled by the train in two parts and then add them together.\n\n**Step 1: Calculate the distance traveled in the first part**\n\nThe train travels at a speed of 45 kilometers per hour for 3 hours. \n\nDistance = Speed × Time\nDistance = 45 km/h × 3 hours\nDistance = 135 kilometers\n\n**Step 2: Calculate the distance traveled in the second part**\n\nThe train then travels an additional 20 kilometers.\n\nDistance = 20 kilometers\n\n**Step 3: Calculate the total distance**\n\nTotal distance = Distance from first part + Distance from second part\nTotal distance = 135 kilometers + 20 kilometers\nTotal distance = 155 kilometers\n\n**Final answer: 155 kilometers**",
+  "time_s": 24.4
+ },
+ {
+  "tag": "sens-C2-102-T9",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "To solve this problem, let's break it down step by step:\n\n1. Calculate the total number of batteries in the 6 packs.\n   - Each pack has 8 batteries.\n   - There are 6 packs.\n   - Total number of batteries = 6 packs × 8 batteries/pack = 48 batteries\n\n2. Subtract the number of batteries bought by the customer from the total number of batteries.\n   - The customer buys 19 batteries.\n   - Total batteries = 48\n   - Batteries left = 48 - 19 = 29 batteries\n\nFinal answer: 29 batteries are left.",
+  "time_s": 20.4
+ },
+ {
+  "tag": "sens-C2-103-T1",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "To find the number of books left after the librarian removes some, let's follow these steps:\n\n1. Calculate the total number of books initially in the library:\n   - There are 4 shelves, and each shelf has 18 books.\n   - So, the total number of books = 4 shelves * 18 books per shelf = 72 books.\n\n2. Subtract the number of books removed by the librarian:\n   - The librarian removes 13 books.\n   - So, the number of books left = 72 books - 13 books = 59 books.\n\nTherefore, the final answer is: 59 books.",
+  "time_s": 20.3
+ },
+ {
+  "tag": "sens-C2-103-T5",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "To find the total distance traveled by the train, we need to calculate the distance covered during the first part of the journey and then add the distance traveled in the second part.\n\n1. First, we calculate the distance traveled during the first 3 hours:\n   \\[\n   \\text{Distance}_1 = \\text{Speed} \\times \\text{Time} = 45 \\text{ km/h} \\times 3 \\text{ h} = 135 \\text{ km}\n   \\]\n\n2. Next, we add the additional distance traveled after the first part:\n   \\[\n   \\text{Distance}_2 = 20 \\text{ km}\n   \\]\n\n3. Finally, we add the two distances together to get the total distance:\n   \\[\n   \\text{Total Distance} = \\text{Distance}_1 + \\text{Distance}_2 = 135 \\text{ km} + 20 \\text{ km} = 155 \\text{ km}\n   \\]\n\nTherefore, the final answer",
+  "time_s": 31.2
+ },
+ {
+  "tag": "sens-C2-103-T9",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "To solve this problem, let's break it down into steps:\n\n1. **Calculate the total number of batteries:**\n   - There are 6 packs with 8 batteries in each pack.\n   - Therefore, the total number of batteries is \\( 6 \\times 8 = 48 \\).\n\n2. **Determine how many batteries are used:**\n   - The customer buys 19 batteries.\n\n3. **Calculate the number of batteries left:**\n   - Subtract the number of batteries used from the total number of batteries: \\( 48 - 19 = 29 \\).\n\nFinal answer: 29 batteries are left.",
+  "time_s": 23.2
+ },
+ {
+  "tag": "sens-C2-104-T1",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A library has 4 shelves with 18 books on each shelf. A librarian removes 13 books. How many books are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "To solve this problem step by step:\n\n1. First, calculate the total number of books on all 4 shelves:\n   - Each shelf has 18 books.\n   - There are 4 shelves.\n   - Total books = 18 books/shelf × 4 shelves = 72 books\n\n2. Next, subtract the number of books the librarian removes:\n   - The librarian removes 13 books.\n   - Books left = Total books - Removed books = 72 books - 13 books = 59 books\n\nTherefore, the final answer is:\nFinal answer: 59",
+  "time_s": 18.0
+ },
+ {
+  "tag": "sens-C2-104-T5",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A train travels 45 kilometers per hour for 3 hours and then travels 20 more kilometers. How many kilometers did it travel in total?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "To find the total distance traveled by the train, we need to calculate the distance traveled during the first part of the journey and then add the distance traveled during the second part of the journey.\n\n1. **First part of the journey:**\n   - Speed: 45 kilometers per hour\n   - Time: 3 hours\n   - Distance: Speed × Time\n   - Distance = 45 km/h × 3 h = 135 kilometers\n\n2. **Second part of the journey:**\n   - Distance: 20 kilometers\n\n3. **Total distance:**\n   - Distance in the first part + Distance in the second part\n   - Total distance = 135 kilometers + 20 kilometers = 155 kilometers\n\nFinal answer: 155 kilometers",
+  "time_s": 25.1
+ },
+ {
+  "tag": "sens-C2-104-T9",
+  "prompt": "Let's work this out in a step by step way to be sure we have the right answer.\n\nProblem: A store has 6 packs with 8 batteries in each pack. A customer buys 19 batteries. How many batteries are left?\nGive the final answer in the form 'Final answer: <number>'.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "To solve this problem step by step:\n\n1. Calculate the total number of batteries in the store:\n   - There are 6 packs with 8 batteries in each pack.\n   - Total batteries = 6 packs * 8 batteries/pack = 48 batteries\n\n2. Subtract the number of batteries bought by the customer:\n   - The customer buys 19 batteries.\n   - Bases left = Total batteries - Batteries bought = 48 - 19 = 29 batteries\n\nTherefore, the final answer is: Final answer: 29.",
+  "time_s": 18.7
+ }
+]

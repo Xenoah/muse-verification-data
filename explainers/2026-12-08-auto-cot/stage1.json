@@ -1,0 +1,138 @@
+{
+ "demos": [
+  {
+   "id": "D1",
+   "q": "Sara picked 23 apples in the morning and 18 apples in the afternoon. How many apples did she pick in all?",
+   "gold": "41",
+   "gen": "Sara picked 23 apples in the morning and 18 apples in the afternoon. To find the total number of apples she picked, we add the two amounts together:\n\n23 + 18 = 41\n\nTherefore, the answer is 41.",
+   "extracted": "41",
+   "correct": true,
+   "steps": 2,
+   "heuristic_pass": true,
+   "time_s": 11.9
+  },
+  {
+   "id": "D2",
+   "q": "A baker needs to bake 12 muffins. He has already baked 5 muffins. If each muffin takes 4 minutes to bake, how long will it take him to bake the rest?",
+   "gold": "28",
+   "gen": "The baker needs to bake 12 muffins in total and has already baked 5 muffins. So, he still needs to bake 12 - 5 = 7 muffins. Since each muffin takes 4 minutes to bake, it will take him 7 * 4 = 28 minutes to bake the rest. The answer is 28.",
+   "extracted": "28",
+   "correct": true,
+   "steps": 0,
+   "heuristic_pass": true,
+   "time_s": 13.7
+  },
+  {
+   "id": "D3",
+   "q": "There are 6 boxes. Each box holds 7 pencils. How many pencils are there in total?",
+   "gold": "42",
+   "gen": "To find the total number of pencils, we multiply the number of boxes by the number of pencils in each box. \n\nSo, 6 boxes * 7 pencils per box = 42 pencils in total.\n\nThe answer is 42.",
+   "extracted": "42",
+   "correct": true,
+   "steps": 2,
+   "heuristic_pass": true,
+   "time_s": 11.7
+  },
+  {
+   "id": "D4",
+   "q": "Nina uploaded 60 photos. She put 25 photos into one album and divided the rest equally into 5 albums. How many photos are in each of the 5 albums?",
+   "gold": "7",
+   "gen": "First, we need to determine how many photos Nina has left after putting 25 photos into one album. We do this by subtracting 25 from 60:\n\n\\[ 60 - 25 = 35 \\]\n\nNow, we need to divide the remaining 35 photos equally into 5 albums. We do this by dividing 35 by 5:\n\n\\[ 35 \\div 5 = 7 \\]\n\nSo, each of the 5 albums contains 7 photos. The answer is 7.",
+   "extracted": "7",
+   "correct": true,
+   "steps": 4,
+   "heuristic_pass": true,
+   "time_s": 27.3
+  },
+  {
+   "id": "D5",
+   "q": "Tom had 50 dollars. He bought 3 notebooks at 6 dollars each. How much money does he have left?",
+   "gold": "32",
+   "gen": "Tom initially had $50. He spent 3 notebooks at $6 each, so he spent 3 * $6 = $18. Therefore, he has $50 - $18 = $32 left. The answer is $32.",
+   "extracted": "32",
+   "correct": true,
+   "steps": 0,
+   "heuristic_pass": true,
+   "time_s": 12.7
+  },
+  {
+   "id": "D6",
+   "q": "A library has 148 fiction books and 96 non-fiction books. How many more fiction books than non-fiction books are there?",
+   "gold": "52",
+   "gen": "To find out how many more fiction books there are than non-fiction books, we need to subtract the number of non-fiction books from the number of fiction books.\n\nNumber of fiction books = 148\nNumber of non-fiction books = 96\n\nDifference = Number of fiction books - Number of non-fiction books\nDifference = 148 - 96\nDifference = 52\n\nThe answer is 52.",
+   "extracted": "52",
+   "correct": true,
+   "steps": 6,
+   "heuristic_pass": false,
+   "time_s": 15.8
+  },
+  {
+   "id": "D7",
+   "q": "A train travels 180 kilometers in 3 hours at a constant speed. How many kilometers does it travel in one hour?",
+   "gold": "60",
+   "gen": "The train travels 180 kilometers in 3 hours. To find out how many kilometers it travels in one hour, we divide the total distance by the number of hours:\n\n\\[ \\text{Distance per hour} = \\frac{180 \\text{ kilometers}}{3 \\text{ hours}} = 60 \\text{ kilometers per hour} \\]\n\nThe answer is 60.",
+   "extracted": "60",
+   "correct": true,
+   "steps": 2,
+   "heuristic_pass": true,
+   "time_s": 23.5
+  },
+  {
+   "id": "D8",
+   "q": "Jake read 15 pages on Monday and twice as many pages on Tuesday. How many pages did he read on Tuesday?",
+   "gold": "30",
+   "gen": "On Monday, Jake read 15 pages. On Tuesday, he read twice as many pages as on Monday, which means he read \\( 15 \\times 2 = 30 \\) pages. Therefore, the total number of pages Jake read on Tuesday is 30. The answer is 30.",
+   "extracted": "30",
+   "correct": true,
+   "steps": 0,
+   "heuristic_pass": true,
+   "time_s": 12.2
+  }
+ ],
+ "simdemos": [
+  {
+   "id": "S1",
+   "q": "A cook needs to boil 10 eggs. He has already boiled 4 eggs. If each egg takes 2 minutes to boil, how long will it take him to boil the rest?",
+   "gold": "12",
+   "gen": "The cook has already boiled 4 eggs, so he needs to boil 10 - 4 = 6 eggs left. Since each egg takes 2 minutes to boil, it will take him 6 * 2 = 12 minutes to boil the rest of the eggs. The answer is 12.",
+   "extracted": "12",
+   "correct": true,
+   "steps": 0,
+   "heuristic_pass": true,
+   "time_s": 12.8
+  },
+  {
+   "id": "S2",
+   "q": "A worker needs to pack 18 boxes. He has already packed 9 boxes. If each box takes 3 minutes to pack, how long will it take him to pack the rest?",
+   "gold": "27",
+   "gen": "The worker has already packed 9 boxes, so he needs to pack 18 - 9 = 9 boxes. Each box takes 3 minutes to pack, so it will take him 9 * 3 = 27 minutes to pack the rest. The answer is 27.",
+   "extracted": "27",
+   "correct": true,
+   "steps": 0,
+   "heuristic_pass": true,
+   "time_s": 13.1
+  },
+  {
+   "id": "S3",
+   "q": "A chef needs to cook 12 potatoes. He has already cooked 5 potatoes. If each potato takes 4 minutes to cook, how long will it take him to cook the rest?",
+   "gold": "28",
+   "gen": "The chef has already cooked 5 potatoes, so he needs to cook 12 - 5 = 7 potatoes. Since each potato takes 4 minutes to cook, it will take him 7 * 4 = 28 minutes to cook the rest. The answer is 28.",
+   "extracted": "28",
+   "correct": true,
+   "steps": 0,
+   "heuristic_pass": true,
+   "time_s": 14.1
+  },
+  {
+   "id": "S4",
+   "q": "A tailor needs to sew 20 buttons. He has already sewn 12 buttons. If each button takes 2 minutes to sew, how long will it take him to sew the rest?",
+   "gold": "16",
+   "gen": "The tailor needs to sew 20 buttons in total and has already sewn 12 buttons. So, he still needs to sew 20 - 12 = 8 buttons. Since each button takes 2 minutes to sew, the total time needed to sew the remaining buttons is 8 buttons * 2 minutes/button = 16 minutes. The answer is 16.",
+   "extracted": "16",
+   "correct": true,
+   "steps": 0,
+   "heuristic_pass": true,
+   "time_s": 14.1
+  }
+ ]
+}

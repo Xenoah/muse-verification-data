@@ -1,0 +1,59 @@
+T1 A WRONG extr None fmt False gold 2220
+T2 A WRONG extr None fmt False gold 90
+T3 A WRONG extr None fmt False gold 66
+T4 A WRONG extr None fmt False gold 10
+T5 A WRONG extr None fmt False gold 14
+T6 A WRONG extr None fmt False gold 64
+T7 A WRONG extr None fmt False gold 1200
+T8 A WRONG extr 24 fmt True gold 19
+T9 A WRONG extr None fmt False gold 47
+T10 A WRONG extr None fmt False gold 10
+T11 A WRONG extr None fmt False gold 14
+T12 A WRONG extr 12 fmt True gold 6
+T1 B WRONG extr None
+T1 REFLECT: In my previous attempt, I made a mistake by not correctly calculating the total cost of the packs of pencils. I should have calculated the total cost of the packs by multiplying the number of packs by
+T1 C OK extr 2220
+T2 B WRONG extr None
+T2 REFLECT: In my previous attempt, I made a mistake by not considering the time taken for the bus's journey. The bus travels 50 km in 1 hour, so the total time for the bus's journey is 1 hour. Therefore, the cor
+T2 C WRONG extr None
+T3 B OK extr 66
+T3 REFLECT: In my previous attempt, I made a mistake by not accounting for the fact that Ken initially had 5 boxes with 12 candies each, not 60 candies. I should have calculated the total number of candies Ken in
+T3 C WRONG extr None
+T4 B WRONG extr None
+T4 REFLECT: In my previous attempt, I made a mistake by directly converting the volume of the tank from liters to milliliters without first converting the volume of each cup from milliliters to milliliters. I sho
+T4 C WRONG extr None
+T5 B WRONG extr None
+T5 REFLECT: In my previous attempt, I made a mistake by not correctly calculating the total number of pages Sara plans to read. I incorrectly subtracted the appendix pages from the total pages instead of subtract
+T5 C WRONG extr None
+T6 B WRONG extr None
+T6 REFLECT: In my previous attempt, I made a mistake by not correctly identifying the relationship between the width and the length of the rectangle. I incorrectly calculated the length as 3 times the width inste
+T6 C WRONG extr None
+T7 B WRONG extr None
+T7 REFLECT: In my previous attempt, I made a mistake by not correctly applying the coupon to the total cost. Specifically, I should have subtracted the coupon amount from the total cost of the shirts before apply
+T7 C WRONG extr None
+T8 B WRONG extr None
+T8 REFLECT: The mistake in my previous attempt was not correctly accounting for the change in the number of blue pens after Lisa took them out. I should have subtracted the 5 blue pens from the total instead of l
+T8 C WRONG extr None
+T9 B OK extr 47
+T9 REFLECT: In my previous attempt, I made a mistake by not correctly calculating the total number of muffins made. I should have multiplied the number of trays by the number of muffins per tray, not the number o
+T9 C WRONG extr None
+T10 B WRONG extr None
+T10 REFLECT: In my previous attempt, I made a mistake by not considering the initial amount Yuki already has saved. I should have subtracted the initial savings from the total amount needed to buy the game instead
+T10 C WRONG extr None
+T11 B WRONG extr None
+T11 REFLECT: My previous attempt likely made a mistake by not correctly accounting for the damaged piece when calculating the usable length. Specifically, I should have subtracted the length of the damaged piece f
+T11 C WRONG extr None
+T12 B WRONG extr None
+T12 REFLECT: In my previous attempt, I made a mistake by assuming that the total number of students who are girls is half of the total number of students, which is incorrect. The correct approach is to first deter
+T12 C WRONG extr None
+T1 sens 100 A False B True C False
+T1 sens 101 A False B False C False
+T1 sens 102 A False B False C False
+T1 sens 103 A False B False C False
+T1 sens 104 A False B False C False
+T2 sens 100 A True B None C None
+T2 sens 101 A True B None C None
+T2 sens 102 A False B False C False
+T2 sens 103 A False B False C False
+T2 sens 104 A False B False C False
+DONE

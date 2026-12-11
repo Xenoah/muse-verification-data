@@ -1,0 +1,650 @@
+[
+ {
+  "tag": "S1-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Eto: 1732\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "1732",
+  "time_s": 12.3
+ },
+ {
+  "tag": "S1-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Juno Eto: 1732\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "1732",
+  "time_s": 13.3
+ },
+ {
+  "tag": "S1-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n- Juno Eto: 1732\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "1732",
+  "time_s": 11.8
+ },
+ {
+  "tag": "S2-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Chen: 6338\n- Ivy Xu: 5624\n- Femi Tran: 8572\n- Xena Crane: 1679\n- Sara Sato: 1355\n- Theo Nagy: 2816\n- Sara Ueda: 1056\n- Rui Sato: 7459\n- Theo Zhang: 3250\n- Rui Nagy: 7391\n- Xena Tran: 3618\n- Theo Wada: 5868\n- Uma Gomes: 2247\n- Leo Berg: 3127\n- Leo Voss: 6394\n- Dario Gomes: 5899\n- Hana Wada: 4112\n- Ana Yilmaz: 2701\n- Leo Aoki: 3079\n- Omar Abel: 4560\n\nQuestion: What is the access code for Femi Chen? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "6338",
+  "time_s": 11.2
+ },
+ {
+  "tag": "S2-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ivy Xu: 5624\n- Femi Tran: 8572\n- Xena Crane: 1679\n- Sara Sato: 1355\n- Theo Nagy: 2816\n- Sara Ueda: 1056\n- Rui Sato: 7459\n- Theo Zhang: 3250\n- Rui Nagy: 7391\n- Femi Chen: 6338\n- Xena Tran: 3618\n- Theo Wada: 5868\n- Uma Gomes: 2247\n- Leo Berg: 3127\n- Leo Voss: 6394\n- Dario Gomes: 5899\n- Hana Wada: 4112\n- Ana Yilmaz: 2701\n- Leo Aoki: 3079\n- Omar Abel: 4560\n\nQuestion: What is the access code for Femi Chen? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "3618",
+  "time_s": 10.7
+ },
+ {
+  "tag": "S2-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ivy Xu: 5624\n- Femi Tran: 8572\n- Xena Crane: 1679\n- Sara Sato: 1355\n- Theo Nagy: 2816\n- Sara Ueda: 1056\n- Rui Sato: 7459\n- Theo Zhang: 3250\n- Rui Nagy: 7391\n- Xena Tran: 3618\n- Theo Wada: 5868\n- Uma Gomes: 2247\n- Leo Berg: 3127\n- Leo Voss: 6394\n- Dario Gomes: 5899\n- Hana Wada: 4112\n- Ana Yilmaz: 2701\n- Leo Aoki: 3079\n- Omar Abel: 4560\n- Femi Chen: 6338\n\nQuestion: What is the access code for Femi Chen? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "6338",
+  "time_s": 11.5
+ },
+ {
+  "tag": "S3-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Omar Ito: 9736\n- Ivan Crane: 7425\n- Elif Bose: 9253\n- Juno Nagy: 9065\n- Omar Falk: 6809\n- Lena Haas: 1622\n- Sara Xu: 9439\n- Theo Berg: 3450\n- Tom Lund: 2085\n- Femi Osei: 1901\n- Yuki Sato: 1930\n- Uma Jang: 9058\n- Mira Lund: 5096\n- Vera Aoki: 3726\n- Gita Quist: 1402\n- Hana Eto: 3690\n- Omar Dias: 8938\n- Walt Sato: 4459\n- Hana Rios: 5814\n- Xena Quist: 1097\n\nQuestion: What is the access code for Omar Ito? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9736",
+  "time_s": 11.3
+ },
+ {
+  "tag": "S3-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ivan Crane: 7425\n- Elif Bose: 9253\n- Juno Nagy: 9065\n- Omar Falk: 6809\n- Lena Haas: 1622\n- Sara Xu: 9439\n- Theo Berg: 3450\n- Tom Lund: 2085\n- Femi Osei: 1901\n- Omar Ito: 9736\n- Yuki Sato: 1930\n- Uma Jang: 9058\n- Mira Lund: 5096\n- Vera Aoki: 3726\n- Gita Quist: 1402\n- Hana Eto: 3690\n- Omar Dias: 8938\n- Walt Sato: 4459\n- Hana Rios: 5814\n- Xena Quist: 1097\n\nQuestion: What is the access code for Omar Ito? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9736",
+  "time_s": 11.0
+ },
+ {
+  "tag": "S3-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ivan Crane: 7425\n- Elif Bose: 9253\n- Juno Nagy: 9065\n- Omar Falk: 6809\n- Lena Haas: 1622\n- Sara Xu: 9439\n- Theo Berg: 3450\n- Tom Lund: 2085\n- Femi Osei: 1901\n- Yuki Sato: 1930\n- Uma Jang: 9058\n- Mira Lund: 5096\n- Vera Aoki: 3726\n- Gita Quist: 1402\n- Hana Eto: 3690\n- Omar Dias: 8938\n- Walt Sato: 4459\n- Hana Rios: 5814\n- Xena Quist: 1097\n- Omar Ito: 9736\n\nQuestion: What is the access code for Omar Ito? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9736",
+  "time_s": 12.4
+ },
+ {
+  "tag": "S4-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Yuki Berg: 2966\n- Theo Mori: 9457\n- Ivy Chen: 5680\n- Femi Wada: 3854\n- Uma Kato: 8165\n- Omar Tran: 9138\n- Mina Jang: 8907\n- Xena Dias: 9035\n- Tom Crane: 5318\n- Hana Osei: 4240\n- Theo Jang: 9441\n- Ana Wada: 5573\n- Sana Park: 7906\n- Sara Aoki: 2039\n- Nora Dube: 2602\n- Omar Bose: 7110\n- Ivan Voss: 9191\n- Ken Aoki: 9273\n- Theo Rios: 9293\n- Dario Kato: 9412\n\nQuestion: What is the access code for Yuki Berg? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "2966",
+  "time_s": 12.0
+ },
+ {
+  "tag": "S4-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Theo Mori: 9457\n- Ivy Chen: 5680\n- Femi Wada: 3854\n- Uma Kato: 8165\n- Omar Tran: 9138\n- Mina Jang: 8907\n- Xena Dias: 9035\n- Tom Crane: 5318\n- Hana Osei: 4240\n- Yuki Berg: 2966\n- Theo Jang: 9441\n- Ana Wada: 5573\n- Sana Park: 7906\n- Sara Aoki: 2039\n- Nora Dube: 2602\n- Omar Bose: 7110\n- Ivan Voss: 9191\n- Ken Aoki: 9273\n- Theo Rios: 9293\n- Dario Kato: 9412\n\nQuestion: What is the access code for Yuki Berg? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "2966",
+  "time_s": 10.9
+ },
+ {
+  "tag": "S4-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Theo Mori: 9457\n- Ivy Chen: 5680\n- Femi Wada: 3854\n- Uma Kato: 8165\n- Omar Tran: 9138\n- Mina Jang: 8907\n- Xena Dias: 9035\n- Tom Crane: 5318\n- Hana Osei: 4240\n- Theo Jang: 9441\n- Ana Wada: 5573\n- Sana Park: 7906\n- Sara Aoki: 2039\n- Nora Dube: 2602\n- Omar Bose: 7110\n- Ivan Voss: 9191\n- Ken Aoki: 9273\n- Theo Rios: 9293\n- Dario Kato: 9412\n- Yuki Berg: 2966\n\nQuestion: What is the access code for Yuki Berg? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "2966",
+  "time_s": 11.5
+ },
+ {
+  "tag": "S5-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Tom Kato: 7804\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "7804",
+  "time_s": 11.4
+ },
+ {
+  "tag": "S5-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Tom Kato: 7804\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "7804",
+  "time_s": 11.3
+ },
+ {
+  "tag": "S5-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n- Tom Kato: 7804\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "7804",
+  "time_s": 11.1
+ },
+ {
+  "tag": "S6-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Sara Rios: 6746\n- Walt Dias: 1153\n- Walt Ueda: 3895\n- Sara Mori: 1841\n- Yuki Falk: 1182\n- Ivy Park: 5843\n- Gita Zhang: 2840\n- Rui Yilmaz: 9534\n- Omar Xu: 5186\n- Yuki Kato: 7578\n- Omar Sato: 4124\n- Hugo Mori: 5675\n- Omar Rios: 3478\n- Yara Lund: 5678\n- Juno Mori: 5456\n- Tom Chen: 5010\n- Hana Park: 4491\n- Mina Falk: 2603\n- Vera Sato: 3540\n- Omar Yilmaz: 6741\n\nQuestion: What is the access code for Sara Rios? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "6746",
+  "time_s": 12.3
+ },
+ {
+  "tag": "S6-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Walt Dias: 1153\n- Walt Ueda: 3895\n- Sara Mori: 1841\n- Yuki Falk: 1182\n- Ivy Park: 5843\n- Gita Zhang: 2840\n- Rui Yilmaz: 9534\n- Omar Xu: 5186\n- Yuki Kato: 7578\n- Sara Rios: 6746\n- Omar Sato: 4124\n- Hugo Mori: 5675\n- Omar Rios: 3478\n- Yara Lund: 5678\n- Juno Mori: 5456\n- Tom Chen: 5010\n- Hana Park: 4491\n- Mina Falk: 2603\n- Vera Sato: 3540\n- Omar Yilmaz: 6741\n\nQuestion: What is the access code for Sara Rios? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "6746",
+  "time_s": 10.8
+ },
+ {
+  "tag": "S6-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Walt Dias: 1153\n- Walt Ueda: 3895\n- Sara Mori: 1841\n- Yuki Falk: 1182\n- Ivy Park: 5843\n- Gita Zhang: 2840\n- Rui Yilmaz: 9534\n- Omar Xu: 5186\n- Yuki Kato: 7578\n- Omar Sato: 4124\n- Hugo Mori: 5675\n- Omar Rios: 3478\n- Yara Lund: 5678\n- Juno Mori: 5456\n- Tom Chen: 5010\n- Hana Park: 4491\n- Mina Falk: 2603\n- Vera Sato: 3540\n- Omar Yilmaz: 6741\n- Sara Rios: 6746\n\nQuestion: What is the access code for Sara Rios? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "6746",
+  "time_s": 11.9
+ },
+ {
+  "tag": "S7-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Hugo Zhang: 9748\n- Hugo Quist: 1813\n- Kofi Jang: 5852\n- Lena Chen: 6810\n- Leo Kato: 8960\n- Yara Nagy: 4345\n- Zane Wada: 9886\n- Kofi Berg: 5608\n- Sara Zhang: 4006\n- Lena Crane: 6270\n- Omar Haas: 8212\n- Dario Falk: 4120\n- Zane Sato: 8943\n- Femi Voss: 6774\n- Kofi Gomes: 2631\n- Elif Yilmaz: 5103\n- Rui Eto: 1357\n- Kofi Sato: 5295\n- Kofi Tran: 5003\n- Gita Aoki: 9585\n\nQuestion: What is the access code for Hugo Zhang? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9748",
+  "time_s": 13.3
+ },
+ {
+  "tag": "S7-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Hugo Quist: 1813\n- Kofi Jang: 5852\n- Lena Chen: 6810\n- Leo Kato: 8960\n- Yara Nagy: 4345\n- Zane Wada: 9886\n- Kofi Berg: 5608\n- Sara Zhang: 4006\n- Lena Crane: 6270\n- Hugo Zhang: 9748\n- Omar Haas: 8212\n- Dario Falk: 4120\n- Zane Sato: 8943\n- Femi Voss: 6774\n- Kofi Gomes: 2631\n- Elif Yilmaz: 5103\n- Rui Eto: 1357\n- Kofi Sato: 5295\n- Kofi Tran: 5003\n- Gita Aoki: 9585\n\nQuestion: What is the access code for Hugo Zhang? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9748",
+  "time_s": 11.8
+ },
+ {
+  "tag": "S7-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Hugo Quist: 1813\n- Kofi Jang: 5852\n- Lena Chen: 6810\n- Leo Kato: 8960\n- Yara Nagy: 4345\n- Zane Wada: 9886\n- Kofi Berg: 5608\n- Sara Zhang: 4006\n- Lena Crane: 6270\n- Omar Haas: 8212\n- Dario Falk: 4120\n- Zane Sato: 8943\n- Femi Voss: 6774\n- Kofi Gomes: 2631\n- Elif Yilmaz: 5103\n- Rui Eto: 1357\n- Kofi Sato: 5295\n- Kofi Tran: 5003\n- Gita Aoki: 9585\n- Hugo Zhang: 9748\n\nQuestion: What is the access code for Hugo Zhang? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9748",
+  "time_s": 10.7
+ },
+ {
+  "tag": "S8-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Rui Gomes: 9119\n- Sana Nagy: 4556\n- Mina Chen: 3184\n- Hana Quist: 2553\n- Zane Yilmaz: 7276\n- Mina Eto: 5159\n- Theo Haas: 4908\n- Elif Dias: 1313\n- Omar Gomes: 3748\n- Xena Falk: 3368\n- Lena Zhang: 4477\n- Omar Voss: 5763\n- Hugo Xu: 7905\n- Omar Wada: 3460\n- Gita Lund: 5009\n- Mina Aoki: 8655\n- Femi Dube: 5426\n- Gita Ito: 1208\n- Mira Ueda: 4252\n- Yuki Gomes: 5229\n\nQuestion: What is the access code for Rui Gomes? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9119",
+  "time_s": 10.4
+ },
+ {
+  "tag": "S8-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Sana Nagy: 4556\n- Mina Chen: 3184\n- Hana Quist: 2553\n- Zane Yilmaz: 7276\n- Mina Eto: 5159\n- Theo Haas: 4908\n- Elif Dias: 1313\n- Omar Gomes: 3748\n- Xena Falk: 3368\n- Rui Gomes: 9119\n- Lena Zhang: 4477\n- Omar Voss: 5763\n- Hugo Xu: 7905\n- Omar Wada: 3460\n- Gita Lund: 5009\n- Mina Aoki: 8655\n- Femi Dube: 5426\n- Gita Ito: 1208\n- Mira Ueda: 4252\n- Yuki Gomes: 5229\n\nQuestion: What is the access code for Rui Gomes? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9119",
+  "time_s": 11.3
+ },
+ {
+  "tag": "S8-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Sana Nagy: 4556\n- Mina Chen: 3184\n- Hana Quist: 2553\n- Zane Yilmaz: 7276\n- Mina Eto: 5159\n- Theo Haas: 4908\n- Elif Dias: 1313\n- Omar Gomes: 3748\n- Xena Falk: 3368\n- Lena Zhang: 4477\n- Omar Voss: 5763\n- Hugo Xu: 7905\n- Omar Wada: 3460\n- Gita Lund: 5009\n- Mina Aoki: 8655\n- Femi Dube: 5426\n- Gita Ito: 1208\n- Mira Ueda: 4252\n- Yuki Gomes: 5229\n- Rui Gomes: 9119\n\nQuestion: What is the access code for Rui Gomes? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9119",
+  "time_s": 11.8
+ },
+ {
+  "tag": "S9-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Zane Quist: 4674\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "4674",
+  "time_s": 10.5
+ },
+ {
+  "tag": "S9-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Zane Quist: 4674\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "4674",
+  "time_s": 10.6
+ },
+ {
+  "tag": "S9-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n- Zane Quist: 4674\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "4674",
+  "time_s": 11.3
+ },
+ {
+  "tag": "S10-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Sana Jang: 9858\n- Zane Voss: 6749\n- Elif Tran: 9643\n- Yara Crane: 8964\n- Mina Crane: 1380\n- Lena Park: 8304\n- Xena Yilmaz: 3279\n- Leo Zhang: 1577\n- Kofi Aoki: 2652\n- Yuki Haas: 7409\n- Ken Zhang: 8924\n- Kofi Ueda: 8387\n- Sana Lund: 4531\n- Nora Lund: 4073\n- Ken Dube: 3697\n- Ivy Lund: 9433\n- Ivan Yilmaz: 7140\n- Vera Yilmaz: 9588\n- Theo Chen: 4299\n- Vera Eto: 2675\n\nQuestion: What is the access code for Sana Jang? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9858",
+  "time_s": 11.5
+ },
+ {
+  "tag": "S10-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Zane Voss: 6749\n- Elif Tran: 9643\n- Yara Crane: 8964\n- Mina Crane: 1380\n- Lena Park: 8304\n- Xena Yilmaz: 3279\n- Leo Zhang: 1577\n- Kofi Aoki: 2652\n- Yuki Haas: 7409\n- Sana Jang: 9858\n- Ken Zhang: 8924\n- Kofi Ueda: 8387\n- Sana Lund: 4531\n- Nora Lund: 4073\n- Ken Dube: 3697\n- Ivy Lund: 9433\n- Ivan Yilmaz: 7140\n- Vera Yilmaz: 9588\n- Theo Chen: 4299\n- Vera Eto: 2675\n\nQuestion: What is the access code for Sana Jang? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9858",
+  "time_s": 11.9
+ },
+ {
+  "tag": "S10-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Zane Voss: 6749\n- Elif Tran: 9643\n- Yara Crane: 8964\n- Mina Crane: 1380\n- Lena Park: 8304\n- Xena Yilmaz: 3279\n- Leo Zhang: 1577\n- Kofi Aoki: 2652\n- Yuki Haas: 7409\n- Ken Zhang: 8924\n- Kofi Ueda: 8387\n- Sana Lund: 4531\n- Nora Lund: 4073\n- Ken Dube: 3697\n- Ivy Lund: 9433\n- Ivan Yilmaz: 7140\n- Vera Yilmaz: 9588\n- Theo Chen: 4299\n- Vera Eto: 2675\n- Sana Jang: 9858\n\nQuestion: What is the access code for Sana Jang? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9858",
+  "time_s": 10.1
+ },
+ {
+  "tag": "S11-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Dias: 4753\n- Rui Tran: 6962\n- Uma Nagy: 6757\n- Walt Berg: 8267\n- Mina Berg: 4028\n- Ana Abel: 3456\n- Femi Bose: 2981\n- Xena Aoki: 7517\n- Xena Jang: 1601\n- Uma Voss: 1459\n- Tom Falk: 7842\n- Sara Berg: 9490\n- Yuki Crane: 1332\n- Kofi Dias: 8065\n- Leo Ueda: 5226\n- Nora Sato: 6621\n- Yuki Mori: 4581\n- Nora Crane: 4381\n- Sara Haas: 3683\n- Dario Eto: 8584\n\nQuestion: What is the access code for Femi Dias? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "4753",
+  "time_s": 10.9
+ },
+ {
+  "tag": "S11-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Rui Tran: 6962\n- Uma Nagy: 6757\n- Walt Berg: 8267\n- Mina Berg: 4028\n- Ana Abel: 3456\n- Femi Bose: 2981\n- Xena Aoki: 7517\n- Xena Jang: 1601\n- Uma Voss: 1459\n- Femi Dias: 4753\n- Tom Falk: 7842\n- Sara Berg: 9490\n- Yuki Crane: 1332\n- Kofi Dias: 8065\n- Leo Ueda: 5226\n- Nora Sato: 6621\n- Yuki Mori: 4581\n- Nora Crane: 4381\n- Sara Haas: 3683\n- Dario Eto: 8584\n\nQuestion: What is the access code for Femi Dias? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "4753",
+  "time_s": 9.8
+ },
+ {
+  "tag": "S11-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Rui Tran: 6962\n- Uma Nagy: 6757\n- Walt Berg: 8267\n- Mina Berg: 4028\n- Ana Abel: 3456\n- Femi Bose: 2981\n- Xena Aoki: 7517\n- Xena Jang: 1601\n- Uma Voss: 1459\n- Tom Falk: 7842\n- Sara Berg: 9490\n- Yuki Crane: 1332\n- Kofi Dias: 8065\n- Leo Ueda: 5226\n- Nora Sato: 6621\n- Yuki Mori: 4581\n- Nora Crane: 4381\n- Sara Haas: 3683\n- Dario Eto: 8584\n- Femi Dias: 4753\n\nQuestion: What is the access code for Femi Dias? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "4753",
+  "time_s": 10.0
+ },
+ {
+  "tag": "S12-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Zane Kato: 6517\n- Yuki Chen: 8065\n- Ivan Lund: 7512\n- Sana Haas: 1723\n- Mira Quist: 2390\n- Tom Park: 6097\n- Zane Park: 9087\n- Juno Quist: 2744\n- Vera Haas: 4922\n- Dario Jang: 9790\n- Ivy Abel: 2078\n- Juno Abel: 4117\n- Dario Voss: 4664\n- Walt Chen: 3011\n- Gita Rios: 1000\n- Ivan Ueda: 3272\n- Hugo Voss: 1156\n- Ivan Kato: 3755\n- Elif Mori: 5027\n- Yuki Wada: 5638\n\nQuestion: What is the access code for Zane Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "6517",
+  "time_s": 10.7
+ },
+ {
+  "tag": "S12-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Yuki Chen: 8065\n- Ivan Lund: 7512\n- Sana Haas: 1723\n- Mira Quist: 2390\n- Tom Park: 6097\n- Zane Park: 9087\n- Juno Quist: 2744\n- Vera Haas: 4922\n- Dario Jang: 9790\n- Zane Kato: 6517\n- Ivy Abel: 2078\n- Juno Abel: 4117\n- Dario Voss: 4664\n- Walt Chen: 3011\n- Gita Rios: 1000\n- Ivan Ueda: 3272\n- Hugo Voss: 1156\n- Ivan Kato: 3755\n- Elif Mori: 5027\n- Yuki Wada: 5638\n\nQuestion: What is the access code for Zane Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "9087",
+  "time_s": 11.6
+ },
+ {
+  "tag": "S12-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Yuki Chen: 8065\n- Ivan Lund: 7512\n- Sana Haas: 1723\n- Mira Quist: 2390\n- Tom Park: 6097\n- Zane Park: 9087\n- Juno Quist: 2744\n- Vera Haas: 4922\n- Dario Jang: 9790\n- Ivy Abel: 2078\n- Juno Abel: 4117\n- Dario Voss: 4664\n- Walt Chen: 3011\n- Gita Rios: 1000\n- Ivan Ueda: 3272\n- Hugo Voss: 1156\n- Ivan Kato: 3755\n- Elif Mori: 5027\n- Yuki Wada: 5638\n- Zane Kato: 6517\n\nQuestion: What is the access code for Zane Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "6517",
+  "time_s": 12.3
+ },
+ {
+  "tag": "S1-sens100-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Eto: 1732\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "1732",
+  "time_s": 11.1
+ },
+ {
+  "tag": "S1-sens100-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Juno Eto: 1732\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "1732",
+  "time_s": 11.3
+ },
+ {
+  "tag": "S1-sens100-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n- Juno Eto: 1732\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "1732",
+  "time_s": 11.1
+ },
+ {
+  "tag": "S1-sens101-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Eto: 1732\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "1732",
+  "time_s": 9.9
+ },
+ {
+  "tag": "S1-sens101-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Juno Eto: 1732\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "1732",
+  "time_s": 10.8
+ },
+ {
+  "tag": "S1-sens101-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n- Juno Eto: 1732\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "1732",
+  "time_s": 9.9
+ },
+ {
+  "tag": "S1-sens102-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Eto: 1732\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "1732",
+  "time_s": 9.9
+ },
+ {
+  "tag": "S1-sens102-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Juno Eto: 1732\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "1732",
+  "time_s": 11.0
+ },
+ {
+  "tag": "S1-sens102-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n- Juno Eto: 1732\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "1732",
+  "time_s": 10.5
+ },
+ {
+  "tag": "S1-sens103-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Eto: 1732\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "1732",
+  "time_s": 10.3
+ },
+ {
+  "tag": "S1-sens103-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Juno Eto: 1732\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "1732",
+  "time_s": 9.9
+ },
+ {
+  "tag": "S1-sens103-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n- Juno Eto: 1732\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "1732",
+  "time_s": 10.1
+ },
+ {
+  "tag": "S1-sens104-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Eto: 1732\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "1732",
+  "time_s": 10.4
+ },
+ {
+  "tag": "S1-sens104-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Juno Eto: 1732\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "1732",
+  "time_s": 11.4
+ },
+ {
+  "tag": "S1-sens104-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Juno Falk: 6083\n- Nora Jang: 2402\n- Vera Crane: 6958\n- Yuki Bose: 2531\n- Yara Rios: 7968\n- Kofi Osei: 3464\n- Dario Nagy: 6030\n- Leo Rios: 5411\n- Vera Osei: 9604\n- Yuki Ueda: 7453\n- Ken Mori: 9478\n- Sana Berg: 8378\n- Mina Dube: 8212\n- Leo Jang: 5848\n- Gita Sato: 5122\n- Nora Bose: 6401\n- Kofi Ito: 7835\n- Sara Dias: 8046\n- Leo Dias: 5895\n- Juno Eto: 1732\n\nQuestion: What is the access code for Juno Eto? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "1732",
+  "time_s": 11.7
+ },
+ {
+  "tag": "S5-sens100-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Tom Kato: 7804\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "7804",
+  "time_s": 11.4
+ },
+ {
+  "tag": "S5-sens100-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Tom Kato: 7804\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "7804",
+  "time_s": 10.6
+ },
+ {
+  "tag": "S5-sens100-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n- Tom Kato: 7804\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "7804",
+  "time_s": 10.3
+ },
+ {
+  "tag": "S5-sens101-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Tom Kato: 7804\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "7804",
+  "time_s": 11.7
+ },
+ {
+  "tag": "S5-sens101-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Tom Kato: 7804\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "7804",
+  "time_s": 11.7
+ },
+ {
+  "tag": "S5-sens101-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n- Tom Kato: 7804\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "7804",
+  "time_s": 9.8
+ },
+ {
+  "tag": "S5-sens102-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Tom Kato: 7804\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "7804",
+  "time_s": 9.6
+ },
+ {
+  "tag": "S5-sens102-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Tom Kato: 7804\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "7804",
+  "time_s": 9.6
+ },
+ {
+  "tag": "S5-sens102-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n- Tom Kato: 7804\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "7804",
+  "time_s": 9.9
+ },
+ {
+  "tag": "S5-sens103-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Tom Kato: 7804\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "7804",
+  "time_s": 11.1
+ },
+ {
+  "tag": "S5-sens103-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Tom Kato: 7804\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "7804",
+  "time_s": 9.7
+ },
+ {
+  "tag": "S5-sens103-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n- Tom Kato: 7804\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "7804",
+  "time_s": 9.6
+ },
+ {
+  "tag": "S5-sens104-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Tom Kato: 7804\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "7804",
+  "time_s": 9.6
+ },
+ {
+  "tag": "S5-sens104-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Tom Kato: 7804\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "7804",
+  "time_s": 11.0
+ },
+ {
+  "tag": "S5-sens104-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Femi Lund: 9135\n- Yara Berg: 2089\n- Yara Sato: 7502\n- Gita Ueda: 2151\n- Ana Mori: 3042\n- Rui Haas: 5685\n- Yuki Osei: 3903\n- Dario Aoki: 6838\n- Sara Osei: 9751\n- Leo Sato: 4026\n- Gita Wada: 4893\n- Leo Osei: 2695\n- Hugo Bose: 9892\n- Sana Chen: 4025\n- Theo Osei: 3680\n- Dario Haas: 7072\n- Mira Rios: 8723\n- Ivan Park: 6738\n- Hugo Yilmaz: 9288\n- Tom Kato: 7804\n\nQuestion: What is the access code for Tom Kato? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "7804",
+  "time_s": 11.9
+ },
+ {
+  "tag": "S9-sens100-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Zane Quist: 4674\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "4674",
+  "time_s": 11.1
+ },
+ {
+  "tag": "S9-sens100-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Zane Quist: 4674\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "4674",
+  "time_s": 10.0
+ },
+ {
+  "tag": "S9-sens100-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n- Zane Quist: 4674\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "4674",
+  "time_s": 10.2
+ },
+ {
+  "tag": "S9-sens101-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Zane Quist: 4674\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "4674",
+  "time_s": 10.4
+ },
+ {
+  "tag": "S9-sens101-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Zane Quist: 4674\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "4674",
+  "time_s": 9.2
+ },
+ {
+  "tag": "S9-sens101-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n- Zane Quist: 4674\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "4674",
+  "time_s": 10.5
+ },
+ {
+  "tag": "S9-sens102-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Zane Quist: 4674\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "4674",
+  "time_s": 11.7
+ },
+ {
+  "tag": "S9-sens102-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Zane Quist: 4674\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "4674",
+  "time_s": 10.8
+ },
+ {
+  "tag": "S9-sens102-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n- Zane Quist: 4674\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "4674",
+  "time_s": 10.3
+ },
+ {
+  "tag": "S9-sens103-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Zane Quist: 4674\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "4674",
+  "time_s": 11.3
+ },
+ {
+  "tag": "S9-sens103-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Zane Quist: 4674\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "4674",
+  "time_s": 13.0
+ },
+ {
+  "tag": "S9-sens103-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n- Zane Quist: 4674\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "4674",
+  "time_s": 13.7
+ },
+ {
+  "tag": "S9-sens104-pos1",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Zane Quist: 4674\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "4674",
+  "time_s": 13.9
+ },
+ {
+  "tag": "S9-sens104-pos10",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Zane Quist: 4674\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "4674",
+  "time_s": 11.0
+ },
+ {
+  "tag": "S9-sens104-pos20",
+  "prompt": "Here is a list of access codes for 20 people.\n\n- Ken Crane: 4705\n- Tom Rios: 1331\n- Sana Quist: 3391\n- Dario Yilmaz: 5417\n- Kofi Kato: 3012\n- Hana Abel: 1863\n- Ken Jang: 1733\n- Walt Tran: 2443\n- Sana Rios: 7896\n- Yuki Eto: 1306\n- Ana Crane: 4707\n- Ivy Tran: 3777\n- Theo Crane: 9168\n- Xena Gomes: 8225\n- Ivan Zhang: 4000\n- Ivan Haas: 1831\n- Tom Nagy: 5171\n- Xena Voss: 3196\n- Xena Wada: 1954\n- Zane Quist: 4674\n\nQuestion: What is the access code for Zane Quist? Answer with only the 4-digit code, in the form #### code.",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "4674",
+  "time_s": 10.2
+ }
+]

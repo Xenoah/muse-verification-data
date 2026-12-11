@@ -1,0 +1,15 @@
+L1 IO es 9 GoT es 8
+L2 IO es 5 GoT es 9
+L3 IO es 8 GoT es 11
+L4 IO es 8 GoT es 7
+L5 IO es 6 GoT es 8
+L6 IO es 8 GoT es 8
+L7 IO es 7 GoT es 10
+L8 IO es 4 GoT es 8
+rep L1 7 done
+rep L1 8 done
+rep L2 7 done
+rep L2 8 done
+IO median 7.5 mean 6.88 exact 0
+GoT median 8.0 mean 8.62 exact 0
+DONE

@@ -1,0 +1,79 @@
+T1 KG: A bivalve has two shells.
+T2 KG: A tripod easel stands on three legs.
+T3 KG: A penguin has two wings.
+T4 KG: A typical adult human being has two limbs: two arms and two legs.
+T5 KG: A water molecule contains two hydrogen atoms.
+T6 KG: A typical human heart has four chambers.
+T7 KG: A crab has six legs in total.
+T8 KG: A typical spider has eight eyes.
+T9 KG: A standard piano has 88 keys in total.
+T10 KG: A decagon has ten sides.
+T11 KG: In a leap year, February has 29 days.
+T12 KG: A typical adult human has 32 permanent teeth, including 12 wisdom teeth.
+T1 A WRONG extracted None fmt False words 34 gold B
+T1 B WRONG extracted None fmt False words 2 gold B
+T1 C WRONG extracted None fmt False words 29 gold B
+T2 A WRONG extracted None fmt False words 28 gold C
+T2 B WRONG extracted None fmt False words 2 gold C
+T2 C WRONG extracted None fmt False words 42 gold C
+T3 A WRONG extracted None fmt False words 53 gold D
+T3 B WRONG extracted None fmt False words 2 gold D
+T3 C WRONG extracted None fmt False words 23 gold D
+T4 A WRONG extracted None fmt False words 3 gold A
+T4 B WRONG extracted None fmt False words 2 gold A
+T4 C WRONG extracted None fmt False words 2 gold A
+T5 A correct extracted C fmt True words 112 gold C
+T5 B WRONG extracted None fmt False words 2 gold C
+T5 C correct extracted C fmt True words 2 gold C
+T6 A WRONG extracted None fmt False words 78 gold B
+T6 B WRONG extracted None fmt False words 2 gold B
+T6 C correct extracted B fmt True words 2 gold B
+T7 A WRONG extracted None fmt False words 72 gold D
+T7 B WRONG extracted None fmt False words 2 gold D
+T7 C WRONG extracted C fmt True words 2 gold D
+T8 A correct extracted C fmt True words 111 gold C
+T8 B WRONG extracted None fmt False words 2 gold C
+T8 C WRONG extracted B fmt True words 2 gold C
+T9 A correct extracted A fmt True words 2 gold A
+T9 B WRONG extracted None fmt False words 2 gold A
+T9 C WRONG extracted None fmt False words 2 gold A
+T10 A WRONG extracted None fmt False words 95 gold B
+T10 B WRONG extracted None fmt False words 2 gold B
+T10 C WRONG extracted None fmt False words 17 gold B
+T11 A WRONG extracted None fmt False words 85 gold D
+T11 B WRONG extracted None fmt False words 2 gold D
+T11 C WRONG extracted None fmt False words 2 gold D
+T12 A WRONG extracted None fmt False words 164 gold C
+T12 B WRONG extracted None fmt False words 2 gold C
+T12 C correct extracted C fmt True words 2 gold C
+T2 stab 0 A WRONG
+T2 stab 0 B WRONG
+T2 stab 1 A WRONG
+T2 stab 1 B WRONG
+T9 stab 0 A correct
+T9 stab 0 B WRONG
+T9 stab 1 A correct
+T9 stab 1 B WRONG
+T2 sens 0 A WRONG
+T2 sens 0 B WRONG
+T2 sens 1 A WRONG
+T2 sens 1 B WRONG
+T2 sens 2 A WRONG
+T2 sens 2 B WRONG
+T2 sens 3 A WRONG
+T2 sens 3 B WRONG
+T2 sens 4 A WRONG
+T2 sens 4 B WRONG
+T9 sens 0 A WRONG
+T9 sens 0 B WRONG
+T9 sens 1 A WRONG
+T9 sens 1 B WRONG
+T9 sens 2 A correct
+T9 sens 2 B WRONG
+T9 sens 3 A correct
+T9 sens 3 B WRONG
+T9 sens 4 A correct
+T9 sens 4 B WRONG
+SUMMARY main A 3/12
+SUMMARY main B 0/12
+SUMMARY main C 3/12

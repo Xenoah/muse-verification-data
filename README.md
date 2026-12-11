@@ -114,6 +114,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 049 | kv1-1.2b-verification | https://note.com/xenoah_memo/n/n10a5a1a3b834 |
 | 050 | kanso-koi-verification | https://note.com/xenoah_memo/n/nc8a91e0327ab |
 | 051 | akal-nano-verification | https://note.com/xenoah_memo/n/ne5d88b5a735d |
+| 052 | kavach-pii-verification | https://note.com/xenoah_memo/n/n8734c51845c6 |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |
@@ -125,3 +126,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-08 | Zhang et al. 2022, Automatic Chain of Thought Prompting in Large Language Models (arXiv:2210.03493) | https://note.com/xenoah_memo/n/nbab49b8beb1a |
 | 2026-12-09 | Yao et al. 2022, ReAct: Synergizing Reasoning and Acting in Language Models (arXiv:2210.03629) | https://note.com/xenoah_memo/n/n052339081c28 |
 | 2026-12-10 | Chen et al. 2023, Universal Self-Consistency for Large Language Model Generation (arXiv:2311.17311) | https://note.com/xenoah_memo/n/na6d000a131d8 |
+| 2026-12-11 | Besta et al. 2023, Graph of Thoughts: Solving Elaborate Problems with Large Language Models (arXiv:2308.09687) | https://note.com/xenoah_memo/n/ncc34c4e0022e |

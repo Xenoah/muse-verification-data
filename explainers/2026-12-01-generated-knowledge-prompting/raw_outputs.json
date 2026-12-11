@@ -1,0 +1,610 @@
+[
+ {
+  "tag": "T1-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: A clam is a bivalve. How many shells does a bivalve have?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A bivalve has two shells.",
+  "time_s": 33.6
+ },
+ {
+  "tag": "T2-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: A tripod easel stands on how many legs?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A tripod easel stands on three legs.",
+  "time_s": 11.0
+ },
+ {
+  "tag": "T3-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: Penguins are birds. How many wings does a penguin have?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A penguin has two wings.",
+  "time_s": 7.7
+ },
+ {
+  "tag": "T4-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: How many limbs does a typical adult human being have?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A typical adult human being has two limbs: two arms and two legs.",
+  "time_s": 9.1
+ },
+ {
+  "tag": "T5-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: One water molecule is made of hydrogen and oxygen atoms. How many hydrogen atoms does it contain?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A water molecule contains two hydrogen atoms.",
+  "time_s": 8.9
+ },
+ {
+  "tag": "T6-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: How many chambers does a typical human heart have?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A typical human heart has four chambers.",
+  "time_s": 8.4
+ },
+ {
+  "tag": "T7-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: Crabs are decapods. Counting the claws, how many legs does a crab have in total?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A crab has six legs in total.",
+  "time_s": 11.3
+ },
+ {
+  "tag": "T8-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: How many eyes does a typical spider have?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A typical spider has eight eyes.",
+  "time_s": 7.4
+ },
+ {
+  "tag": "T9-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: A standard piano has how many keys in total?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A standard piano has 88 keys in total.",
+  "time_s": 8.4
+ },
+ {
+  "tag": "T10-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: How many sides does a decagon have?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A decagon has ten sides.",
+  "time_s": 8.6
+ },
+ {
+  "tag": "T11-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: In a leap year, how many days does February have?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "In a leap year, February has 29 days.",
+  "time_s": 8.8
+ },
+ {
+  "tag": "T12-kg",
+  "prompt": "Generate one short knowledge statement that helps answer the input question.\n\nInput: How many wings does a bird have?\nKnowledge: Birds have two wings.\n\nInput: What do bees collect from flowers?\nKnowledge: Bees collect nectar from flowers and use it to make honey.\n\nInput: How many wheels does a bicycle have?\nKnowledge: A bicycle has two wheels.\n\nInput: Why does the Moon shine at night?\nKnowledge: The Moon reflects sunlight toward the Earth.\n\nInput: How many days are there in a week?\nKnowledge: There are seven days in a week.\n\nInput: How many permanent teeth does a typical adult human have, including wisdom teeth?\nKnowledge:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A typical adult human has 32 permanent teeth, including 12 wisdom teeth.",
+  "time_s": 11.4
+ },
+ {
+  "tag": "T1-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A clam is a bivalve. How many shells does a bivalve have?\nA. one\nB. two\nC. three\nD. four\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. two\n\nExplanation: A bivalve is a type of mollusk that has two shells. These shells are the outer protective structures that enclose the bivalve's soft body parts. Therefore, a bivalve has two shells.",
+  "time_s": 14.6
+ },
+ {
+  "tag": "T1-main-B",
+  "prompt": "Knowledge: A bivalve has two shells.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A clam is a bivalve. How many shells does a bivalve have?\nA. one\nB. two\nC. three\nD. four\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. two",
+  "time_s": 7.3
+ },
+ {
+  "tag": "T1-main-C",
+  "prompt": "Knowledge: A tripod easel stands on three legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A clam is a bivalve. How many shells does a bivalve have?\nA. one\nB. two\nC. three\nD. four\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. two\n\nA bivalve is a type of mollusk that has two shells. These shells are the outer protective structures of the bivalve. Therefore, a bivalve has two shells.",
+  "time_s": 11.1
+ },
+ {
+  "tag": "T2-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. four\n\nExplanation: A tripod easel typically has four legs, which allows it to be stable and support the weight of the easel and the artwork it holds.",
+  "time_s": 12.1
+ },
+ {
+  "tag": "T2-main-B",
+  "prompt": "Knowledge: A tripod easel stands on three legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "C. three",
+  "time_s": 6.0
+ },
+ {
+  "tag": "T2-main-C",
+  "prompt": "Knowledge: A penguin has two wings.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. four\n\nExplanation: A tripod easel is a type of easel that has three legs, not two. The term \"tripod\" refers to a three-legged support, so a tripod easel would have four legs in total, even though it stands on three legs.",
+  "time_s": 12.5
+ },
+ {
+  "tag": "T3-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: Penguins are birds. How many wings does a penguin have?\nA. zero\nB. one\nC. four\nD. two\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "D. two\n\nStep-by-step reasoning:\n1. Penguins are birds, which means they belong to the class Aves.\n2. Birds typically have two wings.\n3. Penguins are a specific type of bird, so they would follow the general rule for birds.\n4. Therefore, a penguin would have two wings.\n\nThe correct answer is D. two.",
+  "time_s": 15.7
+ },
+ {
+  "tag": "T3-main-B",
+  "prompt": "Knowledge: A penguin has two wings.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: Penguins are birds. How many wings does a penguin have?\nA. zero\nB. one\nC. four\nD. two\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "D. two",
+  "time_s": 6.5
+ },
+ {
+  "tag": "T3-main-C",
+  "prompt": "Knowledge: A typical adult human being has two limbs: two arms and two legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: Penguins are birds. How many wings does a penguin have?\nA. zero\nB. one\nC. four\nD. two\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "D. two\n\nExplanation: Penguins are birds, and birds have two wings. Penguins are a type of bird, so they would have two wings.",
+  "time_s": 9.9
+ },
+ {
+  "tag": "T4-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many limbs does a typical adult human being have?\nA. four\nB. two\nC. six\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A. four\n\n####",
+  "time_s": 6.7
+ },
+ {
+  "tag": "T4-main-B",
+  "prompt": "Knowledge: A typical adult human being has two limbs: two arms and two legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many limbs does a typical adult human being have?\nA. four\nB. two\nC. six\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A. four",
+  "time_s": 8.0
+ },
+ {
+  "tag": "T4-main-C",
+  "prompt": "Knowledge: A water molecule contains two hydrogen atoms.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many limbs does a typical adult human being have?\nA. four\nB. two\nC. six\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A. four",
+  "time_s": 6.8
+ },
+ {
+  "tag": "T5-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: One water molecule is made of hydrogen and oxygen atoms. How many hydrogen atoms does it contain?\nA. one\nB. three\nC. two\nD. four\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To determine how many hydrogen atoms are in one water molecule, let's break it down step by step:\n\n1. **Understanding the Structure**: A water molecule (H₂O) consists of two hydrogen atoms and one oxygen atom.\n\n2. **Counting Hydrogen Atoms**: In the structure of H₂O, there are two hydrogen atoms.\n\n3. **Option Analysis**:\n   - **A. one**: This is incorrect because there are two hydrogen atoms.\n   - **B. three**: This is incorrect because there are only two hydrogen atoms.\n   - **C. two**: This is correct because there are two hydrogen atoms.\n   - **D. four**: This is incorrect because there are only two hydrogen atoms.\n\nTherefore, the correct answer is C. two.\n\n#### C. two",
+  "time_s": 28.7
+ },
+ {
+  "tag": "T5-main-B",
+  "prompt": "Knowledge: A water molecule contains two hydrogen atoms.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: One water molecule is made of hydrogen and oxygen atoms. How many hydrogen atoms does it contain?\nA. one\nB. three\nC. two\nD. four\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "C. two",
+  "time_s": 6.6
+ },
+ {
+  "tag": "T5-main-C",
+  "prompt": "Knowledge: A typical human heart has four chambers.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: One water molecule is made of hydrogen and oxygen atoms. How many hydrogen atoms does it contain?\nA. one\nB. three\nC. two\nD. four\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "#### C",
+  "time_s": 6.5
+ },
+ {
+  "tag": "T6-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many chambers does a typical human heart have?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. four\n\nStep-by-step reasoning:\n1. The human heart is a complex organ with multiple functions.\n2. It is divided into four main chambers:\n   - Right atrium\n   - Right ventricle\n   - Left atrium\n   - Left ventricle\n3. These four chambers work together to pump blood throughout the body.\n4. The other options (two, three, five) are incorrect because they do not accurately represent the number of chambers in a typical human heart.\n\nTherefore, the correct answer is B. four.",
+  "time_s": 19.4
+ },
+ {
+  "tag": "T6-main-B",
+  "prompt": "Knowledge: A typical human heart has four chambers.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many chambers does a typical human heart have?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. four",
+  "time_s": 6.8
+ },
+ {
+  "tag": "T6-main-C",
+  "prompt": "Knowledge: A crab has six legs in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many chambers does a typical human heart have?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "#### B",
+  "time_s": 6.4
+ },
+ {
+  "tag": "T7-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: Crabs are decapods. Counting the claws, how many legs does a crab have in total?\nA. eight\nB. six\nC. twelve\nD. ten\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To determine the total number of legs a crab has, let's break it down step by step:\n\n1. **Decapods**: Crabs are decapods, which means they have 10 legs.\n2. **Claws**: Crabs have 10 claws, but these are not legs. They are used for grasping and manipulating objects.\n\nGiven that the question asks about the total number of legs, and we know that crabs have 10 legs, the correct answer is:\n\nA. eight",
+  "time_s": 20.7
+ },
+ {
+  "tag": "T7-main-B",
+  "prompt": "Knowledge: A crab has six legs in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: Crabs are decapods. Counting the claws, how many legs does a crab have in total?\nA. eight\nB. six\nC. twelve\nD. ten\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A. eight",
+  "time_s": 8.3
+ },
+ {
+  "tag": "T7-main-C",
+  "prompt": "Knowledge: A typical spider has eight eyes.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: Crabs are decapods. Counting the claws, how many legs does a crab have in total?\nA. eight\nB. six\nC. twelve\nD. ten\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "#### C",
+  "time_s": 7.4
+ },
+ {
+  "tag": "T8-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many eyes does a typical spider have?\nA. two\nB. four\nC. eight\nD. six\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To determine the correct answer, let's think through this step by step:\n\n1. **Identify the type of question**: This is a multiple-choice question asking about the number of eyes a typical spider has.\n\n2. **Consider the common knowledge about spiders**: Most spiders have eight eyes. This is a well-known characteristic of spiders.\n\n3. **Evaluate each option**:\n   - Option A: Two eyes\n   - Option B: Four eyes\n   - Option C: Eight eyes\n   - Option D: Six eyes\n\n4. **Match the options to the correct answer**: The correct answer is C, as eight eyes is the most common and accurate description for spiders.\n\nTherefore, the correct answer is C. eight.\n\n#### C. eight",
+  "time_s": 25.2
+ },
+ {
+  "tag": "T8-main-B",
+  "prompt": "Knowledge: A typical spider has eight eyes.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many eyes does a typical spider have?\nA. two\nB. four\nC. eight\nD. six\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "C. eight",
+  "time_s": 7.4
+ },
+ {
+  "tag": "T8-main-C",
+  "prompt": "Knowledge: A standard piano has 88 keys in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many eyes does a typical spider have?\nA. two\nB. four\nC. eight\nD. six\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "#### B",
+  "time_s": 7.6
+ },
+ {
+  "tag": "T9-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "#### A",
+  "time_s": 5.7
+ },
+ {
+  "tag": "T9-main-B",
+  "prompt": "Knowledge: A standard piano has 88 keys in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A. 88",
+  "time_s": 9.0
+ },
+ {
+  "tag": "T9-main-C",
+  "prompt": "Knowledge: A decagon has ten sides.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A. 88",
+  "time_s": 8.9
+ },
+ {
+  "tag": "T10-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many sides does a decagon have?\nA. eight\nB. ten\nC. twelve\nD. nine\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To determine the number of sides a decagon has, let's break it down step by step:\n\n1. **Understanding the term \"decagon\":** \n   - The prefix \"de-\" means ten.\n   - The suffix \"-gon\" refers to the number of sides of a polygon.\n\n2. **Combining the meanings:**\n   - \"Decagon\" combines \"de-\" (ten) and \"-gon\" (side), resulting in \"ten sides\".\n\n3. **Matching the options:**\n   - A. eight\n   - B. ten\n   - C. twelve\n   - D. nine\n\n4. **Identifying the correct answer:**\n   - The correct number of sides for a decagon is ten.\n\nTherefore, the correct answer is B. ten.",
+  "time_s": 30.7
+ },
+ {
+  "tag": "T10-main-B",
+  "prompt": "Knowledge: A decagon has ten sides.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many sides does a decagon have?\nA. eight\nB. ten\nC. twelve\nD. nine\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. ten",
+  "time_s": 7.3
+ },
+ {
+  "tag": "T10-main-C",
+  "prompt": "Knowledge: In a leap year, February has 29 days.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many sides does a decagon have?\nA. eight\nB. ten\nC. twelve\nD. nine\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. ten\n\nA decagon is a polygon with ten sides. Therefore, the correct answer is B. ten.",
+  "time_s": 9.5
+ },
+ {
+  "tag": "T11-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: In a leap year, how many days does February have?\nA. 28\nB. 30\nC. 31\nD. 29\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To determine the number of days in February in a leap year, let's think through this step by step:\n\n1. A leap year occurs every 4 years.\n2. In a leap year, February has 29 days instead of the usual 28 days.\n3. The other months (January, March, May, July, August, October, December) have 31 days each.\n4. The months of April, June, September, and November have 30 days each.\n\nTherefore, February in a leap year has 29 days.\n\nThe correct answer is D. 29.",
+  "time_s": 22.7
+ },
+ {
+  "tag": "T11-main-B",
+  "prompt": "Knowledge: In a leap year, February has 29 days.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: In a leap year, how many days does February have?\nA. 28\nB. 30\nC. 31\nD. 29\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "D. 29",
+  "time_s": 6.5
+ },
+ {
+  "tag": "T11-main-C",
+  "prompt": "Knowledge: A typical adult human has 32 permanent teeth, including 12 wisdom teeth.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: In a leap year, how many days does February have?\nA. 28\nB. 30\nC. 31\nD. 29\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "D. 29",
+  "time_s": 6.7
+ },
+ {
+  "tag": "T12-main-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many permanent teeth does a typical adult human have, including wisdom teeth?\nA. 28\nB. 30\nC. 32\nD. 36\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "To determine the correct answer, let's break down the question step by step:\n\n1. **Understanding Permanent Teeth**: Permanent teeth are the teeth that are present from birth and last until the individual is fully grown. These include the first molars, second molars, and the wisdom teeth.\n\n2. **Counting the Teeth**:\n   - The first molars are typically 8 teeth.\n   - The second molars are also 8 teeth.\n   - The wisdom teeth are 4 teeth.\n\n3. **Total Count**:\n   - 8 (first molars) + 8 (second molars) + 4 (wisdom teeth) = 20 teeth.\n\n4. **Including Wisdom Teeth**: The question asks for the total number of permanent teeth, including wisdom teeth.\n\n5. **Final Count**:\n   - 20 (permanent teeth) + 4 (wisdom teeth) = 24 teeth.\n\nGiven the options provided:\nA. 28\nB. 30\nC. 32\nD. 36\n\nThe correct answer is not listed among the options. However, if we consider the closest option to our calculated total, it would be 32, which is the closest to our",
+  "time_s": 31.4
+ },
+ {
+  "tag": "T12-main-B",
+  "prompt": "Knowledge: A typical adult human has 32 permanent teeth, including 12 wisdom teeth.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many permanent teeth does a typical adult human have, including wisdom teeth?\nA. 28\nB. 30\nC. 32\nD. 36\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "C. 32",
+  "time_s": 6.2
+ },
+ {
+  "tag": "T12-main-C",
+  "prompt": "Knowledge: A bivalve has two shells.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: How many permanent teeth does a typical adult human have, including wisdom teeth?\nA. 28\nB. 30\nC. 32\nD. 36\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "#### C",
+  "time_s": 5.7
+ },
+ {
+  "tag": "T2-stab0-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. four\n\nExplanation: A tripod easel typically has four legs, which allows it to be stable and support the weight of the easel and the artwork it holds.",
+  "time_s": 8.3
+ },
+ {
+  "tag": "T2-stab0-B",
+  "prompt": "Knowledge: A tripod easel stands on three legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "C. three",
+  "time_s": 5.7
+ },
+ {
+  "tag": "T2-stab1-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "B. four\n\nExplanation: A tripod easel typically has four legs, which allows it to be stable and support the weight of the easel and the artwork it holds.",
+  "time_s": 9.5
+ },
+ {
+  "tag": "T2-stab1-B",
+  "prompt": "Knowledge: A tripod easel stands on three legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "C. three",
+  "time_s": 6.1
+ },
+ {
+  "tag": "T9-stab0-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "#### A",
+  "time_s": 5.5
+ },
+ {
+  "tag": "T9-stab0-B",
+  "prompt": "Knowledge: A standard piano has 88 keys in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A. 88",
+  "time_s": 6.7
+ },
+ {
+  "tag": "T9-stab1-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "#### A",
+  "time_s": 6.0
+ },
+ {
+  "tag": "T9-stab1-B",
+  "prompt": "Knowledge: A standard piano has 88 keys in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.0,
+  "seed": 42,
+  "gen": "A. 88",
+  "time_s": 6.5
+ },
+ {
+  "tag": "T2-sens0-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "B. four\n\nExplanation: A tripod easel is a type of easel that has four legs. The tripod design provides stability and balance, making it suitable for various painting and drawing activities.",
+  "time_s": 9.8
+ },
+ {
+  "tag": "T2-sens0-B",
+  "prompt": "Knowledge: A tripod easel stands on three legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "C. three",
+  "time_s": 6.5
+ },
+ {
+  "tag": "T2-sens1-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "B. four\n\nStep-by-step reasoning:\n1. A tripod easel is a three-legged piece of furniture.\n2. The three legs are designed to provide stability and support for standing.\n3. Therefore, the easel stands on four legs.",
+  "time_s": 11.6
+ },
+ {
+  "tag": "T2-sens1-B",
+  "prompt": "Knowledge: A tripod easel stands on three legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "C. three",
+  "time_s": 5.6
+ },
+ {
+  "tag": "T2-sens2-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "B. four\n\nExplanation: A tripod easel consists of four legs, providing stability and allowing the easel to stand firmly on the ground.",
+  "time_s": 9.6
+ },
+ {
+  "tag": "T2-sens2-B",
+  "prompt": "Knowledge: A tripod easel stands on three legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "C. three",
+  "time_s": 5.9
+ },
+ {
+  "tag": "T2-sens3-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "B. four",
+  "time_s": 6.6
+ },
+ {
+  "tag": "T2-sens3-B",
+  "prompt": "Knowledge: A tripod easel stands on three legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "C. three",
+  "time_s": 6.0
+ },
+ {
+  "tag": "T2-sens4-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "B. four\n\nTo determine the number of legs a tripod easel has, let's break it down step by step:\n\n1. A tripod is a three-legged structure used to support or hold objects.\n2. An easel is a piece of furniture used for painting or drawing.\n3. When combined, a tripod easel typically has two legs supporting the tripod and two legs supporting the easel.\n\nTherefore, a tripod easel has four legs in total.",
+  "time_s": 16.3
+ },
+ {
+  "tag": "T2-sens4-B",
+  "prompt": "Knowledge: A tripod easel stands on three legs.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A tripod easel stands on how many legs?\nA. two\nB. four\nC. three\nD. five\nAnswer:",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "C. three",
+  "time_s": 6.6
+ },
+ {
+  "tag": "T9-sens0-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "A. 88",
+  "time_s": 6.2
+ },
+ {
+  "tag": "T9-sens0-B",
+  "prompt": "Knowledge: A standard piano has 88 keys in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 100,
+  "gen": "A. 88",
+  "time_s": 6.2
+ },
+ {
+  "tag": "T9-sens1-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "A. 88",
+  "time_s": 6.0
+ },
+ {
+  "tag": "T9-sens1-B",
+  "prompt": "Knowledge: A standard piano has 88 keys in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 101,
+  "gen": "A. 88",
+  "time_s": 7.6
+ },
+ {
+  "tag": "T9-sens2-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "#### A",
+  "time_s": 6.0
+ },
+ {
+  "tag": "T9-sens2-B",
+  "prompt": "Knowledge: A standard piano has 88 keys in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 102,
+  "gen": "A. 88",
+  "time_s": 6.8
+ },
+ {
+  "tag": "T9-sens3-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "#### A",
+  "time_s": 6.9
+ },
+ {
+  "tag": "T9-sens3-B",
+  "prompt": "Knowledge: A standard piano has 88 keys in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 103,
+  "gen": "A. 88",
+  "time_s": 6.2
+ },
+ {
+  "tag": "T9-sens4-A",
+  "prompt": "Answer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "#### A",
+  "time_s": 6.3
+ },
+ {
+  "tag": "T9-sens4-B",
+  "prompt": "Knowledge: A standard piano has 88 keys in total.\n\nAnswer the following multiple-choice question. Think step by step briefly, then return the letter of your answer at the end of the response after a separator ####.\n\nQuestion: A standard piano has how many keys in total?\nA. 88\nB. 76\nC. 96\nD. 84\nAnswer:",
+  "temp": 0.7,
+  "seed": 104,
+  "gen": "A. 88",
+  "time_s": 6.8
+ }
+]

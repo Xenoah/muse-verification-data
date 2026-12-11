@@ -1,0 +1,83 @@
+{
+ "validation": {
+  "C0": {
+   "n": 6,
+   "strict": 2,
+   "loose": 5,
+   "fmt": 3
+  },
+  "C1": {
+   "n": 6,
+   "strict": 6,
+   "loose": 6,
+   "fmt": 6
+  },
+  "C2": {
+   "n": 6,
+   "strict": 5,
+   "loose": 6,
+   "fmt": 5
+  },
+  "C3": {
+   "n": 6,
+   "strict": 3,
+   "loose": 6,
+   "fmt": 3
+  },
+  "C4": {
+   "n": 6,
+   "strict": 6,
+   "loose": 6,
+   "fmt": 6
+  }
+ },
+ "test": {
+  "C0": {
+   "n": 12,
+   "strict": 6,
+   "loose": 11,
+   "fmt": 7
+  },
+  "C1": {
+   "n": 12,
+   "strict": 11,
+   "loose": 12,
+   "fmt": 11
+  },
+  "C2": {
+   "n": 12,
+   "strict": 10,
+   "loose": 11,
+   "fmt": 10
+  }
+ },
+ "sensitivity": {
+  "C0": {
+   "n": 15,
+   "strict": 6,
+   "loose": 9,
+   "fmt": 10
+  },
+  "C1": {
+   "n": 15,
+   "strict": 10,
+   "loose": 14,
+   "fmt": 10
+  },
+  "C2": {
+   "n": 15,
+   "strict": 11,
+   "loose": 15,
+   "fmt": 11
+  }
+ },
+ "val_scores": {
+  "C0": 2,
+  "C1": 6,
+  "C2": 5,
+  "C3": 3,
+  "C4": 6
+ },
+ "local_selected": "C1",
+ "total_trials": 111
+}

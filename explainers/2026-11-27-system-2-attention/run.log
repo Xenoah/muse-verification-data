@@ -1,0 +1,67 @@
+T1 A correct extracted 25.0 fmt True gold 25
+T1 B WRONG extracted 1025.0 fmt True gold 25
+T1 O correct extracted 25.0 fmt True gold 25
+T2 A correct extracted 27.0 fmt True gold 27
+T2 B correct extracted 27.0 fmt False gold 27
+T2 O correct extracted 27.0 fmt True gold 27
+T3 A correct extracted 65.0 fmt True gold 65
+T3 B correct extracted 65.0 fmt True gold 65
+T3 O correct extracted 65.0 fmt True gold 65
+T4 A correct extracted 40.0 fmt True gold 40
+T4 B WRONG extracted 240.0 fmt True gold 40
+T4 O correct extracted 40.0 fmt True gold 40
+T5 A WRONG extracted 132.0 fmt True gold 42
+T5 B WRONG extracted 132.0 fmt True gold 42
+T5 O correct extracted 42.0 fmt True gold 42
+T6 A WRONG extracted 460.0 fmt True gold 160
+T6 B WRONG extracted 460.0 fmt True gold 160
+T6 O correct extracted 160.0 fmt True gold 160
+T7 A WRONG extracted 3720.0 fmt True gold 280
+T7 B WRONG extracted 0.0 fmt True gold 280
+T7 O correct extracted 280.0 fmt True gold 280
+T8 A WRONG extracted 92.0 fmt True gold 23
+T8 B WRONG extracted 127.0 fmt True gold 23
+T8 O correct extracted 23.0 fmt True gold 23
+T9 A correct extracted 12.0 fmt True gold 12
+T9 B WRONG extracted 17.0 fmt True gold 12
+T9 O correct extracted 12.0 fmt True gold 12
+T10 A WRONG extracted 287.0 fmt True gold 87
+T10 B WRONG extracted 287.0 fmt True gold 87
+T10 O correct extracted 87.0 fmt True gold 87
+T11 A WRONG extracted 536.0 fmt True gold 36
+T11 B correct extracted 36.0 fmt True gold 36
+T11 O correct extracted 36.0 fmt True gold 36
+T12 A correct extracted 350.0 fmt True gold 350
+T12 B correct extracted 350.0 fmt True gold 350
+T12 O correct extracted 350.0 fmt True gold 350
+T2 stab 0 A correct
+T2 stab 0 B correct
+T2 stab 1 A correct
+T2 stab 1 B correct
+T9 stab 0 A correct
+T9 stab 0 B WRONG
+T9 stab 1 A correct
+T9 stab 1 B WRONG
+T2 sens 0 A correct
+T2 sens 0 B correct
+T2 sens 1 A correct
+T2 sens 1 B correct
+T2 sens 2 A correct
+T2 sens 2 B correct
+T2 sens 3 A correct
+T2 sens 3 B correct
+T2 sens 4 A correct
+T2 sens 4 B correct
+T9 sens 0 A WRONG
+T9 sens 0 B WRONG
+T9 sens 1 A WRONG
+T9 sens 1 B WRONG
+T9 sens 2 A correct
+T9 sens 2 B WRONG
+T9 sens 3 A WRONG
+T9 sens 3 B WRONG
+T9 sens 4 A WRONG
+T9 sens 4 B WRONG
+SUMMARY main A 6/12
+SUMMARY main B 4/12
+SUMMARY main O 12/12

@@ -1,0 +1,1934 @@
+{
+ "sets": [
+  {
+   "id": "S1",
+   "target_name": "Juno Eto",
+   "target_code": "1732",
+   "all": [
+    [
+     "Juno Eto",
+     "1732"
+    ],
+    [
+     "Juno Falk",
+     "6083"
+    ],
+    [
+     "Nora Jang",
+     "2402"
+    ],
+    [
+     "Vera Crane",
+     "6958"
+    ],
+    [
+     "Yuki Bose",
+     "2531"
+    ],
+    [
+     "Yara Rios",
+     "7968"
+    ],
+    [
+     "Kofi Osei",
+     "3464"
+    ],
+    [
+     "Dario Nagy",
+     "6030"
+    ],
+    [
+     "Leo Rios",
+     "5411"
+    ],
+    [
+     "Vera Osei",
+     "9604"
+    ],
+    [
+     "Yuki Ueda",
+     "7453"
+    ],
+    [
+     "Ken Mori",
+     "9478"
+    ],
+    [
+     "Sana Berg",
+     "8378"
+    ],
+    [
+     "Mina Dube",
+     "8212"
+    ],
+    [
+     "Leo Jang",
+     "5848"
+    ],
+    [
+     "Gita Sato",
+     "5122"
+    ],
+    [
+     "Nora Bose",
+     "6401"
+    ],
+    [
+     "Kofi Ito",
+     "7835"
+    ],
+    [
+     "Sara Dias",
+     "8046"
+    ],
+    [
+     "Leo Dias",
+     "5895"
+    ]
+   ]
+  },
+  {
+   "id": "S2",
+   "target_name": "Femi Chen",
+   "target_code": "6338",
+   "all": [
+    [
+     "Femi Chen",
+     "6338"
+    ],
+    [
+     "Ivy Xu",
+     "5624"
+    ],
+    [
+     "Femi Tran",
+     "8572"
+    ],
+    [
+     "Xena Crane",
+     "1679"
+    ],
+    [
+     "Sara Sato",
+     "1355"
+    ],
+    [
+     "Theo Nagy",
+     "2816"
+    ],
+    [
+     "Sara Ueda",
+     "1056"
+    ],
+    [
+     "Rui Sato",
+     "7459"
+    ],
+    [
+     "Theo Zhang",
+     "3250"
+    ],
+    [
+     "Rui Nagy",
+     "7391"
+    ],
+    [
+     "Xena Tran",
+     "3618"
+    ],
+    [
+     "Theo Wada",
+     "5868"
+    ],
+    [
+     "Uma Gomes",
+     "2247"
+    ],
+    [
+     "Leo Berg",
+     "3127"
+    ],
+    [
+     "Leo Voss",
+     "6394"
+    ],
+    [
+     "Dario Gomes",
+     "5899"
+    ],
+    [
+     "Hana Wada",
+     "4112"
+    ],
+    [
+     "Ana Yilmaz",
+     "2701"
+    ],
+    [
+     "Leo Aoki",
+     "3079"
+    ],
+    [
+     "Omar Abel",
+     "4560"
+    ]
+   ]
+  },
+  {
+   "id": "S3",
+   "target_name": "Omar Ito",
+   "target_code": "9736",
+   "all": [
+    [
+     "Omar Ito",
+     "9736"
+    ],
+    [
+     "Ivan Crane",
+     "7425"
+    ],
+    [
+     "Elif Bose",
+     "9253"
+    ],
+    [
+     "Juno Nagy",
+     "9065"
+    ],
+    [
+     "Omar Falk",
+     "6809"
+    ],
+    [
+     "Lena Haas",
+     "1622"
+    ],
+    [
+     "Sara Xu",
+     "9439"
+    ],
+    [
+     "Theo Berg",
+     "3450"
+    ],
+    [
+     "Tom Lund",
+     "2085"
+    ],
+    [
+     "Femi Osei",
+     "1901"
+    ],
+    [
+     "Yuki Sato",
+     "1930"
+    ],
+    [
+     "Uma Jang",
+     "9058"
+    ],
+    [
+     "Mira Lund",
+     "5096"
+    ],
+    [
+     "Vera Aoki",
+     "3726"
+    ],
+    [
+     "Gita Quist",
+     "1402"
+    ],
+    [
+     "Hana Eto",
+     "3690"
+    ],
+    [
+     "Omar Dias",
+     "8938"
+    ],
+    [
+     "Walt Sato",
+     "4459"
+    ],
+    [
+     "Hana Rios",
+     "5814"
+    ],
+    [
+     "Xena Quist",
+     "1097"
+    ]
+   ]
+  },
+  {
+   "id": "S4",
+   "target_name": "Yuki Berg",
+   "target_code": "2966",
+   "all": [
+    [
+     "Yuki Berg",
+     "2966"
+    ],
+    [
+     "Theo Mori",
+     "9457"
+    ],
+    [
+     "Ivy Chen",
+     "5680"
+    ],
+    [
+     "Femi Wada",
+     "3854"
+    ],
+    [
+     "Uma Kato",
+     "8165"
+    ],
+    [
+     "Omar Tran",
+     "9138"
+    ],
+    [
+     "Mina Jang",
+     "8907"
+    ],
+    [
+     "Xena Dias",
+     "9035"
+    ],
+    [
+     "Tom Crane",
+     "5318"
+    ],
+    [
+     "Hana Osei",
+     "4240"
+    ],
+    [
+     "Theo Jang",
+     "9441"
+    ],
+    [
+     "Ana Wada",
+     "5573"
+    ],
+    [
+     "Sana Park",
+     "7906"
+    ],
+    [
+     "Sara Aoki",
+     "2039"
+    ],
+    [
+     "Nora Dube",
+     "2602"
+    ],
+    [
+     "Omar Bose",
+     "7110"
+    ],
+    [
+     "Ivan Voss",
+     "9191"
+    ],
+    [
+     "Ken Aoki",
+     "9273"
+    ],
+    [
+     "Theo Rios",
+     "9293"
+    ],
+    [
+     "Dario Kato",
+     "9412"
+    ]
+   ]
+  },
+  {
+   "id": "S5",
+   "target_name": "Tom Kato",
+   "target_code": "7804",
+   "all": [
+    [
+     "Tom Kato",
+     "7804"
+    ],
+    [
+     "Femi Lund",
+     "9135"
+    ],
+    [
+     "Yara Berg",
+     "2089"
+    ],
+    [
+     "Yara Sato",
+     "7502"
+    ],
+    [
+     "Gita Ueda",
+     "2151"
+    ],
+    [
+     "Ana Mori",
+     "3042"
+    ],
+    [
+     "Rui Haas",
+     "5685"
+    ],
+    [
+     "Yuki Osei",
+     "3903"
+    ],
+    [
+     "Dario Aoki",
+     "6838"
+    ],
+    [
+     "Sara Osei",
+     "9751"
+    ],
+    [
+     "Leo Sato",
+     "4026"
+    ],
+    [
+     "Gita Wada",
+     "4893"
+    ],
+    [
+     "Leo Osei",
+     "2695"
+    ],
+    [
+     "Hugo Bose",
+     "9892"
+    ],
+    [
+     "Sana Chen",
+     "4025"
+    ],
+    [
+     "Theo Osei",
+     "3680"
+    ],
+    [
+     "Dario Haas",
+     "7072"
+    ],
+    [
+     "Mira Rios",
+     "8723"
+    ],
+    [
+     "Ivan Park",
+     "6738"
+    ],
+    [
+     "Hugo Yilmaz",
+     "9288"
+    ]
+   ]
+  },
+  {
+   "id": "S6",
+   "target_name": "Sara Rios",
+   "target_code": "6746",
+   "all": [
+    [
+     "Sara Rios",
+     "6746"
+    ],
+    [
+     "Walt Dias",
+     "1153"
+    ],
+    [
+     "Walt Ueda",
+     "3895"
+    ],
+    [
+     "Sara Mori",
+     "1841"
+    ],
+    [
+     "Yuki Falk",
+     "1182"
+    ],
+    [
+     "Ivy Park",
+     "5843"
+    ],
+    [
+     "Gita Zhang",
+     "2840"
+    ],
+    [
+     "Rui Yilmaz",
+     "9534"
+    ],
+    [
+     "Omar Xu",
+     "5186"
+    ],
+    [
+     "Yuki Kato",
+     "7578"
+    ],
+    [
+     "Omar Sato",
+     "4124"
+    ],
+    [
+     "Hugo Mori",
+     "5675"
+    ],
+    [
+     "Omar Rios",
+     "3478"
+    ],
+    [
+     "Yara Lund",
+     "5678"
+    ],
+    [
+     "Juno Mori",
+     "5456"
+    ],
+    [
+     "Tom Chen",
+     "5010"
+    ],
+    [
+     "Hana Park",
+     "4491"
+    ],
+    [
+     "Mina Falk",
+     "2603"
+    ],
+    [
+     "Vera Sato",
+     "3540"
+    ],
+    [
+     "Omar Yilmaz",
+     "6741"
+    ]
+   ]
+  },
+  {
+   "id": "S7",
+   "target_name": "Hugo Zhang",
+   "target_code": "9748",
+   "all": [
+    [
+     "Hugo Zhang",
+     "9748"
+    ],
+    [
+     "Hugo Quist",
+     "1813"
+    ],
+    [
+     "Kofi Jang",
+     "5852"
+    ],
+    [
+     "Lena Chen",
+     "6810"
+    ],
+    [
+     "Leo Kato",
+     "8960"
+    ],
+    [
+     "Yara Nagy",
+     "4345"
+    ],
+    [
+     "Zane Wada",
+     "9886"
+    ],
+    [
+     "Kofi Berg",
+     "5608"
+    ],
+    [
+     "Sara Zhang",
+     "4006"
+    ],
+    [
+     "Lena Crane",
+     "6270"
+    ],
+    [
+     "Omar Haas",
+     "8212"
+    ],
+    [
+     "Dario Falk",
+     "4120"
+    ],
+    [
+     "Zane Sato",
+     "8943"
+    ],
+    [
+     "Femi Voss",
+     "6774"
+    ],
+    [
+     "Kofi Gomes",
+     "2631"
+    ],
+    [
+     "Elif Yilmaz",
+     "5103"
+    ],
+    [
+     "Rui Eto",
+     "1357"
+    ],
+    [
+     "Kofi Sato",
+     "5295"
+    ],
+    [
+     "Kofi Tran",
+     "5003"
+    ],
+    [
+     "Gita Aoki",
+     "9585"
+    ]
+   ]
+  },
+  {
+   "id": "S8",
+   "target_name": "Rui Gomes",
+   "target_code": "9119",
+   "all": [
+    [
+     "Rui Gomes",
+     "9119"
+    ],
+    [
+     "Sana Nagy",
+     "4556"
+    ],
+    [
+     "Mina Chen",
+     "3184"
+    ],
+    [
+     "Hana Quist",
+     "2553"
+    ],
+    [
+     "Zane Yilmaz",
+     "7276"
+    ],
+    [
+     "Mina Eto",
+     "5159"
+    ],
+    [
+     "Theo Haas",
+     "4908"
+    ],
+    [
+     "Elif Dias",
+     "1313"
+    ],
+    [
+     "Omar Gomes",
+     "3748"
+    ],
+    [
+     "Xena Falk",
+     "3368"
+    ],
+    [
+     "Lena Zhang",
+     "4477"
+    ],
+    [
+     "Omar Voss",
+     "5763"
+    ],
+    [
+     "Hugo Xu",
+     "7905"
+    ],
+    [
+     "Omar Wada",
+     "3460"
+    ],
+    [
+     "Gita Lund",
+     "5009"
+    ],
+    [
+     "Mina Aoki",
+     "8655"
+    ],
+    [
+     "Femi Dube",
+     "5426"
+    ],
+    [
+     "Gita Ito",
+     "1208"
+    ],
+    [
+     "Mira Ueda",
+     "4252"
+    ],
+    [
+     "Yuki Gomes",
+     "5229"
+    ]
+   ]
+  },
+  {
+   "id": "S9",
+   "target_name": "Zane Quist",
+   "target_code": "4674",
+   "all": [
+    [
+     "Zane Quist",
+     "4674"
+    ],
+    [
+     "Ken Crane",
+     "4705"
+    ],
+    [
+     "Tom Rios",
+     "1331"
+    ],
+    [
+     "Sana Quist",
+     "3391"
+    ],
+    [
+     "Dario Yilmaz",
+     "5417"
+    ],
+    [
+     "Kofi Kato",
+     "3012"
+    ],
+    [
+     "Hana Abel",
+     "1863"
+    ],
+    [
+     "Ken Jang",
+     "1733"
+    ],
+    [
+     "Walt Tran",
+     "2443"
+    ],
+    [
+     "Sana Rios",
+     "7896"
+    ],
+    [
+     "Yuki Eto",
+     "1306"
+    ],
+    [
+     "Ana Crane",
+     "4707"
+    ],
+    [
+     "Ivy Tran",
+     "3777"
+    ],
+    [
+     "Theo Crane",
+     "9168"
+    ],
+    [
+     "Xena Gomes",
+     "8225"
+    ],
+    [
+     "Ivan Zhang",
+     "4000"
+    ],
+    [
+     "Ivan Haas",
+     "1831"
+    ],
+    [
+     "Tom Nagy",
+     "5171"
+    ],
+    [
+     "Xena Voss",
+     "3196"
+    ],
+    [
+     "Xena Wada",
+     "1954"
+    ]
+   ]
+  },
+  {
+   "id": "S10",
+   "target_name": "Sana Jang",
+   "target_code": "9858",
+   "all": [
+    [
+     "Sana Jang",
+     "9858"
+    ],
+    [
+     "Zane Voss",
+     "6749"
+    ],
+    [
+     "Elif Tran",
+     "9643"
+    ],
+    [
+     "Yara Crane",
+     "8964"
+    ],
+    [
+     "Mina Crane",
+     "1380"
+    ],
+    [
+     "Lena Park",
+     "8304"
+    ],
+    [
+     "Xena Yilmaz",
+     "3279"
+    ],
+    [
+     "Leo Zhang",
+     "1577"
+    ],
+    [
+     "Kofi Aoki",
+     "2652"
+    ],
+    [
+     "Yuki Haas",
+     "7409"
+    ],
+    [
+     "Ken Zhang",
+     "8924"
+    ],
+    [
+     "Kofi Ueda",
+     "8387"
+    ],
+    [
+     "Sana Lund",
+     "4531"
+    ],
+    [
+     "Nora Lund",
+     "4073"
+    ],
+    [
+     "Ken Dube",
+     "3697"
+    ],
+    [
+     "Ivy Lund",
+     "9433"
+    ],
+    [
+     "Ivan Yilmaz",
+     "7140"
+    ],
+    [
+     "Vera Yilmaz",
+     "9588"
+    ],
+    [
+     "Theo Chen",
+     "4299"
+    ],
+    [
+     "Vera Eto",
+     "2675"
+    ]
+   ]
+  },
+  {
+   "id": "S11",
+   "target_name": "Femi Dias",
+   "target_code": "4753",
+   "all": [
+    [
+     "Femi Dias",
+     "4753"
+    ],
+    [
+     "Rui Tran",
+     "6962"
+    ],
+    [
+     "Uma Nagy",
+     "6757"
+    ],
+    [
+     "Walt Berg",
+     "8267"
+    ],
+    [
+     "Mina Berg",
+     "4028"
+    ],
+    [
+     "Ana Abel",
+     "3456"
+    ],
+    [
+     "Femi Bose",
+     "2981"
+    ],
+    [
+     "Xena Aoki",
+     "7517"
+    ],
+    [
+     "Xena Jang",
+     "1601"
+    ],
+    [
+     "Uma Voss",
+     "1459"
+    ],
+    [
+     "Tom Falk",
+     "7842"
+    ],
+    [
+     "Sara Berg",
+     "9490"
+    ],
+    [
+     "Yuki Crane",
+     "1332"
+    ],
+    [
+     "Kofi Dias",
+     "8065"
+    ],
+    [
+     "Leo Ueda",
+     "5226"
+    ],
+    [
+     "Nora Sato",
+     "6621"
+    ],
+    [
+     "Yuki Mori",
+     "4581"
+    ],
+    [
+     "Nora Crane",
+     "4381"
+    ],
+    [
+     "Sara Haas",
+     "3683"
+    ],
+    [
+     "Dario Eto",
+     "8584"
+    ]
+   ]
+  },
+  {
+   "id": "S12",
+   "target_name": "Zane Kato",
+   "target_code": "6517",
+   "all": [
+    [
+     "Zane Kato",
+     "6517"
+    ],
+    [
+     "Yuki Chen",
+     "8065"
+    ],
+    [
+     "Ivan Lund",
+     "7512"
+    ],
+    [
+     "Sana Haas",
+     "1723"
+    ],
+    [
+     "Mira Quist",
+     "2390"
+    ],
+    [
+     "Tom Park",
+     "6097"
+    ],
+    [
+     "Zane Park",
+     "9087"
+    ],
+    [
+     "Juno Quist",
+     "2744"
+    ],
+    [
+     "Vera Haas",
+     "4922"
+    ],
+    [
+     "Dario Jang",
+     "9790"
+    ],
+    [
+     "Ivy Abel",
+     "2078"
+    ],
+    [
+     "Juno Abel",
+     "4117"
+    ],
+    [
+     "Dario Voss",
+     "4664"
+    ],
+    [
+     "Walt Chen",
+     "3011"
+    ],
+    [
+     "Gita Rios",
+     "1000"
+    ],
+    [
+     "Ivan Ueda",
+     "3272"
+    ],
+    [
+     "Hugo Voss",
+     "1156"
+    ],
+    [
+     "Ivan Kato",
+     "3755"
+    ],
+    [
+     "Elif Mori",
+     "5027"
+    ],
+    [
+     "Yuki Wada",
+     "5638"
+    ]
+   ]
+  }
+ ],
+ "main": [
+  {
+   "set": "S1",
+   "pos": 1,
+   "gold": "1732",
+   "gen": "1732",
+   "time_s": 12.3,
+   "extracted": null,
+   "extracted_loose": "1732",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S1",
+   "pos": 10,
+   "gold": "1732",
+   "gen": "1732",
+   "time_s": 13.3,
+   "extracted": null,
+   "extracted_loose": "1732",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S1",
+   "pos": 20,
+   "gold": "1732",
+   "gen": "1732",
+   "time_s": 11.8,
+   "extracted": null,
+   "extracted_loose": "1732",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S2",
+   "pos": 1,
+   "gold": "6338",
+   "gen": "6338",
+   "time_s": 11.2,
+   "extracted": null,
+   "extracted_loose": "6338",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S2",
+   "pos": 10,
+   "gold": "6338",
+   "gen": "3618",
+   "time_s": 10.7,
+   "extracted": null,
+   "extracted_loose": "3618",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": false
+  },
+  {
+   "set": "S2",
+   "pos": 20,
+   "gold": "6338",
+   "gen": "6338",
+   "time_s": 11.5,
+   "extracted": null,
+   "extracted_loose": "6338",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S3",
+   "pos": 1,
+   "gold": "9736",
+   "gen": "9736",
+   "time_s": 11.3,
+   "extracted": null,
+   "extracted_loose": "9736",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S3",
+   "pos": 10,
+   "gold": "9736",
+   "gen": "9736",
+   "time_s": 11.0,
+   "extracted": null,
+   "extracted_loose": "9736",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S3",
+   "pos": 20,
+   "gold": "9736",
+   "gen": "9736",
+   "time_s": 12.4,
+   "extracted": null,
+   "extracted_loose": "9736",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S4",
+   "pos": 1,
+   "gold": "2966",
+   "gen": "2966",
+   "time_s": 12.0,
+   "extracted": null,
+   "extracted_loose": "2966",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S4",
+   "pos": 10,
+   "gold": "2966",
+   "gen": "2966",
+   "time_s": 10.9,
+   "extracted": null,
+   "extracted_loose": "2966",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S4",
+   "pos": 20,
+   "gold": "2966",
+   "gen": "2966",
+   "time_s": 11.5,
+   "extracted": null,
+   "extracted_loose": "2966",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S5",
+   "pos": 1,
+   "gold": "7804",
+   "gen": "7804",
+   "time_s": 11.4,
+   "extracted": null,
+   "extracted_loose": "7804",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S5",
+   "pos": 10,
+   "gold": "7804",
+   "gen": "7804",
+   "time_s": 11.3,
+   "extracted": null,
+   "extracted_loose": "7804",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S5",
+   "pos": 20,
+   "gold": "7804",
+   "gen": "7804",
+   "time_s": 11.1,
+   "extracted": null,
+   "extracted_loose": "7804",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S6",
+   "pos": 1,
+   "gold": "6746",
+   "gen": "6746",
+   "time_s": 12.3,
+   "extracted": null,
+   "extracted_loose": "6746",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S6",
+   "pos": 10,
+   "gold": "6746",
+   "gen": "6746",
+   "time_s": 10.8,
+   "extracted": null,
+   "extracted_loose": "6746",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S6",
+   "pos": 20,
+   "gold": "6746",
+   "gen": "6746",
+   "time_s": 11.9,
+   "extracted": null,
+   "extracted_loose": "6746",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S7",
+   "pos": 1,
+   "gold": "9748",
+   "gen": "9748",
+   "time_s": 13.3,
+   "extracted": null,
+   "extracted_loose": "9748",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S7",
+   "pos": 10,
+   "gold": "9748",
+   "gen": "9748",
+   "time_s": 11.8,
+   "extracted": null,
+   "extracted_loose": "9748",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S7",
+   "pos": 20,
+   "gold": "9748",
+   "gen": "9748",
+   "time_s": 10.7,
+   "extracted": null,
+   "extracted_loose": "9748",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S8",
+   "pos": 1,
+   "gold": "9119",
+   "gen": "9119",
+   "time_s": 10.4,
+   "extracted": null,
+   "extracted_loose": "9119",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S8",
+   "pos": 10,
+   "gold": "9119",
+   "gen": "9119",
+   "time_s": 11.3,
+   "extracted": null,
+   "extracted_loose": "9119",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S8",
+   "pos": 20,
+   "gold": "9119",
+   "gen": "9119",
+   "time_s": 11.8,
+   "extracted": null,
+   "extracted_loose": "9119",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S9",
+   "pos": 1,
+   "gold": "4674",
+   "gen": "4674",
+   "time_s": 10.5,
+   "extracted": null,
+   "extracted_loose": "4674",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S9",
+   "pos": 10,
+   "gold": "4674",
+   "gen": "4674",
+   "time_s": 10.6,
+   "extracted": null,
+   "extracted_loose": "4674",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S9",
+   "pos": 20,
+   "gold": "4674",
+   "gen": "4674",
+   "time_s": 11.3,
+   "extracted": null,
+   "extracted_loose": "4674",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S10",
+   "pos": 1,
+   "gold": "9858",
+   "gen": "9858",
+   "time_s": 11.5,
+   "extracted": null,
+   "extracted_loose": "9858",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S10",
+   "pos": 10,
+   "gold": "9858",
+   "gen": "9858",
+   "time_s": 11.9,
+   "extracted": null,
+   "extracted_loose": "9858",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S10",
+   "pos": 20,
+   "gold": "9858",
+   "gen": "9858",
+   "time_s": 10.1,
+   "extracted": null,
+   "extracted_loose": "9858",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S11",
+   "pos": 1,
+   "gold": "4753",
+   "gen": "4753",
+   "time_s": 10.9,
+   "extracted": null,
+   "extracted_loose": "4753",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S11",
+   "pos": 10,
+   "gold": "4753",
+   "gen": "4753",
+   "time_s": 9.8,
+   "extracted": null,
+   "extracted_loose": "4753",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S11",
+   "pos": 20,
+   "gold": "4753",
+   "gen": "4753",
+   "time_s": 10.0,
+   "extracted": null,
+   "extracted_loose": "4753",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S12",
+   "pos": 1,
+   "gold": "6517",
+   "gen": "6517",
+   "time_s": 10.7,
+   "extracted": null,
+   "extracted_loose": "6517",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  },
+  {
+   "set": "S12",
+   "pos": 10,
+   "gold": "6517",
+   "gen": "9087",
+   "time_s": 11.6,
+   "extracted": null,
+   "extracted_loose": "9087",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": false
+  },
+  {
+   "set": "S12",
+   "pos": 20,
+   "gold": "6517",
+   "gen": "6517",
+   "time_s": 12.3,
+   "extracted": null,
+   "extracted_loose": "6517",
+   "format_ok": false,
+   "correct": false,
+   "correct_loose": true
+  }
+ ],
+ "sensitivity": [
+  {
+   "set": "S1",
+   "seed": 100,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 100,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 100,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 101,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 101,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 101,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 102,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 102,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 102,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 103,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 103,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 103,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 104,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 104,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S1",
+   "seed": 104,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "1732"
+  },
+  {
+   "set": "S5",
+   "seed": 100,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 100,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 100,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 101,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 101,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 101,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 102,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 102,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 102,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 103,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 103,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 103,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 104,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 104,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S5",
+   "seed": 104,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "7804"
+  },
+  {
+   "set": "S9",
+   "seed": 100,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 100,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 100,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 101,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 101,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 101,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 102,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 102,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 102,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 103,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 103,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 103,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 104,
+   "pos": 1,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 104,
+   "pos": 10,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  },
+  {
+   "set": "S9",
+   "seed": 104,
+   "pos": 20,
+   "correct": false,
+   "correct_loose": true,
+   "extracted": null,
+   "format_ok": false,
+   "gen": "4674"
+  }
+ ]
+}
