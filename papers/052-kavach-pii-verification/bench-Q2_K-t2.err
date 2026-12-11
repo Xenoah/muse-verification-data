@@ -1,0 +1,2 @@
+load_backend: loaded RPC backend from ~/workspace/goals/goal/hidden_files/audit-046/llama-b12934/libggml-rpc.so
+load_backend: loaded CPU backend from ~/workspace/goals/goal/hidden_files/audit-046/llama-b12934/libggml-cpu-zen4.so

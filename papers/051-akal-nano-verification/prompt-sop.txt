@@ -1,0 +1,1 @@
+<start_of_turn>user\nBerdasarkan SOP Sanitasi: Matras King wajib divakum dengan kecepatan 22.000 RPM selama 45 menit dan disinari UV-C 15 menit. Ekstrak parameter SOP ke dalam format JSON ringkas!<end_of_turn>\n<start_of_turn>model\n

@@ -1,0 +1,35 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b12934-3fcb10c06
+model      : akal-1b-q4_k_m.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> <start_of_turn>user
+Jelaskan dengan singkat mengapa langit berwarna biru.<end_of_turn>
+<start_of_turn>model
+Langit berwarna biru karena fenomena yang disebut **Rayapan Rayleigh**.  Cahaya matahari terdiri dari semua warna pelangi (merah, oranye, kuning, hijau, biru, nila, dan ungu). Ketika cahaya matahari memasuki atmosfer Bumi, ia bertabrakan dengan molekul-molekul udara (ter
+
+[ Prompt: 18.6 t/s | Generation: 7.6 t/s ]
+
+
+Exiting...

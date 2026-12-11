@@ -1,0 +1,188 @@
+[
+ {
+  "type": "file",
+  "oid": "daafe3cafbbbd688784eb52217092e1e5edb7615",
+  "size": 2210,
+  "path": ".gitattributes"
+ },
+ {
+  "type": "file",
+  "oid": "613f2fa18c2973811de019edc55ac69d7ce17cfb",
+  "size": 10987,
+  "path": "Akal_1B_v2_Colab_FineTuning.ipynb"
+ },
+ {
+  "type": "file",
+  "oid": "f0f015f1f80da151467bbb1cdc0815a0fdb1e0ad",
+  "size": 1320992,
+  "lfs": {
+   "oid": "5e993463acb1e3feb74b9d2df66dfbe1eb23a5553f8fbf356a67a6c7e0172def",
+   "size": 1320992,
+   "pointerSize": 132
+  },
+  "xetHash": "6e5fc8e7e80557a98d714bb1551f995fe7a6aad81a6aa476b930caecd704f67e",
+  "path": "Akal_Edge_LLM_Research_Paper.pdf"
+ },
+ {
+  "type": "file",
+  "oid": "d4107cf0813388dd61507d11654acbbf3ec81efa",
+  "size": 15369,
+  "path": "Akal_Islamic_1B_Colab_FineTuning.ipynb"
+ },
+ {
+  "type": "file",
+  "oid": "29404f5c89938c6d0a381c2b924d4d111d30dc53",
+  "size": 1502463,
+  "lfs": {
+   "oid": "f33c6c1dbcb79240f2c82c11cc6cbf5c9754eb3422514366160bbff665e83165",
+   "size": 1502463,
+   "pointerSize": 132
+  },
+  "xetHash": "2c1df9e63d57bd08f9422bc856a8cc600c48a3fdc0d74041529bc36164b80009",
+  "path": "Akal_Vol3_Architecture_Research_Paper.pdf"
+ },
+ {
+  "type": "file",
+  "oid": "df2c213e75b4222da97fb93c7d6ac75c37655926",
+  "size": 8516,
+  "path": "PANDUAN_PENGGUNAAN_LINUX_MAC_WINDOWS.md"
+ },
+ {
+  "type": "file",
+  "oid": "61803077fc80e340a7219cb1ae51eacf9f1f7e46",
+  "size": 9156,
+  "path": "PANDUAN_PRAKTIS_INSTALL_MODEL_AKAL.md"
+ },
+ {
+  "type": "file",
+  "oid": "9e3bc780d15393ba36df3f11bdc6ecac2dca0ff2",
+  "size": 22214,
+  "path": "README.md"
+ },
+ {
+  "type": "file",
+  "oid": "450d513326b05f21074aad07fda06a582f972495",
+  "size": 806058752,
+  "lfs": {
+   "oid": "f2f5674767a176ed8b889aafc0d6c08dec14a35089c66e7aa9e2458615efafdd",
+   "size": 806058752,
+   "pointerSize": 134
+  },
+  "xetHash": "4aecd4a6f31d19629453ab915d7c1083c231751c5c849e3e28c8b273b56a7f72",
+  "path": "akal-1b-q4_k_m.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "95c2cb28e9c7691d9eef8bb561bea598e174fead",
+  "size": 806058752,
+  "lfs": {
+   "oid": "b5089ad820371b916e9c7784e1d5239f1099708634bc62be5f394a2679064882",
+   "size": 806058752,
+   "pointerSize": 134
+  },
+  "xetHash": "1c5af859753993545b9c80acbfc9ba8c94dcd102c61de743ed11847428735405",
+  "path": "akal-1b-steered-q4_k_m.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "91e55d69ea6510aeebc901208d6ed47b07cf5ccb",
+  "size": 2006574464,
+  "lfs": {
+   "oid": "9c8327cc250a7e18c43516a2c5706ee6ee59ff63f8d7ff8af595956dcceb9cda",
+   "size": 2006574464,
+   "pointerSize": 135
+  },
+  "xetHash": "cf1b767ed2e719d708aa7add2c5cfe5ae56f708fe7dc44cdc8d9d4cfe24373e0",
+  "path": "akal-1b-v2-colab-bf16.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "450d513326b05f21074aad07fda06a582f972495",
+  "size": 806058752,
+  "lfs": {
+   "oid": "f2f5674767a176ed8b889aafc0d6c08dec14a35089c66e7aa9e2458615efafdd",
+   "size": 806058752,
+   "pointerSize": 134
+  },
+  "xetHash": "4aecd4a6f31d19629453ab915d7c1083c231751c5c849e3e28c8b273b56a7f72",
+  "path": "akal-1b-v2-colab-q4_k_m.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "450d513326b05f21074aad07fda06a582f972495",
+  "size": 806058752,
+  "lfs": {
+   "oid": "f2f5674767a176ed8b889aafc0d6c08dec14a35089c66e7aa9e2458615efafdd",
+   "size": 806058752,
+   "pointerSize": 134
+  },
+  "xetHash": "4aecd4a6f31d19629453ab915d7c1083c231751c5c849e3e28c8b273b56a7f72",
+  "path": "akal-1b-v2-q4_k_m.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "ecd1bafd815e7faeef66b8bbaeb71e74ee8249e6",
+  "size": 116480,
+  "lfs": {
+   "oid": "2e81835f8ac97a935bce6f2aec86185a53df176f4338935a35509986adbc1482",
+   "size": 116480,
+   "pointerSize": 131
+  },
+  "xetHash": "fa67259f24d9ecf278eba7dd6c44fe3b06ab50124a9cbe8a75057591b1a53e29",
+  "path": "akal-cvec-grounded-id.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "65703054c822fe3d36b1a69f70f7ae3a8a9a9af3",
+  "size": 116480,
+  "lfs": {
+   "oid": "73fd69d535dbb1b4c836e6e1f19f4092d929430597712067643fa384c221a17b",
+   "size": 116480,
+   "pointerSize": 131
+  },
+  "xetHash": "3d0f4151f4aa412a0ede335716b63364f5ea69f9bc566a412938599395c66a68",
+  "path": "akal-cvec-unit-id.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "db0cf3b6a562ed485adcaf9820427f3328861aae",
+  "size": 806059328,
+  "lfs": {
+   "oid": "465581d067dd9217668d17153d8e013d82b32cd55ceca128b14e9754797fef1a",
+   "size": 806059328,
+   "pointerSize": 134
+  },
+  "xetHash": "4743da66ceaf8ce4a37946208d6c7f9c1a1204f568859a4a2d14044d8cec1d7e",
+  "path": "akal-islamic-1b-q4_k_m.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "3d8ee391b41624f932fa11905c1732ed91ad648a",
+  "size": 128713,
+  "path": "akal_1b_v2_sft_id.jsonl"
+ },
+ {
+  "type": "file",
+  "oid": "5c0ad9cb1b613d7bcd8334955293cb8ea638ef37",
+  "size": 26564,
+  "path": "akal_islamic_1b_sft.jsonl"
+ },
+ {
+  "type": "file",
+  "oid": "25bdd077543f888a2810d28a9fcb3058f1d5f4c5",
+  "size": 229342,
+  "path": "akal_islamic_massive_sft.jsonl"
+ },
+ {
+  "type": "file",
+  "oid": "2624570a8269e763feeb11aa9135438c8eaa901d",
+  "size": 1430433,
+  "lfs": {
+   "oid": "fb77c87b78882e8866977abb6bb8fe61a07a54c7b9211db3f2aa8f106f3b658f",
+   "size": 1430433,
+   "pointerSize": 132
+  },
+  "xetHash": "11e6c39d973614a39d701327325fe14211d87fa2a62582f727c6eb70ec8f33b9",
+  "path": "imatrix_id.dat"
+ }
+]

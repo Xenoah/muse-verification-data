@@ -1,0 +1,39 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b12934-3fcb10c06
+model      : akal-nano-270m-q4_0.gguf
+ftype      : Q4_0
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> <start_of_turn>user
+Briefly explain why the sky is blue.<end_of_turn>
+<start_of_turn>model
+The sky is blue because of a combination of factors:
+
+*   **Sunlight:** Sunlight is visible because the Earth's atmosphere contains a significant amount of blue light.
+*   **Temperature:** The Earth's temperature is low, making it a suitable environment for blue light absorption.
+*   **Altitude
+
+[ Prompt: 38.5 t/s | Generation: 33.6 t/s ]
+
+
+Exiting...

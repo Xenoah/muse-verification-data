@@ -1,0 +1,194 @@
+{
+ "card_example": {
+  "spans": [
+   {
+    "start": 8,
+    "end": 22,
+    "label": "PERSON",
+    "text": "Ananya Ramirez"
+   },
+   {
+    "start": 28,
+    "end": 38,
+    "label": "DOB",
+    "text": "03/07/1998"
+   },
+   {
+    "start": 44,
+    "end": 53,
+    "label": "MEDICAL_RECORD_ID",
+    "text": "4829-1137"
+   },
+   {
+    "start": 55,
+    "end": 70,
+    "label": "PHONE",
+    "text": "+1-617-555-0142"
+   }
+  ],
+  "warnings": [],
+  "chunks": 1,
+  "seconds": 10.0,
+  "redacted": "Patient [PERSON], DOB [DOB], MRN [MEDICAL_RECORD_ID], [PHONE].",
+  "expected": [
+   "PERSON",
+   "DOB",
+   "PHONE"
+  ],
+  "labels_found": [
+   "DOB",
+   "MEDICAL_RECORD_ID",
+   "PERSON",
+   "PHONE"
+  ]
+ },
+ "business_en": {
+  "spans": [
+   {
+    "start": 12,
+    "end": 24,
+    "label": "PERSON",
+    "text": "Derek Okafor"
+   },
+   {
+    "start": 30,
+    "end": 47,
+    "label": "ORGANIZATION",
+    "text": "Northwind Traders"
+   },
+   {
+    "start": 61,
+    "end": 85,
+    "label": "EMAIL",
+    "text": "derek.okafor@example.com"
+   },
+   {
+    "start": 92,
+    "end": 108,
+    "label": "PHONE",
+    "text": "+44 20 7946 0958"
+   },
+   {
+    "start": 129,
+    "end": 148,
+    "label": "CREDIT_DEBIT_CARD",
+    "text": "4111 1111 1111 1111"
+   },
+   {
+    "start": 159,
+    "end": 164,
+    "label": "CARD_EXPIRY",
+    "text": "09/28"
+   },
+   {
+    "start": 187,
+    "end": 199,
+    "label": "CARD_CVV",
+    "text": "192.168.4.21"
+   }
+  ],
+  "warnings": [],
+  "chunks": 1,
+  "seconds": 13.2,
+  "redacted": "Hi, this is [PERSON] from [ORGANIZATION]. Reach me at [EMAIL] or on [PHONE]. My card on file is [CREDIT_DEBIT_CARD], expiring [CARD_EXPIRY], and the office IP is [CARD_CVV].",
+  "expected": [
+   "PERSON",
+   "ORGANIZATION",
+   "EMAIL",
+   "PHONE",
+   "CREDIT_DEBIT_CARD",
+   "CARD_EXPIRY",
+   "IP_ADDRESS"
+  ],
+  "labels_found": [
+   "CARD_CVV",
+   "CARD_EXPIRY",
+   "CREDIT_DEBIT_CARD",
+   "EMAIL",
+   "ORGANIZATION",
+   "PERSON",
+   "PHONE"
+  ]
+ },
+ "clean_doc": {
+  "spans": [],
+  "warnings": [],
+  "chunks": 1,
+  "seconds": 2.6,
+  "redacted": "The quarterly report discusses photosynthesis in alpine plants, river sediment transport, and the history of the steam engine. No people, accounts, or contact details are mentioned anywhere in this document.",
+  "expected": [],
+  "labels_found": []
+ },
+ "japanese": {
+  "spans": [
+   {
+    "start": 4,
+    "end": 8,
+    "label": "PERSON",
+    "text": "山田花子"
+   },
+   {
+    "start": 16,
+    "end": 29,
+    "label": "PHONE",
+    "text": "090-1234-5678"
+   },
+   {
+    "start": 34,
+    "end": 58,
+    "label": "EMAIL",
+    "text": "hanako.yamada@example.jp"
+   },
+   {
+    "start": 64,
+    "end": 77,
+    "label": "ADDRESS",
+    "text": "東京都千代田区千代田1-1"
+   }
+  ],
+  "warnings": [],
+  "chunks": 1,
+  "seconds": 8.7,
+  "redacted": "連絡先は[PERSON]です。電話番号は[PHONE]、メールは[EMAIL]です。住所は[ADDRESS]です。",
+  "expected": [
+   "PERSON",
+   "PHONE",
+   "EMAIL",
+   "ADDRESS"
+  ],
+  "labels_found": [
+   "ADDRESS",
+   "EMAIL",
+   "PERSON",
+   "PHONE"
+  ]
+ },
+ "transcript": {
+  "spans": [
+   {
+    "start": 33,
+    "end": 45,
+    "label": "PERSON",
+    "text": "Derek Okafor"
+   },
+   {
+    "start": 65,
+    "end": 73,
+    "label": "PHONE",
+    "text": "555-0142"
+   }
+  ],
+  "warnings": [],
+  "chunks": 1,
+  "seconds": 5.3,
+  "redacted": "[00:01:02] Speaker 1: My name is [PERSON], please call me on [PHONE] after the meeting.\n[00:01:20] Speaker 2: Thanks, I will note that down.",
+  "expected": [
+   "PERSON",
+   "PHONE"
+  ],
+  "labels_found": [
+   "PERSON",
+   "PHONE"
+  ]
+ }
+}

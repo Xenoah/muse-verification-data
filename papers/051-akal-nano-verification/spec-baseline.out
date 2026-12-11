@@ -1,0 +1,50 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b12934-3fcb10c06
+model      : akal-1b-steered-q4_k_m.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> <start_of_turn>user
+Berdasarkan SOP Sanitasi: Matras King wajib divakum dengan kecepatan 22.000 RPM selama 45 menit dan disinari UV-C 15 menit. Ekstrak parameter SOP ke dalam format JSON ringkas!<end_of_turn>
+<start_of_turn>model
+
+```json
+{
+  "SOP": "Matras King wajib divakum",
+  "Prosedur": "Vakum",
+  "Kecepatan": "22000 RPM",
+  "Waktu": "45 menit",
+  "Penanaman": "15 menit"
+}
+```
+
+**Penjelasan:**
+
+*   **SOP:**  (Heading)  Menunjukkan bahwa ini adalah SOP (Standard Operating Procedure).
+*   **Prosedur:**  Menjelaskan tindakan yang harus dilakukan.
+*   **Kecepatan:**  Menyatakan
+
+[ Prompt: 33.7 t/s | Generation: 9.0 t/s ]
+
+
+Exiting...

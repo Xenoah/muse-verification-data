@@ -1,0 +1,10 @@
+{
+ "rc": 0,
+ "sampled_peak_rss_kb": 971276,
+ "sampled_peak_rss_MB": 948.5,
+ "sampled_peak_rss_MiB": 948.5,
+ "rusage_children_maxrss_kb": 970760,
+ "ctx": 2048,
+ "threads": 4,
+ "n_gen": 64
+}

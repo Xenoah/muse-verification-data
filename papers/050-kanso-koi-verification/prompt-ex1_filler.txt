@@ -1,0 +1,9 @@
+<|im_start|>system
+You clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>
+<|im_start|>user
+well um please check the second paragraph<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

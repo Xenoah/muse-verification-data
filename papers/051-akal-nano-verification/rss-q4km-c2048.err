@@ -1,0 +1,25 @@
+{
+ "cmd": [
+  "~/workspace/goals/goal/hidden_files/audit-046/llama-b12934/llama-cli",
+  "-m",
+  "akal-nano-270m-q4_k_m.gguf",
+  "-p",
+  "<start_of_turn>user\nJelaskan dengan singkat mengapa langit berwarna biru.<end_of_turn>\n<start_of_turn>model",
+  "-n",
+  "64",
+  "-c",
+  "2048",
+  "-t",
+  "4",
+  "--temp",
+  "0",
+  "--seed",
+  "42",
+  "--single-turn"
+ ],
+ "rc": 0,
+ "sampled_peak_rss_kb": 357248,
+ "sampled_peak_rss_mb": 348.9,
+ "rusage_children_maxrss_kb": 356712,
+ "rusage_maxrss_mb": 348.4
+}

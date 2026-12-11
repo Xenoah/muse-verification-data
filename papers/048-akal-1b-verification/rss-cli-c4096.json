@@ -1,0 +1,11 @@
+{
+ "rc": 0,
+ "sampled_peak_rss_kb": 979604,
+ "sampled_peak_rss_MB": 956.6,
+ "sampled_peak_rss_MiB": 956.6,
+ "rusage_children_maxrss_kb": 979072,
+ "ctx": 4096,
+ "threads": 4,
+ "n_gen": 32,
+ "note": "cmd used -c 4096 -n 32; ctx label corrected post-hoc"
+}

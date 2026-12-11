@@ -1,0 +1,27 @@
+{
+ "cmd": [
+  "../audit-046/llama-b12934/llama-cli",
+  "-m",
+  "Kanso-Koi-1.0-Q4_K_M.gguf",
+  "-p",
+  "<|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\nwell um please check the second paragraph<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>",
+  "-n",
+  "32",
+  "--temp",
+  "0",
+  "--seed",
+  "42",
+  "-t",
+  "4",
+  "-c",
+  "1024",
+  "--no-display-prompt",
+  "--no-warmup",
+  "-st"
+ ],
+ "rc": 0,
+ "sampled_peak_rss_kb": 2112416,
+ "sampled_peak_rss_mb": 2062.9,
+ "rusage_children_maxrss_kb": 2112024,
+ "rusage_maxrss_mb": 2062.5
+}

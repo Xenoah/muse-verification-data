@@ -1,0 +1,3 @@
+85f53a48482b7eacc0b722ee44d3b58198bb3da03a4a7a356afcc8443f195ea8  Kavach-PII-270M-Q2_K.gguf
+f9d0fc6bbdd507ceada50ac1af2497c3a82a20fbe7eb67f06d2515791da1b2be  Kavach-PII-270M-Q4_K_M-emb_q4_0.gguf
+b1eaa2c7e0fde8be7f4763d99e5ca6df92940da67532bf4c550c26ef8e00a787  Kavach-PII-270M-Q4_K_M.gguf

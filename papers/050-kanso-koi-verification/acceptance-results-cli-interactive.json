@@ -1,0 +1,74 @@
+[
+ {
+  "case": "ex1_filler",
+  "input": "well um please check the second paragraph",
+  "expected_card": "Please check the second paragraph.",
+  "output": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12934-3fcb10c06\nmodel      : Kanso-Koi-1.0-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> <|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\nwell um please check the second paragraph<|im_end|>\n<|im_start|>assistant\n<think ... (truncated)\n\n[Start thinking]\n\n\nPlease check the second paragraph.\n\n[ Prompt: 42.3 t/s | Generation: 8.6 t/s ]\n\n\nExiting...",
+  "exact_match": false,
+  "returncode": 0
+ },
+ {
+  "case": "ex2_money",
+  "input": "the receipt totals eighteen dollars and sixty cents",
+  "expected_card": "The receipt totals $18.60.",
+  "output": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12934-3fcb10c06\nmodel      : Kanso-Koi-1.0-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> <|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\nthe receipt totals eighteen dollars and sixty cents<|im_end|>\n<|im_start|>assist ... (truncated)\n\n[Start thinking]\n\n\nThe receipt totals $18.60.\n\n[ Prompt: 36.8 t/s | Generation: 9.2 t/s ]\n\n\nExiting...",
+  "exact_match": false,
+  "returncode": 0
+ },
+ {
+  "case": "ex3_correction",
+  "input": "send it on monday sorry i meant tuesday",
+  "expected_card": "Send it on Tuesday.",
+  "output": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12934-3fcb10c06\nmodel      : Kanso-Koi-1.0-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> <|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\nsend it on monday sorry i meant tuesday<|im_end|>\n<|im_start|>assistant\n<think>\n ... (truncated)\n\n[Start thinking]\n\n\nSend it on Tuesday.\n\n[ Prompt: 37.9 t/s | Generation: 9.8 t/s ]\n\n\nExiting...",
+  "exact_match": false,
+  "returncode": 0
+ },
+ {
+  "case": "ex4_runon",
+  "input": "the draft is ready i will send it this afternoon please check the figures first",
+  "expected_card": "The draft is ready. I will send it this afternoon. Please check the figures first.",
+  "output": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12934-3fcb10c06\nmodel      : Kanso-Koi-1.0-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> <|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\nthe draft is ready i will send it this afternoon please check the figures first< ... (truncated)\n\n[Start thinking]\n\n\nThe draft is ready. I will send it this afternoon. Please check the figures first.\n\n[ Prompt: 33.2 t/s | Generation: 5.4 t/s ]\n\n\nExiting...",
+  "exact_match": false,
+  "returncode": 0
+ },
+ {
+  "case": "ex5_path",
+  "input": "the path is /tmp/zenvoice-test/output.txt",
+  "expected_card": "The path is /tmp/zenvoice-test/output.txt.",
+  "output": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12934-3fcb10c06\nmodel      : Kanso-Koi-1.0-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> <|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\nthe path is /tmp/zenvoice-test/output.txt<|im_end|>\n<|im_start|>assistant\n<think ... (truncated)\n\n[Start thinking]\n\n\nThe path is /tmp/zenvoice-test/output.txt.\n\n[ Prompt: 33.0 t/s | Generation: 6.7 t/s ]\n\n\nExiting...",
+  "exact_match": false,
+  "returncode": 0
+ },
+ {
+  "case": "ex6_app",
+  "input": "app: Slack\nhey team the draft is ready",
+  "expected_card": "Hey team, the draft is ready.",
+  "output": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12934-3fcb10c06\nmodel      : Kanso-Koi-1.0-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> <|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\napp: Slack\nhey team the draft is ready<|im_end|>\n<|im_start|>assistant\n<think>\n\n ... (truncated)\n\n[Start thinking]\n\n\nHey team, the draft is ready.\n\n[ Prompt: 36.4 t/s | Generation: 8.9 t/s ]\n\n\nExiting...",
+  "exact_match": false,
+  "returncode": 0
+ },
+ {
+  "case": "ex7_python_money",
+  "input": "the budget is two thousand five hundred dollars and fifty cents",
+  "expected_card": "The budget is $2,500.50.",
+  "output": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12934-3fcb10c06\nmodel      : Kanso-Koi-1.0-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> <|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\nthe budget is two thousand five hundred dollars and fifty cents<|im_end|>\n<|im_s ... (truncated)\n\n[Start thinking]\n\n\nThe budget is $2,500.50.\n\n[ Prompt: 36.5 t/s | Generation: 8.3 t/s ]\n\n\nExiting...",
+  "exact_match": false,
+  "returncode": 0
+ },
+ {
+  "case": "ex8_limitation_email",
+  "input": "anna at example dot com",
+  "expected_card": null,
+  "output": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12934-3fcb10c06\nmodel      : Kanso-Koi-1.0-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> <|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\nanna at example dot com<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n\n\n[Start thinking]\n\n\nAnna at example.com\n\n[ Prompt: 37.0 t/s | Generation: 6.2 t/s ]\n\n\nExiting...",
+  "exact_match": false,
+  "returncode": 0
+ },
+ {
+  "case": "ex9_empty",
+  "input": "   ",
+  "expected_card": null,
+  "output": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b \b\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀\n                                    ██    ██\n                                    ▀▀    ▀▀\n\nbuild      : b12934-3fcb10c06\nmodel      : Kanso-Koi-1.0-Q4_K_M.gguf\nftype      : Q4_K - Medium\nmodalities : text\n\navailable commands:\n  /exit or Ctrl+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> <|im_start|>system\nYou clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>\n<|im_start|>user\n   <|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n\n\n[Start thinking]\n\n\nOkay, so I need to figure out what the user is asking. They mentioned \"system\" and \"clean up raw speech-to-text dictation.\" Hmm, maybe they're talking about fixing punctuation and capitalization in text-to-speech dictation.\n\n[ Prompt: 35.1 t/s | Generation: 8.8 t/s ]\n\n\nExiting...",
+  "exact_match": false,
+  "returncode": 0
+ }
+]

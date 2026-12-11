@@ -1,0 +1,42 @@
+
+
+Loading model... |-\|/-\|/-\|/-\|/-\|/-\|/-\ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b12934-3fcb10c06
+model      : Kanso-Koi-1.0-Q4_K_M.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> <|im_start|>system
+You clean up raw speech-to-text dictation. Fix punctuation and capitalization, remove filler words and false restarts, and restore the written forms of numbers, dates, times, money, URLs, and email addresses. Keep the speaker's meaning and wording. If an 'app:' line is given, match capitalization and tone to that context. Output only the cleaned text, with no commentary.<|im_end|>
+<|im_start|>user
+well um please check the second paragraph<|im_end|>
+<|im_start|>assistant
+<think ... (truncated)
+
+[Start thinking]
+
+
+Please check the second paragraph.
+
+[ Prompt: 34.6 t/s | Generation: 6.2 t/s ]
+
+
+Exiting...

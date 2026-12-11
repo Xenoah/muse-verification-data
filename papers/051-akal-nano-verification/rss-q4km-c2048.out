@@ -1,0 +1,35 @@
+
+
+Loading model... |-\|/-\|/-\|/-\ 
+
+▄▄ ▄▄
+██ ██
+██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄
+██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██
+██ ██ ▀█▄██ ██ ██ ██ ▀█▄██ ██ ▀████ ████▀ ████▀
+                                    ██    ██
+                                    ▀▀    ▀▀
+
+build      : b12934-3fcb10c06
+model      : akal-nano-270m-q4_k_m.gguf
+ftype      : Q4_K - Medium
+modalities : text
+
+available commands:
+  /exit or Ctrl+C     stop or exit
+  /regen              regenerate the last response
+  /clear              clear the chat history
+  /read <file>        add a text file
+  /glob <pattern>     add text files using globbing pattern
+
+
+
+> <start_of_turn>user
+Jelaskan dengan singkat mengapa langit berwarna biru.<end_of_turn>
+<start_of_turn>model
+Langit berwarna biru karena adanya **kuning** (atau **kuning-hijau**) yang terbentuk akibat adanya **klor** (atau **klorin**) yang terbentuk di dalam molekul-molekul udara.
+
+[ Prompt: 130.7 t/s | Generation: 21.0 t/s ]
+
+
+Exiting...

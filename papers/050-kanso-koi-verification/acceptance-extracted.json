@@ -1,0 +1,65 @@
+[
+ {
+  "case": "ex1_filler",
+  "input": "well um please check the second paragraph",
+  "expected_card": "Please check the second paragraph.",
+  "extracted_output": "Please check the second paragraph.",
+  "exact_match": true
+ },
+ {
+  "case": "ex2_money",
+  "input": "the receipt totals eighteen dollars and sixty cents",
+  "expected_card": "The receipt totals $18.60.",
+  "extracted_output": "The receipt totals $18.60.",
+  "exact_match": true
+ },
+ {
+  "case": "ex3_correction",
+  "input": "send it on monday sorry i meant tuesday",
+  "expected_card": "Send it on Tuesday.",
+  "extracted_output": "Send it on Tuesday.",
+  "exact_match": true
+ },
+ {
+  "case": "ex4_runon",
+  "input": "the draft is ready i will send it this afternoon please check the figures first",
+  "expected_card": "The draft is ready. I will send it this afternoon. Please check the figures first.",
+  "extracted_output": "The draft is ready. I will send it this afternoon. Please check the figures first.",
+  "exact_match": true
+ },
+ {
+  "case": "ex5_path",
+  "input": "the path is /tmp/zenvoice-test/output.txt",
+  "expected_card": "The path is /tmp/zenvoice-test/output.txt.",
+  "extracted_output": "The path is /tmp/zenvoice-test/output.txt.",
+  "exact_match": true
+ },
+ {
+  "case": "ex6_app",
+  "input": "app: Slack\nhey team the draft is ready",
+  "expected_card": "Hey team, the draft is ready.",
+  "extracted_output": "Hey team, the draft is ready.",
+  "exact_match": true
+ },
+ {
+  "case": "ex7_python_money",
+  "input": "the budget is two thousand five hundred dollars and fifty cents",
+  "expected_card": "The budget is $2,500.50.",
+  "extracted_output": "The budget is $2,500.50.",
+  "exact_match": true
+ },
+ {
+  "case": "ex8_limitation_email",
+  "input": "anna at example dot com",
+  "expected_card": null,
+  "extracted_output": "Anna at example.com",
+  "exact_match": false
+ },
+ {
+  "case": "ex9_empty",
+  "input": "   ",
+  "expected_card": null,
+  "extracted_output": "Okay, so I need to figure out what the user is asking. They mentioned \"system\" and \"clean up raw speech-to-text dictation.\" Hmm, maybe they're talking about fixing punctuation and capitalization in text-to-speech dictation.",
+  "exact_match": false
+ }
+]

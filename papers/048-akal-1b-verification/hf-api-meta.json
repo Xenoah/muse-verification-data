@@ -1,0 +1,134 @@
+{
+ "_id": "6af6a53fe9d50507cbc69ab6",
+ "id": "akal-lm/Akal-1B-GGUF",
+ "private": false,
+ "pipeline_tag": "text-generation",
+ "library_name": "gguf",
+ "tags": [
+  "gguf",
+  "gemma",
+  "gemma3",
+  "edge-ai",
+  "on-device",
+  "cpu-inference",
+  "llama-cpp",
+  "indonesian-nlp",
+  "importance-matrix",
+  "text-generation",
+  "id",
+  "en",
+  "base_model:google/gemma-3-1b-it",
+  "base_model:quantized:google/gemma-3-1b-it",
+  "license:gemma",
+  "endpoints_compatible",
+  "region:us",
+  "imatrix",
+  "conversational"
+ ],
+ "downloads": 2088,
+ "likes": 2,
+ "modelId": "akal-lm/Akal-1B-GGUF",
+ "author": "akal-lm",
+ "sha": "6c556992e9dac07e2ad4134fb2b812be229e2c30",
+ "lastModified": "2026-11-25T16:25:47.000Z",
+ "gated": false,
+ "disabled": false,
+ "model-index": null,
+ "config": {},
+ "cardData": {
+  "language": [
+   "id",
+   "en"
+  ],
+  "license": "gemma",
+  "tags": [
+   "gemma",
+   "gemma3",
+   "gguf",
+   "edge-ai",
+   "on-device",
+   "cpu-inference",
+   "llama-cpp",
+   "indonesian-nlp",
+   "importance-matrix"
+  ],
+  "base_model": "google/gemma-3-1b-it",
+  "library_name": "gguf",
+  "pipeline_tag": "text-generation"
+ },
+ "gguf": {
+  "total": 999885952,
+  "architecture": "gemma3",
+  "context_length": 32768,
+  "quantize_imatrix_file": "imatrix_steered_v2_id.dat",
+  "chat_template": "{{ bos_token }}\n{%- if messages[0]['role'] == 'system' -%}\n    {%- if messages[0]['content'] is string -%}\n        {%- set first_user_prefix = messages[0]['content'] + '\n\n' -%}\n    {%- else -%}\n        {%- set first_user_prefix = messages[0]['content'][0]['text'] + '\n\n' -%}\n    {%- endif -%}\n    {%- set loop_messages = messages[1:] -%}\n{%- else -%}\n    {%- set first_user_prefix = \"\" -%}\n    {%- set loop_messages = messages -%}\n{%- endif -%}\n{%- for message in loop_messages -%}\n    {%- if (message['role'] == 'user') != (loop.index0 % 2 == 0) -%}\n        {{ raise_exception(\"Conversation roles must alternate user/assistant/user/assistant/...\") }}\n    {%- endif -%}\n    {%- if (message['role'] == 'assistant') -%}\n        {%- set role = \"model\" -%}\n    {%- else -%}\n        {%- set role = message['role'] -%}\n    {%- endif -%}\n    {{ '<start_of_turn>' + role + '\n' + (first_user_prefix if loop.first else \"\") }}\n    {%- if message['content'] is string -%}\n        {{ message['content'] | trim }}\n    {%- elif message['content'] is iterable -%}\n        {%- for item in message['content'] -%}\n            {%- if item['type'] == 'image' -%}\n                {{ '<start_of_image>' }}\n            {%- elif item['type'] == 'text' -%}\n                {{ item['text'] | trim }}\n            {%- endif -%}\n        {%- endfor -%}\n    {%- else -%}\n        {{ raise_exception(\"Invalid content type\") }}\n    {%- endif -%}\n    {{ '<end_of_turn>\n' }}\n{%- endfor -%}\n{%- if add_generation_prompt -%}\n    {{'<start_of_turn>model\n'}}\n{%- endif -%}\n",
+  "bos_token": "<bos>",
+  "eos_token": "<end_of_turn>",
+  "totalFileSize": 806058752
+ },
+ "siblings": [
+  {
+   "rfilename": ".gitattributes"
+  },
+  {
+   "rfilename": "Akal_1B_v2_Colab_FineTuning.ipynb"
+  },
+  {
+   "rfilename": "Akal_Edge_LLM_Research_Paper.pdf"
+  },
+  {
+   "rfilename": "Akal_Islamic_1B_Colab_FineTuning.ipynb"
+  },
+  {
+   "rfilename": "Akal_Vol3_Architecture_Research_Paper.pdf"
+  },
+  {
+   "rfilename": "PANDUAN_PENGGUNAAN_LINUX_MAC_WINDOWS.md"
+  },
+  {
+   "rfilename": "PANDUAN_PRAKTIS_INSTALL_MODEL_AKAL.md"
+  },
+  {
+   "rfilename": "README.md"
+  },
+  {
+   "rfilename": "akal-1b-q4_k_m.gguf"
+  },
+  {
+   "rfilename": "akal-1b-steered-q4_k_m.gguf"
+  },
+  {
+   "rfilename": "akal-1b-v2-colab-bf16.gguf"
+  },
+  {
+   "rfilename": "akal-1b-v2-colab-q4_k_m.gguf"
+  },
+  {
+   "rfilename": "akal-1b-v2-q4_k_m.gguf"
+  },
+  {
+   "rfilename": "akal-cvec-grounded-id.gguf"
+  },
+  {
+   "rfilename": "akal-cvec-unit-id.gguf"
+  },
+  {
+   "rfilename": "akal-islamic-1b-q4_k_m.gguf"
+  },
+  {
+   "rfilename": "akal_1b_v2_sft_id.jsonl"
+  },
+  {
+   "rfilename": "akal_islamic_1b_sft.jsonl"
+  },
+  {
+   "rfilename": "akal_islamic_massive_sft.jsonl"
+  },
+  {
+   "rfilename": "imatrix_id.dat"
+  }
+ ],
+ "spaces": [],
+ "createdAt": "2026-11-13T05:50:55.000Z",
+ "usedStorage": 8060497587
+}

@@ -1,0 +1,1 @@
+f2f5674767a176ed8b889aafc0d6c08dec14a35089c66e7aa9e2458615efafdd  akal-1b-q4_k_m.gguf
