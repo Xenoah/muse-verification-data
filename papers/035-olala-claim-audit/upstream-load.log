@@ -1,0 +1,12 @@
+
+
+Loading model... |-\|0.01.212.307 E llama_model_load: error loading model: unknown model architecture: 'olala'
+0.01.212.331 E llama_model_load_from_file_impl: failed to load model
+0.01.212.398 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+/0.01.275.782 E llama_model_load: error loading model: unknown model architecture: 'olala'
+0.01.275.797 E llama_model_load_from_file_impl: failed to load model
+0.01.275.813 E cmn  common_init_: failed to load model 'Olala-v1.0-mini-7A1B-q5_k_m.gguf'
+0.01.275.830 E srv    load_model: failed to load model, 'Olala-v1.0-mini-7A1B-q5_k_m.gguf'
+0.01.276.418 E srv  server_run_i: exiting due to model loading error
+llama_server exited with code 1
+-\ Error: the server exited before becoming ready

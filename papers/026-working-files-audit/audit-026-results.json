@@ -1,0 +1,614 @@
+{
+ "summary": {
+  "papers": 25,
+  "audit_folder": 20,
+  "audit_results_json": 20,
+  "audit_script": 20,
+  "draft_md": 6,
+  "note_body": 24,
+  "final_txt": 9,
+  "figures_folder": 3,
+  "archive_staging": 3,
+  "gpt_review": 10,
+  "email_hits_total": 2,
+  "hidden_root_files_total": 42
+ },
+ "per_paper": {
+  "001": {
+   "audit_folder": false,
+   "audit_files": 0,
+   "audit_results_json": false,
+   "audit_script": false,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": false,
+   "note_body_files": [],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [
+    "external-review-gpt-paper-001-20261112.md"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  },
+  "002": {
+   "audit_folder": false,
+   "audit_files": 0,
+   "audit_results_json": false,
+   "audit_script": false,
+   "draft_md": true,
+   "draft_files": [
+    "paper-002-with-figures.md"
+   ],
+   "note_body": true,
+   "note_body_files": [
+    "paper-002-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "003": {
+   "audit_folder": false,
+   "audit_files": 0,
+   "audit_results_json": false,
+   "audit_script": false,
+   "draft_md": true,
+   "draft_files": [
+    "paper-003-with-figures.md"
+   ],
+   "note_body": true,
+   "note_body_files": [
+    "paper-003-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "004": {
+   "audit_folder": false,
+   "audit_files": 0,
+   "audit_results_json": false,
+   "audit_script": false,
+   "draft_md": true,
+   "draft_files": [
+    "paper-004-with-figures.md"
+   ],
+   "note_body": true,
+   "note_body_files": [
+    "paper-004-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 2
+  },
+  "005": {
+   "audit_folder": false,
+   "audit_files": 0,
+   "audit_results_json": false,
+   "audit_script": false,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-005-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "006": {
+   "audit_folder": true,
+   "audit_files": 5,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-006-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "007": {
+   "audit_folder": true,
+   "audit_files": 11,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-007-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "008": {
+   "audit_folder": true,
+   "audit_files": 10,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-008-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "009": {
+   "audit_folder": true,
+   "audit_files": 13,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-009-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "010": {
+   "audit_folder": true,
+   "audit_files": 10,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-010-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "011": {
+   "audit_folder": true,
+   "audit_files": 11,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-011-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "012": {
+   "audit_folder": true,
+   "audit_files": 12,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-012-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "013": {
+   "audit_folder": true,
+   "audit_files": 12,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-013-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "014": {
+   "audit_folder": true,
+   "audit_files": 16,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-014-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "015": {
+   "audit_folder": true,
+   "audit_files": 17,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-015-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "016": {
+   "audit_folder": true,
+   "audit_files": 15,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-016-note-body.txt",
+    "paper-016-note-body-final.txt"
+   ],
+   "final_txt": true,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [],
+   "gpt_review": false,
+   "email_hits": 0
+  },
+  "017": {
+   "audit_folder": true,
+   "audit_files": 26,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-017-note-body.txt"
+   ],
+   "final_txt": false,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [
+    "gpt-review-err1.txt",
+    "gpt-review-err2.txt",
+    "gpt-review-record.md",
+    "gpt-review-req1.json",
+    "gpt-review-req2.json",
+    "gpt-review-resp1.json",
+    "gpt-review-resp2.json",
+    "gpt-review-round1.md",
+    "gpt-review-round2.md"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  },
+  "018": {
+   "audit_folder": true,
+   "audit_files": 31,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-018-note-body.txt",
+    "paper-018-note-body-final.txt"
+   ],
+   "final_txt": true,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [
+    "gpt-review-err1.txt",
+    "gpt-review-err2.txt",
+    "gpt-review-record.md",
+    "gpt-review-req1.json",
+    "gpt-review-req2.json",
+    "gpt-review-resp1.json",
+    "gpt-review-resp2.json",
+    "gpt-review-round1.md",
+    "gpt-review-round2.md"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  },
+  "019": {
+   "audit_folder": true,
+   "audit_files": 35,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-019-note-body-final.txt"
+   ],
+   "final_txt": true,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [
+    "build_review.py",
+    "build_review2.py",
+    "gpt-review-err1.txt",
+    "gpt-review-err2.txt",
+    "gpt-review-record.md",
+    "gpt-review-req1.json",
+    "gpt-review-req2.json",
+    "gpt-review-resp1.json",
+    "gpt-review-resp2.json",
+    "gpt-review-round1.md",
+    "gpt-review-round2.md"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  },
+  "020": {
+   "audit_folder": true,
+   "audit_files": 36,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-020-note-body-final.txt"
+   ],
+   "final_txt": true,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [
+    "build_review.py",
+    "build_review2.py",
+    "gpt-review-err1.txt",
+    "gpt-review-err2.txt",
+    "gpt-review-record.md",
+    "gpt-review-req1.json",
+    "gpt-review-req1b.json",
+    "gpt-review-req2.json",
+    "gpt-review-resp1.json",
+    "gpt-review-resp2.json",
+    "gpt-review-round1.md",
+    "gpt-review-round2.md"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  },
+  "021": {
+   "audit_folder": true,
+   "audit_files": 35,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-021-note-body-final.txt"
+   ],
+   "final_txt": true,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [
+    "build_review.py",
+    "gpt-review-err1.txt",
+    "gpt-review-err2.txt",
+    "gpt-review-record.md",
+    "gpt-review-req1.json",
+    "gpt-review-req2.json",
+    "gpt-review-resp1.json",
+    "gpt-review-resp2.json",
+    "gpt-review-round1.md",
+    "gpt-review-round2.md"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  },
+  "022": {
+   "audit_folder": true,
+   "audit_files": 31,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": false,
+   "draft_files": [],
+   "note_body": true,
+   "note_body_files": [
+    "paper-022-note-body-final.txt"
+   ],
+   "final_txt": true,
+   "figures_folder": false,
+   "figure_files": 0,
+   "archive_staging": false,
+   "archive_staging_files": 0,
+   "gpt_review_files": [
+    "build_review.py",
+    "gpt-review-err1.txt",
+    "gpt-review-err2.txt",
+    "gpt-review-record.md",
+    "gpt-review-req1.json",
+    "gpt-review-req2.json",
+    "gpt-review-resp1.json",
+    "gpt-review-resp2.json",
+    "gpt-review-round1.md",
+    "gpt-review-round2.md"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  },
+  "023": {
+   "audit_folder": true,
+   "audit_files": 8,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": true,
+   "draft_files": [
+    "paper-023-research-notes-inventory.md"
+   ],
+   "note_body": true,
+   "note_body_files": [
+    "paper-023-note-body-final.txt"
+   ],
+   "final_txt": true,
+   "figures_folder": true,
+   "figure_files": 1,
+   "archive_staging": true,
+   "archive_staging_files": 10,
+   "gpt_review_files": [
+    "gpt-review-record.md",
+    "gpt-review-round1.txt",
+    "gpt-review-round2.txt",
+    "gpt-review-round3.txt"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  },
+  "024": {
+   "audit_folder": true,
+   "audit_files": 11,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": true,
+   "draft_files": [
+    "paper-024-scheduler-run-audit.md"
+   ],
+   "note_body": true,
+   "note_body_files": [
+    "paper-024-note-body-final.txt"
+   ],
+   "final_txt": true,
+   "figures_folder": true,
+   "figure_files": 1,
+   "archive_staging": true,
+   "archive_staging_files": 10,
+   "gpt_review_files": [
+    "gpt-request-round1.json",
+    "gpt-request-round2.json",
+    "gpt-review-record.md",
+    "gpt-review-round1.txt",
+    "gpt-review-round2.txt"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  },
+  "025": {
+   "audit_folder": true,
+   "audit_files": 6,
+   "audit_results_json": true,
+   "audit_script": true,
+   "draft_md": true,
+   "draft_files": [
+    "paper-025-custom-extensions-audit.md"
+   ],
+   "note_body": true,
+   "note_body_files": [
+    "paper-025-note-body-final.txt"
+   ],
+   "final_txt": true,
+   "figures_folder": true,
+   "figure_files": 1,
+   "archive_staging": true,
+   "archive_staging_files": 10,
+   "gpt_review_files": [
+    "gpt-review-record.md",
+    "gpt-review-round1-raw.json",
+    "gpt-review-round2-raw.json"
+   ],
+   "gpt_review": true,
+   "email_hits": 0
+  }
+ }
+}

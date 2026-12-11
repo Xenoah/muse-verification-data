@@ -1,0 +1,580 @@
+{
+ "root": "~/workspace",
+ "measured_at_start": "2026-11-24T17:48:03.894291+09:00",
+ "measured_at_finish": "2026-11-24T17:48:27.053167+09:00",
+ "total_files": 111691,
+ "total_bytes": 43498939800,
+ "total_dirs_including_root": 15446,
+ "symlinks": 139,
+ "walk_errors": 0,
+ "distinct_extensions": 253,
+ "top_level_count": 53,
+ "per_top_level": [
+  {
+   "name": "musio-bgm",
+   "files": 2466,
+   "bytes": 25976250355,
+   "dirs": 0
+  },
+  {
+   "name": "research-002",
+   "files": 6402,
+   "bytes": 7730814577,
+   "dirs": 0
+  },
+  {
+   "name": "chimera-song",
+   "files": 17633,
+   "bytes": 1874540924,
+   "dirs": 0
+  },
+  {
+   "name": "tools",
+   "files": 7309,
+   "bytes": 1509288720,
+   "dirs": 0
+  },
+  {
+   "name": "christmas-house-vrchat",
+   "files": 5873,
+   "bytes": 1363657323,
+   "dirs": 0
+  },
+  {
+   "name": "archive-music-work",
+   "files": 423,
+   "bytes": 1034321792,
+   "dirs": 0
+  },
+  {
+   "name": ".hatch-browser",
+   "files": 8327,
+   "bytes": 987577285,
+   "dirs": 0
+  },
+  {
+   "name": "ts-spaces",
+   "files": 52706,
+   "bytes": 887389568,
+   "dirs": 0
+  },
+  {
+   "name": "archive-music-backup-20261122",
+   "files": 22,
+   "bytes": 568732785,
+   "dirs": 0
+  },
+  {
+   "name": "musio",
+   "files": 106,
+   "bytes": 475473257,
+   "dirs": 0
+  },
+  {
+   "name": "browser_downloads",
+   "files": 10,
+   "bytes": 296045051,
+   "dirs": 0
+  },
+  {
+   "name": "your_files",
+   "files": 109,
+   "bytes": 214827123,
+   "dirs": 0
+  },
+  {
+   "name": "xenoah-github-io",
+   "files": 2808,
+   "bytes": 190559669,
+   "dirs": 0
+  },
+  {
+   "name": "visual_grounding",
+   "files": 251,
+   "bytes": 64289918,
+   "dirs": 0
+  },
+  {
+   "name": "goals",
+   "files": 1149,
+   "bytes": 61073834,
+   "dirs": 0
+  },
+  {
+   "name": "xnc-work",
+   "files": 399,
+   "bytes": 42107474,
+   "dirs": 0
+  },
+  {
+   "name": "space-versions",
+   "files": 1328,
+   "bytes": 37406580,
+   "dirs": 0
+  },
+  {
+   "name": "xnc-reconcile",
+   "files": 1544,
+   "bytes": 37110613,
+   "dirs": 0
+  },
+  {
+   "name": "x-note-collector-repo",
+   "files": 291,
+   "bytes": 25468469,
+   "dirs": 0
+  },
+  {
+   "name": "imagine_media",
+   "files": 24,
+   "bytes": 25314856,
+   "dirs": 0
+  },
+  {
+   "name": "self_improvement",
+   "files": 1015,
+   "bytes": 18528964,
+   "dirs": 0
+  },
+  {
+   "name": "avatars",
+   "files": 44,
+   "bytes": 17201556,
+   "dirs": 0
+  },
+  {
+   "name": "feed",
+   "files": 237,
+   "bytes": 14554993,
+   "dirs": 0
+  },
+  {
+   "name": "user",
+   "files": 41,
+   "bytes": 9436656,
+   "dirs": 0
+  },
+  {
+   "name": "space_data",
+   "files": 166,
+   "bytes": 8145947,
+   "dirs": 0
+  },
+  {
+   "name": "x_record",
+   "files": 1,
+   "bytes": 6618061,
+   "dirs": 0
+  },
+  {
+   "name": "agents",
+   "files": 121,
+   "bytes": 6007913,
+   "dirs": 0
+  },
+  {
+   "name": "research-archive-staging",
+   "files": 12,
+   "bytes": 3679115,
+   "dirs": 0
+  },
+  {
+   "name": "onboarding_tour",
+   "files": 4,
+   "bytes": 2946236,
+   "dirs": 0
+  },
+  {
+   "name": "verification-data",
+   "files": 251,
+   "bytes": 2809073,
+   "dirs": 0
+  },
+  {
+   "name": "mini-pc-search",
+   "files": 29,
+   "bytes": 2438423,
+   "dirs": 0
+  },
+  {
+   "name": "tsubuyai-tech-work",
+   "files": 210,
+   "bytes": 1253972,
+   "dirs": 0
+  },
+  {
+   "name": "thumbnail-samples",
+   "files": 3,
+   "bytes": 888725,
+   "dirs": 0
+  },
+  {
+   "name": "proactivity",
+   "files": 60,
+   "bytes": 871382,
+   "dirs": 0
+  },
+  {
+   "name": "hp-link-update",
+   "files": 6,
+   "bytes": 267622,
+   "dirs": 0
+  },
+  {
+   "name": "github_backfill",
+   "files": 40,
+   "bytes": 240075,
+   "dirs": 0
+  },
+  {
+   "name": "email",
+   "files": 38,
+   "bytes": 160046,
+   "dirs": 0
+  },
+  {
+   "name": "research_notes",
+   "files": 18,
+   "bytes": 139755,
+   "dirs": 0
+  },
+  {
+   "name": "(root)",
+   "files": 17,
+   "bytes": 82160,
+   "dirs": 0
+  },
+  {
+   "name": "system",
+   "files": 1,
+   "bytes": 74812,
+   "dirs": 0
+  },
+  {
+   "name": "ai-news-feed",
+   "files": 6,
+   "bytes": 65831,
+   "dirs": 0
+  },
+  {
+   "name": "archive-music-edit",
+   "files": 6,
+   "bytes": 57658,
+   "dirs": 0
+  },
+  {
+   "name": "custom-skills",
+   "files": 30,
+   "bytes": 54254,
+   "dirs": 0
+  },
+  {
+   "name": "cron.d",
+   "files": 19,
+   "bytes": 40657,
+   "dirs": 0
+  },
+  {
+   "name": "memory",
+   "files": 122,
+   "bytes": 38873,
+   "dirs": 0
+  },
+  {
+   "name": "news-atlas-fix",
+   "files": 1,
+   "bytes": 36590,
+   "dirs": 0
+  },
+  {
+   "name": "repo-articles",
+   "files": 1,
+   "bytes": 25554,
+   "dirs": 0
+  },
+  {
+   "name": "custom-connectors",
+   "files": 5,
+   "bytes": 10300,
+   "dirs": 0
+  },
+  {
+   "name": "profile-images",
+   "files": 1,
+   "bytes": 7571,
+   "dirs": 0
+  },
+  {
+   "name": "voice",
+   "files": 1,
+   "bytes": 3302,
+   "dirs": 0
+  },
+  {
+   "name": "objectives",
+   "files": 2,
+   "bytes": 3235,
+   "dirs": 0
+  },
+  {
+   "name": "voices",
+   "files": 1,
+   "bytes": 314,
+   "dirs": 0
+  },
+  {
+   "name": ".content-migrations",
+   "files": 2,
+   "bytes": 2,
+   "dirs": 0
+  }
+ ],
+ "top_extensions_by_count": [
+  [
+   ".js",
+   21954
+  ],
+  [
+   ".py",
+   12254
+  ],
+  [
+   ".ts",
+   12194
+  ],
+  [
+   ".pyc",
+   8961
+  ],
+  [
+   ".map",
+   7078
+  ],
+  [
+   ".json",
+   6473
+  ],
+  [
+   ".jpg",
+   5836
+  ],
+  [
+   ".cjs",
+   4046
+  ],
+  [
+   ".cts",
+   3897
+  ],
+  [
+   ".bcmap",
+   3528
+  ],
+  [
+   ".mdx",
+   3394
+  ],
+  [
+   ".md",
+   2961
+  ],
+  [
+   "(none)",
+   2578
+  ],
+  [
+   ".png",
+   1346
+  ],
+  [
+   ".txt",
+   814
+  ],
+  [
+   ".cpp",
+   792
+  ],
+  [
+   ".h",
+   772
+  ],
+  [
+   ".make",
+   702
+  ],
+  [
+   ".pyi",
+   701
+  ],
+  [
+   ".mp3",
+   591
+  ]
+ ],
+ "top_extensions_by_bytes": [
+  [
+   ".wav",
+   23226040244
+  ],
+  [
+   ".gguf",
+   7457519768
+  ],
+  [
+   ".mp3",
+   2168332420
+  ],
+  [
+   ".zip",
+   1457895880
+  ],
+  [
+   ".pack",
+   1239359037
+  ],
+  [
+   ".jpg",
+   1074576824
+  ],
+  [
+   "(none)",
+   799053802
+  ],
+  [
+   ".so",
+   784309606
+  ],
+  [
+   ".log",
+   504241604
+  ],
+  [
+   ".png",
+   471012663
+  ],
+  [
+   ".glb",
+   350670600
+  ],
+  [
+   ".js",
+   350410367
+  ],
+  [
+   ".webm",
+   323365990
+  ],
+  [
+   ".node",
+   227274200
+  ],
+  [
+   ".blend",
+   213841339
+  ],
+  [
+   ".blend1",
+   209036507
+  ],
+  [
+   ".py",
+   189476628
+  ],
+  [
+   ".cubin",
+   189110616
+  ],
+  [
+   ".0",
+   188698000
+  ],
+  [
+   ".pyc",
+   177005312
+  ]
+ ],
+ "largest_files": [
+  {
+   "bytes": 3560416288,
+   "path": "research-002/models/qwen2.5-1.5b-instruct-fp16.gguf"
+  },
+  {
+   "bytes": 1894532128,
+   "path": "research-002/models/qwen2.5-1.5b-instruct-q8_0.gguf"
+  },
+  {
+   "bytes": 1117320736,
+   "path": "research-002/models/qwen2.5-1.5b-instruct-q4_k_m.gguf"
+  },
+  {
+   "bytes": 807694464,
+   "path": "research-002/models/Llama-3.2-1B-Instruct-Q4_K_M.gguf"
+  },
+  {
+   "bytes": 568667725,
+   "path": "archive-music-work/.git/objects/pack/pack-6ed1897cc8cdbdb938c34616992fcc7dcf39933b.pack"
+  },
+  {
+   "bytes": 568667725,
+   "path": "archive-music-backup-20261122/repo.git/objects/pack/pack-6ed1897cc8cdbdb938c34616992fcc7dcf39933b.pack"
+  },
+  {
+   "bytes": 229296864,
+   "path": "tools/blender-4.0.2/blender"
+  },
+  {
+   "bytes": 211619152,
+   "path": "chimera-song/.browser/chrome-headless-shell-linux64/chrome-headless-shell"
+  },
+  {
+   "bytes": 178749368,
+   "path": "chimera-song/venv/lib/python3.12/site-packages/llvmlite/binding/libllvmlite.so"
+  },
+  {
+   "bytes": 173772875,
+   "path": "christmas-house-vrchat/meshy/meshy_house_fbx.zip"
+  },
+  {
+   "bytes": 173772875,
+   "path": "browser_downloads/sess-2400274291/browser-download-20261116T130650.064114752Z-1-Meshy_AI_Cozy_Christmas_House_20261116_image-to-3d-texture_fbx.zip"
+  },
+  {
+   "bytes": 150348872,
+   "path": "tools/pw-venv/lib/python3.12/site-packages/playwright/driver/node"
+  },
+  {
+   "bytes": 128166087,
+   "path": "chimera-song/.browser/chrome-headless-shell-linux64.zip"
+  },
+  {
+   "bytes": 120443228,
+   "path": "christmas-house-vrchat/meshy/fbx/Meshy_AI_Cozy_Christmas_House_20261116_image-to-3d-texture_fbx/Meshy_AI_Cozy_Christmas_House_20261116_image-to-3d-texture.fbx"
+  },
+  {
+   "bytes": 107507496,
+   "path": "tools/blender-4.0.2/lib/libcycles_kernel_oneapi_aot.so"
+  },
+  {
+   "bytes": 96048404,
+   "path": "christmas-house-vrchat/meshy/meshy_house.glb"
+  },
+  {
+   "bytes": 96048404,
+   "path": "browser_downloads/sess-2400274291/browser-download-20261116T130728.013571919Z-2-Meshy_AI_Cozy_Christmas_House_1116130727_image-to-3d-texture.glb"
+  },
+  {
+   "bytes": 82100798,
+   "path": "musio/installers/Musio-2.0.17-Linux.zip"
+  },
+  {
+   "bytes": 82100650,
+   "path": "musio/linux/Musio-2.0.17-Linux.tar.gz"
+  },
+  {
+   "bytes": 81559601,
+   "path": "christmas-house-vrchat/model/ChristmasHouseWorld_v4.blend1"
+  }
+ ],
+ "mtime_before_1980_approx": 0,
+ "email_pattern_in_relative_paths": 25
+}

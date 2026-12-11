@@ -1,0 +1,82 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0 22.4M    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  3 22.4M    3  831k    0     0   469k      0  0:00:48  0:00:01  0:00:47 1665k 14 22.4M   14 3279k    0     0  1180k      0  0:00:19  0:00:02  0:00:17 2178k 25 22.4M   25 5887k    0     0  1561k      0  0:00:14  0:00:03  0:00:11 2358k100 22.4M  100 22.4M    0     0  5426k      0  0:00:04  0:00:04 --:--:-- 7762k
+tar: llama-b12818/llama-mtmd-cli: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-common.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libmtmd.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-alderlake.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-server-impl.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-base.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-piledriver.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-connect: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama.so.1.1.0: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama.so.1: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-results: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-zen4.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-quantize-impl.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-batched-bench: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-llava-cli: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-cli: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-x64.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libmtmd.so.1: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-gemma3-cli: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-cannonlake.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-server: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-cli-impl.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-common.so.1.1.0: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-skylakex.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-icelake.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-rpc.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-completion-impl.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-mtmd-debug: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-sapphirerapids.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml.so.1: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-tokenize: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-completion: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-haswell.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-bench-impl.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/ggml-rpc-server: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml.so.1.1.1: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-base.so.1: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-tts: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-batched-bench-impl.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-bench: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libmtmd.so.1.1.0: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-fit-params-impl.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-perplexity: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-cooperlake.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-qwen2vl-cli: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-sandybridge.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-ivybridge.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-cascadelake.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-quantize: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-minicpmv-cli: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-gguf-split: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-common.so.1: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-fit-params: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-base.so.1.1.1: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libllama-perplexity-impl.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/llama-imatrix: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/libggml-cpu-sse42.so: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818/LICENSE: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: llama-b12818: Cannot change ownership to uid 1001, gid 1001: Operation not permitted
+tar: Exiting with failure status due to previous errors
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100  1068  100  1068    0     0   2158      0 --:--:-- --:--:-- --:--:--  2161
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0  218M    0  868k    0     0   556k      0  0:06:42  0:00:01  0:06:41  887k  1  218M    1 3300k    0     0  1282k      0  0:02:54  0:00:02  0:02:52 1659k  2  218M    2 5780k    0     0  1612k      0  0:02:18  0:00:03  0:02:15 1926k  3  218M    3 8116k    0     0  1775k      0  0:02:06  0:00:04  0:02:02 2036k  4  218M    4 10.3M    0     0  1903k      0  0:01:57  0:00:05  0:01:52 2126k  5  218M    5 12.6M    0     0  1976k      0  0:01:53  0:00:06  0:01:47 2419k  6  218M    6 15.0M    0     0  2039k      0  0:01:49  0:00:07  0:01:42 2428k  7  218M    7 17.4M    0     0  2085k      0  0:01:47  0:00:08  0:01:39 2425k  9  218M    9 19.9M    0     0  2128k      0  0:01:45  0:00:09  0:01:36 2450k 19  218M   19 43.3M    0     0  4196k      0  0:00:53  0:00:10  0:00:43 6763k 29  218M   29 64.7M    0     0  5727k      0  0:00:39  0:00:11  0:00:28 10.3M 43  218M   43 96.1M    0     0  7841k      0  0:00:28  0:00:12  0:00:16 16.2M 70  218M   70  153M    0     0  11.2M      0  0:00:19  0:00:13  0:00:06 27.1M 96  218M   96  210M    0     0  14.4M      0  0:00:15  0:00:14  0:00:01 38.3M100  218M  100  218M    0     0  14.8M      0  0:00:14  0:00:14 --:--:-- 42.5M
+total 242M
+-rw-rw---- 1 root nogroup 219M Nov 27 20:51 LFM2.5-350M-Q4_K_M.gguf
+drwxrws--- 1 root nogroup    0 Nov 27 20:50 bin
+-rw-rw---- 1 root nogroup 8.9K Nov 27 20:51 download.log
+-rw-rw---- 1 root nogroup 203K Nov 27 20:51 ifeval_input_data.jsonl
+-rw-rw---- 1 root nogroup 6.9K Nov 27 20:51 ifeval_input_lib.py
+-rw-rw---- 1 root nogroup  15K Nov 27 20:48 lfm25-350m-card.md
+drwxr-xr-x 1 root nogroup 2.2K Nov 27 17:12 llama-b12818
+-rw-rw---- 1 root nogroup  23M Nov 27 20:51 llama.tar.gz
+-rw-rw---- 1 root nogroup  134 Nov 27 20:48 modelcard-google.md
+7e6f72643caafc9a68256686638c4d7916f2cec76d1df478d4c3ddcd95a6aed4  LFM2.5-350M-Q4_K_M.gguf

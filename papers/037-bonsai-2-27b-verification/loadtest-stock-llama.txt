@@ -1,0 +1,15 @@
+
+Loading model... |-0.00.274.282 E gguf_init_from_reader: tensor 'output.weight' has invalid ggml type 143. should be in [0, 44)
+0.00.274.293 E gguf_init_from_reader: failed to read tensor info
+0.00.280.718 E llama_model_load: error loading model: llama_model_loader: failed to load model from Ternary-Bonsai-2-27B-PTQ1_0.gguf
+0.00.280.743 E llama_model_load_from_file_impl: failed to load model
+0.00.280.801 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+0.00.360.827 E gguf_init_from_reader: tensor 'output.weight' has invalid ggml type 143. should be in [0, 44)
+0.00.360.838 E gguf_init_from_reader: failed to read tensor info
+0.00.366.711 E llama_model_load: error loading model: llama_model_loader: failed to load model from Ternary-Bonsai-2-27B-PTQ1_0.gguf
+0.00.366.719 E llama_model_load_from_file_impl: failed to load model
+0.00.366.746 E cmn  common_init_: failed to load model 'Ternary-Bonsai-2-27B-PTQ1_0.gguf'
+0.00.366.763 E srv    load_model: failed to load model, 'Ternary-Bonsai-2-27B-PTQ1_0.gguf'
+0.00.367.429 E srv  server_run_i: exiting due to model loading error
+llama_server exited with code 1
+\ Error: the server exited before becoming ready

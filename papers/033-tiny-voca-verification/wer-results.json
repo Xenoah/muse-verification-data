@@ -1,0 +1,103 @@
+{
+  "asr": "faster-whisper tiny.en int8 (NOT the small.en used on the model card)",
+  "wer_all_16": 0.0391,
+  "wer_excluding_numeric_sentence_idx1": 0.0357,
+  "rows": [
+    {
+      "voice": "F2",
+      "idx": 0,
+      "ref": "Hello! This is tiny voca, a small text to speech model that runs on a phone or in a browser.",
+      "hyp": "Hello, this is TinyVoca, a small text to speech model that runs on a phone or in a browser."
+    },
+    {
+      "voice": "F2",
+      "idx": 1,
+      "ref": "The meeting moved to 3:30 pm on March 14th, so we have about 45 minutes left.",
+      "hyp": "The meeting moved to 3.30pm on March 14th, so we have about 45 minutes left."
+    },
+    {
+      "voice": "F2",
+      "idx": 2,
+      "ref": "Did you really think I would forget your birthday?",
+      "hyp": "Did you really think I would forget your birthday?"
+    },
+    {
+      "voice": "F2",
+      "idx": 3,
+      "ref": "She had never seen the sea before, and for a long while she stood at the edge of the water without saying a word.",
+      "hyp": "She had never seen the sea before, and for a long while she stood at the edge of the water without saying a word."
+    },
+    {
+      "voice": "F2",
+      "idx": 4,
+      "ref": "The quick brown fox jumps over the lazy dog.",
+      "hyp": "The quick brown fox jumps over the lazy dog."
+    },
+    {
+      "voice": "F2",
+      "idx": 5,
+      "ref": "Artificial intelligence systems are becoming smaller and faster every year.",
+      "hyp": "Artificial intelligence systems are becoming smaller and faster every year."
+    },
+    {
+      "voice": "F2",
+      "idx": 6,
+      "ref": "Please call the office at nine o'clock tomorrow morning to confirm the delivery.",
+      "hyp": "Please call the office at 9 o'clock tomorrow morning to confirm the delivery."
+    },
+    {
+      "voice": "F2",
+      "idx": 7,
+      "ref": "When the train finally arrived, the platform was already crowded with tired passengers.",
+      "hyp": "When the train finally arrived, the platform was already crowded with tired passengers."
+    },
+    {
+      "voice": "M2",
+      "idx": 0,
+      "ref": "Hello! This is tiny voca, a small text to speech model that runs on a phone or in a browser.",
+      "hyp": "Hello! This is Tiny Vocal, a small text to speech model that runs on a phone or in a browser."
+    },
+    {
+      "voice": "M2",
+      "idx": 1,
+      "ref": "The meeting moved to 3:30 pm on March 14th, so we have about 45 minutes left.",
+      "hyp": "The meeting moved to 3.30 pm on March 14th, so we have about 45 minutes left."
+    },
+    {
+      "voice": "M2",
+      "idx": 2,
+      "ref": "Did you really think I would forget your birthday?",
+      "hyp": "Did you really think I would forget your birthday?"
+    },
+    {
+      "voice": "M2",
+      "idx": 3,
+      "ref": "She had never seen the sea before, and for a long while she stood at the edge of the water without saying a word.",
+      "hyp": "She had never seen the sea before, and found long while she stood at the edge of the water without saying a word."
+    },
+    {
+      "voice": "M2",
+      "idx": 4,
+      "ref": "The quick brown fox jumps over the lazy dog.",
+      "hyp": "The quick brown fox jumps over the lazy dog."
+    },
+    {
+      "voice": "M2",
+      "idx": 5,
+      "ref": "Artificial intelligence systems are becoming smaller and faster every year.",
+      "hyp": "Artificial intelligence systems are becoming smaller and faster every year."
+    },
+    {
+      "voice": "M2",
+      "idx": 6,
+      "ref": "Please call the office at nine o'clock tomorrow morning to confirm the delivery.",
+      "hyp": "Please call the office at 9 o'clock tomorrow morning to confirm the delivery."
+    },
+    {
+      "voice": "M2",
+      "idx": 7,
+      "ref": "When the train finally arrived, the platform was already crowded with tired passengers.",
+      "hyp": "When the train finally arrived, the platform was already crowded with tired passengers."
+    }
+  ]
+}

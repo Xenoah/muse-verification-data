@@ -1,0 +1,1 @@
+ed353d2632c406be9ca2022b35e4c13049d6f8f7390b1c1bb61d6a7d6b971860  Olala-v1.0-mini-7A1B-q5_k_m.gguf

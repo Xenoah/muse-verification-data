@@ -1,0 +1,20 @@
+HTTP/1.1 200 Connection Established
+
+HTTP/1.1 302 Found
+Content-Type: text/plain; charset=utf-8
+Strict-Transport-Security: max-age=31536000
+X-Amz-Cf-Id: TME8LzKvYvL59Gj-21eU7c6FGx78rrIi_KtWR8sIbiOOwTwcY5syxg==
+Date: Sun, 29 Nov 2026 08:49:50 GMT
+Location: https://us.aws.cdn.hf.co/xet-bridge-us/6aab2908d3d583554438fce8/038511ad5e8c084c778494c4c0a9bc2be48234d062a3f173c9637092fac6b52f?response-content-disposition=inline%3B+filename*%3DUTF-8%27%27Ternary-Bonsai-2-27B-PTQ1_0.gguf%3B+filename%3D%22Ternary-Bonsai-2-27B-PTQ1_0.gguf%22%3B&xip=nPJgKqbvOsQ&X-Xet-Cas-Uid=public&user_id=public&Expires=1795945790&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly91cy5hd3MuY2RuLmhmLmNvL3hldC1icmlkZ2UtdXMvNmFhYjI5MDhkM2Q1ODM1NTQ0MzhmY2U4LzAzODUxMWFkNWU4YzA4NGM3Nzg0OTRjNGMwYTliYzJiZTQ4MjM0ZDA2MmEzZjE3M2M5NjM3MDkyZmFjNmI1MmZcXD9yZXNwb25zZS1jb250ZW50LWRpc3Bvc2l0aW9uPWlubGluZSUzQitmaWxlbmFtZSUyQSUzRFVURi04JTI3JTI3VGVybmFyeS1Cb25zYWktMi0yN0ItUFRRMV8wLmdndWYlM0IrZmlsZW5hbWUlM0QlMjJUZXJuYXJ5LUJvbnNhaS0yLTI3Qi1QVFExXzAuZ2d1ZiUyMiUzQiZ4aXA9blBKZ0txYnZPc1EmWC1YZXQtQ2FzLVVpZD1wdWJsaWMmdXNlcl9pZD1wdWJsaWMiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkVwb2NoVGltZSI6MTc5NTk0NTc5MH19fV19&Signature=MEQCICtXVJvTA4mrcQOkjZwRG0tVw1R9w8PU2b3cEiX%7E5O53AiB6O2MHJGVwb5BNzsW8Oe8TiwY-c177VaT4uselFH%7E0zA__&Key-Pair-Id=01KXEF4KZ1B6FV465MAWR4M21F&Hash-Algorithm=SHA256
+X-Powered-By: huggingface-moon
+X-Request-Id: Root=1-6b0be72e-3467b9ad0d1fd908635d30e5
+RateLimit: "resolvers";r=2999;t=178
+RateLimit-Policy: "fixed window";"resolvers";q=3000;w=300
+cross-origin-opener-policy: same-origin
+Referrer-Policy: strict-origin-when-cross-origin
+Access-Control-Max-Age: 86400
+Access-Control-Allow-Origin: https://huggingface.co
+Vary: Origin, Accept
+Access-Control-Expose-Headers: X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy
+X-Repo-Commit: 839bd57023c1558945afea70a74fa83c054f35f9
+Accept-Ranges: bytes

@@ -1,0 +1,758 @@
+{
+  "environment": {
+    "python": "3.12.3",
+    "onnxruntime": "1.32.0",
+    "cpu_model": "AMD EPYC 9D64 88-Core Processor",
+    "os_cpu_count": 4,
+    "numpy": "2.5.5"
+  },
+  "runs": [
+    {
+      "threads": 1,
+      "voice": "F2",
+      "sentence_idx": 0,
+      "text": "Hello! This is tiny voca, a small text to speech model that runs on a phone or in a browser.",
+      "audio_sec": 5.7493,
+      "times_sec": [
+        0.2138,
+        0.2055,
+        0.2029
+      ],
+      "median_sec": 0.2055,
+      "rtf_x": 27.98,
+      "peak_abs": 0.8311
+    },
+    {
+      "threads": 1,
+      "voice": "F2",
+      "sentence_idx": 1,
+      "text": "The meeting moved to 3:30 pm on March 14th, so we have about 45 minutes left.",
+      "audio_sec": 5.44,
+      "times_sec": [
+        0.2074,
+        0.199,
+        0.1935
+      ],
+      "median_sec": 0.199,
+      "rtf_x": 27.33,
+      "peak_abs": 0.8847
+    },
+    {
+      "threads": 1,
+      "voice": "F2",
+      "sentence_idx": 2,
+      "text": "Did you really think I would forget your birthday?",
+      "audio_sec": 2.4107,
+      "times_sec": [
+        0.0755,
+        0.0766,
+        0.0787
+      ],
+      "median_sec": 0.0766,
+      "rtf_x": 31.49,
+      "peak_abs": 0.7989
+    },
+    {
+      "threads": 1,
+      "voice": "F2",
+      "sentence_idx": 3,
+      "text": "She had never seen the sea before, and for a long while she stood at the edge of the water without saying a word.",
+      "audio_sec": 5.824,
+      "times_sec": [
+        0.2155,
+        0.2749,
+        0.2185
+      ],
+      "median_sec": 0.2185,
+      "rtf_x": 26.66,
+      "peak_abs": 0.9376
+    },
+    {
+      "threads": 1,
+      "voice": "F2",
+      "sentence_idx": 4,
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "audio_sec": 2.816,
+      "times_sec": [
+        0.0871,
+        0.0918,
+        0.0933
+      ],
+      "median_sec": 0.0918,
+      "rtf_x": 30.67,
+      "peak_abs": 0.833
+    },
+    {
+      "threads": 1,
+      "voice": "F2",
+      "sentence_idx": 5,
+      "text": "Artificial intelligence systems are becoming smaller and faster every year.",
+      "audio_sec": 4.544,
+      "times_sec": [
+        0.2141,
+        0.1724,
+        0.1521
+      ],
+      "median_sec": 0.1724,
+      "rtf_x": 26.36,
+      "peak_abs": 0.8614
+    },
+    {
+      "threads": 1,
+      "voice": "F2",
+      "sentence_idx": 6,
+      "text": "Please call the office at nine o'clock tomorrow morning to confirm the delivery.",
+      "audio_sec": 4.2347,
+      "times_sec": [
+        0.1403,
+        0.1473,
+        0.1408
+      ],
+      "median_sec": 0.1408,
+      "rtf_x": 30.09,
+      "peak_abs": 0.7884
+    },
+    {
+      "threads": 1,
+      "voice": "F2",
+      "sentence_idx": 7,
+      "text": "When the train finally arrived, the platform was already crowded with tired passengers.",
+      "audio_sec": 5.024,
+      "times_sec": [
+        0.223,
+        0.1806,
+        0.1748
+      ],
+      "median_sec": 0.1806,
+      "rtf_x": 27.81,
+      "peak_abs": 0.9156
+    },
+    {
+      "threads": 1,
+      "voice": "M2",
+      "sentence_idx": 0,
+      "text": "Hello! This is tiny voca, a small text to speech model that runs on a phone or in a browser.",
+      "audio_sec": 5.664,
+      "times_sec": [
+        0.2072,
+        0.2097,
+        0.1978
+      ],
+      "median_sec": 0.2072,
+      "rtf_x": 27.33,
+      "peak_abs": 0.8006
+    },
+    {
+      "threads": 1,
+      "voice": "M2",
+      "sentence_idx": 1,
+      "text": "The meeting moved to 3:30 pm on March 14th, so we have about 45 minutes left.",
+      "audio_sec": 4.8213,
+      "times_sec": [
+        0.1918,
+        0.1623,
+        0.1607
+      ],
+      "median_sec": 0.1623,
+      "rtf_x": 29.71,
+      "peak_abs": 0.9135
+    },
+    {
+      "threads": 1,
+      "voice": "M2",
+      "sentence_idx": 2,
+      "text": "Did you really think I would forget your birthday?",
+      "audio_sec": 2.0907,
+      "times_sec": [
+        0.0617,
+        0.0622,
+        0.0621
+      ],
+      "median_sec": 0.0621,
+      "rtf_x": 33.66,
+      "peak_abs": 0.8434
+    },
+    {
+      "threads": 1,
+      "voice": "M2",
+      "sentence_idx": 3,
+      "text": "She had never seen the sea before, and for a long while she stood at the edge of the water without saying a word.",
+      "audio_sec": 5.2587,
+      "times_sec": [
+        0.176,
+        0.1758,
+        0.1765
+      ],
+      "median_sec": 0.176,
+      "rtf_x": 29.88,
+      "peak_abs": 0.9013
+    },
+    {
+      "threads": 1,
+      "voice": "M2",
+      "sentence_idx": 4,
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "audio_sec": 2.5707,
+      "times_sec": [
+        0.0819,
+        0.0796,
+        0.0812
+      ],
+      "median_sec": 0.0812,
+      "rtf_x": 31.67,
+      "peak_abs": 0.9832
+    },
+    {
+      "threads": 1,
+      "voice": "M2",
+      "sentence_idx": 5,
+      "text": "Artificial intelligence systems are becoming smaller and faster every year.",
+      "audio_sec": 4.1707,
+      "times_sec": [
+        0.1411,
+        0.1378,
+        0.1411
+      ],
+      "median_sec": 0.1411,
+      "rtf_x": 29.56,
+      "peak_abs": 0.8918
+    },
+    {
+      "threads": 1,
+      "voice": "M2",
+      "sentence_idx": 6,
+      "text": "Please call the office at nine o'clock tomorrow morning to confirm the delivery.",
+      "audio_sec": 3.808,
+      "times_sec": [
+        0.1279,
+        0.1569,
+        0.1262
+      ],
+      "median_sec": 0.1279,
+      "rtf_x": 29.76,
+      "peak_abs": 0.985
+    },
+    {
+      "threads": 1,
+      "voice": "M2",
+      "sentence_idx": 7,
+      "text": "When the train finally arrived, the platform was already crowded with tired passengers.",
+      "audio_sec": 4.4693,
+      "times_sec": [
+        0.1466,
+        0.1544,
+        0.1443
+      ],
+      "median_sec": 0.1466,
+      "rtf_x": 30.48,
+      "peak_abs": 0.915
+    },
+    {
+      "threads": 2,
+      "voice": "F2",
+      "sentence_idx": 0,
+      "text": "Hello! This is tiny voca, a small text to speech model that runs on a phone or in a browser.",
+      "audio_sec": 5.7493,
+      "times_sec": [
+        0.2363,
+        0.1981,
+        0.265
+      ],
+      "median_sec": 0.2363,
+      "rtf_x": 24.33,
+      "peak_abs": 0.8311
+    },
+    {
+      "threads": 2,
+      "voice": "F2",
+      "sentence_idx": 1,
+      "text": "The meeting moved to 3:30 pm on March 14th, so we have about 45 minutes left.",
+      "audio_sec": 5.44,
+      "times_sec": [
+        0.2084,
+        0.1984,
+        0.1981
+      ],
+      "median_sec": 0.1984,
+      "rtf_x": 27.42,
+      "peak_abs": 0.8847
+    },
+    {
+      "threads": 2,
+      "voice": "F2",
+      "sentence_idx": 2,
+      "text": "Did you really think I would forget your birthday?",
+      "audio_sec": 2.4107,
+      "times_sec": [
+        0.0817,
+        0.0513,
+        0.0815
+      ],
+      "median_sec": 0.0815,
+      "rtf_x": 29.57,
+      "peak_abs": 0.7989
+    },
+    {
+      "threads": 2,
+      "voice": "F2",
+      "sentence_idx": 3,
+      "text": "She had never seen the sea before, and for a long while she stood at the edge of the water without saying a word.",
+      "audio_sec": 5.824,
+      "times_sec": [
+        0.2049,
+        0.1968,
+        0.193
+      ],
+      "median_sec": 0.1968,
+      "rtf_x": 29.59,
+      "peak_abs": 0.9376
+    },
+    {
+      "threads": 2,
+      "voice": "F2",
+      "sentence_idx": 4,
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "audio_sec": 2.816,
+      "times_sec": [
+        0.0872,
+        0.0886,
+        0.0972
+      ],
+      "median_sec": 0.0886,
+      "rtf_x": 31.78,
+      "peak_abs": 0.833
+    },
+    {
+      "threads": 2,
+      "voice": "F2",
+      "sentence_idx": 5,
+      "text": "Artificial intelligence systems are becoming smaller and faster every year.",
+      "audio_sec": 4.544,
+      "times_sec": [
+        0.2251,
+        0.1723,
+        0.2299
+      ],
+      "median_sec": 0.2251,
+      "rtf_x": 20.18,
+      "peak_abs": 0.8614
+    },
+    {
+      "threads": 2,
+      "voice": "F2",
+      "sentence_idx": 6,
+      "text": "Please call the office at nine o'clock tomorrow morning to confirm the delivery.",
+      "audio_sec": 4.2347,
+      "times_sec": [
+        0.1953,
+        0.1863,
+        0.1438
+      ],
+      "median_sec": 0.1863,
+      "rtf_x": 22.73,
+      "peak_abs": 0.7884
+    },
+    {
+      "threads": 2,
+      "voice": "F2",
+      "sentence_idx": 7,
+      "text": "When the train finally arrived, the platform was already crowded with tired passengers.",
+      "audio_sec": 5.024,
+      "times_sec": [
+        0.1749,
+        0.2246,
+        0.2881
+      ],
+      "median_sec": 0.2246,
+      "rtf_x": 22.37,
+      "peak_abs": 0.9156
+    },
+    {
+      "threads": 2,
+      "voice": "M2",
+      "sentence_idx": 0,
+      "text": "Hello! This is tiny voca, a small text to speech model that runs on a phone or in a browser.",
+      "audio_sec": 5.664,
+      "times_sec": [
+        0.2913,
+        0.2123,
+        0.1975
+      ],
+      "median_sec": 0.2123,
+      "rtf_x": 26.68,
+      "peak_abs": 0.8006
+    },
+    {
+      "threads": 2,
+      "voice": "M2",
+      "sentence_idx": 1,
+      "text": "The meeting moved to 3:30 pm on March 14th, so we have about 45 minutes left.",
+      "audio_sec": 4.8213,
+      "times_sec": [
+        0.1724,
+        0.1447,
+        0.164
+      ],
+      "median_sec": 0.164,
+      "rtf_x": 29.39,
+      "peak_abs": 0.9135
+    },
+    {
+      "threads": 2,
+      "voice": "M2",
+      "sentence_idx": 2,
+      "text": "Did you really think I would forget your birthday?",
+      "audio_sec": 2.0907,
+      "times_sec": [
+        0.0754,
+        0.0438,
+        0.0991
+      ],
+      "median_sec": 0.0754,
+      "rtf_x": 27.72,
+      "peak_abs": 0.8434
+    },
+    {
+      "threads": 2,
+      "voice": "M2",
+      "sentence_idx": 3,
+      "text": "She had never seen the sea before, and for a long while she stood at the edge of the water without saying a word.",
+      "audio_sec": 5.2587,
+      "times_sec": [
+        0.5015,
+        0.264,
+        0.1945
+      ],
+      "median_sec": 0.264,
+      "rtf_x": 19.92,
+      "peak_abs": 0.9013
+    },
+    {
+      "threads": 2,
+      "voice": "M2",
+      "sentence_idx": 4,
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "audio_sec": 2.5707,
+      "times_sec": [
+        0.0944,
+        0.0514,
+        0.0822
+      ],
+      "median_sec": 0.0822,
+      "rtf_x": 31.28,
+      "peak_abs": 0.9832
+    },
+    {
+      "threads": 2,
+      "voice": "M2",
+      "sentence_idx": 5,
+      "text": "Artificial intelligence systems are becoming smaller and faster every year.",
+      "audio_sec": 4.1707,
+      "times_sec": [
+        0.1222,
+        0.146,
+        0.1322
+      ],
+      "median_sec": 0.1322,
+      "rtf_x": 31.55,
+      "peak_abs": 0.8918
+    },
+    {
+      "threads": 2,
+      "voice": "M2",
+      "sentence_idx": 6,
+      "text": "Please call the office at nine o'clock tomorrow morning to confirm the delivery.",
+      "audio_sec": 3.808,
+      "times_sec": [
+        0.114,
+        0.1497,
+        0.1514
+      ],
+      "median_sec": 0.1497,
+      "rtf_x": 25.44,
+      "peak_abs": 0.985
+    },
+    {
+      "threads": 2,
+      "voice": "M2",
+      "sentence_idx": 7,
+      "text": "When the train finally arrived, the platform was already crowded with tired passengers.",
+      "audio_sec": 4.4693,
+      "times_sec": [
+        0.1688,
+        0.1359,
+        0.1578
+      ],
+      "median_sec": 0.1578,
+      "rtf_x": 28.32,
+      "peak_abs": 0.915
+    },
+    {
+      "threads": 4,
+      "voice": "F2",
+      "sentence_idx": 0,
+      "text": "Hello! This is tiny voca, a small text to speech model that runs on a phone or in a browser.",
+      "audio_sec": 5.7493,
+      "times_sec": [
+        0.3106,
+        0.3071,
+        0.3905
+      ],
+      "median_sec": 0.3106,
+      "rtf_x": 18.51,
+      "peak_abs": 0.8311
+    },
+    {
+      "threads": 4,
+      "voice": "F2",
+      "sentence_idx": 1,
+      "text": "The meeting moved to 3:30 pm on March 14th, so we have about 45 minutes left.",
+      "audio_sec": 5.44,
+      "times_sec": [
+        0.3404,
+        0.3911,
+        0.3813
+      ],
+      "median_sec": 0.3813,
+      "rtf_x": 14.27,
+      "peak_abs": 0.8847
+    },
+    {
+      "threads": 4,
+      "voice": "F2",
+      "sentence_idx": 2,
+      "text": "Did you really think I would forget your birthday?",
+      "audio_sec": 2.4107,
+      "times_sec": [
+        0.1779,
+        0.1955,
+        0.1984
+      ],
+      "median_sec": 0.1955,
+      "rtf_x": 12.33,
+      "peak_abs": 0.7989
+    },
+    {
+      "threads": 4,
+      "voice": "F2",
+      "sentence_idx": 3,
+      "text": "She had never seen the sea before, and for a long while she stood at the edge of the water without saying a word.",
+      "audio_sec": 5.824,
+      "times_sec": [
+        0.4714,
+        0.4999,
+        0.5923
+      ],
+      "median_sec": 0.4999,
+      "rtf_x": 11.65,
+      "peak_abs": 0.9376
+    },
+    {
+      "threads": 4,
+      "voice": "F2",
+      "sentence_idx": 4,
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "audio_sec": 2.816,
+      "times_sec": [
+        0.1273,
+        0.1898,
+        0.2031
+      ],
+      "median_sec": 0.1898,
+      "rtf_x": 14.84,
+      "peak_abs": 0.833
+    },
+    {
+      "threads": 4,
+      "voice": "F2",
+      "sentence_idx": 5,
+      "text": "Artificial intelligence systems are becoming smaller and faster every year.",
+      "audio_sec": 4.544,
+      "times_sec": [
+        0.2884,
+        0.3671,
+        0.4122
+      ],
+      "median_sec": 0.3671,
+      "rtf_x": 12.38,
+      "peak_abs": 0.8614
+    },
+    {
+      "threads": 4,
+      "voice": "F2",
+      "sentence_idx": 6,
+      "text": "Please call the office at nine o'clock tomorrow morning to confirm the delivery.",
+      "audio_sec": 4.2347,
+      "times_sec": [
+        0.3668,
+        0.2994,
+        0.2908
+      ],
+      "median_sec": 0.2994,
+      "rtf_x": 14.14,
+      "peak_abs": 0.7884
+    },
+    {
+      "threads": 4,
+      "voice": "F2",
+      "sentence_idx": 7,
+      "text": "When the train finally arrived, the platform was already crowded with tired passengers.",
+      "audio_sec": 5.024,
+      "times_sec": [
+        0.3835,
+        0.3044,
+        0.3157
+      ],
+      "median_sec": 0.3157,
+      "rtf_x": 15.91,
+      "peak_abs": 0.9156
+    },
+    {
+      "threads": 4,
+      "voice": "M2",
+      "sentence_idx": 0,
+      "text": "Hello! This is tiny voca, a small text to speech model that runs on a phone or in a browser.",
+      "audio_sec": 5.664,
+      "times_sec": [
+        0.4605,
+        0.3169,
+        0.4944
+      ],
+      "median_sec": 0.4605,
+      "rtf_x": 12.3,
+      "peak_abs": 0.8006
+    },
+    {
+      "threads": 4,
+      "voice": "M2",
+      "sentence_idx": 1,
+      "text": "The meeting moved to 3:30 pm on March 14th, so we have about 45 minutes left.",
+      "audio_sec": 4.8213,
+      "times_sec": [
+        0.3504,
+        0.3134,
+        0.2965
+      ],
+      "median_sec": 0.3134,
+      "rtf_x": 15.38,
+      "peak_abs": 0.9135
+    },
+    {
+      "threads": 4,
+      "voice": "M2",
+      "sentence_idx": 2,
+      "text": "Did you really think I would forget your birthday?",
+      "audio_sec": 2.0907,
+      "times_sec": [
+        0.1146,
+        0.1147,
+        0.2781
+      ],
+      "median_sec": 0.1147,
+      "rtf_x": 18.22,
+      "peak_abs": 0.8434
+    },
+    {
+      "threads": 4,
+      "voice": "M2",
+      "sentence_idx": 3,
+      "text": "She had never seen the sea before, and for a long while she stood at the edge of the water without saying a word.",
+      "audio_sec": 5.2587,
+      "times_sec": [
+        0.466,
+        0.3315,
+        0.3971
+      ],
+      "median_sec": 0.3971,
+      "rtf_x": 13.24,
+      "peak_abs": 0.9013
+    },
+    {
+      "threads": 4,
+      "voice": "M2",
+      "sentence_idx": 4,
+      "text": "The quick brown fox jumps over the lazy dog.",
+      "audio_sec": 2.5707,
+      "times_sec": [
+        0.1771,
+        0.1864,
+        0.1303
+      ],
+      "median_sec": 0.1771,
+      "rtf_x": 14.52,
+      "peak_abs": 0.9832
+    },
+    {
+      "threads": 4,
+      "voice": "M2",
+      "sentence_idx": 5,
+      "text": "Artificial intelligence systems are becoming smaller and faster every year.",
+      "audio_sec": 4.1707,
+      "times_sec": [
+        0.2159,
+        0.21,
+        0.3836
+      ],
+      "median_sec": 0.2159,
+      "rtf_x": 19.31,
+      "peak_abs": 0.8918
+    },
+    {
+      "threads": 4,
+      "voice": "M2",
+      "sentence_idx": 6,
+      "text": "Please call the office at nine o'clock tomorrow morning to confirm the delivery.",
+      "audio_sec": 3.808,
+      "times_sec": [
+        0.3478,
+        0.3897,
+        0.477
+      ],
+      "median_sec": 0.3897,
+      "rtf_x": 9.77,
+      "peak_abs": 0.985
+    },
+    {
+      "threads": 4,
+      "voice": "M2",
+      "sentence_idx": 7,
+      "text": "When the train finally arrived, the platform was already crowded with tired passengers.",
+      "audio_sec": 4.4693,
+      "times_sec": [
+        0.3317,
+        0.3979,
+        0.5935
+      ],
+      "median_sec": 0.3979,
+      "rtf_x": 11.23,
+      "peak_abs": 0.915
+    }
+  ],
+  "phonemize_8sentences_sec": 0.794308909999927,
+  "aggregate": {
+    "1": {
+      "total_audio_sec": 68.896,
+      "total_median_time_sec": 2.39,
+      "aggregate_rtf_x": 28.83,
+      "per_sentence_rtf_min": 26.36,
+      "per_sentence_rtf_max": 33.66,
+      "per_sentence_rtf_median": 29.735
+    },
+    "2": {
+      "total_audio_sec": 68.896,
+      "total_median_time_sec": 2.675,
+      "aggregate_rtf_x": 25.75,
+      "per_sentence_rtf_min": 19.92,
+      "per_sentence_rtf_max": 31.78,
+      "per_sentence_rtf_median": 27.57
+    },
+    "4": {
+      "total_audio_sec": 68.896,
+      "total_median_time_sec": 5.026,
+      "aggregate_rtf_x": 13.71,
+      "per_sentence_rtf_min": 9.77,
+      "per_sentence_rtf_max": 19.31,
+      "per_sentence_rtf_median": 14.205
+    }
+  }
+}

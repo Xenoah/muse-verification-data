@@ -1,0 +1,221 @@
+{
+ "audit": "paper-027 schedule definition files full-population audit",
+ "snapshot_date": "2026-11-24",
+ "trees_scanned": {
+  "cron.d": {
+   "path": "cron.d",
+   "exists": true
+  },
+  "system-cron.d": {
+   "path": "system-cron.d",
+   "exists": false
+  },
+  "goals": {
+   "path": "goals",
+   "exists": true
+  }
+ },
+ "total_files": 45,
+ "by_tree": {
+  "cron.d": 17,
+  "goals": 28
+ },
+ "by_kind": {
+  "daily": 25,
+  "runonce": 6,
+  "weekly": 4,
+  "interval": 10
+ },
+ "by_owner": {
+  "(null)": 7,
+  "goal:github-pr": 4,
+  "goal:goal": 4,
+  "goal:ai-space": 3,
+  "goal:note-10-000": 3,
+  "goal:x-note-collector": 3,
+  "goal:x-google": 3,
+  "goal:duolingo": 2,
+  "space:xin-zhao-aimoderu": 2,
+  "goal:home-pc-for-running-muse": 2,
+  "space:chimera-zhao-huan-suo": 1,
+  "space:githubripozitorishao-jie-ji-shi": 1,
+  "space:musio-ri-ci-bgm": 1,
+  "goal:chimera-songs-and-summoning-space": 1,
+  "goal:github-activity-calendar-history": 1,
+  "goal:github-mail-auto-sort": 1,
+  "goal:homepage-project-catalog-weekly-check": 1,
+  "goal:muse-2": 1,
+  "goal:musio-daily-bgm": 1,
+  "goal:musio-vnc-environment-and-orchestra-library-download": 1,
+  "goal:rescue-deletedfiles-rust-codex": 1,
+  "goal:shizuku-duplex": 1
+ },
+ "by_mode": {
+  "task": 44,
+  "heartbeat": 1
+ },
+ "cron_d_subdirs": {
+  "_archive": 16,
+  "minutely": 1
+ },
+ "archived_files": 16,
+ "invalid_files": 0,
+ "live_files_excl_archive_invalid": 29,
+ "live_by_tree": {
+  "cron.d": 1,
+  "goals": 28
+ },
+ "live_by_kind": {
+  "interval": 6,
+  "daily": 16,
+  "runonce": 5,
+  "weekly": 2
+ },
+ "live_by_owner": {
+  "goal:goal": 4,
+  "goal:github-pr": 3,
+  "goal:x-google": 3,
+  "goal:ai-space": 2,
+  "goal:home-pc-for-running-muse": 2,
+  "goal:note-10-000": 2,
+  "goal:x-note-collector": 2,
+  "(null)": 1,
+  "goal:chimera-songs-and-summoning-space": 1,
+  "goal:duolingo": 1,
+  "goal:github-activity-calendar-history": 1,
+  "goal:github-mail-auto-sort": 1,
+  "goal:homepage-project-catalog-weekly-check": 1,
+  "goal:muse-2": 1,
+  "goal:musio-daily-bgm": 1,
+  "goal:musio-vnc-environment-and-orchestra-library-download": 1,
+  "goal:rescue-deletedfiles-rust-codex": 1,
+  "goal:shizuku-duplex": 1
+ },
+ "enabled_parseable_files": 45,
+ "enabled_true": 44,
+ "enabled_false": 1,
+ "enabled_false_ids": [
+  "muse-use-cases-report-20261106"
+ ],
+ "field_parseability": {
+  "id": 45,
+  "enabled": 45,
+  "owner": 38,
+  "mode": 45,
+  "schedule": 45
+ },
+ "size_bytes": {
+  "total": 178188,
+  "median": 2776,
+  "mean": 3959.7,
+  "min": 212,
+  "max": 22100,
+  "max_id": "ai-paper-explainer",
+  "max_path": "goals/note-10-000/crons/daily/ai-paper-explainer__daily@12:00:00_user_current.md"
+ },
+ "duplicate_daily_fire_times_all": {
+  "07:46:00": {
+   "count": 2,
+   "ids": [
+    "musio-daily-bgm",
+    "musio-daily-bgm"
+   ]
+  },
+  "08:46:00": {
+   "count": 2,
+   "ids": [
+    "xin-zhao-aimoderu-daily-refresh",
+    "duolingo-daily-missions"
+   ]
+  },
+  "09:46:00": {
+   "count": 3,
+   "ids": [
+    "github-repo-articles-daily-sync",
+    "github-repo-articles-daily-sync",
+    "mini-pc-price-watch"
+   ]
+  },
+  "10:46:00": {
+   "count": 2,
+   "ids": [
+    "musio-env-keepalive",
+    "musio-env-keepalive"
+   ]
+  },
+  "21:46:00": {
+   "count": 2,
+   "ids": [
+    "duolingo-daily-missions",
+    "repo-article-daily"
+   ]
+  },
+  "23:46:00": {
+   "count": 3,
+   "ids": [
+    "github-calendar-daily-log",
+    "github-calendar-daily-log",
+    "x-activity-calendar-nightly"
+   ]
+  }
+ },
+ "duplicate_daily_fire_times_live": {
+  "09:46:00": {
+   "count": 2,
+   "ids": [
+    "github-repo-articles-daily-sync",
+    "mini-pc-price-watch"
+   ]
+  },
+  "23:46:00": {
+   "count": 2,
+   "ids": [
+    "github-calendar-daily-log",
+    "x-activity-calendar-nightly"
+   ]
+  }
+ },
+ "daily_fire_times_live": [
+  "05:46:00",
+  "06:46:00",
+  "07:46:00",
+  "08:46:00",
+  "09:46:00",
+  "10:46:00",
+  "12:00:00",
+  "12:46:00",
+  "17:00:00",
+  "17:46:00",
+  "18:46:00",
+  "19:46:00",
+  "19:55:00",
+  "23:46:00"
+ ],
+ "estimated_fires_per_day_all_files": 425.57,
+ "estimated_fires_per_day_live_files": 224.29,
+ "fires_unknown_interval_ids_live": [],
+ "email_pattern_matches_total": 8,
+ "email_pattern_matches_live": 4,
+ "files_with_email_matches": 6,
+ "cross_check_snapshot": {
+  "source": "parent cron.list include_disabled=true, 2026-11-24 ~05:46 JST",
+  "total": 51,
+  "enabled": 50,
+  "disabled": 1,
+  "disabled_ids": [
+   "muse-use-cases-report-20261106"
+  ],
+  "feed_pulse_jobs": 24,
+  "feed_pulse_ids_pattern": "feed-pulse-00..23"
+ },
+ "cross_check": {
+  "snapshot_total": 51,
+  "disk_total_files": 45,
+  "disk_live_files": 29,
+  "difference_snapshot_minus_disk_live": 22,
+  "difference_snapshot_minus_disk_total": 6,
+  "feed_pulse_files_on_disk": 0,
+  "system_cron_d_exists": false,
+  "note": "Discrepancies are reported, not hidden: see evidence notes for interpretation."
+ }
+}

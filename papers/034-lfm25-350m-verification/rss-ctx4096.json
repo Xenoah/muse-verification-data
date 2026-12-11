@@ -1,0 +1,23 @@
+{
+ "cmd": [
+  "./llama-b12818/llama-cli",
+  "-m",
+  "LFM2.5-350M-Q4_K_M.gguf",
+  "-p",
+  "Hello, explain photosynthesis in two sentences.",
+  "-n",
+  "32",
+  "-t",
+  "2",
+  "--temp",
+  "0.1",
+  "-st",
+  "-c",
+  "4096"
+ ],
+ "returncode": 0,
+ "peak_rss_kb_children": 457892,
+ "peak_rss_mb": 447.2,
+ "stderr_tail": "",
+ "stdout_tail": "l+C     stop or exit\n  /regen              regenerate the last response\n  /clear              clear the chat history\n  /read <file>        add a text file\n  /glob <pattern>     add text files using globbing pattern\n\n\n\n> Hello, explain photosynthesis in two sentences.\nPhotosynthesis is the process by which plants convert sunlight into energy, using carbon dioxide and water to produce glucose and oxygen. It also helps maintain the Earth's\n\n[ Prompt: 202.2 t/s | Generation: 59.0 t/s ]\n\n\nExiting...\n"
+}

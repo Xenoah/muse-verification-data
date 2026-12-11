@@ -1,0 +1,189 @@
+{
+  "docs": {
+    "page_en.pdf": {
+      "ocria-nano": {
+        "wall_median_ms": 1034.7,
+        "internal_median_ms": 989.2,
+        "runs": [
+          {
+            "wall_ms": 1034.7,
+            "internal_total_ms": 989.2,
+            "internal_ocr_ms": 664.4
+          },
+          {
+            "wall_ms": 1091.9,
+            "internal_total_ms": 1045.1,
+            "internal_ocr_ms": 736.7
+          },
+          {
+            "wall_ms": 889.5,
+            "internal_total_ms": 836.2,
+            "internal_ocr_ms": 565.5
+          }
+        ],
+        "output": "\n--- Page 1 ---\nThe quick brown fox jumps over the lazy dog.\n\nDocument parsing on CPU should be fast and accurate.\nInvoice number 2026-1147 total amount is 12840 yen.\nOCRia nano claims 426 milliseconds per page on one core.\n",
+        "char_diff_ops": [
+          "+ -",
+          "+ -",
+          "+ -",
+          "+ P",
+          "+ a",
+          "+ g",
+          "+ e",
+          "+ 1",
+          "+ -",
+          "+ -",
+          "+ -"
+        ]
+      },
+      "tesseract": {
+        "wall_median_ms": 700.8,
+        "internal_median_ms": 666.9,
+        "runs": [
+          {
+            "wall_ms": 931.5,
+            "internal_total_ms": 842.5,
+            "internal_ocr_ms": 828.3
+          },
+          {
+            "wall_ms": 700.8,
+            "internal_total_ms": 666.9,
+            "internal_ocr_ms": 664.7
+          },
+          {
+            "wall_ms": 658.1,
+            "internal_total_ms": 630.3,
+            "internal_ocr_ms": 628.6
+          }
+        ],
+        "output": "\n--- Page 1 ---\nThe quick brown fox jumps over the lazy dog.\n\n\nDocument parsing on CPU should be fast and accurate.\n\nInvoice number 2026-1147 total amount is 12840 yen.\n\nOCRia nano claims 426 milliseconds per page on one core.\n",
+        "char_diff_ops": [
+          "+ -",
+          "+ -",
+          "+ -",
+          "+ P",
+          "+ a",
+          "+ g",
+          "+ e",
+          "+ 1",
+          "+ -",
+          "+ -",
+          "+ -"
+        ]
+      }
+    },
+    "page_jp.pdf": {
+      "ocria-nano": {
+        "wall_median_ms": 1032.2,
+        "internal_median_ms": 987.9,
+        "runs": [
+          {
+            "wall_ms": 1187.0,
+            "internal_total_ms": 1144.6,
+            "internal_ocr_ms": 865.1
+          },
+          {
+            "wall_ms": 882.8,
+            "internal_total_ms": 837.0,
+            "internal_ocr_ms": 572.9
+          },
+          {
+            "wall_ms": 1032.2,
+            "internal_total_ms": 987.9,
+            "internal_ocr_ms": 721.3
+          }
+        ],
+        "output": "\n--- Page 1 ---\n 文書解析は重い処理だと思われてきた。\nしかし小さなモデルでも十分に速い場合がある。\n請求書番号は2026年1147番、合計は12840円です。\n",
+        "char_diff_ops": [
+          "+ -",
+          "+ -",
+          "+ -",
+          "+ P",
+          "+ a",
+          "+ g",
+          "+ e",
+          "+ 1",
+          "+ -",
+          "+ -",
+          "+ -"
+        ]
+      },
+      "tesseract": {
+        "wall_median_ms": 508.2,
+        "internal_median_ms": 479.8,
+        "runs": [
+          {
+            "wall_ms": 508.2,
+            "internal_total_ms": 479.8,
+            "internal_ocr_ms": 478.3
+          },
+          {
+            "wall_ms": 531.8,
+            "internal_total_ms": 503.1,
+            "internal_ocr_ms": 501.5
+          },
+          {
+            "wall_ms": 507.4,
+            "internal_total_ms": 479.1,
+            "internal_ocr_ms": 477.6
+          }
+        ],
+        "output": "\n--- Page 1 ---\nHB,\nTY,\n",
+        "char_diff_ops": [
+          "+ -",
+          "+ -",
+          "+ -",
+          "+ P",
+          "+ a",
+          "+ g",
+          "+ e",
+          "- 文",
+          "- 書",
+          "- 解",
+          "- 析",
+          "- は",
+          "- 重",
+          "- い",
+          "- 処",
+          "- 理",
+          "- だ",
+          "- と",
+          "- 思",
+          "- わ",
+          "- れ",
+          "- て",
+          "- き",
+          "- た",
+          "- 。",
+          "- し",
+          "- か",
+          "- し",
+          "- 小",
+          "- さ",
+          "- な",
+          "- モ",
+          "- デ",
+          "- ル",
+          "- で",
+          "- も",
+          "- 十",
+          "- 分",
+          "- に",
+          "- 速"
+        ]
+      }
+    }
+  },
+  "x10": {
+    "ocria-nano": {
+      "wall_ms": 5106.4,
+      "internal_total_ms": 5046.0,
+      "internal_per_page_ms": 504.6
+    },
+    "tesseract": {
+      "wall_ms": 5964.4,
+      "internal_total_ms": 5850.8,
+      "internal_per_page_ms": 585.08
+    }
+  }
+}

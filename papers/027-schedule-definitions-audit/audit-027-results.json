@@ -1,0 +1,1296 @@
+{
+ "audit": "paper-027 schedule definition files full-population audit",
+ "snapshot_date": "2026-11-24",
+ "trees_scanned": {
+  "cron.d": {
+   "path": "cron.d",
+   "exists": true
+  },
+  "system-cron.d": {
+   "path": "system-cron.d",
+   "exists": false
+  },
+  "goals": {
+   "path": "goals",
+   "exists": true
+  }
+ },
+ "total_files": 45,
+ "by_tree": {
+  "cron.d": 17,
+  "goals": 28
+ },
+ "by_kind": {
+  "daily": 25,
+  "runonce": 6,
+  "weekly": 4,
+  "interval": 10
+ },
+ "by_owner": {
+  "(null)": 7,
+  "goal:github-pr": 4,
+  "goal:goal": 4,
+  "goal:ai-space": 3,
+  "goal:note-10-000": 3,
+  "goal:x-note-collector": 3,
+  "goal:x-google": 3,
+  "goal:duolingo": 2,
+  "space:xin-zhao-aimoderu": 2,
+  "goal:home-pc-for-running-muse": 2,
+  "space:chimera-zhao-huan-suo": 1,
+  "space:githubripozitorishao-jie-ji-shi": 1,
+  "space:musio-ri-ci-bgm": 1,
+  "goal:chimera-songs-and-summoning-space": 1,
+  "goal:github-activity-calendar-history": 1,
+  "goal:github-mail-auto-sort": 1,
+  "goal:homepage-project-catalog-weekly-check": 1,
+  "goal:muse-2": 1,
+  "goal:musio-daily-bgm": 1,
+  "goal:musio-vnc-environment-and-orchestra-library-download": 1,
+  "goal:rescue-deletedfiles-rust-codex": 1,
+  "goal:shizuku-duplex": 1
+ },
+ "by_mode": {
+  "task": 44,
+  "heartbeat": 1
+ },
+ "cron_d_subdirs": {
+  "_archive": 16,
+  "minutely": 1
+ },
+ "archived_files": 16,
+ "invalid_files": 0,
+ "live_files_excl_archive_invalid": 29,
+ "live_by_tree": {
+  "cron.d": 1,
+  "goals": 28
+ },
+ "live_by_kind": {
+  "interval": 6,
+  "daily": 16,
+  "runonce": 5,
+  "weekly": 2
+ },
+ "live_by_owner": {
+  "goal:goal": 4,
+  "goal:github-pr": 3,
+  "goal:x-google": 3,
+  "goal:ai-space": 2,
+  "goal:home-pc-for-running-muse": 2,
+  "goal:note-10-000": 2,
+  "goal:x-note-collector": 2,
+  "(null)": 1,
+  "goal:chimera-songs-and-summoning-space": 1,
+  "goal:duolingo": 1,
+  "goal:github-activity-calendar-history": 1,
+  "goal:github-mail-auto-sort": 1,
+  "goal:homepage-project-catalog-weekly-check": 1,
+  "goal:muse-2": 1,
+  "goal:musio-daily-bgm": 1,
+  "goal:musio-vnc-environment-and-orchestra-library-download": 1,
+  "goal:rescue-deletedfiles-rust-codex": 1,
+  "goal:shizuku-duplex": 1
+ },
+ "enabled_parseable_files": 45,
+ "enabled_true": 44,
+ "enabled_false": 1,
+ "enabled_false_ids": [
+  "muse-use-cases-report-20261106"
+ ],
+ "field_parseability": {
+  "id": 45,
+  "enabled": 45,
+  "owner": 38,
+  "mode": 45,
+  "schedule": 45
+ },
+ "size_bytes": {
+  "total": 178188,
+  "median": 2776,
+  "mean": 3959.7,
+  "min": 212,
+  "max": 22100,
+  "max_id": "ai-paper-explainer",
+  "max_path": "goals/note-10-000/crons/daily/ai-paper-explainer__daily@12:00:00_user_current.md"
+ },
+ "duplicate_daily_fire_times_all": {
+  "07:46:00": {
+   "count": 2,
+   "ids": [
+    "musio-daily-bgm",
+    "musio-daily-bgm"
+   ]
+  },
+  "08:46:00": {
+   "count": 2,
+   "ids": [
+    "xin-zhao-aimoderu-daily-refresh",
+    "duolingo-daily-missions"
+   ]
+  },
+  "09:46:00": {
+   "count": 3,
+   "ids": [
+    "github-repo-articles-daily-sync",
+    "github-repo-articles-daily-sync",
+    "mini-pc-price-watch"
+   ]
+  },
+  "10:46:00": {
+   "count": 2,
+   "ids": [
+    "musio-env-keepalive",
+    "musio-env-keepalive"
+   ]
+  },
+  "21:46:00": {
+   "count": 2,
+   "ids": [
+    "duolingo-daily-missions",
+    "repo-article-daily"
+   ]
+  },
+  "23:46:00": {
+   "count": 3,
+   "ids": [
+    "github-calendar-daily-log",
+    "github-calendar-daily-log",
+    "x-activity-calendar-nightly"
+   ]
+  }
+ },
+ "duplicate_daily_fire_times_live": {
+  "09:46:00": {
+   "count": 2,
+   "ids": [
+    "github-repo-articles-daily-sync",
+    "mini-pc-price-watch"
+   ]
+  },
+  "23:46:00": {
+   "count": 2,
+   "ids": [
+    "github-calendar-daily-log",
+    "x-activity-calendar-nightly"
+   ]
+  }
+ },
+ "daily_fire_times_live": [
+  "05:46:00",
+  "06:46:00",
+  "07:46:00",
+  "08:46:00",
+  "09:46:00",
+  "10:46:00",
+  "12:00:00",
+  "12:46:00",
+  "17:00:00",
+  "17:46:00",
+  "18:46:00",
+  "19:46:00",
+  "19:55:00",
+  "23:46:00"
+ ],
+ "estimated_fires_per_day_all_files": 425.57,
+ "estimated_fires_per_day_live_files": 224.29,
+ "fires_unknown_interval_ids_live": [],
+ "email_pattern_matches_total": 8,
+ "email_pattern_matches_live": 4,
+ "files_with_email_matches": 6,
+ "cross_check_snapshot": {
+  "source": "parent cron.list include_disabled=true, 2026-11-24 ~05:46 JST",
+  "total": 51,
+  "enabled": 50,
+  "disabled": 1,
+  "disabled_ids": [
+   "muse-use-cases-report-20261106"
+  ],
+  "feed_pulse_jobs": 24,
+  "feed_pulse_ids_pattern": "feed-pulse-00..23"
+ },
+ "cross_check": {
+  "snapshot_total": 51,
+  "disk_total_files": 45,
+  "disk_live_files": 29,
+  "difference_snapshot_minus_disk_live": 22,
+  "difference_snapshot_minus_disk_total": 6,
+  "feed_pulse_files_on_disk": 0,
+  "system_cron_d_exists": false,
+  "note": "Discrepancies are reported, not hidden: see evidence notes for interpretation."
+ },
+ "files": [
+  {
+   "path": "cron.d/_archive/agentic-feature-tour__daily@12:56:00.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "agentic-feature-tour",
+   "enabled": true,
+   "owner": null,
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "12:56:00",
+   "size_bytes": 260,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/ai-news-publish-retry__runonce@2026-11-12T08:46:00.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "ai-news-publish-retry",
+   "enabled": true,
+   "owner": "goal:ai-space",
+   "mode": "task",
+   "kind": "runonce",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": null,
+   "size_bytes": 2276,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/ai-paper-explainer__weekly@Tue,Fri-21:46:00_user_current.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "ai-paper-explainer",
+   "enabled": true,
+   "owner": "goal:note-10-000",
+   "mode": "task",
+   "kind": "weekly",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "21:46:00",
+   "size_bytes": 3127,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/chimera-request-processor__interval@15m.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "chimera-request-processor",
+   "enabled": true,
+   "owner": "space:chimera-zhao-huan-suo",
+   "mode": "task",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "15m",
+   "fire_time": null,
+   "size_bytes": 4456,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/duolingo-daily-missions__daily@21:46:00_user_current.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "duolingo-daily-missions",
+   "enabled": true,
+   "owner": "goal:duolingo",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "21:46:00",
+   "size_bytes": 2598,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 1,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/github-calendar-daily-log__daily@23:46:00_user_current.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "github-calendar-daily-log",
+   "enabled": true,
+   "owner": null,
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "23:46:00",
+   "size_bytes": 2798,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "schedule"
+   ],
+   "email_pattern_matches": 1,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/github-repo-articles-daily-sync__daily@09:46:00_user_current.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "github-repo-articles-daily-sync",
+   "enabled": true,
+   "owner": "space:githubripozitorishao-jie-ji-shi",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "09:46:00",
+   "size_bytes": 645,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/gmail-github-auto-sort__interval@1h.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "gmail-github-auto-sort",
+   "enabled": true,
+   "owner": null,
+   "mode": "task",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "1h",
+   "fire_time": null,
+   "size_bytes": 1779,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "schedule"
+   ],
+   "email_pattern_matches": 2,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/homepage-catalog-weekly__weekly@Wed-11:08:12.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "homepage-catalog-weekly",
+   "enabled": true,
+   "owner": null,
+   "mode": "task",
+   "kind": "weekly",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "11:08:12",
+   "size_bytes": 3548,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/musio-daily-bgm__daily@07:46:00_user_current.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "musio-daily-bgm",
+   "enabled": true,
+   "owner": "space:musio-ri-ci-bgm",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "07:46:00",
+   "size_bytes": 595,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/musio-download-watchdog__interval@30m.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "musio-download-watchdog",
+   "enabled": true,
+   "owner": null,
+   "mode": "task",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "30m",
+   "fire_time": null,
+   "size_bytes": 2103,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/musio-env-keepalive__daily@10:46:00.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "musio-env-keepalive",
+   "enabled": true,
+   "owner": null,
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "10:46:00",
+   "size_bytes": 1891,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/repo-article-daily__daily@21:46:00_user_current.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "repo-article-daily",
+   "enabled": true,
+   "owner": "goal:github-pr",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "21:46:00",
+   "size_bytes": 2917,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/x-note-collector-daily__daily@20:10:00.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "x-note-collector-daily",
+   "enabled": true,
+   "owner": "goal:x-note-collector",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "20:10:00",
+   "size_bytes": 5002,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/xin-zhao-aimoderu-daily-refresh__daily@08:46:00_user_current.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "xin-zhao-aimoderu-daily-refresh",
+   "enabled": true,
+   "owner": "space:xin-zhao-aimoderu",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "08:46:00",
+   "size_bytes": 641,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/_archive/xin-zhao-aimoderu-hourly-refresh__interval@1h.md",
+   "tree": "cron.d",
+   "subdir": "_archive",
+   "id": "xin-zhao-aimoderu-hourly-refresh",
+   "enabled": true,
+   "owner": "space:xin-zhao-aimoderu",
+   "mode": "task",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "1h",
+   "fire_time": null,
+   "size_bytes": 673,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": true,
+   "invalid": false
+  },
+  {
+   "path": "cron.d/minutely/heartbeat__interval@30m.md",
+   "tree": "cron.d",
+   "subdir": "minutely",
+   "id": "heartbeat",
+   "enabled": true,
+   "owner": null,
+   "mode": "heartbeat",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "30m",
+   "fire_time": null,
+   "size_bytes": 212,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/ai-space/crons/daily/ai-model-daily-news__daily@17:00:00.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "ai-model-daily-news",
+   "enabled": true,
+   "owner": "goal:ai-space",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "17:00:00",
+   "size_bytes": 6757,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/ai-space/crons/hourly/xin-zhao-aimoderu-hourly-refresh__interval@1h.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "xin-zhao-aimoderu-hourly-refresh",
+   "enabled": true,
+   "owner": "goal:ai-space",
+   "mode": "task",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "1h",
+   "fire_time": null,
+   "size_bytes": 663,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/chimera-songs-and-summoning-space/crons/minutely/chimera-request-processor__interval@15m.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "chimera-request-processor",
+   "enabled": true,
+   "owner": "goal:chimera-songs-and-summoning-space",
+   "mode": "task",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "15m",
+   "fire_time": null,
+   "size_bytes": 4697,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/duolingo/crons/daily/duolingo-daily-missions__daily@08:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "duolingo-daily-missions",
+   "enabled": true,
+   "owner": "goal:duolingo",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "08:46:00",
+   "size_bytes": 2884,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 1,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/github-activity-calendar-history/crons/daily/github-calendar-daily-log__daily@23:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "github-calendar-daily-log",
+   "enabled": true,
+   "owner": "goal:github-activity-calendar-history",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "23:46:00",
+   "size_bytes": 3053,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 1,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/github-mail-auto-sort/crons/hourly/gmail-github-auto-sort__interval@1h.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "gmail-github-auto-sort",
+   "enabled": true,
+   "owner": "goal:github-mail-auto-sort",
+   "mode": "task",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "1h",
+   "fire_time": null,
+   "size_bytes": 1813,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 2,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/github-pr/crons/daily/github-repo-articles-daily-sync__daily@09:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "github-repo-articles-daily-sync",
+   "enabled": true,
+   "owner": "goal:github-pr",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "09:46:00",
+   "size_bytes": 622,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/github-pr/crons/daily/repo-article-daily__daily@19:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "repo-article-daily",
+   "enabled": true,
+   "owner": "goal:github-pr",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "19:46:00",
+   "size_bytes": 9803,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/github-pr/crons/runonce/repo-article-8-screenshot-retry__runonce@2026-11-23T16:44:44.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "repo-article-8-screenshot-retry",
+   "enabled": true,
+   "owner": "goal:github-pr",
+   "mode": "task",
+   "kind": "runonce",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": null,
+   "size_bytes": 2296,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/goal/crons/daily/research-paper-prep-evening__daily@17:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "research-paper-prep-evening",
+   "enabled": true,
+   "owner": "goal:goal",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "17:46:00",
+   "size_bytes": 6569,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/goal/crons/daily/research-paper-prep-morning__daily@05:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "research-paper-prep-morning",
+   "enabled": true,
+   "owner": "goal:goal",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "05:46:00",
+   "size_bytes": 6569,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/goal/crons/daily/research-paper-publish-evening__daily@18:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "research-paper-publish-evening",
+   "enabled": true,
+   "owner": "goal:goal",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "18:46:00",
+   "size_bytes": 10964,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/goal/crons/daily/research-paper-publish-morning__daily@06:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "research-paper-publish-morning",
+   "enabled": true,
+   "owner": "goal:goal",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "06:46:00",
+   "size_bytes": 10964,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/home-pc-for-running-muse/crons/daily/mini-pc-price-watch__daily@09:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "mini-pc-price-watch",
+   "enabled": true,
+   "owner": "goal:home-pc-for-running-muse",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "09:46:00",
+   "size_bytes": 6505,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/home-pc-for-running-muse/crons/hourly/mini-pc-price-watch-sale__interval@6h.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "mini-pc-price-watch-sale",
+   "enabled": true,
+   "owner": "goal:home-pc-for-running-muse",
+   "mode": "task",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "6h",
+   "fire_time": null,
+   "size_bytes": 5695,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/homepage-project-catalog-weekly-check/crons/weekly/homepage-catalog-weekly__weekly@Wed-11:08:12.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "homepage-catalog-weekly",
+   "enabled": true,
+   "owner": "goal:homepage-project-catalog-weekly-check",
+   "mode": "task",
+   "kind": "weekly",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "11:08:12",
+   "size_bytes": 3598,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/muse-2/crons/runonce/muse-use-cases-report-20261106__runonce@2026-11-06T12:09:00.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "muse-use-cases-report-20261106",
+   "enabled": false,
+   "owner": "goal:muse-2",
+   "mode": "task",
+   "kind": "runonce",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": null,
+   "size_bytes": 2484,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/musio-daily-bgm/crons/daily/musio-daily-bgm__daily@07:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "musio-daily-bgm",
+   "enabled": true,
+   "owner": "goal:musio-daily-bgm",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "07:46:00",
+   "size_bytes": 545,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/musio-vnc-environment-and-orchestra-library-download/crons/daily/musio-env-keepalive__daily@10:46:00.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "musio-env-keepalive",
+   "enabled": true,
+   "owner": "goal:musio-vnc-environment-and-orchestra-library-download",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "10:46:00",
+   "size_bytes": 1956,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/note-10-000/crons/daily/ai-paper-explainer__daily@12:00:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "ai-paper-explainer",
+   "enabled": true,
+   "owner": "goal:note-10-000",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "12:00:00",
+   "size_bytes": 22100,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/note-10-000/crons/weekly/note-growth-weekly__weekly@Sun-10:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "note-growth-weekly",
+   "enabled": true,
+   "owner": "goal:note-10-000",
+   "mode": "task",
+   "kind": "weekly",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "10:46:00",
+   "size_bytes": 4050,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/rescue-deletedfiles-rust-codex/crons/hourly/rescue-repo-watch__interval@2h.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "rescue-repo-watch",
+   "enabled": true,
+   "owner": "goal:rescue-deletedfiles-rust-codex",
+   "mode": "task",
+   "kind": "interval",
+   "kind_source": "frontmatter",
+   "every": "2h",
+   "fire_time": null,
+   "size_bytes": 1930,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/shizuku-duplex/crons/daily/shizuku-duplex-watch__daily@12:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "shizuku-duplex-watch",
+   "enabled": true,
+   "owner": "goal:shizuku-duplex",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "12:46:00",
+   "size_bytes": 2776,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/x-google/crons/daily/x-activity-calendar-nightly__daily@23:46:00_user_current.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "x-activity-calendar-nightly",
+   "enabled": true,
+   "owner": "goal:x-google",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "23:46:00",
+   "size_bytes": 3686,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/x-google/crons/runonce/x-activity-backfill-resume-20261106-pm__runonce@2026-11-06T15:46:00.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "x-activity-backfill-resume-20261106-pm",
+   "enabled": true,
+   "owner": "goal:x-google",
+   "mode": "task",
+   "kind": "runonce",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": null,
+   "size_bytes": 1714,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/x-google/crons/runonce/x-activity-backfill-resume-20261106__runonce@2026-11-06T10:15:00.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "x-activity-backfill-resume-20261106",
+   "enabled": true,
+   "owner": "goal:x-google",
+   "mode": "task",
+   "kind": "runonce",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": null,
+   "size_bytes": 1459,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/x-note-collector/crons/daily/x-note-collector-daily__daily@19:55:00.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "x-note-collector-daily",
+   "enabled": true,
+   "owner": "goal:x-note-collector",
+   "mode": "task",
+   "kind": "daily",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": "19:55:00",
+   "size_bytes": 14293,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  },
+  {
+   "path": "goals/x-note-collector/crons/runonce/x-note-collector-archive-merge__runonce@2026-11-05T12:00:00.md",
+   "tree": "goals",
+   "subdir": "",
+   "id": "x-note-collector-archive-merge",
+   "enabled": true,
+   "owner": "goal:x-note-collector",
+   "mode": "task",
+   "kind": "runonce",
+   "kind_source": "frontmatter",
+   "every": null,
+   "fire_time": null,
+   "size_bytes": 2222,
+   "parseable_fields": [
+    "enabled",
+    "id",
+    "mode",
+    "owner",
+    "schedule"
+   ],
+   "email_pattern_matches": 0,
+   "archived": false,
+   "invalid": false
+  }
+ ]
+}

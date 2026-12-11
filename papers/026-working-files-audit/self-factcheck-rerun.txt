@@ -1,0 +1,39 @@
+{
+ "papers": 25,
+ "audit_folder": 20,
+ "audit_results_json": 20,
+ "audit_script": 20,
+ "draft_md": 6,
+ "note_body": 24,
+ "final_txt": 9,
+ "figures_folder": 3,
+ "archive_staging": 3,
+ "gpt_review": 10,
+ "email_hits_total": 2,
+ "hidden_root_files_total": 42
+}
+001 - - - - - - fig0 - gpt mail 0
+002 - - - draft body - fig0 - - mail 0
+003 - - - draft body - fig0 - - mail 0
+004 - - - draft body - fig0 - - mail 2
+005 - - - - body - fig0 - - mail 0
+006 audit res py - body - fig0 - - mail 0
+007 audit res py - body - fig0 - - mail 0
+008 audit res py - body - fig0 - - mail 0
+009 audit res py - body - fig0 - - mail 0
+010 audit res py - body - fig0 - - mail 0
+011 audit res py - body - fig0 - - mail 0
+012 audit res py - body - fig0 - - mail 0
+013 audit res py - body - fig0 - - mail 0
+014 audit res py - body - fig0 - - mail 0
+015 audit res py - body - fig0 - - mail 0
+016 audit res py - body final fig0 - - mail 0
+017 audit res py - body - fig0 - gpt mail 0
+018 audit res py - body final fig0 - gpt mail 0
+019 audit res py - body final fig0 - gpt mail 0
+020 audit res py - body final fig0 - gpt mail 0
+021 audit res py - body final fig0 - gpt mail 0
+022 audit res py - body final fig0 - gpt mail 0
+023 audit res py draft body final fig1 arch gpt mail 0
+024 audit res py draft body final fig1 arch gpt mail 0
+025 audit res py draft body final fig1 arch gpt mail 0

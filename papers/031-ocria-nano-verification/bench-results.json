@@ -1,0 +1,51 @@
+{
+  "env": {
+    "cpu": "AMD EPYC 9D25 (VM, shared ~1.5 vCPU allocation, taskset pinned to 1 core)",
+    "liteparse_version": "lit 2.21.2"
+  },
+  "runs": [
+    {
+      "doc": "page_en.pdf",
+      "backend": "ocria-nano",
+      "times_ms": [
+        1879.8,
+        1506.9,
+        1347.3
+      ],
+      "median_ms": 1506.9,
+      "cer_vs_gt_maintext": 0.0643,
+      "output": "\n--- Page 1 ---\nThe quick brown fox jumps over the lazy dog.\n\nDocument parsing on CPU should be fast and accurate.\nInvoice number 2026-1147 total amount is 12840 yen.\nOCRia nano claims 426 milliseconds per page on one core.\n"
+    },
+    {
+      "doc": "page_jp.pdf",
+      "backend": "ocria-nano",
+      "times_ms": [
+        875.7,
+        883.1,
+        1005.4
+      ],
+      "median_ms": 883.1,
+      "cer_vs_gt_maintext": 0.1594,
+      "output": "\n--- Page 1 ---\n 文書解析は重い処理だと思われてきた。\nしかし小さなモデルでも十分に速い場合がある。\n請求書番号は2026年1147番、合計は12840円です。\n"
+    },
+    {
+      "doc": "page_table.pdf",
+      "backend": "ocria-nano",
+      "times_ms": [
+        952.0,
+        1048.5,
+        856.8
+      ],
+      "median_ms": 952.0,
+      "cer_vs_gt_maintext": 0.6125,
+      "output": "\n--- Page 1 ---\nThe quick brown fox jumps over the lazy dog.\n\nDocument parsing on CPU should be fast and accurate.\n\nItem       Qty     Price\nApple              300\nBanana     5       250\nTotal              550\n",
+      "table_cells_found": "11/11"
+    }
+  ],
+  "tesseract_attempt": {
+    "ms": 4781.8,
+    "rc": 0,
+    "stderr_head": "[liteparse] extract: 1.3ms (1 pages)\n[liteparse] ocr: 4749.3ms\n[liteparse] project: 0.5ms\n[liteparse] total: 4751.2ms\n",
+    "outlen": 227
+  }
+}

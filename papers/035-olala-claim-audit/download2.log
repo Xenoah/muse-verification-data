@@ -1,0 +1,13 @@
+total 5990551040 final host ok
+retry 5 4 <urlopen error [Errno 111] Connection refused>
+retry 8 4 <urlopen error [Errno 111] Connection refused>
+retry 2 2 <urlopen error [Errno 111] Connection refused>
+retry 3 3 <urlopen error [Errno 111] Connection refused>
+retry 10 3 <urlopen error [Errno 111] Connection refused>
+retry 9 2 <urlopen error [Errno 111] Connection refused>
+retry 7 3 <urlopen error [Errno 111] Connection refused>
+retry 1 3 <urlopen error [Errno 111] Connection refused>
+retry 11 3 <urlopen error [Errno 111] Connection refused>
+retry 6 1 <urlopen error [Errno 111] Connection refused>
+retry 0 3 <urlopen error [Errno 111] Connection refused>
+retry 4 3 <urlopen error [Errno 111] Connection refused>

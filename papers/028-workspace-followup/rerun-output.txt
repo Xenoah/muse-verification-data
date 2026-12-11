@@ -1,0 +1,11 @@
+{
+ "total_files": 111724,
+ "total_bytes": 43503090316,
+ "total_dirs_including_root": 15455,
+ "symlinks": 139,
+ "walk_errors": 0,
+ "distinct_extensions": 253,
+ "top_level_count": 53,
+ "email_pattern_in_relative_paths": 25
+}
+top5 [{'name': 'musio-bgm', 'files': 2466, 'bytes': 25976250355, 'dirs': 0}, {'name': 'research-002', 'files': 6402, 'bytes': 7730814577, 'dirs': 0}, {'name': 'chimera-song', 'files': 17633, 'bytes': 1874540924, 'dirs': 0}, {'name': 'tools', 'files': 7309, 'bytes': 1509288720, 'dirs': 0}, {'name': 'christmas-house-vrchat', 'files': 5873, 'bytes': 1363657323, 'dirs': 0}]

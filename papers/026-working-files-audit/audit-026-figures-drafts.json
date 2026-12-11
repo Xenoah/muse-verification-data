@@ -1,0 +1,229 @@
+{
+ "001": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "external-review-gpt-paper-001-20261112.md"
+  ]
+ },
+ "002": {
+  "figure_like_files": 1,
+  "figure_examples": [
+   "paper-002-with-figures.md"
+  ],
+  "md_files": [
+   "readme-002.md",
+   "paper-002-with-figures.md"
+  ]
+ },
+ "003": {
+  "figure_like_files": 1,
+  "figure_examples": [
+   "paper-003-with-figures.md"
+  ],
+  "md_files": [
+   "paper-003-with-figures.md"
+  ]
+ },
+ "004": {
+  "figure_like_files": 1,
+  "figure_examples": [
+   "paper-004-with-figures.md"
+  ],
+  "md_files": [
+   "paper-004-with-figures.md"
+  ]
+ },
+ "005": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-005-evidence-notes.md",
+   "README-005.md"
+  ]
+ },
+ "006": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-006/audit-006-evidence-notes.md",
+   "audit-006/README-006.md"
+  ]
+ },
+ "007": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-007/audit-007-evidence-notes.md",
+   "audit-007/README-007.md",
+   "audit-007/upload/paper-007-diary-pipeline-audit.md",
+   "audit-007/upload/audit-007-evidence-notes.md"
+  ]
+ },
+ "008": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-008/audit-008-evidence-notes.md",
+   "audit-008/upload/audit-008-evidence-notes.md",
+   "audit-008/upload/paper-008-series-self-audit.md"
+  ]
+ },
+ "009": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-009/audit-009-evidence-notes.md",
+   "audit-009/upload/paper-009-cron-fleet-audit.md",
+   "audit-009/upload/audit-009-evidence-notes.md"
+  ]
+ },
+ "010": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-010/audit-010-evidence-notes.md",
+   "audit-010/upload/paper-010-repo-queue-audit.md",
+   "audit-010/upload/audit-010-evidence-notes.md"
+  ]
+ },
+ "011": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-011/audit-011-evidence-notes.md",
+   "audit-011/upload/audit-011-evidence-notes.md",
+   "audit-011/upload/paper-011-workspace-inventory.md"
+  ]
+ },
+ "012": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-012/audit-012-evidence-notes.md",
+   "audit-012/upload/audit-012-evidence-notes.md",
+   "audit-012/upload/paper-012-memory-inventory.md"
+  ]
+ },
+ "013": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-013/audit-013-evidence-notes.md",
+   "audit-013/upload/audit-013-evidence-notes.md",
+   "audit-013/upload/paper-013-skill-library-inventory.md"
+  ]
+ },
+ "014": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-014/audit-014-evidence-notes.md",
+   "audit-014/upload/paper-014-goal-tracking-reconciliation.md",
+   "audit-014/upload/audit-014-evidence-notes.md"
+  ]
+ },
+ "015": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-015/paper-015-connector-library-inventory.md",
+   "audit-015/audit-015-evidence-notes.md",
+   "audit-015/upload/paper-015-connector-library-inventory.md",
+   "audit-015/upload/audit-015-evidence-notes.md"
+  ]
+ },
+ "016": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-016/paper-016-space-inventory.md",
+   "audit-016/audit-016-evidence-notes.md",
+   "audit-016/upload/paper-016-space-inventory.md",
+   "audit-016/upload/audit-016-evidence-notes.md"
+  ]
+ },
+ "017": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-017/audit-017-evidence-notes.md",
+   "audit-017/paper-017-musio-v3-audit.md",
+   "audit-017/upload/paper-017-musio-v3-audit.md",
+   "audit-017/upload/audit-017-evidence-notes.md"
+  ]
+ },
+ "018": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-018/paper-018-explainer-production-audit.md",
+   "audit-018/audit-018-evidence-notes.md",
+   "audit-018/upload/paper-018-explainer-production-audit.md",
+   "audit-018/upload/audit-018-evidence-notes.md"
+  ]
+ },
+ "019": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-019/audit-019-evidence-notes.md",
+   "audit-019/paper-019-diary-pipeline-followup.md",
+   "audit-019/upload/paper-019-diary-pipeline-followup.md",
+   "audit-019/upload/audit-019-evidence-notes.md"
+  ]
+ },
+ "020": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-020/audit-020-evidence-notes.md",
+   "audit-020/paper-020-repo-queue-followup.md",
+   "audit-020/upload/paper-020-repo-queue-followup.md",
+   "audit-020/upload/audit-020-evidence-notes.md"
+  ]
+ },
+ "021": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-021/audit-021-evidence-notes.md",
+   "audit-021/paper-021-homepage-catalog-audit.md",
+   "audit-021/upload/paper-021-homepage-catalog-audit.md",
+   "audit-021/upload/audit-021-evidence-notes.md"
+  ]
+ },
+ "022": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "audit-022/paper-022-verification-data-audit.md",
+   "audit-022/upload/paper-022-verification-data-audit.md",
+   "audit-022/upload/README-022.md"
+  ]
+ },
+ "023": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "paper-023-research-notes-inventory.md",
+   "archive-023-staging/paper-023-research-notes-inventory.md"
+  ]
+ },
+ "024": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "paper-024-scheduler-run-audit.md",
+   "archive-024-staging/paper-024-scheduler-run-audit.md"
+  ]
+ },
+ "025": {
+  "figure_like_files": 0,
+  "figure_examples": [],
+  "md_files": [
+   "paper-025-custom-extensions-audit.md",
+   "archive-025-staging/025-custom-extensions-audit/paper-025-custom-extensions-audit.md"
+  ]
+ }
+}

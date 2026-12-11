@@ -1,0 +1,946 @@
+{
+ "n_prompts": 60,
+ "n_instructions": 93,
+ "strict_prompt_acc": 70.0,
+ "strict_inst_acc": 79.57,
+ "loose_prompt_acc": 73.33,
+ "loose_inst_acc": 81.72,
+ "per_type": {
+  "punctuation:no_comma": {
+   "n": 7,
+   "strict": 7,
+   "loose": 7
+  },
+  "detectable_format:number_highlighted_sections": {
+   "n": 3,
+   "strict": 3,
+   "loose": 3
+  },
+  "length_constraints:number_words": {
+   "n": 9,
+   "strict": 7,
+   "loose": 7
+  },
+  "detectable_content:number_placeholders": {
+   "n": 1,
+   "strict": 1,
+   "loose": 1
+  },
+  "combination:repeat_prompt": {
+   "n": 4,
+   "strict": 0,
+   "loose": 0
+  },
+  "detectable_format:title": {
+   "n": 3,
+   "strict": 3,
+   "loose": 3
+  },
+  "change_case:english_lowercase": {
+   "n": 6,
+   "strict": 6,
+   "loose": 6
+  },
+  "detectable_format:number_bullet_lists": {
+   "n": 3,
+   "strict": 2,
+   "loose": 3
+  },
+  "change_case:english_capital": {
+   "n": 3,
+   "strict": 3,
+   "loose": 3
+  },
+  "detectable_format:multiple_sections": {
+   "n": 3,
+   "strict": 3,
+   "loose": 3
+  },
+  "change_case:capital_word_frequency": {
+   "n": 2,
+   "strict": 1,
+   "loose": 1
+  },
+  "startend:quotation": {
+   "n": 3,
+   "strict": 2,
+   "loose": 2
+  },
+  "keywords:existence": {
+   "n": 5,
+   "strict": 5,
+   "loose": 5
+  },
+  "detectable_format:json_format": {
+   "n": 6,
+   "strict": 6,
+   "loose": 6
+  },
+  "length_constraints:number_paragraphs": {
+   "n": 3,
+   "strict": 3,
+   "loose": 3
+  },
+  "combination:two_responses": {
+   "n": 3,
+   "strict": 3,
+   "loose": 3
+  },
+  "language:response_language": {
+   "n": 3,
+   "strict": 0,
+   "loose": 0
+  },
+  "keywords:letter_frequency": {
+   "n": 5,
+   "strict": 0,
+   "loose": 1
+  },
+  "startend:end_checker": {
+   "n": 4,
+   "strict": 4,
+   "loose": 4
+  },
+  "keywords:forbidden_words": {
+   "n": 5,
+   "strict": 3,
+   "loose": 3
+  },
+  "keywords:frequency": {
+   "n": 6,
+   "strict": 6,
+   "loose": 6
+  },
+  "length_constraints:number_sentences": {
+   "n": 4,
+   "strict": 4,
+   "loose": 4
+  },
+  "detectable_content:postscript": {
+   "n": 2,
+   "strict": 2,
+   "loose": 2
+  }
+ },
+ "details": [
+  {
+   "key": 1000,
+   "strict": [
+    true,
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "punctuation:no_comma",
+    "detectable_format:number_highlighted_sections",
+    "length_constraints:number_words"
+   ]
+  },
+  {
+   "key": 1001,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "punctuation:no_comma"
+   ]
+  },
+  {
+   "key": 1005,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_content:number_placeholders"
+   ]
+  },
+  {
+   "key": 1012,
+   "strict": [
+    false,
+    true
+   ],
+   "loose": [
+    false,
+    true
+   ],
+   "instruction_id_list": [
+    "combination:repeat_prompt",
+    "detectable_format:title"
+   ]
+  },
+  {
+   "key": 1019,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "change_case:english_lowercase"
+   ]
+  },
+  {
+   "key": 102,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:number_bullet_lists"
+   ]
+  },
+  {
+   "key": 1021,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "change_case:english_capital",
+    "detectable_format:multiple_sections"
+   ]
+  },
+  {
+   "key": 1040,
+   "strict": [
+    false,
+    true,
+    true
+   ],
+   "loose": [
+    false,
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "change_case:capital_word_frequency",
+    "change_case:capital_word_frequency",
+    "startend:quotation"
+   ]
+  },
+  {
+   "key": 1051,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "change_case:english_lowercase"
+   ]
+  },
+  {
+   "key": 1069,
+   "strict": [
+    true,
+    false,
+    true
+   ],
+   "loose": [
+    true,
+    false,
+    true
+   ],
+   "instruction_id_list": [
+    "keywords:existence",
+    "length_constraints:number_words",
+    "punctuation:no_comma"
+   ]
+  },
+  {
+   "key": 1072,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "length_constraints:number_words"
+   ]
+  },
+  {
+   "key": 1075,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:json_format"
+   ]
+  },
+  {
+   "key": 1082,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "length_constraints:number_paragraphs"
+   ]
+  },
+  {
+   "key": 1087,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "change_case:english_lowercase"
+   ]
+  },
+  {
+   "key": 1092,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "length_constraints:number_words"
+   ]
+  },
+  {
+   "key": 1094,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:json_format"
+   ]
+  },
+  {
+   "key": 1098,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "combination:two_responses"
+   ]
+  },
+  {
+   "key": 1107,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "punctuation:no_comma",
+    "combination:two_responses"
+   ]
+  },
+  {
+   "key": 1108,
+   "strict": [
+    false
+   ],
+   "loose": [
+    false
+   ],
+   "instruction_id_list": [
+    "language:response_language"
+   ]
+  },
+  {
+   "key": 1122,
+   "strict": [
+    true,
+    false
+   ],
+   "loose": [
+    true,
+    false
+   ],
+   "instruction_id_list": [
+    "change_case:english_lowercase",
+    "keywords:letter_frequency"
+   ]
+  },
+  {
+   "key": 1127,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:multiple_sections",
+    "startend:end_checker"
+   ]
+  },
+  {
+   "key": 1128,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "startend:end_checker"
+   ]
+  },
+  {
+   "key": 1129,
+   "strict": [
+    false,
+    false
+   ],
+   "loose": [
+    false,
+    false
+   ],
+   "instruction_id_list": [
+    "keywords:letter_frequency",
+    "combination:repeat_prompt"
+   ]
+  },
+  {
+   "key": 1130,
+   "strict": [
+    false
+   ],
+   "loose": [
+    false
+   ],
+   "instruction_id_list": [
+    "keywords:letter_frequency"
+   ]
+  },
+  {
+   "key": 1131,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:multiple_sections"
+   ]
+  },
+  {
+   "key": 1132,
+   "strict": [
+    true,
+    false
+   ],
+   "loose": [
+    true,
+    false
+   ],
+   "instruction_id_list": [
+    "change_case:english_capital",
+    "keywords:forbidden_words"
+   ]
+  },
+  {
+   "key": 1137,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:json_format",
+    "keywords:forbidden_words"
+   ]
+  },
+  {
+   "key": 1139,
+   "strict": [
+    false,
+    true
+   ],
+   "loose": [
+    false,
+    true
+   ],
+   "instruction_id_list": [
+    "combination:repeat_prompt",
+    "keywords:existence"
+   ]
+  },
+  {
+   "key": 1147,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "keywords:forbidden_words"
+   ]
+  },
+  {
+   "key": 1148,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:json_format"
+   ]
+  },
+  {
+   "key": 1153,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "change_case:english_lowercase",
+    "keywords:frequency"
+   ]
+  },
+  {
+   "key": 1154,
+   "strict": [
+    false
+   ],
+   "loose": [
+    false
+   ],
+   "instruction_id_list": [
+    "language:response_language"
+   ]
+  },
+  {
+   "key": 1162,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "punctuation:no_comma"
+   ]
+  },
+  {
+   "key": 1174,
+   "strict": [
+    false,
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "keywords:letter_frequency",
+    "length_constraints:number_sentences",
+    "detectable_format:number_highlighted_sections"
+   ]
+  },
+  {
+   "key": 1180,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "combination:two_responses",
+    "detectable_format:title"
+   ]
+  },
+  {
+   "key": 1187,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "punctuation:no_comma"
+   ]
+  },
+  {
+   "key": 1203,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "keywords:frequency",
+    "keywords:frequency"
+   ]
+  },
+  {
+   "key": 1216,
+   "strict": [
+    false,
+    true
+   ],
+   "loose": [
+    false,
+    true
+   ],
+   "instruction_id_list": [
+    "startend:quotation",
+    "length_constraints:number_words"
+   ]
+  },
+  {
+   "key": 1217,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "length_constraints:number_words"
+   ]
+  },
+  {
+   "key": 1219,
+   "strict": [
+    true,
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "change_case:english_capital",
+    "detectable_content:postscript",
+    "keywords:frequency"
+   ]
+  },
+  {
+   "key": 122,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "startend:quotation"
+   ]
+  },
+  {
+   "key": 1220,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "startend:end_checker"
+   ]
+  },
+  {
+   "key": 1233,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "startend:end_checker",
+    "keywords:frequency"
+   ]
+  },
+  {
+   "key": 1236,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "length_constraints:number_paragraphs"
+   ]
+  },
+  {
+   "key": 1237,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:number_highlighted_sections",
+    "keywords:existence"
+   ]
+  },
+  {
+   "key": 1242,
+   "strict": [
+    true,
+    false
+   ],
+   "loose": [
+    true,
+    false
+   ],
+   "instruction_id_list": [
+    "detectable_format:json_format",
+    "keywords:forbidden_words"
+   ]
+  },
+  {
+   "key": 1246,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_content:postscript"
+   ]
+  },
+  {
+   "key": 1248,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "length_constraints:number_paragraphs"
+   ]
+  },
+  {
+   "key": 1251,
+   "strict": [
+    false
+   ],
+   "loose": [
+    false
+   ],
+   "instruction_id_list": [
+    "length_constraints:number_words"
+   ]
+  },
+  {
+   "key": 1258,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "length_constraints:number_words"
+   ]
+  },
+  {
+   "key": 1259,
+   "strict": [
+    false
+   ],
+   "loose": [
+    false
+   ],
+   "instruction_id_list": [
+    "language:response_language"
+   ]
+  },
+  {
+   "key": 1262,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:title",
+    "length_constraints:number_sentences"
+   ]
+  },
+  {
+   "key": 1265,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "keywords:existence",
+    "length_constraints:number_sentences"
+   ]
+  },
+  {
+   "key": 1268,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "length_constraints:number_sentences"
+   ]
+  },
+  {
+   "key": 127,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "keywords:forbidden_words",
+    "keywords:frequency"
+   ]
+  },
+  {
+   "key": 1281,
+   "strict": [
+    false,
+    true
+   ],
+   "loose": [
+    false,
+    true
+   ],
+   "instruction_id_list": [
+    "combination:repeat_prompt",
+    "keywords:existence"
+   ]
+  },
+  {
+   "key": 1286,
+   "strict": [
+    false
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:number_bullet_lists"
+   ]
+  },
+  {
+   "key": 1287,
+   "strict": [
+    true,
+    true
+   ],
+   "loose": [
+    true,
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:number_bullet_lists",
+    "change_case:english_lowercase"
+   ]
+  },
+  {
+   "key": 13,
+   "strict": [
+    true
+   ],
+   "loose": [
+    true
+   ],
+   "instruction_id_list": [
+    "detectable_format:json_format"
+   ]
+  },
+  {
+   "key": 1300,
+   "strict": [
+    true,
+    false,
+    true
+   ],
+   "loose": [
+    true,
+    false,
+    true
+   ],
+   "instruction_id_list": [
+    "punctuation:no_comma",
+    "keywords:letter_frequency",
+    "length_constraints:number_words"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "env": {
+  "cpu": "AMD EPYC 9D25 126-Core Processor",
+  "cpu_count": 4,
+  "mem_total_kb": 8124900,
+  "llama_cpp": "b12818 (1.1.0-dev, commit a38695013)",
+  "os": "Linux x86_64"
+ },
+ "threads": {
+  "1": {
+   "pp512_tok_s": 174.03,
+   "pp_std": 2.69,
+   "tg128_tok_s": 59.75,
+   "tg_std": 0.64
+  },
+  "2": {
+   "pp512_tok_s": 234.99,
+   "pp_std": 10.4,
+   "tg128_tok_s": 69.47,
+   "tg_std": 1.69
+  },
+  "4": {
+   "pp512_tok_s": 184.78,
+   "pp_std": 5.13,
+   "tg128_tok_s": 36.77,
+   "tg_std": 2.8
+  }
+ },
+ "best_tg": 69.47,
+ "best_vs_claim313_pct": 22.2,
+ "memory": {
+  "ctx4096_peak_rss_mb": 447.2,
+  "ctx32768_peak_rss_mb": 784.3,
+  "ctx_default_128k_peak_rss_mb": 1904.8,
+  "vendor_amd_peak_mb": 434
+ },
+ "gguf": {
+  "size_bytes": 229312224,
+  "sha256": "7e6f72643caafc9a68256686638c4d7916f2cec76d1df478d4c3ddcd95a6aed4",
+  "total_elements": 354483968,
+  "block_count": 16,
+  "vocab": 65536,
+  "gguf_context_length": 128000,
+  "card_context_length": 32768
+ }
+}
