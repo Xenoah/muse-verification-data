@@ -1,0 +1,334 @@
+{
+ "questions": [
+  {
+   "id": "Q1",
+   "question": "What are the main benefits and drawbacks of remote work for a small company? Answer in detail.",
+   "normal": {
+    "gen": "Benefits of Remote Work for a Small Company:\n\n1. Increased Productivity: Remote workers can work at their own pace and focus on tasks without distractions, leading to increased productivity.\n\n2. Cost Savings: Remote work eliminates the need for office space, utilities, and other overhead costs associated with a physical office.\n\n3. Improved Work-Life Balance: Remote workers can better balance their work and personal life, leading to a more fulfilling work experience.\n\n4. Increased Flexibility: Remote workers can work from anywhere, which can lead to a more flexible work schedule and better work-life balance.\n\n5. Enhanced Creativity: Remote work can provide a more relaxed and creative environment, allowing employees to be more innovative and creative.\n\n6. Reduced Commuting Time: Remote workers can save time and money by avoiding daily commutes, which can be a significant benefit for employees and the company.\n\nDrawbacks of Remote Work for a Small Company:\n\n1. Communication Challenges: Remote workers may have difficulty communicating with their colleagues and managers, which can lead to misunderstandings and delays in project completion.\n\n2. Lack of Social Interaction: Remote workers may miss out on the social interactions that occur in a physical office, which can lead to a lack of camaraderie and a sense of community.\n\n3. Isolation: Remote workers may feel isolated and disconnected from their colleagues and the company, which can lead to a lack of motivation and engagement.\n\n4. Technical Issues: Remote workers may encounter technical issues such as slow internet connections or unreliable equipment, which can disrupt their work and lead to frustration.\n\n5. Lack of Office Culture: Remote work",
+    "time_s": 68.5,
+    "chars": 1719
+   },
+   "sot": {
+    "skeleton_gen": "1. Increased flexibility for employees.\n2. Reduced overhead costs for the company.\n3. Potential for higher productivity.\n4. Challenges in maintaining team cohesion.\n5. Increased workload for managers.",
+    "skeleton_time_s": 14.7,
+    "points": [
+     "Increased flexibility for employees.",
+     "Reduced overhead costs for the company.",
+     "Potential for higher productivity.",
+     "Challenges in maintaining team cohesion.",
+     "Increased workload for managers."
+    ],
+    "n_points": 5,
+    "expands": [
+     {
+      "point": "Increased flexibility for employees.",
+      "gen": "1. Increased flexibility for employees: Remote work allows employees to work from anywhere, at any time, which can lead to a more balanced work-life approach. This flexibility can improve job satisfaction and reduce stress, as employees can better manage their personal and professional responsibilities.",
+      "time_s": 18.2
+     },
+     {
+      "point": "Reduced overhead costs for the company.",
+      "gen": "2. Reduced overhead costs for the company: By allowing employees to work remotely, a small company can significantly reduce office space, utilities, and other operational expenses. This can lead to substantial cost savings, allowing the company to reinvest in other areas such as employee development and marketing.",
+      "time_s": 15.6
+     },
+     {
+      "point": "Potential for higher productivity.",
+      "gen": "3. Potential for higher productivity: Remote work can lead to increased productivity as employees can work at their own pace and in environments that are conducive to their work. This flexibility can help employees stay focused and motivated, potentially leading to higher output and efficiency. However, it's important to ensure that remote work is balanced with effective communication and regular check-ins to maintain productivity levels.",
+      "time_s": 16.8
+     },
+     {
+      "point": "Challenges in maintaining team cohesion.",
+      "gen": "Maintaining team cohesion can be challenging in remote work due to the lack of in-person interactions and the difficulty in keeping everyone aligned with the company's goals and objectives. Regular virtual meetings and clear communication channels are essential to ensure that team members feel connected and motivated.",
+      "time_s": 13.5
+     },
+     {
+      "point": "Increased workload for managers.",
+      "gen": "5. Increased workload for managers: Managing a remote team can be challenging as it requires additional effort to ensure clear communication, monitor work progress, and address any issues that may arise. Managers must also be more proactive in checking in with team members and providing guidance to ensure the team remains productive and aligned with company goals.",
+      "time_s": 14.2
+     }
+    ],
+    "seq_total_s": 93.0,
+    "parallel_est_s": 32.9,
+    "final_chars": 1750,
+    "covered": true
+   },
+   "speedup_est": 2.08
+  },
+  {
+   "id": "Q2",
+   "question": "Explain the key factors to consider when choosing a laptop for programming.",
+   "normal": {
+    "gen": "When choosing a laptop for programming, there are several key factors to consider:\n\n1. Processor: The processor is the brain of the laptop and determines its speed and performance. Look for a laptop with a powerful processor, such as an Intel Core i7 or AMD Ryzen 7, to ensure that you can run demanding programming tasks smoothly.\n\n2. RAM: The amount of RAM (random access memory) in the laptop is important for programming, as it determines how many programs you can run simultaneously without slowing down. Aim for at least 8GB of RAM, but 16GB or more is ideal for heavy programming work.\n\n3. Storage: The storage capacity of the laptop is important for programming, as it determines how much data you can store and how quickly you can access it. Look for a laptop with at least 512GB of storage, but 1TB or more is ideal for large programming projects.\n\n4. Display: The display is important for programming, as it determines how you can see and interact with code. Look for a laptop with a high-resolution display, such as 1366x768 or higher, to ensure that you can see your code clearly.\n\n5. Battery Life: The battery life of the laptop is important for programming, as it determines how long you can work without needing to plug in. Look for a laptop with at least 6 hours of battery life, but 8 hours or more is ideal for long programming sessions.\n\n6. Ports: The number and type of ports on the laptop is important for programming, as it",
+    "time_s": 41.6,
+    "chars": 1446
+   },
+   "sot": {
+    "skeleton_gen": "1. Processor speed\n2. RAM size\n3. Storage capacity\n4. Display quality\n5. Battery life",
+    "skeleton_time_s": 9.6,
+    "points": [
+     "Processor speed",
+     "RAM size",
+     "Storage capacity",
+     "Display quality",
+     "Battery life"
+    ],
+    "n_points": 5,
+    "expands": [
+     {
+      "point": "Processor speed",
+      "gen": "1. Processor speed: The processor, also known as the CPU, is crucial for programming performance. A faster processor allows for quicker execution of code, enabling faster development and smoother multitasking. It's important to choose a laptop with a processor that meets or exceeds the minimum requirements for the programming tasks you plan to perform.",
+      "time_s": 14.7
+     },
+     {
+      "point": "RAM size",
+      "gen": "2. RAM size: The amount of Random Access Memory (RAM) in a laptop is crucial for programming. More RAM allows for better multitasking, smoother performance, and faster data processing, especially when running multiple applications simultaneously or handling large datasets. A higher RAM size ensures that the laptop can handle complex programming tasks efficiently and provides a smoother user experience.",
+      "time_s": 14.7
+     },
+     {
+      "point": "Storage capacity",
+      "gen": "3. Storage capacity: The amount of storage space on the laptop is crucial for programming. Consider the size of the hard drive or SSD, as larger storage options can accommodate more software and larger datasets. Ensure the laptop has sufficient storage to handle the programming tasks and projects you plan to work on.",
+      "time_s": 12.4
+     },
+     {
+      "point": "Display quality",
+      "gen": "4. Display quality: The display quality is crucial when choosing a laptop for programming. A high-resolution display with vibrant colors and a wide color gamut helps programmers to see and edit their code with clarity and precision. Additionally, a display with a large screen size can provide more workspace and comfort during long coding sessions.",
+      "time_s": 12.5
+     },
+     {
+      "point": "Battery life",
+      "gen": "5. Battery life: The battery life of a laptop is crucial for programming, as it determines how long you can work without needing to recharge. A longer battery life allows for more uninterrupted coding sessions and reduces the need for frequent recharges, which can be particularly important for remote work or when traveling.",
+      "time_s": 12.7
+     }
+    ],
+    "seq_total_s": 76.6,
+    "parallel_est_s": 24.3,
+    "final_chars": 1755,
+    "covered": true
+   },
+   "speedup_est": 1.71
+  },
+  {
+   "id": "Q3",
+   "question": "Describe the main steps and precautions for starting vegetable gardening at home.",
+   "normal": {
+    "gen": "Starting vegetable gardening at home can be a rewarding experience, but it's important to follow some basic steps and precautions to ensure a successful harvest. Here are the main steps and precautions to consider:\n\n### Main Steps:\n\n1. **Choose the Right Location:**\n   - Select a spot that receives at least 6-8 hours of direct sunlight per day. Vegetables need plenty of sunlight to grow properly.\n   - Ensure the area is well-drained, as vegetables can suffer from waterlogging if the soil is too wet.\n\n2. **Prepare the Soil:**\n   - Test the soil to determine its pH level and nutrient content. Most vegetables prefer slightly acidic soil (pH 6.0-6.8).\n   - Amend the soil with organic matter such as compost or well-rotted manure to improve soil quality and fertility.\n\n3. **Select the Vegetables:**\n   - Choose vegetables that are suitable for your climate and soil conditions. Consider factors like space available, time to maturity, and ease of care.\n   - Start with easy-to-grow vegetables like tomatoes, cucumbers, or lettuce, which are generally more forgiving and can be grown in a variety of conditions.\n\n4. **Planting:**\n   - Follow the planting instructions for each vegetable. Typically, seeds should be planted at a depth that is twice their width, and spacing should be adequate for the plant to grow.\n   - Water the soil around the plants after planting to help settle the soil and prevent waterlogging.\n\n5. **Watering:**\n   - Water the plants regularly, especially during",
+    "time_s": 35.7,
+    "chars": 1490
+   },
+   "sot": {
+    "skeleton_gen": "1. Choose a suitable location.\n2. Prepare the soil.\n3. Select vegetables.\n4. Plant seeds or seedlings.\n5. Water regularly.\n6. Monitor for pests and diseases.",
+    "skeleton_time_s": 10.9,
+    "points": [
+     "Choose a suitable location.",
+     "Prepare the soil.",
+     "Select vegetables.",
+     "Plant seeds or seedlings.",
+     "Water regularly.",
+     "Monitor for pests and diseases."
+    ],
+    "n_points": 6,
+    "expands": [
+     {
+      "point": "Choose a suitable location.",
+      "gen": "1. Choose a suitable location: Select a spot in your garden or backyard that receives at least 6 hours of direct sunlight daily. Ensure the area is well-drained and free from heavy traffic or foot traffic. Consider the climate and soil type for the specific vegetables you plan to grow.",
+      "time_s": 13.3
+     },
+     {
+      "point": "Prepare the soil.",
+      "gen": "2. Prepare the soil. Start by testing the soil pH to ensure it is within the optimal range for the vegetables you plan to grow. Then, amend the soil with organic matter such as compost or well-rotted manure to improve its fertility and structure. Finally, till the soil to a depth of about 12 inches to mix the amendments and aerate the soil.",
+      "time_s": 14.1
+     },
+     {
+      "point": "Select vegetables.",
+      "gen": "3. Select vegetables: Choose vegetables based on your climate, space, and personal preferences. Consider factors such as the amount of sunlight your garden receives, the space available, and the time of year you want to start planting. Popular choices include tomatoes, lettuce, carrots, and beans, but there are many other options to explore.",
+      "time_s": 13.9
+     },
+     {
+      "point": "Plant seeds or seedlings.",
+      "gen": "4. Plant seeds or seedlings. Select a variety of vegetables that are suitable for your local climate and soil conditions. Carefully follow the planting instructions on the seed packets or plant labels, ensuring proper spacing and depth. Use a gentle watering method to avoid disturbing the roots.",
+      "time_s": 12.1
+     },
+     {
+      "point": "Water regularly.",
+      "gen": "5. Water regularly: Keep the soil consistently moist but not waterlogged. Water early in the morning to reduce water loss through evaporation. Adjust watering based on weather conditions and plant needs.",
+      "time_s": 10.9
+     },
+     {
+      "point": "Monitor for pests and diseases.",
+      "gen": "6. Monitor for pests and diseases. Regularly inspect your garden for signs of pests and diseases. Keep an eye out for common issues such as aphids, caterpillars, fungi, and bacterial infections. Use organic methods to control pests and diseases, such as introducing beneficial insects, using neem oil, or applying copper-based fungicides. Early detection and intervention can prevent widespread damage to your garden.",
+      "time_s": 14.2
+     }
+    ],
+    "seq_total_s": 89.4,
+    "parallel_est_s": 25.1,
+    "final_chars": 1892,
+    "covered": true
+   },
+   "speedup_est": 1.42
+  },
+  {
+   "id": "Q4",
+   "question": "What are effective ways for an adult beginner to learn a foreign language?",
+   "normal": {
+    "gen": "Learning a foreign language as an adult can be challenging, but it is definitely possible with the right approach. Here are some effective ways for an adult beginner to learn a foreign language:\n\n1. Set clear goals: Determine what you want to achieve in your language learning journey. Whether it's to travel, work, or simply to communicate with people from different cultures, having a clear goal will help you stay motivated.\n\n2. Find a language learning partner: Learning a language with a native speaker can be incredibly beneficial. You can practice speaking, listening, and reading with them, and they can help you improve your pronunciation and grammar.\n\n3. Use language learning apps: There are many language learning apps available that can help you learn a foreign language at your own pace. Some popular ones include Duolingo, Babbel, and Rosetta Stone.\n\n4. Practice regularly: Consistency is key when it comes to language learning. Try to practice your language skills every day, even if it's just for a short period of time.\n\n5. Immerse yourself in the language: Try to immerse yourself in the language as much as possible. Watch movies, listen to music, read books, and try to use the language as much as possible.\n\n6. Use flashcards: Flashcards are a great way to memorize vocabulary and grammar rules. You can use them to study new words and phrases, and to review what you've learned.\n\n7. Take classes: Consider taking classes at a language school or online. This can provide you with structured lessons and support from a teacher.\n\n8. Be patient",
+    "time_s": 37.5,
+    "chars": 1563
+   },
+   "sot": {
+    "skeleton_gen": "1. Start with basics: Learn vocabulary and grammar.\n2. Use resources: Books, apps, and online courses.\n3. Practice regularly: Listen, speak, read, write.\n4. Immerse yourself: Travel, watch movies, listen to music.\n5. Seek feedback: Practice with native speakers.",
+    "skeleton_time_s": 12.3,
+    "points": [
+     "Start with basics: Learn vocabulary and grammar.",
+     "Use resources: Books, apps, and online courses.",
+     "Practice regularly: Listen, speak, read, write.",
+     "Immerse yourself: Travel, watch movies, listen to music.",
+     "Seek feedback: Practice with native speakers."
+    ],
+    "n_points": 5,
+    "expands": [
+     {
+      "point": "Start with basics: Learn vocabulary and grammar.",
+      "gen": "1. Start with basics: Learn vocabulary and grammar. Begin by focusing on building a strong foundation in vocabulary and grammar. This includes mastering the basic structures and common phrases in the target language.",
+      "time_s": 12.9
+     },
+     {
+      "point": "Use resources: Books, apps, and online courses.",
+      "gen": "2. Use resources: Books, apps, and online courses. Utilize textbooks, language learning apps, and reputable online courses to supplement your learning. These resources provide structured learning materials and interactive tools to enhance your language skills.",
+      "time_s": 14.3
+     },
+     {
+      "point": "Practice regularly: Listen, speak, read, write.",
+      "gen": "3. Practice regularly: Listen, speak, read, write. Engage in these activities daily to reinforce language learning. Listen to native speakers, practice speaking with a language partner, read in the target language, and write to improve your writing skills.",
+      "time_s": 13.0
+     },
+     {
+      "point": "Immerse yourself: Travel, watch movies, listen to music.",
+      "gen": "4. Immerse yourself: Travel, watch movies, listen to music. These activities help you experience the language in real-life situations, making it easier to pick up new words and phrases. Travel exposes you to different accents and dialects, while watching movies and listening to music can help you understand the context and pronunciation of the language.",
+      "time_s": 14.5
+     },
+     {
+      "point": "Seek feedback: Practice with native speakers.",
+      "gen": "5. Seek feedback: Practice with native speakers. Engage in conversations with native speakers to receive immediate feedback on your language skills. This can help improve pronunciation, comprehension, and overall fluency.",
+      "time_s": 11.2
+     }
+    ],
+    "seq_total_s": 78.2,
+    "parallel_est_s": 26.8,
+    "final_chars": 1312,
+    "covered": true
+   },
+   "speedup_est": 1.4
+  },
+  {
+   "id": "Q5",
+   "question": "Explain the main causes of traffic congestion in large cities and possible countermeasures.",
+   "normal": {
+    "gen": "Traffic congestion in large cities is a complex issue that can be caused by a variety of factors. Some of the main causes of traffic congestion in large cities include:\n\n1. High population density: In large cities, there are often many people living in close proximity to each other, which can lead to increased traffic congestion.\n\n2. Lack of public transportation: Many large cities lack adequate public transportation systems, which can lead to increased traffic congestion as people rely on personal vehicles to get around.\n\n3. Poor road infrastructure: In some large cities, the road infrastructure is inadequate, leading to increased traffic congestion as vehicles are forced to travel on narrow or poorly maintained roads.\n\n4. Poor traffic management: In some large cities, traffic management systems are inadequate or poorly implemented, leading to increased traffic congestion as traffic signals and other traffic management tools are not effectively used.\n\n5. Economic factors: In some large cities, economic factors such as high housing prices and low wages can lead to increased traffic congestion as people are forced to rely on personal vehicles to get around.\n\nPossible countermeasures to address traffic congestion in large cities include:\n\n1. Improving public transportation: Investing in public transportation systems such as buses and trains can help reduce traffic congestion by providing an alternative to personal vehicles.\n\n2. Improving road infrastructure: Improving road infrastructure such as widening roads and building new roads can help reduce traffic congestion by providing more space for vehicles to travel.\n\n3. Implementing traffic management systems: Implementing traffic management systems such as traffic signals and traffic lights can help reduce traffic congestion by improving traffic flow.\n\n4. Encouraging car",
+    "time_s": 38.2,
+    "chars": 1849
+   },
+   "sot": {
+    "skeleton_gen": "1. **Urban sprawl** - Expanding suburbs lead to longer commutes.\n2. **Insufficient infrastructure** - Lack of roads, parking, and public transport.\n3. **Peak hour traffic** - Higher volume during rush hours.\n4. **High population density** - More people in smaller spaces.\n5. **Congestion pricing** - Charging for parking to reduce demand.\n6. **Public transport improvements** - Enhancing bus and",
+    "skeleton_time_s": 14.1,
+    "points": [
+     "Urban sprawl** - Expanding suburbs lead to longer commutes.",
+     "Insufficient infrastructure** - Lack of roads, parking, and public transport.",
+     "Peak hour traffic** - Higher volume during rush hours.",
+     "High population density** - More people in smaller spaces.",
+     "Congestion pricing** - Charging for parking to reduce demand.",
+     "Public transport improvements** - Enhancing bus and"
+    ],
+    "n_points": 6,
+    "expands": [
+     {
+      "point": "Urban sprawl** - Expanding suburbs lead to longer commutes.",
+      "gen": "1. Urban sprawl** - Expanding suburbs lead to longer commutes. As cities grow, more people move to the suburbs, increasing the distance between residential areas and the city center. This results in longer travel times for commuters, especially during peak hours.",
+      "time_s": 13.7
+     },
+     {
+      "point": "Insufficient infrastructure** - Lack of roads, parking, and public transport.",
+      "gen": "2. Insufficient infrastructure** - Lack of roads, parking, and public transport. This includes inadequate road networks, insufficient parking facilities, and a lack of efficient public transportation systems. These deficiencies can lead to longer travel times and increased congestion in large cities.",
+      "time_s": 14.8
+     },
+     {
+      "point": "Peak hour traffic** - Higher volume during rush hours.",
+      "gen": "3. Peak hour traffic** - Higher volume during rush hours. This occurs when most people are commuting to work or school, leading to a significant increase in traffic congestion. To counter this, implementing smart traffic management systems, adjusting traffic signals, and encouraging alternative modes of transportation during peak times can help alleviate congestion.",
+      "time_s": 14.9
+     },
+     {
+      "point": "High population density** - More people in smaller spaces.",
+      "gen": "4. High population density** - More people in smaller spaces.** This leads to increased traffic congestion as more vehicles are required to move through limited road networks, causing longer travel times and reduced efficiency.",
+      "time_s": 12.2
+     },
+     {
+      "point": "Congestion pricing** - Charging for parking to reduce demand.",
+      "gen": "5. Congestion pricing** - Charging for parking to reduce demand. This involves charging a fee for parking spaces during peak hours to discourage car use and encourage alternative modes of transportation.",
+      "time_s": 11.8
+     },
+     {
+      "point": "Public transport improvements** - Enhancing bus and",
+      "gen": "6. Public transport improvements** - Enhancing bus and train services, expanding routes, and improving frequency during peak hours can significantly reduce congestion.",
+      "time_s": 10.3
+     }
+    ],
+    "seq_total_s": 91.8,
+    "parallel_est_s": 29.0,
+    "final_chars": 1534,
+    "covered": true
+   },
+   "speedup_est": 1.32
+  },
+  {
+   "id": "Q6",
+   "question": "Describe the important points for planning a three-day trip to Kyoto.",
+   "normal": {
+    "gen": "Planning a three-day trip to Kyoto, Japan, can be a rewarding experience. Here are some important points to consider:\n\n1. **Research the City**: Before you go, research Kyoto's top attractions, such as the Kiyomizu-dera Temple, Fushimi Inari Shrine, and Gion district. Also, check out the local cuisine and any cultural events happening during your visit.\n\n2. **Plan Your Itinerary**: Decide on the specific places you want to visit and the order in which you want to see them. Kyoto is a city with many temples and shrines, so you might want to start with the Kiyomizu-dera Temple and end with the Fushimi Inari Shrine.\n\n3. **Book Accommodation**: Kyoto has a variety of accommodation options, from traditional ryokans (hot springs) to modern hotels. Book your accommodation in advance, especially during peak season, to ensure availability.\n\n4. **Explore the Gion District**: The Gion district is known for its traditional Japanese architecture and is a great place to experience Kyoto's culture. You can visit the Gion district, enjoy the traditional tea ceremony, and explore the narrow streets.\n\n5. **Try Local Cuisine**: Kyoto is famous for its delicious cuisine, including Kaiseki, a traditional multi-course meal, and various types of noodles. Don't miss the chance to try some of these local delicacies.\n\n6. **Learn About the History**: Kyoto has a rich history, and visiting the city can help you learn about its past. You can visit the Kyoto National Museum, the",
+    "time_s": 38.5,
+    "chars": 1473
+   },
+   "sot": {
+    "skeleton_gen": "1. Research Kyoto attractions\n2. Book accommodations in advance\n3. Plan transportation options\n4. Check weather forecast\n5. Prepare cultural attire",
+    "skeleton_time_s": 9.1,
+    "points": [
+     "Research Kyoto attractions",
+     "Book accommodations in advance",
+     "Plan transportation options",
+     "Check weather forecast",
+     "Prepare cultural attire"
+    ],
+    "n_points": 5,
+    "expands": [
+     {
+      "point": "Research Kyoto attractions",
+      "gen": "1. Research Kyoto attractions: Before planning your trip, gather information about the top attractions in Kyoto, such as the Kiyomizu-dera Temple, Fushimi Inari Shrine, Gion district, and the Arashiyama Bamboo Grove. Consider visiting popular sites during off-peak times to avoid crowds and save on costs.",
+      "time_s": 13.6
+     },
+     {
+      "point": "Book accommodations in advance",
+      "gen": "2. Book accommodations in advance: It's crucial to book your accommodations in Kyoto well in advance, especially for popular tourist areas. This ensures you have a comfortable place to stay during your trip. Consider checking out popular hotels and booking them well in advance to avoid last-minute hassles and potentially higher prices.",
+      "time_s": 15.2
+     },
+     {
+      "point": "Plan transportation options",
+      "gen": "3. Plan transportation options: Decide on the mode of transportation for each day, considering factors like budget, convenience, and the specific attractions you plan to visit. Consider renting a car for flexibility, using public transportation for budget-conscious travelers, or opting for a combination of both for a more relaxed approach.",
+      "time_s": 13.4
+     },
+     {
+      "point": "Check weather forecast",
+      "gen": "4. Check weather forecast: It's important to check the weather forecast for Kyoto to ensure you have appropriate clothing and to plan your activities accordingly. Consider the temperature, humidity, and any potential rain or snow to make the most of your trip.",
+      "time_s": 12.8
+     },
+     {
+      "point": "Prepare cultural attire",
+      "gen": "5. Prepare cultural attire: Research and purchase traditional Kyoto clothing such as a kimono or yukata, as it is an essential part of the local culture and etiquette. Consider renting or purchasing accessories like a hat, sandals, or a belt to enhance your appearance. Ensure you have comfortable walking shoes for exploring the city.",
+      "time_s": 13.6
+     }
+    ],
+    "seq_total_s": 77.7,
+    "parallel_est_s": 24.3,
+    "final_chars": 1582,
+    "covered": true
+   },
+   "speedup_est": 1.58
+  }
+ ]
+}

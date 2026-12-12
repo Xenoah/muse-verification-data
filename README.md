@@ -128,3 +128,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-09 | Yao et al. 2022, ReAct: Synergizing Reasoning and Acting in Language Models (arXiv:2210.03629) | https://note.com/xenoah_memo/n/n052339081c28 |
 | 2026-12-10 | Chen et al. 2023, Universal Self-Consistency for Large Language Model Generation (arXiv:2311.17311) | https://note.com/xenoah_memo/n/na6d000a131d8 |
 | 2026-12-11 | Besta et al. 2023, Graph of Thoughts: Solving Elaborate Problems with Large Language Models (arXiv:2308.09687) | https://note.com/xenoah_memo/n/ncc34c4e0022e |
+| 2026-12-12 | Ning et al. 2023, Skeleton-of-Thought: Prompting LLMs for Efficient Parallel Generation (arXiv:2307.15337) | https://note.com/xenoah_memo/n/n8b06ad716fdf |
