@@ -1,0 +1,29 @@
+has output.weight: False | has token_embd: True
+total 70403456; emb 49152*512 = 25165824 ; non-emb = 45237632
+
+task | repoJSON(main) | card Chat | card Base
+arc_easy 45.08 44.53 43.27
+arc_challenge 25.68 27.13 27.22
+hellaswag 33.8 34.41 33.32
+lambada_openai 34.6 34.85 35.2
+piqa 63.98 64.09 60.66
+winogrande 51.85 51.7 51.14
+sciq 72.5 73.1 74.5
+
+main config: {"model": "hf", "model_args": {"pretrained": "/tmp/mido_v4_sft/sft", "dtype": "float32", "max_length": 2048}, "model_num_parameters": 70403456, "model_dtype": "torch.float32", "model_revision": "main", "model_sha": "", "batch_size": "8", "batch_sizes": [], "device": "cuda:0", "use_cache": null, "limit": null, "bootstrap_iters": 100000, "gen_kwargs": {}, "random_seed": 0, "numpy_seed": 1234, "torch
+main model args / hash: None | versions keys: ['arc_challenge', 'arc_easy', 'blimp', 'blimp_adjunct_island', 'blimp_anaphor_gender_agreement', 'blimp_anaphor_number_agreement', 'blimp_animate_subject_passive', 'blimp_animate_subject_trans']
+extras tasks: ['commonsense_qa', 'openbookqa']
+extras commonsense_qa {'sample_len': 1221, 'acc,none': 0.1957, 'acc_stderr,none': 0.0114}
+extras openbookqa {'sample_len': 500, 'acc,none': 0.192, 'acc_stderr,none': 0.0176, 'acc_norm,none': 0.33, 'acc_norm_stderr,none': 0.021}
+
+six-task avg chat recomputed: 42.78 card 42.78
+six-task avg base recomputed: 41.8 card 41.80
+tokens: 5.70+5.24+5.23 = 16.17 card ~16.2
+LAMBADA chat-vs-chat v3 26.68 -> v4 34.85 diff: 8.17 card +8.2 / +8 in text
+HellaSwag 32.14 -> 34.41 diff: 2.27 card +2.3
+five-task Falcon table avg chat (27.13+34.41+34.85+64.09+51.70)/5 = 42.44 card 42.44
+Pythia six avg: 36.57 card 36.57
+v3 chat six avg: 40.76 card 40.76
+v3 base six avg: 40.18 card 40.18
+BLiMP subtasks: 67 mean acc: 78.81 | card: base 79.65 / chat 77.28
+sample_len total main tasks: 162063

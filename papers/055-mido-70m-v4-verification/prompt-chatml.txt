@@ -1,0 +1,3 @@
+<|im_start|>user
+What do bees make?<|im_end|>
+<|im_start|>assistant
