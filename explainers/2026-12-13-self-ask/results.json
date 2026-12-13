@@ -1,0 +1,1114 @@
+{
+ "questions": [
+  {
+   "id": "Q1",
+   "question": "Who wrote the novel that first introduced the character Sherlock Holmes?",
+   "subs": [
+    {
+     "subquestion": "Which novel first introduced the character Sherlock Holmes?",
+     "runs": [
+      {
+       "gen": "Sir Arthur Conan Doyle",
+       "time_s": 10.9,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Sir Arthur Conan Doyle",
+       "time_s": 9.9,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Sir Arthur Conan Doyle",
+       "time_s": 9.3,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 0
+    },
+    {
+     "subquestion": "Who wrote the novel A Study in Scarlet?",
+     "runs": [
+      {
+       "gen": "Arthur Conan Doyle",
+       "time_s": 8.6,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Arthur Conan Doyle",
+       "time_s": 9.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Arthur Conan Doyle",
+       "time_s": 8.4,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    }
+   ],
+   "main": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Sir Arthur Conan Doyle wrote the novel that first introduced the character Sherlock Holmes.",
+       "time_s": 12.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Sir Arthur Conan Doyle wrote the novel that first introduced the character Sherlock Holmes.",
+       "time_s": 11.5,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Sir Arthur Conan Doyle wrote the novel that first introduced the character Sherlock Holmes.",
+       "time_s": 11.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Sir Arthur Conan Doyle wrote the novel that first introduced the character Sherlock Holmes.",
+       "time_s": 10.6,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Sir Arthur Conan Doyle.",
+       "time_s": 9.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    },
+    "cot": {
+     "runs": [
+      {
+       "gen": "So the final answer is: Sir Arthur Conan Doyle wrote the novel that first introduced the character Sherlock Holmes.",
+       "time_s": 14.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: Sir Arthur Conan Doyle wrote the novel that first introduced the character Sherlock Holmes.",
+       "time_s": 15.1,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: Sir Arthur Conan Doyle wrote the novel that first introduced the character Sherlock Holmes.",
+       "time_s": 12.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "The novel that first introduced the character Sherlock Holmes was written by Sir Arthur Conan Doyle. Doyle is the author who wrote the Sherlock Holmes stories, which became some of the most famous detective fiction ever written.",
+       "time_s": 15.4,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "The novel that first introduced the character Sherlock Holmes was written by Sir Arthur Conan Doyle. So the final answer is: Sir Arthur Conan Doyle.",
+       "time_s": 12.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    },
+    "selfask": {
+     "runs": [
+      {
+       "gen": "Yes.\nFollow up: What is the name of the author of the novel?\nIntermediate answer: Sir Arthur Conan Doyle\nFollow up: What is the name of the novel that first introduced the character Sherlock Holmes?\nIntermediate answer: The Hound of the Baskervilles\nSo the final answer is: Sir Arthur Conan Doyle wrote the novel that first introduced the character Sherlock Holmes.",
+       "time_s": 23.5,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: What is the name of the author who wrote the novel?\nIntermediate answer: Sir Arthur Conan Doyle\nFollow up: What novel is the character Sherlock Holmes first introduced in?\nIntermediate answer: \"A Study in Scarlet\"\nSo the final answer is: Sir Arthur Conan Doyle wrote the novel \"A Study in Scarlet\" that first introduced the character Sherlock Holmes.",
+       "time_s": 28.6,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which novel was Sherlock Holmes first introduced?\nIntermediate answer: \"A Study in Scarlet\"\nFollow up: Who authored \"A Study in Scarlet\"?\nIntermediate answer: Arthur Conan Doyle\nSo the final answer is: Arthur Conan Doyle",
+       "time_s": 20.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: What is the name of the author who wrote the first novel that introduced the character Sherlock Holmes?\nIntermediate answer: Sir Arthur Conan Doyle\nFollow up: In what year was Sir Arthur Conan Doyle born?\nIntermediate answer: 1859\nFollow up: What was the first novel that introduced the character Sherlock Holmes?\nIntermediate answer: \"A Study in Scarlet\"\nSo the final answer is: Sir Arthur Conan Doyle wrote the novel \"A Study in Scarlet,\" which first introduced the character Sherlock Holmes.",
+       "time_s": 28.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: What is the name of the novel that introduced Sherlock Holmes?\nIntermediate answer: \"A Study in Scarlet\"\nFollow up: Who is the author of \"A Study in Scarlet\"?\nIntermediate answer: Sir Arthur Conan Doyle\nSo the final answer is: Sir Arthur Conan Doyle.",
+       "time_s": 22.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    }
+   }
+  },
+  {
+   "id": "Q2",
+   "question": "What is the capital of the country where Leonardo da Vinci was born?",
+   "subs": [
+    {
+     "subquestion": "In which country was Leonardo da Vinci born?",
+     "runs": [
+      {
+       "gen": "Italy",
+       "time_s": 10.1,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Italy",
+       "time_s": 10.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Italy",
+       "time_s": 10.5,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    },
+    {
+     "subquestion": "What is the capital of Italy?",
+     "runs": [
+      {
+       "gen": "Rome",
+       "time_s": 10.6,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Rome",
+       "time_s": 11.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Rome",
+       "time_s": 9.6,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    }
+   ],
+   "main": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Florence",
+       "time_s": 10.0,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Florence.",
+       "time_s": 9.1,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Milan",
+       "time_s": 9.7,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Milan",
+       "time_s": 9.3,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Milan",
+       "time_s": 10.7,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      }
+     ],
+     "correct": 0,
+     "correct_anywhere": 0
+    },
+    "cot": {
+     "runs": [
+      {
+       "gen": "To answer this question, we need to identify the country where Leonardo da Vinci was born and then determine its capital city.\n\n1. **Identify the country where Leonardo da Vinci was born:**\n   - Leonardo da Vinci was born in 1452 in the city of Vinci, Italy.\n\n2. **Determine the capital city of the country where he was born:**\n   - Italy is the country where Leonardo da Vinci was born.\n   - The capital city of Italy is **Rome**.\n\nTherefore, the capital of the country where Leonardo da Vinci was born is **Rome**.\n\nSo the final answer is: Rome.",
+       "time_s": 28.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Step 1: Identify the birthplace of Leonardo da Vinci.\nLeonardo da Vinci was born in Vinci, Italy.\n\nStep 2: Determine the capital of Italy.\nThe capital of Italy is Rome.\n\nStep 3: Verify the information.\nRome is the capital city of Italy, which is the country where Leonardo da Vinci was born.\n\nSo the final answer is: Rome",
+       "time_s": 31.4,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Step 1: Identify the country where Leonardo da Vinci was born.\nLeonardo da Vinci was born in Vinci, Italy.\n\nStep 2: Determine the capital of Italy.\nThe capital of Italy is Rome.\n\nStep 3: Formulate the answer.\nThe capital of the country where Leonardo da Vinci was born is Rome.\n\nSo the final answer is: Rome.",
+       "time_s": 22.1,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: Milan.",
+       "time_s": 12.9,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: Milan",
+       "time_s": 10.4,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": true
+      }
+     ],
+     "correct": 3,
+     "correct_anywhere": 3
+    },
+    "selfask": {
+     "runs": [
+      {
+       "gen": "Yes.\nFollow up: In which country was Leonardo da Vinci born?\nIntermediate answer: Italy\nFollow up: What is the capital of Italy?\nIntermediate answer: Rome\nSo the final answer is: Rome.",
+       "time_s": 19.4,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which country was Leonardo da Vinci born?\nIntermediate answer: Italy\nFollow up: What is the capital of Italy?\nIntermediate answer: Rome\nSo the final answer is: Rome.",
+       "time_s": 19.3,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which country was Leonardo da Vinci born?\nIntermediate answer: Italy\nFollow up: What is the capital of Italy?\nIntermediate answer: Rome\nSo the final answer is: Rome.",
+       "time_s": 22.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which country was Leonardo da Vinci born?\nIntermediate answer: Italy\nFollow up: What is the capital of Italy?\nIntermediate answer: Rome\nSo the final answer is: Rome.",
+       "time_s": 19.4,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which country was Leonardo da Vinci born?\nIntermediate answer: Italy\nFollow up: What is the capital of Italy?\nIntermediate answer: Rome\nSo the final answer is: Rome.",
+       "time_s": 19.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    }
+   }
+  },
+  {
+   "id": "Q3",
+   "question": "In what year did the first human land on the natural satellite that orbits the Earth?",
+   "subs": [
+    {
+     "subquestion": "What natural satellite orbits the Earth?",
+     "runs": [
+      {
+       "gen": "Moon",
+       "time_s": 9.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Moon",
+       "time_s": 10.1,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Moon",
+       "time_s": 10.5,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    },
+    {
+     "subquestion": "In what year did the first human land on the Moon?",
+     "runs": [
+      {
+       "gen": "1969",
+       "time_s": 9.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "1969",
+       "time_s": 9.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "1969",
+       "time_s": 10.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    }
+   ],
+   "main": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "1969",
+       "time_s": 10.4,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "1969",
+       "time_s": 10.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "1969",
+       "time_s": 9.6,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "1969",
+       "time_s": 9.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "1969",
+       "time_s": 9.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    },
+    "cot": {
+     "runs": [
+      {
+       "gen": "So the final answer is: 1969",
+       "time_s": 10.4,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: 1969",
+       "time_s": 10.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: 1969",
+       "time_s": 12.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: 1969",
+       "time_s": 11.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: 1969",
+       "time_s": 10.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    },
+    "selfask": {
+     "runs": [
+      {
+       "gen": "Yes.\nFollow up: In which year did the first human land on the natural satellite that orbits the Earth?\nIntermediate answer: 1969\nFollow up: Who was the first human to land on the Moon?\nIntermediate answer: Neil Armstrong\nSo the final answer is: Neil Armstrong",
+       "time_s": 20.6,
+       "hit_final": false,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which year did humans first land on the Moon?\nIntermediate answer: 1969\nFollow up: Who was the US president in 1969?\nIntermediate answer: President Richard Nixon\nSo the final answer is: President Richard Nixon",
+       "time_s": 19.9,
+       "hit_final": false,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: What was the first natural satellite that orbits the Earth?\nIntermediate answer: The Moon\nFollow up: Who was the first human to land on the Moon?\nIntermediate answer: Neil Armstrong\nSo the final answer is: Neil Armstrong.",
+       "time_s": 20.3,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which century was 1969?\nIntermediate answer: 20th century\nFollow up: What was the first human to land on the Moon called?\nIntermediate answer: Neil Armstrong\nSo the final answer is: 1969",
+       "time_s": 22.6,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which year did the first human land on the Moon?\nIntermediate answer: 1969\nFollow up: Who was the US president in 1969?\nIntermediate answer: John F. Kennedy\nSo the final answer is: John F. Kennedy",
+       "time_s": 24.2,
+       "hit_final": false,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 1,
+     "correct_anywhere": 4
+    }
+   }
+  },
+  {
+   "id": "Q4",
+   "question": "What language is primarily spoken in the country that contains the largest portion of the Amazon rainforest?",
+   "subs": [
+    {
+     "subquestion": "Which country contains the largest portion of the Amazon rainforest?",
+     "runs": [
+      {
+       "gen": "Brazil",
+       "time_s": 10.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Brazil",
+       "time_s": 11.1,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Brazil",
+       "time_s": 10.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    },
+    {
+     "subquestion": "What language is primarily spoken in Brazil?",
+     "runs": [
+      {
+       "gen": "Portuguese",
+       "time_s": 9.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Portuguese",
+       "time_s": 9.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Portuguese",
+       "time_s": 10.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    }
+   ],
+   "main": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Brazilian Portuguese",
+       "time_s": 11.3,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Brazil",
+       "time_s": 10.0,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Spanish",
+       "time_s": 10.1,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Spanish",
+       "time_s": 10.2,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Spanish",
+       "time_s": 10.5,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      }
+     ],
+     "correct": 1,
+     "correct_anywhere": 1
+    },
+    "cot": {
+     "runs": [
+      {
+       "gen": "To answer this question, let's break it down step by step:\n\n1. Identify the country that contains the largest portion of the Amazon rainforest.\n   - The Amazon rainforest is primarily located in Brazil.\n\n2. Determine which language is primarily spoken in Brazil.\n   - Brazil primarily uses Portuguese as its official language.\n\n3. Formulate the final answer.\n   - So the final answer is: Portuguese.",
+       "time_s": 23.1,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "To determine which language is primarily spoken in the country that contains the largest portion of the Amazon rainforest, we need to follow these steps:\n\n1. Identify the country with the largest portion of the Amazon rainforest.\n2. Determine the primary language spoken in that country.\n\nStep 1: The country with the largest portion of the Amazon rainforest is Brazil.\nStep 2: The primary language spoken in Brazil is Portuguese.\n\nSo the final answer is: Portuguese.",
+       "time_s": 23.4,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "The country that contains the largest portion of the Amazon rainforest is Brazil. So the primary language spoken in Brazil is Portuguese. Therefore, the final answer is: Portuguese.",
+       "time_s": 14.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "The country that contains the largest portion of the Amazon rainforest is Brazil. Therefore, the language primarily spoken in Brazil is Portuguese. So the final answer is: Portuguese.",
+       "time_s": 13.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "The country that contains the largest portion of the Amazon rainforest is Brazil. Brazil is the largest country in South America and is home to the Amazon Basin, which is the largest rainforest in the world. The language primarily spoken in Brazil is Portuguese. So the final answer is: Portuguese.",
+       "time_s": 18.5,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    },
+    "selfask": {
+     "runs": [
+      {
+       "gen": "Yes.\nFollow up: Which country contains the largest portion of the Amazon rainforest?\nIntermediate answer: Brazil\nFollow up: What language is primarily spoken in Brazil?\nIntermediate answer: Portuguese\nSo the final answer is: Portuguese.",
+       "time_s": 20.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: Which country contains the largest portion of the Amazon rainforest?\nIntermediate answer: Brazil\nFollow up: What language is primarily spoken in Brazil?\nIntermediate answer: Portuguese\nSo the final answer is: Portuguese.",
+       "time_s": 19.6,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: What is the largest portion of the Amazon rainforest called?\nIntermediate answer: Amazon Basin\nFollow up: Which country contains the largest portion of the Amazon rainforest?\nIntermediate answer: Brazil\nFinal answer: The language primarily spoken in Brazil, which contains the largest portion of the Amazon rainforest, is Portuguese.",
+       "time_s": 22.3,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Yes.\nFollow up: Which country has the largest portion of the Amazon rainforest?\nIntermediate answer: Brazil\nFollow up: What language is primarily spoken in Brazil?\nIntermediate answer: Portuguese\nSo the final answer is: Portuguese.",
+       "time_s": 18.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: Which country contains the largest portion of the Amazon rainforest?\nIntermediate answer: Brazil\nFollow up: What language is primarily spoken in Brazil?\nIntermediate answer: Portuguese\nSo the final answer is: Portuguese.",
+       "time_s": 19.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    }
+   }
+  },
+  {
+   "id": "Q5",
+   "question": "What is the nationality of the artist who painted the Mona Lisa?",
+   "subs": [
+    {
+     "subquestion": "Who painted the Mona Lisa?",
+     "runs": [
+      {
+       "gen": "Leonardo da Vinci",
+       "time_s": 9.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Leonardo da Vinci",
+       "time_s": 10.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Leonardo da Vinci",
+       "time_s": 11.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    },
+    {
+     "subquestion": "What was Leonardo da Vinci's nationality?",
+     "runs": [
+      {
+       "gen": "Italian",
+       "time_s": 10.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Italian",
+       "time_s": 10.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Italian",
+       "time_s": 9.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    }
+   ],
+   "main": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Italian",
+       "time_s": 9.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Italian",
+       "time_s": 11.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Italian",
+       "time_s": 9.5,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Italian",
+       "time_s": 9.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Italian",
+       "time_s": 8.3,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    },
+    "cot": {
+     "runs": [
+      {
+       "gen": "So the final answer is: Italian.",
+       "time_s": 10.3,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Step 1: Identify the artist who painted the Mona Lisa.\nThe Mona Lisa is attributed to Leonardo da Vinci.\n\nStep 2: Determine Leonardo da Vinci's nationality.\nLeonardo da Vinci was Italian.\n\nStep 3: Formulate the final answer.\nSo the final answer is: Italian.",
+       "time_s": 18.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "The nationality of the artist who painted the Mona Lisa is Italian. Leonardo da Vinci, an Italian painter, sculptor, architect, and musician, is credited with creating the iconic painting.",
+       "time_s": 15.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "The nationality of the artist who painted the Mona Lisa is Italian. The artist was Leonardo da Vinci, who was Italian by birth.",
+       "time_s": 13.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "The nationality of the artist who painted the Mona Lisa is Italian. The artist was Leonardo da Vinci, who was born in Vinci, Italy. So the final answer is: Italian.",
+       "time_s": 15.4,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    },
+    "selfask": {
+     "runs": [
+      {
+       "gen": "Yes.\nFollow up: Who painted the Mona Lisa?\nIntermediate answer: Leonardo da Vinci\nSo the final answer is: Leonardo da Vinci.",
+       "time_s": 17.3,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: Who painted the Mona Lisa?\nIntermediate answer: Leonardo da Vinci\nFollow up: What is the nationality of Leonardo da Vinci?\nIntermediate answer: Italian\nSo the final answer is: Italian.",
+       "time_s": 20.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: What is the birth year of the artist who painted the Mona Lisa?\nIntermediate answer: 1503\nFollow up: What is the nationality of the artist who painted the Mona Lisa?\nIntermediate answer: Italian\nSo the final answer is: Italian.",
+       "time_s": 22.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: Who painted the Mona Lisa?\nIntermediate answer: Leonardo da Vinci\nSo the final answer is: Leonardo da Vinci.",
+       "time_s": 18.1,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: Who painted the Mona Lisa?\nIntermediate answer: Leonardo da Vinci\nSo the final answer is: Leonardo da Vinci.",
+       "time_s": 17.0,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": true
+      }
+     ],
+     "correct": 2,
+     "correct_anywhere": 2
+    }
+   }
+  },
+  {
+   "id": "Q6",
+   "question": "What is the currency of the country where sushi originated?",
+   "subs": [
+    {
+     "subquestion": "In which country did sushi originate?",
+     "runs": [
+      {
+       "gen": "Japan",
+       "time_s": 10.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Japan",
+       "time_s": 9.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Japan",
+       "time_s": 9.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    },
+    {
+     "subquestion": "What is the currency of Japan?",
+     "runs": [
+      {
+       "gen": "Japanese yen (JPY)",
+       "time_s": 10.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Japanese yen (JPY)",
+       "time_s": 11.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Japanese yen (JPY)",
+       "time_s": 9.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct_runs": 3
+    }
+   ],
+   "main": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Japan",
+       "time_s": 9.1,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Japan.",
+       "time_s": 9.0,
+       "hit_final": false,
+       "hit_anywhere": false,
+       "has_marker": false
+      },
+      {
+       "gen": "Japanese yen (JPY)",
+       "time_s": 10.1,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Japanese yen (JPY)",
+       "time_s": 9.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      },
+      {
+       "gen": "Japanese yen (JPY)",
+       "time_s": 11.0,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": false
+      }
+     ],
+     "correct": 3,
+     "correct_anywhere": 3
+    },
+    "cot": {
+     "runs": [
+      {
+       "gen": "The currency of the country where sushi originated is the Japanese yen (JPY).\nSo the final answer is: Japanese yen (JPY)",
+       "time_s": 18.7,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "To determine the currency of the country where sushi originated, we need to follow these steps:\n\n1. Identify the country where sushi originated.\n2. Determine the currency of that country.\n\nStep 1: The country where sushi originated is Japan.\n\nStep 2: The currency of Japan is the Japanese yen (JPY).\n\nSo the final answer is: JPY.",
+       "time_s": 20.2,
+       "hit_final": false,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "To answer this question, let's break down the components:\n\n1. **Identify the country of origin of sushi**: The country where sushi originated is Japan.\n2. **Determine the currency of Japan**: Japan has a unique currency system, primarily featuring the Japanese yen (JPY) as its official currency.\n3. **Formulate the answer**: The currency of the country where sushi originated (Japan) is the Japanese yen (JPY).\n\nSo the final answer is: **Japanese yen (JPY)**.",
+       "time_s": 27.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: Japanese Yen (JPY)",
+       "time_s": 12.9,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "So the final answer is: Japanese yen.",
+       "time_s": 10.3,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 4,
+     "correct_anywhere": 5
+    },
+    "selfask": {
+     "runs": [
+      {
+       "gen": "Yes.\nFollow up: In which country was sushi originally invented?\nIntermediate answer: Japan\nFollow up: What is the currency of Japan?\nIntermediate answer: Japanese yen\nSo the final answer is: Japanese yen.",
+       "time_s": 18.5,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which country is sushi originated?\nIntermediate answer: Japan\nFollow up: What is the currency of Japan?\nIntermediate answer: Japanese yen\nSo the final answer is: Japanese yen.",
+       "time_s": 18.8,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which country does sushi originate?\nIntermediate answer: Japan\nFollow up: What is the currency of Japan?\nIntermediate answer: Japanese yen\nSo the final answer is: Japanese yen.",
+       "time_s": 21.5,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which country did sushi originate?\nIntermediate answer: Japan\nFollow up: What is the currency of Japan?\nIntermediate answer: Japanese yen\nSo the final answer is: Japanese yen.",
+       "time_s": 22.3,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      },
+      {
+       "gen": "Yes.\nFollow up: In which country was sushi originally created?\nIntermediate answer: Japan\nFollow up: What is the currency of Japan?\nIntermediate answer: Japanese yen\nSo the final answer is: Japanese yen",
+       "time_s": 18.2,
+       "hit_final": true,
+       "hit_anywhere": true,
+       "has_marker": true
+      }
+     ],
+     "correct": 5,
+     "correct_anywhere": 5
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "Q1": {
+  "direct": 5,
+  "cot": 5,
+  "selfask": 5
+ },
+ "Q2": {
+  "direct": 0,
+  "cot": 3,
+  "selfask": 5
+ },
+ "Q3": {
+  "direct": 5,
+  "cot": 5,
+  "selfask": 1
+ },
+ "Q4": {
+  "direct": 1,
+  "cot": 5,
+  "selfask": 5
+ },
+ "Q5": {
+  "direct": 5,
+  "cot": 5,
+  "selfask": 2
+ },
+ "Q6": {
+  "direct": 3,
+  "cot": 4,
+  "selfask": 5
+ }
+}
