@@ -1,0 +1,125 @@
+{
+ "_id": "6afc795cf534b28185dc0856",
+ "id": "akal-lm/Akal-Rerank-GGUF",
+ "private": false,
+ "pipeline_tag": "text-ranking",
+ "library_name": "gguf",
+ "tags": [
+  "gguf",
+  "reranker",
+  "cross-encoder",
+  "text-ranking",
+  "rag",
+  "edge-ai",
+  "cpu-inference",
+  "llama-cpp",
+  "indonesian-nlp",
+  "importance-matrix",
+  "id",
+  "en",
+  "base_model:madebyaris/rerank-indonesia",
+  "base_model:quantized:madebyaris/rerank-indonesia",
+  "license:apache-2.0",
+  "endpoints_compatible",
+  "region:us",
+  "imatrix",
+  "feature-extraction"
+ ],
+ "downloads": 399,
+ "likes": 0,
+ "modelId": "akal-lm/Akal-Rerank-GGUF",
+ "author": "akal-lm",
+ "sha": "d9cd3a1355d67d28116f36ed4ddc2020e236ced4",
+ "lastModified": "2026-11-20T15:20:00.000Z",
+ "gated": false,
+ "disabled": false,
+ "model-index": null,
+ "config": {},
+ "cardData": {
+  "language": [
+   "id",
+   "en"
+  ],
+  "license": "apache-2.0",
+  "tags": [
+   "reranker",
+   "cross-encoder",
+   "text-ranking",
+   "rag",
+   "gguf",
+   "edge-ai",
+   "cpu-inference",
+   "llama-cpp",
+   "indonesian-nlp",
+   "importance-matrix"
+  ],
+  "base_model": "madebyaris/rerank-indonesia",
+  "library_name": "gguf",
+  "pipeline_tag": "text-ranking"
+ },
+ "gguf": {
+  "total": 117640321,
+  "architecture": "bert",
+  "context_length": 512,
+  "quantize_imatrix_file": "imatrix_rerank_indo_id.dat",
+  "causal": false,
+  "bos_token": "<s>",
+  "eos_token": "</s>",
+  "totalFileSize": 124924800
+ },
+ "siblings": [
+  {
+   "rfilename": ".gitattributes",
+   "blobId": "e59c3996556b3b1f27c5a7f1207dd374e0ce1b85",
+   "size": 1788
+  },
+  {
+   "rfilename": "Akal_Vol3_Architecture_Research_Paper.pdf",
+   "blobId": "29404f5c89938c6d0a381c2b924d4d111d30dc53",
+   "size": 1502463,
+   "lfs": {
+    "sha256": "f33c6c1dbcb79240f2c82c11cc6cbf5c9754eb3422514366160bbff665e83165",
+    "size": 1502463,
+    "pointerSize": 132
+   }
+  },
+  {
+   "rfilename": "README.md",
+   "blobId": "d9ed8f68549e51091bba054f7dc3eed1c2d8d1b6",
+   "size": 11103
+  },
+  {
+   "rfilename": "akal-rerank-indo-q4_k_m.gguf",
+   "blobId": "e75b4fc8898398f1780f53794157edb29b45c9b4",
+   "size": 124924800,
+   "lfs": {
+    "sha256": "81e11565919192385e3b4babbe23b3d7142f9ae061fbad51d8fe89649fd40ca3",
+    "size": 124924800,
+    "pointerSize": 134
+   }
+  },
+  {
+   "rfilename": "akal-rerank-indo-q8_0.gguf",
+   "blobId": "9fce949ed2eb6dc189f9e7e63396f8d0f51350fe",
+   "size": 132583072,
+   "lfs": {
+    "sha256": "d32edc1f5e5a640ad57a74358d7fdf7a7f14a575a98d395c0fc93fd15ac73932",
+    "size": 132583072,
+    "pointerSize": 134
+   }
+  },
+  {
+   "rfilename": "imatrix_rerank_indo_id.dat",
+   "blobId": "501df280552e60d600b5b3f226d6c85b0b05e520",
+   "size": 356256,
+   "lfs": {
+    "sha256": "d7e440574078c4e42b5af363d8af566af8f136693723a0e35ebfc6153bb944bb",
+    "size": 356256,
+    "pointerSize": 131
+   }
+  }
+ ],
+ "spaces": [],
+ "createdAt": "2026-11-17T15:57:16.000Z",
+ "usedStorage": 259366591
+}

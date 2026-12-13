@@ -1,0 +1,32 @@
+{
+ "docs": [
+  {"id":"pdp","text":"Berdasarkan UU No. 27 Tahun 2022 tentang Pelindungan Data Pribadi, pengendali data wajib memberitahukan kebocoran data kepada subjek data dan lembaga paling lambat 3x24 jam (72 jam) setelah diketahui terjadi kegagalan pelindungan data pribadi."},
+  {"id":"tls","text":"Standar enkripsi komunikasi server mewajibkan protokol TLS 1.3 dengan cipher AES-256-GCM untuk semua koneksi eksternal, dan sertifikat harus diperbarui setiap 12 bulan."},
+  {"id":"kasur-merah","text":"SOP Pencucian Kasur Harian Pad Merah: kasur pasien dibersihkan setiap hari dengan disinfektan klorin 0,5 persen, menggunakan kain mikrofiber berwarna merah khusus area infeksius."},
+  {"id":"kasur-putih","text":"SOP Pemolesan Akhir Pad Putih: permukaan meja operasi dipoles pada akhir shift dengan kain mikrofiber berwarna putih khusus area steril non-infeksius."},
+  {"id":"cuti","text":"Karyawan berhak atas cuti tahunan selama 12 hari kerja setelah bekerja selama 12 bulan berturut-turut, dan permohonan cuti diajukan paling lambat 7 hari sebelum tanggal cuti."},
+  {"id":"bpjs","text":"Iuran BPJS Kesehatan untuk pekerja penerima upah adalah 5 persen dari gaji, dengan 4 persen ditanggung pemberi kerja dan 1 persen ditanggung pekerja."},
+  {"id":"pajak","text":"Tarif Pajak Penghasilan badan yang berlaku adalah 22 persen dari penghasilan kena pajak, dan SPT Tahunan badan harus dilaporkan paling lambat empat bulan setelah akhir tahun pajak."},
+  {"id":"garansi","text":"Garansi produk elektronik berlaku selama 24 bulan sejak tanggal pembelian dan mencakup kerusakan komponen internal, tetapi tidak mencakup kerusakan akibat cairan atau benturan."},
+  {"id":"vaksin","text":"Vaksin disimpan pada suhu 2 sampai 8 derajat Celsius di dalam lemari pendingin khusus, dan suhu dicatat dua kali sehari pada lembar pemantauan rantai dingin."},
+  {"id":"k3","text":"Setiap pekerja di area konstruksi wajib memakai helm keselamatan, rompi reflektif, dan sepatu pengaman sebelum memasuki zona kerja, sesuai peraturan K3 perusahaan."},
+  {"id":"retur","text":"Pelanggan dapat mengembalikan barang dalam waktu 14 hari sejak diterima, dengan syarat barang belum digunakan dan kemasan asli masih utuh, untuk mendapatkan pengembalian dana penuh."},
+  {"id":"internet","text":"Paket internet serat optik 100 Mbps dikenakan biaya 350 ribu rupiah per bulan, termasuk sewa modem, dan teknisi melakukan pemasangan dalam waktu maksimal 3 hari kerja."}
+ ],
+ "answerable": [
+  {"q":"Berapa batas waktu pelaporan kebocoran data menurut UU PDP?","gold":"pdp"},
+  {"q":"Protokol enkripsi apa yang wajib digunakan untuk komunikasi server?","gold":"tls"},
+  {"q":"Kain warna apa yang digunakan untuk membersihkan kasur pasien di area infeksius?","gold":"kasur-merah"},
+  {"q":"Berapa hari cuti tahunan yang menjadi hak karyawan?","gold":"cuti"},
+  {"q":"Berapa persen iuran BPJS Kesehatan yang ditanggung pekerja?","gold":"bpjs"},
+  {"q":"Berapa tarif PPh badan dan kapan SPT Tahunan dilaporkan?","gold":"pajak"},
+  {"q":"Berapa lama garansi produk elektronik berlaku?","gold":"garansi"},
+  {"q":"Pada suhu berapa vaksin harus disimpan?","gold":"vaksin"}
+ ],
+ "unanswerable": [
+  {"q":"Berapa harga tiket pesawat dari Jakarta ke Tokyo bulan depan?"},
+  {"q":"Siapa pemenang pertandingan sepak bola tadi malam?"},
+  {"q":"Bagaimana resep membuat rendang daging sapi yang empuk?"},
+  {"q":"Berapa tinggi Gunung Semeru dan kapan terakhir meletus?"}
+ ]
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "type": "file",
+  "oid": "e59c3996556b3b1f27c5a7f1207dd374e0ce1b85",
+  "size": 1788,
+  "path": ".gitattributes"
+ },
+ {
+  "type": "file",
+  "oid": "29404f5c89938c6d0a381c2b924d4d111d30dc53",
+  "size": 1502463,
+  "lfs": {
+   "oid": "f33c6c1dbcb79240f2c82c11cc6cbf5c9754eb3422514366160bbff665e83165",
+   "size": 1502463,
+   "pointerSize": 132
+  },
+  "xetHash": "2c1df9e63d57bd08f9422bc856a8cc600c48a3fdc0d74041529bc36164b80009",
+  "path": "Akal_Vol3_Architecture_Research_Paper.pdf"
+ },
+ {
+  "type": "file",
+  "oid": "d9ed8f68549e51091bba054f7dc3eed1c2d8d1b6",
+  "size": 11103,
+  "path": "README.md"
+ },
+ {
+  "type": "file",
+  "oid": "e75b4fc8898398f1780f53794157edb29b45c9b4",
+  "size": 124924800,
+  "lfs": {
+   "oid": "81e11565919192385e3b4babbe23b3d7142f9ae061fbad51d8fe89649fd40ca3",
+   "size": 124924800,
+   "pointerSize": 134
+  },
+  "xetHash": "e2381c191e4f6c16dfaf1a6851bf8b41d8a69f9d1fa11f73381b81e853dd48df",
+  "path": "akal-rerank-indo-q4_k_m.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "9fce949ed2eb6dc189f9e7e63396f8d0f51350fe",
+  "size": 132583072,
+  "lfs": {
+   "oid": "d32edc1f5e5a640ad57a74358d7fdf7a7f14a575a98d395c0fc93fd15ac73932",
+   "size": 132583072,
+   "pointerSize": 134
+  },
+  "xetHash": "e12124273215686412998bbc9472a5b453a39b87f3496a634b242311a0fc3310",
+  "path": "akal-rerank-indo-q8_0.gguf"
+ },
+ {
+  "type": "file",
+  "oid": "501df280552e60d600b5b3f226d6c85b0b05e520",
+  "size": 356256,
+  "lfs": {
+   "oid": "d7e440574078c4e42b5af363d8af566af8f136693723a0e35ebfc6153bb944bb",
+   "size": 356256,
+   "pointerSize": 131
+  },
+  "xetHash": "f7863e41a20f2837fb6c9f9984efae72618492a98b37529bff1fcacf982aebab",
+  "path": "imatrix_rerank_indo_id.dat"
+ }
+]
