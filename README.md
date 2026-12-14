@@ -132,3 +132,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-11 | Besta et al. 2023, Graph of Thoughts: Solving Elaborate Problems with Large Language Models (arXiv:2308.09687) | https://note.com/xenoah_memo/n/ncc34c4e0022e |
 | 2026-12-12 | Ning et al. 2023, Skeleton-of-Thought: Prompting LLMs for Efficient Parallel Generation (arXiv:2307.15337) | https://note.com/xenoah_memo/n/n8b06ad716fdf |
 | 2026-12-13 | Press et al. 2022, Measuring and Narrowing the Compositionality Gap in Language Models (arXiv:2210.03350) | https://note.com/xenoah_memo/n/na09019c8caa9 |
+| 2026-12-14 | Nye et al. 2021, Show Your Work: Scratchpads for Intermediate Computation with Language Models (arXiv:2112.00114) | https://note.com/xenoah_memo/n/n49c81be88a53 |

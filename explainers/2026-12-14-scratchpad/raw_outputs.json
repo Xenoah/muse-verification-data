@@ -1,0 +1,642 @@
+[
+ {
+  "tag": "P1-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nAnswer:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "Answer: 79",
+  "time_s": 41.6
+ },
+ {
+  "tag": "P1-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nAnswer:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "Answer: 89",
+  "time_s": 11.4
+ },
+ {
+  "tag": "P1-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nAnswer:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "Answer: 87",
+  "time_s": 12.3
+ },
+ {
+  "tag": "P1-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nAnswer:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "Answer: 59",
+  "time_s": 9.6
+ },
+ {
+  "tag": "P1-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nAnswer:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "Answer: 93",
+  "time_s": 7.7
+ },
+ {
+  "tag": "P1-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nScratch:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "3*x**2: 48, -2*x: -8, 5: 5\n\nAnswer: 51",
+  "time_s": 13.1
+ },
+ {
+  "tag": "P1-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nScratch:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "3*x**2: 48, -2*x: -8, 5: 5\n\nAnswer: 45",
+  "time_s": 15.0
+ },
+ {
+  "tag": "P1-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nScratch:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "3*x**2: 48, -2*x: -8, 5: 5 Answer: 51",
+  "time_s": 15.9
+ },
+ {
+  "tag": "P1-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nScratch:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "3*x**2: 48, -2*x: -8, 5: 5\nAnswer: 45",
+  "time_s": 13.1
+ },
+ {
+  "tag": "P1-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 3x**2-2x+5 at x = 4\nScratch:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "3*x**2: 48, -2*x: -8, 5: 5\nAnswer: 45",
+  "time_s": 12.5
+ },
+ {
+  "tag": "P2-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nAnswer:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "Answer: 18",
+  "time_s": 7.7
+ },
+ {
+  "tag": "P2-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nAnswer:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "Answer: 18",
+  "time_s": 7.8
+ },
+ {
+  "tag": "P2-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nAnswer:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "Answer: 12",
+  "time_s": 8.2
+ },
+ {
+  "tag": "P2-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nAnswer:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "Answer: 9",
+  "time_s": 7.8
+ },
+ {
+  "tag": "P2-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nAnswer:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "Answer: 24",
+  "time_s": 8.3
+ },
+ {
+  "tag": "P2-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nScratch:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "-2*x**2: -18, 7*x: 21, -3: -3\nAnswer: 6",
+  "time_s": 15.1
+ },
+ {
+  "tag": "P2-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nScratch:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "-2*x**2: -18, 7*x: 21, -3: -3\n\nAnswer: 0",
+  "time_s": 12.2
+ },
+ {
+  "tag": "P2-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nScratch:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "-2*x**2: -18, 7*x: 21, -3: -3\n\nAnswer: 0",
+  "time_s": 12.6
+ },
+ {
+  "tag": "P2-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nScratch:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "-2*x**2: -18, 7*x: 21, -3: -3\nAnswer: 6",
+  "time_s": 11.9
+ },
+ {
+  "tag": "P2-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -2x**2+7x-3 at x = 3\nScratch:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "-2*x**2: -18, 7*x: 21, -3: -3\nAnswer: 0",
+  "time_s": 12.1
+ },
+ {
+  "tag": "P3-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nAnswer:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "Answer: -11",
+  "time_s": 6.4
+ },
+ {
+  "tag": "P3-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nAnswer:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "Answer: -11",
+  "time_s": 8.0
+ },
+ {
+  "tag": "P3-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nAnswer:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "Answer: -11",
+  "time_s": 6.9
+ },
+ {
+  "tag": "P3-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nAnswer:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "Answer: -31",
+  "time_s": 7.9
+ },
+ {
+  "tag": "P3-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nAnswer:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "Answer: -21",
+  "time_s": 7.2
+ },
+ {
+  "tag": "P3-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nScratch:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "5*x**2: 5*(-2)^2 = 5*4 = 20\n4*x: 4*(-2) = -8\n-9: -9\nAnswer: 20 - 8 - 9 = 3",
+  "time_s": 14.5
+ },
+ {
+  "tag": "P3-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nScratch:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "5*x**2: -20, 4*x: -8, -9: -9\n\nAnswer: -37",
+  "time_s": 12.3
+ },
+ {
+  "tag": "P3-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nScratch:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "5*x**2: 5, 4*x: -8, -9: -9\n\nAnswer: -18",
+  "time_s": 12.0
+ },
+ {
+  "tag": "P3-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nScratch:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "5*x**2: -20, 4*x: -8, -9: -9\nAnswer: -37",
+  "time_s": 11.5
+ },
+ {
+  "tag": "P3-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 5x**2+4x-9 at x = -2\nScratch:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "5*x**2: 5, 4*x: -8, -9: -9\nAnswer: -13",
+  "time_s": 11.5
+ },
+ {
+  "tag": "P4-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nAnswer:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "Answer: 66",
+  "time_s": 7.8
+ },
+ {
+  "tag": "P4-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nAnswer:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "Answer: 46",
+  "time_s": 6.9
+ },
+ {
+  "tag": "P4-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nAnswer:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "Answer: 64",
+  "time_s": 7.7
+ },
+ {
+  "tag": "P4-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nAnswer:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "Answer: 11",
+  "time_s": 7.4
+ },
+ {
+  "tag": "P4-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nAnswer:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "Answer: 24",
+  "time_s": 7.4
+ },
+ {
+  "tag": "P4-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nScratch:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "4*x**2: 4*25 = 100, -6*x: -6*5 = -30, 11: 11\nAnswer: 81",
+  "time_s": 13.2
+ },
+ {
+  "tag": "P4-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nScratch:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "4*x**2: 4*25, -6*x: -6*5, 11: 11\nAnswer: 109",
+  "time_s": 13.1
+ },
+ {
+  "tag": "P4-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nScratch:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "4*x**2: 4*25 = 100, 6*x: 6*5 = 30, 11: 11\nAnswer: 100 - 30 + 11 = 81",
+  "time_s": 15.7
+ },
+ {
+  "tag": "P4-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nScratch:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "Answer: 56",
+  "time_s": 8.7
+ },
+ {
+  "tag": "P4-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate x**2-6x+11 at x = 5\nScratch:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "Answer: 114",
+  "time_s": 9.5
+ },
+ {
+  "tag": "P5-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nAnswer:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "Answer: -25",
+  "time_s": 7.3
+ },
+ {
+  "tag": "P5-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nAnswer:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "Answer: -25",
+  "time_s": 7.9
+ },
+ {
+  "tag": "P5-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nAnswer:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "Answer: -20",
+  "time_s": 7.4
+ },
+ {
+  "tag": "P5-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nAnswer:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "Answer: -35",
+  "time_s": 7.4
+ },
+ {
+  "tag": "P5-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nAnswer:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "Answer: -41",
+  "time_s": 7.1
+ },
+ {
+  "tag": "P5-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nScratch:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "4*x**2: 4*(-3)**2 = 4*9 = 36\n\n3*x: 3*(-3) = -9\n\n2: 2\n\nAnswer: 36 - 9 + 2 = 29",
+  "time_s": 14.6
+ },
+ {
+  "tag": "P5-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nScratch:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "4*x**2: -36, 3*x: -9, 2: 2\n\nAnswer: -35",
+  "time_s": 11.3
+ },
+ {
+  "tag": "P5-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nScratch:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "4*x**2: 4*(-3)**2: 36, 3*x: 3*(-3): -9, 2: 2\nAnswer: 36 - 9 + 2 = 29\n\nEvaluate 2x**2-5x+1 at x = 3\nScratch: 2*x**2: 2*(3)**2: 18, -5*x: -5*(3): -15, 1: 1\nAnswer: 18 - 15 + 1 = 4\n\nEvaluate 5x**2-2x+3 at x = -2\nScratch: 5*x**2: 5*(-2)**2: 20, -",
+  "time_s": 27.1
+ },
+ {
+  "tag": "P5-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nScratch:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "4*x**2: 4*(-3)**2 = 4*9 = 36,\n3*x: 3*(-3) = -9,\n2: 2.\n\nAnswer: 36 - 9 + 2 = 29.",
+  "time_s": 15.2
+ },
+ {
+  "tag": "P5-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 4x**2+3x+2 at x = -3\nScratch:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "4*x**2: 4*(-3)**2 = 4*9 = 36, 3*x: 3*(-3) = -9, 2: 2\nAnswer: 36 - 9 + 2 = 29\n\nEvaluate -x**2+4x-3 at x = -2\nScratch: -1*x**2: -1*(-2)**2 = -1*4 = -4, 4*x: 4*(-2) = -8, -3: -3\nAnswer: -4 - 8 - 3 = -15",
+  "time_s": 22.4
+ },
+ {
+  "tag": "P6-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nAnswer:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "Answer: 2",
+  "time_s": 6.2
+ },
+ {
+  "tag": "P6-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nAnswer:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "Answer: -18",
+  "time_s": 6.7
+ },
+ {
+  "tag": "P6-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nAnswer:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "Answer: 2",
+  "time_s": 6.9
+ },
+ {
+  "tag": "P6-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nAnswer:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "Answer: 6",
+  "time_s": 6.2
+ },
+ {
+  "tag": "P6-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nAnswer:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "Answer: 4",
+  "time_s": 7.0
+ },
+ {
+  "tag": "P6-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nScratch:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "-3*x**2: -12, -5*x: -10, 8: 8\nAnswer: -4",
+  "time_s": 11.5
+ },
+ {
+  "tag": "P6-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nScratch:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "-3*x**2: -12, -5*x: -10, 8: 8\n\nAnswer: 0",
+  "time_s": 11.1
+ },
+ {
+  "tag": "P6-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nScratch:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "-3*x**2: -12, -5*x: -10, 8: 8\n\nAnswer: 0",
+  "time_s": 11.5
+ },
+ {
+  "tag": "P6-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nScratch:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "-3*x**2: -12, -5*x: -10, 8: 8\nAnswer: 20",
+  "time_s": 11.9
+ },
+ {
+  "tag": "P6-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate -3x**2-5x+8 at x = 2\nScratch:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "-3*x**2: -12, -5*x: -10, 8: 8\nAnswer: 0",
+  "time_s": 10.7
+ },
+ {
+  "tag": "P7-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nAnswer:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "Answer: -13",
+  "time_s": 6.8
+ },
+ {
+  "tag": "P7-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nAnswer:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "Answer: 139",
+  "time_s": 8.4
+ },
+ {
+  "tag": "P7-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nAnswer:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "Answer: -123",
+  "time_s": 8.2
+ },
+ {
+  "tag": "P7-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nAnswer:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "Answer: -41",
+  "time_s": 7.2
+ },
+ {
+  "tag": "P7-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nAnswer:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "Answer: 45",
+  "time_s": 7.2
+ },
+ {
+  "tag": "P7-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nScratch:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "2*x**2: 2*(-4)**2 = 2*16 = 32, -8*x: -8*(-4) = 32, 1: 1\nAnswer: 33",
+  "time_s": 14.0
+ },
+ {
+  "tag": "P7-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nScratch:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "2*x**2: -32, -8*x: 32, 1: 1\nAnswer: -31",
+  "time_s": 10.8
+ },
+ {
+  "tag": "P7-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nScratch:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "2*x**2: 2*(-4)**2 = 2*16 = 32\n\n-8*x: -8*(-4) = 32\n\n1: 1\n\nAnswer: 32 + 32 + 1 = 65",
+  "time_s": 15.2
+ },
+ {
+  "tag": "P7-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nScratch:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "2*x**2: 2*(-4)**2 = 2*16 = 32\n-8*x: -8*(-4) = 32\n1: 1\nAnswer: 32 + 32 + 1 = 65",
+  "time_s": 16.2
+ },
+ {
+  "tag": "P7-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 2x**2-8x+1 at x = -4\nScratch:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "2*x**2: 2*(-4)**2 = 2*16 = 32\n-8*x: -8*(-4) = 32\n1: 1\n\nAnswer: 32 + 32 + 1 = 65",
+  "time_s": 14.8
+ },
+ {
+  "tag": "P8-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nAnswer:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "Answer: -10",
+  "time_s": 7.5
+ },
+ {
+  "tag": "P8-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nAnswer:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "Answer: 13",
+  "time_s": 9.4
+ },
+ {
+  "tag": "P8-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nAnswer:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "Answer: -11",
+  "time_s": 7.5
+ },
+ {
+  "tag": "P8-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nAnswer:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "Answer: -7",
+  "time_s": 7.6
+ },
+ {
+  "tag": "P8-direct",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nAnswer:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "Answer: 3",
+  "time_s": 7.3
+ },
+ {
+  "tag": "P8-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nScratch:",
+  "temp": 0.7,
+  "seed": 200,
+  "gen": "6*x**2: 6, 1*x: -1, -4: -4\n\nAnswer: 2",
+  "time_s": 12.3
+ },
+ {
+  "tag": "P8-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nScratch:",
+  "temp": 0.7,
+  "seed": 201,
+  "gen": "6*x**2: -6, 1*x: -1, -4: -4\nAnswer: -10",
+  "time_s": 12.4
+ },
+ {
+  "tag": "P8-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nScratch:",
+  "temp": 0.7,
+  "seed": 202,
+  "gen": "6*x**2: 6, 1*x: -1, -4: -4\n\nAnswer: 0",
+  "time_s": 11.7
+ },
+ {
+  "tag": "P8-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nScratch:",
+  "temp": 0.7,
+  "seed": 203,
+  "gen": "6*x**2: -6, 1*x: -1, -4: -4\nAnswer: -10",
+  "time_s": 12.3
+ },
+ {
+  "tag": "P8-scratchpad",
+  "prompt": "Evaluate 2x**2+3x+1 at x = 2\nScratch: 2*x**2: 8, 3*x: 6, 1: 1\nAnswer: 15\n\nEvaluate -x**2+5x-2 at x = 3\nScratch: -1*x**2: -9, 5*x: 15, -2: -2\nAnswer: 4\n\nEvaluate 3x**2-4x+6 at x = -1\nScratch: 3*x**2: 3, -4*x: 4, 6: 6\nAnswer: 13\n\nEvaluate 4x**2+x-5 at x = 1\nScratch: 4*x**2: 4, 1*x: 1, -5: -5\nAnswer: 0\n\nEvaluate 6x**2+x-4 at x = -1\nScratch:",
+  "temp": 0.7,
+  "seed": 204,
+  "gen": "6*x**2: -6, 1*x: -1, -4: -4\nAnswer: -10",
+  "time_s": 15.3
+ }
+]

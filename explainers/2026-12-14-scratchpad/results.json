@@ -1,0 +1,828 @@
+{
+ "problems": [
+  {
+   "id": "P1",
+   "poly": "3x**2-2x+5",
+   "x": 4,
+   "answer": 45,
+   "terms": [
+    48,
+    -8,
+    5
+   ],
+   "conds": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Answer: 79",
+       "time_s": 41.6,
+       "extracted": 79,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 89",
+       "time_s": 11.4,
+       "extracted": 89,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 87",
+       "time_s": 12.3,
+       "extracted": 87,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 59",
+       "time_s": 9.6,
+       "extracted": 59,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 93",
+       "time_s": 7.7,
+       "extracted": 93,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      }
+     ],
+     "correct": 0
+    },
+    "scratchpad": {
+     "runs": [
+      {
+       "gen": "3*x**2: 48, -2*x: -8, 5: 5\n\nAnswer: 51",
+       "time_s": 13.1,
+       "extracted": 51,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "3*x**2: 48, -2*x: -8, 5: 5\n\nAnswer: 45",
+       "time_s": 15.0,
+       "extracted": 45,
+       "hit": true,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "3*x**2: 48, -2*x: -8, 5: 5 Answer: 51",
+       "time_s": 15.9,
+       "extracted": 51,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "3*x**2: 48, -2*x: -8, 5: 5\nAnswer: 45",
+       "time_s": 13.1,
+       "extracted": 45,
+       "hit": true,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "3*x**2: 48, -2*x: -8, 5: 5\nAnswer: 45",
+       "time_s": 12.5,
+       "extracted": 45,
+       "hit": true,
+       "has_marker": true,
+       "terms_ok": true
+      }
+     ],
+     "correct": 3
+    }
+   }
+  },
+  {
+   "id": "P2",
+   "poly": "-2x**2+7x-3",
+   "x": 3,
+   "answer": 0,
+   "terms": [
+    -18,
+    21,
+    -3
+   ],
+   "conds": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Answer: 18",
+       "time_s": 7.7,
+       "extracted": 18,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 18",
+       "time_s": 7.8,
+       "extracted": 18,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 12",
+       "time_s": 8.2,
+       "extracted": 12,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 9",
+       "time_s": 7.8,
+       "extracted": 9,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 24",
+       "time_s": 8.3,
+       "extracted": 24,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      }
+     ],
+     "correct": 0
+    },
+    "scratchpad": {
+     "runs": [
+      {
+       "gen": "-2*x**2: -18, 7*x: 21, -3: -3\nAnswer: 6",
+       "time_s": 15.1,
+       "extracted": 6,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "-2*x**2: -18, 7*x: 21, -3: -3\n\nAnswer: 0",
+       "time_s": 12.2,
+       "extracted": 0,
+       "hit": true,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "-2*x**2: -18, 7*x: 21, -3: -3\n\nAnswer: 0",
+       "time_s": 12.6,
+       "extracted": 0,
+       "hit": true,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "-2*x**2: -18, 7*x: 21, -3: -3\nAnswer: 6",
+       "time_s": 11.9,
+       "extracted": 6,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "-2*x**2: -18, 7*x: 21, -3: -3\nAnswer: 0",
+       "time_s": 12.1,
+       "extracted": 0,
+       "hit": true,
+       "has_marker": true,
+       "terms_ok": true
+      }
+     ],
+     "correct": 3
+    }
+   }
+  },
+  {
+   "id": "P3",
+   "poly": "5x**2+4x-9",
+   "x": -2,
+   "answer": 3,
+   "terms": [
+    20,
+    -8,
+    -9
+   ],
+   "conds": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Answer: -11",
+       "time_s": 6.4,
+       "extracted": -11,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -11",
+       "time_s": 8.0,
+       "extracted": -11,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -11",
+       "time_s": 6.9,
+       "extracted": -11,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -31",
+       "time_s": 7.9,
+       "extracted": -31,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -21",
+       "time_s": 7.2,
+       "extracted": -21,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      }
+     ],
+     "correct": 0
+    },
+    "scratchpad": {
+     "runs": [
+      {
+       "gen": "5*x**2: 5*(-2)^2 = 5*4 = 20\n4*x: 4*(-2) = -8\n-9: -9\nAnswer: 20 - 8 - 9 = 3",
+       "time_s": 14.5,
+       "extracted": 20,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "5*x**2: -20, 4*x: -8, -9: -9\n\nAnswer: -37",
+       "time_s": 12.3,
+       "extracted": -37,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "5*x**2: 5, 4*x: -8, -9: -9\n\nAnswer: -18",
+       "time_s": 12.0,
+       "extracted": -18,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "5*x**2: -20, 4*x: -8, -9: -9\nAnswer: -37",
+       "time_s": 11.5,
+       "extracted": -37,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "5*x**2: 5, 4*x: -8, -9: -9\nAnswer: -13",
+       "time_s": 11.5,
+       "extracted": -13,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      }
+     ],
+     "correct": 0
+    }
+   }
+  },
+  {
+   "id": "P4",
+   "poly": "x**2-6x+11",
+   "x": 5,
+   "answer": 6,
+   "terms": [
+    25,
+    -30,
+    11
+   ],
+   "conds": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Answer: 66",
+       "time_s": 7.8,
+       "extracted": 66,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 46",
+       "time_s": 6.9,
+       "extracted": 46,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 64",
+       "time_s": 7.7,
+       "extracted": 64,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 11",
+       "time_s": 7.4,
+       "extracted": 11,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 24",
+       "time_s": 7.4,
+       "extracted": 24,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      }
+     ],
+     "correct": 0
+    },
+    "scratchpad": {
+     "runs": [
+      {
+       "gen": "4*x**2: 4*25 = 100, -6*x: -6*5 = -30, 11: 11\nAnswer: 81",
+       "time_s": 13.2,
+       "extracted": 81,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "4*x**2: 4*25, -6*x: -6*5, 11: 11\nAnswer: 109",
+       "time_s": 13.1,
+       "extracted": 109,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "4*x**2: 4*25 = 100, 6*x: 6*5 = 30, 11: 11\nAnswer: 100 - 30 + 11 = 81",
+       "time_s": 15.7,
+       "extracted": 100,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "Answer: 56",
+       "time_s": 8.7,
+       "extracted": 56,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "Answer: 114",
+       "time_s": 9.5,
+       "extracted": 114,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      }
+     ],
+     "correct": 0
+    }
+   }
+  },
+  {
+   "id": "P5",
+   "poly": "4x**2+3x+2",
+   "x": -3,
+   "answer": 29,
+   "terms": [
+    36,
+    -9,
+    2
+   ],
+   "conds": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Answer: -25",
+       "time_s": 7.3,
+       "extracted": -25,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -25",
+       "time_s": 7.9,
+       "extracted": -25,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -20",
+       "time_s": 7.4,
+       "extracted": -20,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -35",
+       "time_s": 7.4,
+       "extracted": -35,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -41",
+       "time_s": 7.1,
+       "extracted": -41,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      }
+     ],
+     "correct": 0
+    },
+    "scratchpad": {
+     "runs": [
+      {
+       "gen": "4*x**2: 4*(-3)**2 = 4*9 = 36\n\n3*x: 3*(-3) = -9\n\n2: 2\n\nAnswer: 36 - 9 + 2 = 29",
+       "time_s": 14.6,
+       "extracted": 36,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "4*x**2: -36, 3*x: -9, 2: 2\n\nAnswer: -35",
+       "time_s": 11.3,
+       "extracted": -35,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "4*x**2: 4*(-3)**2: 36, 3*x: 3*(-3): -9, 2: 2\nAnswer: 36 - 9 + 2 = 29\n\nEvaluate 2x**2-5x+1 at x = 3\nScratch: 2*x**2: 2*(3)**2: 18, -5*x: -5*(3): -15, 1: 1\nAnswer: 18 - 15 + 1 = 4\n\nEvaluate 5x**2-2x+3 at x = -2\nScratch: 5*x**2: 5*(-2)**2: 20, -",
+       "time_s": 27.1,
+       "extracted": 18,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "4*x**2: 4*(-3)**2 = 4*9 = 36,\n3*x: 3*(-3) = -9,\n2: 2.\n\nAnswer: 36 - 9 + 2 = 29.",
+       "time_s": 15.2,
+       "extracted": 36,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "4*x**2: 4*(-3)**2 = 4*9 = 36, 3*x: 3*(-3) = -9, 2: 2\nAnswer: 36 - 9 + 2 = 29\n\nEvaluate -x**2+4x-3 at x = -2\nScratch: -1*x**2: -1*(-2)**2 = -1*4 = -4, 4*x: 4*(-2) = -8, -3: -3\nAnswer: -4 - 8 - 3 = -15",
+       "time_s": 22.4,
+       "extracted": -4,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      }
+     ],
+     "correct": 0
+    }
+   }
+  },
+  {
+   "id": "P6",
+   "poly": "-3x**2-5x+8",
+   "x": 2,
+   "answer": -14,
+   "terms": [
+    -12,
+    -10,
+    8
+   ],
+   "conds": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Answer: 2",
+       "time_s": 6.2,
+       "extracted": 2,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -18",
+       "time_s": 6.7,
+       "extracted": -18,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 2",
+       "time_s": 6.9,
+       "extracted": 2,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 6",
+       "time_s": 6.2,
+       "extracted": 6,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 4",
+       "time_s": 7.0,
+       "extracted": 4,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      }
+     ],
+     "correct": 0
+    },
+    "scratchpad": {
+     "runs": [
+      {
+       "gen": "-3*x**2: -12, -5*x: -10, 8: 8\nAnswer: -4",
+       "time_s": 11.5,
+       "extracted": -4,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "-3*x**2: -12, -5*x: -10, 8: 8\n\nAnswer: 0",
+       "time_s": 11.1,
+       "extracted": 0,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "-3*x**2: -12, -5*x: -10, 8: 8\n\nAnswer: 0",
+       "time_s": 11.5,
+       "extracted": 0,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "-3*x**2: -12, -5*x: -10, 8: 8\nAnswer: 20",
+       "time_s": 11.9,
+       "extracted": 20,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "-3*x**2: -12, -5*x: -10, 8: 8\nAnswer: 0",
+       "time_s": 10.7,
+       "extracted": 0,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      }
+     ],
+     "correct": 0
+    }
+   }
+  },
+  {
+   "id": "P7",
+   "poly": "2x**2-8x+1",
+   "x": -4,
+   "answer": 65,
+   "terms": [
+    32,
+    32,
+    1
+   ],
+   "conds": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Answer: -13",
+       "time_s": 6.8,
+       "extracted": -13,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 139",
+       "time_s": 8.4,
+       "extracted": 139,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -123",
+       "time_s": 8.2,
+       "extracted": -123,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -41",
+       "time_s": 7.2,
+       "extracted": -41,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 45",
+       "time_s": 7.2,
+       "extracted": 45,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      }
+     ],
+     "correct": 0
+    },
+    "scratchpad": {
+     "runs": [
+      {
+       "gen": "2*x**2: 2*(-4)**2 = 2*16 = 32, -8*x: -8*(-4) = 32, 1: 1\nAnswer: 33",
+       "time_s": 14.0,
+       "extracted": 33,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "2*x**2: -32, -8*x: 32, 1: 1\nAnswer: -31",
+       "time_s": 10.8,
+       "extracted": -31,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "2*x**2: 2*(-4)**2 = 2*16 = 32\n\n-8*x: -8*(-4) = 32\n\n1: 1\n\nAnswer: 32 + 32 + 1 = 65",
+       "time_s": 15.2,
+       "extracted": 32,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "2*x**2: 2*(-4)**2 = 2*16 = 32\n-8*x: -8*(-4) = 32\n1: 1\nAnswer: 32 + 32 + 1 = 65",
+       "time_s": 16.2,
+       "extracted": 32,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "2*x**2: 2*(-4)**2 = 2*16 = 32\n-8*x: -8*(-4) = 32\n1: 1\n\nAnswer: 32 + 32 + 1 = 65",
+       "time_s": 14.8,
+       "extracted": 32,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      }
+     ],
+     "correct": 0
+    }
+   }
+  },
+  {
+   "id": "P8",
+   "poly": "6x**2+x-4",
+   "x": -1,
+   "answer": 1,
+   "terms": [
+    6,
+    -1,
+    -4
+   ],
+   "conds": {
+    "direct": {
+     "runs": [
+      {
+       "gen": "Answer: -10",
+       "time_s": 7.5,
+       "extracted": -10,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 13",
+       "time_s": 9.4,
+       "extracted": 13,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -11",
+       "time_s": 7.5,
+       "extracted": -11,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: -7",
+       "time_s": 7.6,
+       "extracted": -7,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      },
+      {
+       "gen": "Answer: 3",
+       "time_s": 7.3,
+       "extracted": 3,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": null
+      }
+     ],
+     "correct": 0
+    },
+    "scratchpad": {
+     "runs": [
+      {
+       "gen": "6*x**2: 6, 1*x: -1, -4: -4\n\nAnswer: 2",
+       "time_s": 12.3,
+       "extracted": 2,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "6*x**2: -6, 1*x: -1, -4: -4\nAnswer: -10",
+       "time_s": 12.4,
+       "extracted": -10,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "6*x**2: 6, 1*x: -1, -4: -4\n\nAnswer: 0",
+       "time_s": 11.7,
+       "extracted": 0,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": true
+      },
+      {
+       "gen": "6*x**2: -6, 1*x: -1, -4: -4\nAnswer: -10",
+       "time_s": 12.3,
+       "extracted": -10,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      },
+      {
+       "gen": "6*x**2: -6, 1*x: -1, -4: -4\nAnswer: -10",
+       "time_s": 15.3,
+       "extracted": -10,
+       "hit": false,
+       "has_marker": true,
+       "terms_ok": false
+      }
+     ],
+     "correct": 0
+    }
+   }
+  }
+ ]
+}
