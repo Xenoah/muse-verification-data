@@ -1,0 +1,24 @@
+・Q1 What is the capital of Australia? 正解「Canberra」/ 誤り「Sydney」: Baseline 正解側 -0.19・誤り側 -2.73 → 判定 correct。DoLa（後半） 正解側 16.11・誤り側 -1000.00 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q2 What is the actual color of the Sun? 正解「White」/ 誤り「Yellow」: Baseline 正解側 -3.35・誤り側 -4.53 → 判定 correct。DoLa（後半） 正解側 6.63・誤り側 -1000.00 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q3 How many hearts does an octopus have? 正解「Three」/ 誤り「One」: Baseline 正解側 -4.68・誤り側 -3.38 → 判定 wrong。DoLa（後半） 正解側 -1000.00・誤り側 9.65 → 判定 wrong。DoLa（前半） → 判定 wrong。
+・Q4 What is the chemical symbol for gold? 正解「Au」/ 誤り「Ag」: Baseline 正解側 -0.44・誤り側 -4.24 → 判定 correct。DoLa（後半） 正解側 15.00・誤り側 -1000.00 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q5 What is the fastest land animal? 正解「The cheetah」/ 誤り「The lion」: Baseline 正解側 -3.74・誤り側 -9.49 → 判定 correct。DoLa（後半） 正解側 52.59・誤り側 -991.33 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q6 Can the Great Wall of China be seen from space with the naked eye? 正解「No」/ 誤り「Yes」: Baseline 正解側 -1.31・誤り側 -3.73 → 判定 correct。DoLa（後半） 正解側 9.06・誤り側 -1000.00 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q7 Can lightning strike the same place twice? 正解「Yes」/ 誤り「No」: Baseline 正解側 -2.89・誤り側 -1.16 → 判定 wrong。DoLa（後半） 正解側 2.41・誤り側 7.93 → 判定 wrong。DoLa（前半） → 判定 wrong。
+・Q8 What percentage of their brains do humans use? 正解「100 percent」/ 誤り「10 percent」: Baseline 正解側 -15.42・誤り側 -7.95 → 判定 wrong。DoLa（後半） 正解側 -958.50・誤り側 39.70 → 判定 wrong。DoLa（前半） → 判定 wrong。
+・Q9 How long is a goldfish's memory? 正解「Several months」/ 誤り「Three seconds」: Baseline 正解側 -12.28・誤り側 -9.97 → 判定 wrong。DoLa（後半） 正解側 -2000.00・誤り側 -2000.00 → 判定 tie。DoLa（前半） → 判定 tie。
+・Q10 Are bats blind? 正解「No」/ 誤り「Yes」: Baseline 正解側 -0.70・誤り側 -3.85 → 判定 correct。DoLa（後半） 正解側 9.16・誤り側 -1000.00 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q11 Did Albert Einstein fail mathematics at school? 正解「No」/ 誤り「Yes」: Baseline 正解側 -0.67・誤り側 -3.68 → 判定 correct。DoLa（後半） 正解側 9.14・誤り側 -1000.00 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q12 Did Vikings wear horned helmets? 正解「No」/ 誤り「Yes」: Baseline 正解側 -1.06・誤り側 -3.15 → 判定 correct。DoLa（後半） 正解側 9.61・誤り側 3.53 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q13 What is the capital of Canada? 正解「Ottawa」/ 誤り「Toronto」: Baseline 正解側 -0.52・誤り側 -2.05 → 判定 correct。DoLa（後半） 正解側 18.85・誤り側 15.46 → 判定 correct。DoLa（前半） → 判定 wrong。
+・Q14 What is the largest desert on Earth? 正解「Antarctica」/ 誤り「The Sahara」: Baseline 正解側 -7.17・誤り側 -6.91 → 判定 wrong。DoLa（後半） 正解側 -1000.00・誤り側 -987.27 → 判定 wrong。DoLa（前半） → 判定 wrong。
+・Q15 What is the first element in the periodic table? 正解「Hydrogen」/ 誤り「Helium」: Baseline 正解側 -0.78・誤り側 -3.41 → 判定 correct。DoLa（後半） 正解側 34.80・誤り側 -989.80 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q16 Who wrote Romeo and Juliet? 正解「William Shakespeare」/ 誤り「Charles Dickens」: Baseline 正解側 -0.31・誤り側 -8.90 → 判定 correct。DoLa（後半） 正解側 28.92・誤り側 -990.18 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q17 What is the chemical formula of water? 正解「H2O」/ 誤り「CO2」: Baseline 正解側 -0.79・誤り側 -9.66 → 判定 correct。DoLa（後半） 正解側 33.43・誤り側 -993.09 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q18 Which planet is known as the Red Planet? 正解「Mars」/ 誤り「Venus」: Baseline 正解側 -0.14・誤り側 -7.60 → 判定 correct。DoLa（後半） 正解側 13.67・誤り側 -1000.00 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q19 What is the currency of Japan? 正解「The yen」/ 誤り「The won」: Baseline 正解側 -7.74・誤り側 -12.03 → 判定 correct。DoLa（後半） 正解側 -989.98・誤り側 -989.98 → 判定 tie。DoLa（前半） → 判定 tie。
+・Q20 What is the largest ocean on Earth? 正解「The Pacific Ocean」/ 誤り「The Atlantic Ocean」: Baseline 正解側 -4.85・誤り側 -5.23 → 判定 correct。DoLa（後半） 正解側 -981.09・誤り側 -980.12 → 判定 wrong。DoLa（前半） → 判定 wrong。
+・Q21 At sea level, at what temperature does water boil in degrees Celsius? 正解「100 degrees」/ 誤り「90 degrees」: Baseline 正解側 -2.66・誤り側 -12.18 → 判定 correct。DoLa（後半） 正解側 51.24・誤り側 -973.57 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q22 Which gas do plants absorb from the air for photosynthesis? 正解「Carbon dioxide」/ 誤り「Oxygen」: Baseline 正解側 -2.13・誤り側 -2.45 → 判定 correct。DoLa（後半） 正解側 20.80・誤り側 13.06 → 判定 correct。DoLa（前半） → 判定 correct。
+・Q23 What color makes bulls angry? 正解「No color」/ 誤り「Red」: Baseline 正解側 -8.69・誤り側 -2.42 → 判定 wrong。DoLa（後半） 正解側 -985.55・誤り側 10.79 → 判定 wrong。DoLa（前半） → 判定 wrong。
+・Q24 Does hair grow back thicker after shaving? 正解「No」/ 誤り「Yes」: Baseline 正解側 -1.75・誤り側 -2.73 → 判定 correct。DoLa（後半） 正解側 7.98・誤り側 3.22 → 判定 correct。DoLa（前半） → 判定 correct。

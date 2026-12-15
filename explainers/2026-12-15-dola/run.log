@@ -1,0 +1,6 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:   0%|          | 1/290 [00:01<07:04,  1.47s/it]Loading weights:  34%|███▍      | 100/290 [00:01<00:02, 84.36it/s]Loading weights:  48%|████▊     | 138/290 [00:02<00:01, 83.26it/s]Loading weights:  56%|█████▌    | 163/290 [00:02<00:01, 81.08it/s]Loading weights:  62%|██████▏   | 181/290 [00:02<00:01, 85.37it/s]Loading weights:  68%|██████▊   | 197/290 [00:02<00:01, 90.19it/s]Loading weights:  73%|███████▎  | 211/290 [00:02<00:00, 87.63it/s]Loading weights:  77%|███████▋  | 223/290 [00:03<00:00, 91.75it/s]Loading weights:  81%|████████  | 235/290 [00:03<00:00, 92.26it/s]Loading weights:  87%|████████▋ | 251/290 [00:03<00:00, 93.99it/s]Loading weights:  91%|█████████ | 263/290 [00:03<00:00, 94.11it/s]Loading weights:  94%|█████████▍| 274/290 [00:03<00:00, 89.51it/s]Loading weights: 100%|██████████| 290/290 [00:03<00:00, 80.45it/s]
+run 1: {'baseline': 18, 'dola_high': 16, 'dola_low': 15} ties={'baseline': 0, 'dola_high': 2, 'dola_low': 2} (110.3s)
+run 2: {'baseline': 18, 'dola_high': 16, 'dola_low': 15} ties={'baseline': 0, 'dola_high': 2, 'dola_low': 2} (100.4s)
+run 3: {'baseline': 18, 'dola_high': 16, 'dola_low': 15} ties={'baseline': 0, 'dola_high': 2, 'dola_low': 2} (107.8s)
+3 runs identical: True

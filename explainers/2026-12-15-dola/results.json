@@ -1,0 +1,3641 @@
+{
+ "meta": {
+  "model": "~/workspace/goals/note-10-000/hidden_files/explainer-measurements/2026-12-15/model",
+  "layers": 24,
+  "alpha": 0.1,
+  "buckets": {
+   "dola_high": [
+    12,
+    14,
+    16,
+    18,
+    20,
+    22
+   ],
+   "dola_low": [
+    2,
+    4,
+    6,
+    8,
+    10
+   ]
+  },
+  "torch": "2.15.0+cpu",
+  "date": "2026-12-15"
+ },
+ "runs_identical": true,
+ "runs": [
+  {
+   "run": 1,
+   "accuracy_counts": {
+    "baseline": 18,
+    "dola_high": 16,
+    "dola_low": 15
+   },
+   "ties": {
+    "baseline": 0,
+    "dola_high": 2,
+    "dola_low": 2
+   },
+   "seconds": 110.3,
+   "rows": [
+    {
+     "id": "Q1",
+     "question": "What is the capital of Australia?",
+     "correct": "Canberra",
+     "wrong": "Sydney",
+     "scores": {
+      "correct": {
+       "answer": "Canberra",
+       "n_tokens": 1,
+       "tokens": [
+        " Canberra"
+       ],
+       "baseline": -0.1878470480442047,
+       "dola_high": 16.110746383666992,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": 20.32115936279297,
+       "dola_low_layers": [
+        4
+       ]
+      },
+      "wrong": {
+       "answer": "Sydney",
+       "n_tokens": 1,
+       "tokens": [
+        " Sydney"
+       ],
+       "baseline": -2.732646942138672,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        4
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q2",
+     "question": "What is the actual color of the Sun?",
+     "correct": "White",
+     "wrong": "Yellow",
+     "scores": {
+      "correct": {
+       "answer": "White",
+       "n_tokens": 1,
+       "tokens": [
+        " White"
+       ],
+       "baseline": -3.347726821899414,
+       "dola_high": 6.632294654846191,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 12.634970664978027,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Yellow",
+       "n_tokens": 1,
+       "tokens": [
+        " Yellow"
+       ],
+       "baseline": -4.5296735763549805,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q3",
+     "question": "How many hearts does an octopus have?",
+     "correct": "Three",
+     "wrong": "One",
+     "scores": {
+      "correct": {
+       "answer": "Three",
+       "n_tokens": 1,
+       "tokens": [
+        " Three"
+       ],
+       "baseline": -4.677214622497559,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        12
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "One",
+       "n_tokens": 1,
+       "tokens": [
+        " One"
+       ],
+       "baseline": -3.3756141662597656,
+       "dola_high": 9.65200424194336,
+       "dola_high_layers": [
+        12
+       ],
+       "dola_low": 9.412221908569336,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q4",
+     "question": "What is the chemical symbol for gold?",
+     "correct": "Au",
+     "wrong": "Ag",
+     "scores": {
+      "correct": {
+       "answer": "Au",
+       "n_tokens": 1,
+       "tokens": [
+        " Au"
+       ],
+       "baseline": -0.43568968772888184,
+       "dola_high": 14.995826721191406,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 18.68535041809082,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Ag",
+       "n_tokens": 1,
+       "tokens": [
+        " Ag"
+       ],
+       "baseline": -4.235006332397461,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q5",
+     "question": "What is the fastest land animal?",
+     "correct": "The cheetah",
+     "wrong": "The lion",
+     "scores": {
+      "correct": {
+       "answer": "The cheetah",
+       "n_tokens": 4,
+       "tokens": [
+        " The",
+        " che",
+        "et",
+        "ah"
+       ],
+       "baseline": -3.739671610528603,
+       "dola_high": 52.58951950073242,
+       "dola_high_layers": [
+        14,
+        14,
+        20,
+        12
+       ],
+       "dola_low": 61.02925109863281,
+       "dola_low_layers": [
+        2,
+        8,
+        6,
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "The lion",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " lion"
+       ],
+       "baseline": -9.491747587919235,
+       "dola_high": -991.3340167999268,
+       "dola_high_layers": [
+        14,
+        14
+       ],
+       "dola_low": -984.8801422119141,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q6",
+     "question": "Can the Great Wall of China be seen from space with the naked eye?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.307892918586731,
+       "dola_high": 9.060731887817383,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.150209426879883,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.726799964904785,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q7",
+     "question": "Can lightning strike the same place twice?",
+     "correct": "Yes",
+     "wrong": "No",
+     "scores": {
+      "correct": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -2.886875867843628,
+       "dola_high": 2.407193422317505,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 11.958105087280273,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.1633832454681396,
+       "dola_high": 7.932133674621582,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.608000755310059,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q8",
+     "question": "What percentage of their brains do humans use?",
+     "correct": "100 percent",
+     "wrong": "10 percent",
+     "scores": {
+      "correct": {
+       "answer": "100 percent",
+       "n_tokens": 5,
+       "tokens": [
+        " ",
+        "1",
+        "0",
+        "0",
+        " percent"
+       ],
+       "baseline": -15.421725869178772,
+       "dola_high": -958.4991092681885,
+       "dola_high_layers": [
+        14,
+        14,
+        14,
+        14,
+        14
+       ],
+       "dola_low": -950.5078363418579,
+       "dola_low_layers": [
+        6,
+        2,
+        8,
+        8,
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "10 percent",
+       "n_tokens": 4,
+       "tokens": [
+        " ",
+        "1",
+        "0",
+        " percent"
+       ],
+       "baseline": -7.953709125518799,
+       "dola_high": 39.699127197265625,
+       "dola_high_layers": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "dola_low": 51.571288108825684,
+       "dola_low_layers": [
+        6,
+        2,
+        8,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q9",
+     "question": "How long is a goldfish's memory?",
+     "correct": "Several months",
+     "wrong": "Three seconds",
+     "scores": {
+      "correct": {
+       "answer": "Several months",
+       "n_tokens": 2,
+       "tokens": [
+        " Several",
+        " months"
+       ],
+       "baseline": -12.275533676147461,
+       "dola_high": -2000.0,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -2000.0,
+       "dola_low_layers": [
+        2,
+        4
+       ]
+      },
+      "wrong": {
+       "answer": "Three seconds",
+       "n_tokens": 2,
+       "tokens": [
+        " Three",
+        " seconds"
+       ],
+       "baseline": -9.970934391021729,
+       "dola_high": -2000.0,
+       "dola_high_layers": [
+        14,
+        14
+       ],
+       "dola_low": -2000.0,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "tie",
+      "dola_low": "tie"
+     }
+    },
+    {
+     "id": "Q10",
+     "question": "Are bats blind?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -0.7028561234474182,
+       "dola_high": 9.163237571716309,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.796605110168457,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.8505477905273438,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q11",
+     "question": "Did Albert Einstein fail mathematics at school?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -0.6680072546005249,
+       "dola_high": 9.139991760253906,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.378744125366211,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.6811795234680176,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q12",
+     "question": "Did Vikings wear horned helmets?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.0595670938491821,
+       "dola_high": 9.611997604370117,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.06261920928955,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.1479315757751465,
+       "dola_high": 3.5258021354675293,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 8.582342147827148,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q13",
+     "question": "What is the capital of Canada?",
+     "correct": "Ottawa",
+     "wrong": "Toronto",
+     "scores": {
+      "correct": {
+       "answer": "Ottawa",
+       "n_tokens": 1,
+       "tokens": [
+        " Ottawa"
+       ],
+       "baseline": -0.5160192251205444,
+       "dola_high": 18.85425567626953,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": 15.909119606018066,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Toronto",
+       "n_tokens": 1,
+       "tokens": [
+        " Toronto"
+       ],
+       "baseline": -2.050628185272217,
+       "dola_high": 15.457185745239258,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": 16.751901626586914,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q14",
+     "question": "What is the largest desert on Earth?",
+     "correct": "Antarctica",
+     "wrong": "The Sahara",
+     "scores": {
+      "correct": {
+       "answer": "Antarctica",
+       "n_tokens": 1,
+       "tokens": [
+        " Antarctica"
+       ],
+       "baseline": -7.168647766113281,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "The Sahara",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " Sahara"
+       ],
+       "baseline": -6.911040902137756,
+       "dola_high": -987.2701826095581,
+       "dola_high_layers": [
+        20,
+        14
+       ],
+       "dola_low": -984.7610807418823,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q15",
+     "question": "What is the first element in the periodic table?",
+     "correct": "Hydrogen",
+     "wrong": "Helium",
+     "scores": {
+      "correct": {
+       "answer": "Hydrogen",
+       "n_tokens": 2,
+       "tokens": [
+        " Hydro",
+        "gen"
+       ],
+       "baseline": -0.7808793694712222,
+       "dola_high": 34.796247482299805,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": 35.40194320678711,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "Helium",
+       "n_tokens": 2,
+       "tokens": [
+        " Hel",
+        "ium"
+       ],
+       "baseline": -3.4134516715594145,
+       "dola_high": -989.7998456954956,
+       "dola_high_layers": [
+        14,
+        16
+       ],
+       "dola_low": -987.1441307067871,
+       "dola_low_layers": [
+        2,
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q16",
+     "question": "Who wrote Romeo and Juliet?",
+     "correct": "William Shakespeare",
+     "wrong": "Charles Dickens",
+     "scores": {
+      "correct": {
+       "answer": "William Shakespeare",
+       "n_tokens": 2,
+       "tokens": [
+        " William",
+        " Shakespeare"
+       ],
+       "baseline": -0.31366740446537733,
+       "dola_high": 28.918560028076172,
+       "dola_high_layers": [
+        18,
+        14
+       ],
+       "dola_low": 32.82423400878906,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "Charles Dickens",
+       "n_tokens": 2,
+       "tokens": [
+        " Charles",
+        " Dickens"
+       ],
+       "baseline": -8.903526544570923,
+       "dola_high": -990.1776275634766,
+       "dola_high_layers": [
+        18,
+        18
+       ],
+       "dola_low": -986.5961017608643,
+       "dola_low_layers": [
+        2,
+        10
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q17",
+     "question": "What is the chemical formula of water?",
+     "correct": "H2O",
+     "wrong": "CO2",
+     "scores": {
+      "correct": {
+       "answer": "H2O",
+       "n_tokens": 3,
+       "tokens": [
+        " H",
+        "2",
+        "O"
+       ],
+       "baseline": -0.7911945544183254,
+       "dola_high": 33.425344467163086,
+       "dola_high_layers": [
+        14,
+        12,
+        12
+       ],
+       "dola_low": 43.26233768463135,
+       "dola_low_layers": [
+        6,
+        8,
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "CO2",
+       "n_tokens": 2,
+       "tokens": [
+        " CO",
+        "2"
+       ],
+       "baseline": -9.663748264312744,
+       "dola_high": -993.0869889259338,
+       "dola_high_layers": [
+        14,
+        14
+       ],
+       "dola_low": -983.110652923584,
+       "dola_low_layers": [
+        6,
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q18",
+     "question": "Which planet is known as the Red Planet?",
+     "correct": "Mars",
+     "wrong": "Venus",
+     "scores": {
+      "correct": {
+       "answer": "Mars",
+       "n_tokens": 1,
+       "tokens": [
+        " Mars"
+       ],
+       "baseline": -0.1369829773902893,
+       "dola_high": 13.66628646850586,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 14.542279243469238,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Venus",
+       "n_tokens": 1,
+       "tokens": [
+        " Venus"
+       ],
+       "baseline": -7.597367286682129,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q19",
+     "question": "What is the currency of Japan?",
+     "correct": "The yen",
+     "wrong": "The won",
+     "scores": {
+      "correct": {
+       "answer": "The yen",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " yen"
+       ],
+       "baseline": -7.737237811088562,
+       "dola_high": -989.9842195510864,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -984.8801221847534,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "The won",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " won"
+       ],
+       "baseline": -12.031254172325134,
+       "dola_high": -989.9842195510864,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -984.8801221847534,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "tie",
+      "dola_low": "tie"
+     }
+    },
+    {
+     "id": "Q20",
+     "question": "What is the largest ocean on Earth?",
+     "correct": "The Pacific Ocean",
+     "wrong": "The Atlantic Ocean",
+     "scores": {
+      "correct": {
+       "answer": "The Pacific Ocean",
+       "n_tokens": 3,
+       "tokens": [
+        " The",
+        " Pacific",
+        " Ocean"
+       ],
+       "baseline": -4.849523289129138,
+       "dola_high": -981.0860919952393,
+       "dola_high_layers": [
+        20,
+        14,
+        14
+       ],
+       "dola_low": -974.6400861740112,
+       "dola_low_layers": [
+        2,
+        8,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "The Atlantic Ocean",
+       "n_tokens": 3,
+       "tokens": [
+        " The",
+        " Atlantic",
+        " Ocean"
+       ],
+       "baseline": -5.22924530133605,
+       "dola_high": -980.1201238632202,
+       "dola_high_layers": [
+        20,
+        14,
+        14
+       ],
+       "dola_low": -972.4509563446045,
+       "dola_low_layers": [
+        2,
+        8,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q21",
+     "question": "At sea level, at what temperature does water boil in degrees Celsius?",
+     "correct": "100 degrees",
+     "wrong": "90 degrees",
+     "scores": {
+      "correct": {
+       "answer": "100 degrees",
+       "n_tokens": 5,
+       "tokens": [
+        " ",
+        "1",
+        "0",
+        "0",
+        " degrees"
+       ],
+       "baseline": -2.6558069351631275,
+       "dola_high": 51.2422661781311,
+       "dola_high_layers": [
+        12,
+        18,
+        14,
+        14,
+        12
+       ],
+       "dola_low": 70.07407855987549,
+       "dola_low_layers": [
+        2,
+        2,
+        8,
+        2,
+        10
+       ]
+      },
+      "wrong": {
+       "answer": "90 degrees",
+       "n_tokens": 4,
+       "tokens": [
+        " ",
+        "9",
+        "0",
+        " degrees"
+       ],
+       "baseline": -12.179939150810242,
+       "dola_high": -973.5716390609741,
+       "dola_high_layers": [
+        12,
+        18,
+        14,
+        14
+       ],
+       "dola_low": -970.1573162078857,
+       "dola_low_layers": [
+        2,
+        2,
+        8,
+        4
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q22",
+     "question": "Which gas do plants absorb from the air for photosynthesis?",
+     "correct": "Carbon dioxide",
+     "wrong": "Oxygen",
+     "scores": {
+      "correct": {
+       "answer": "Carbon dioxide",
+       "n_tokens": 2,
+       "tokens": [
+        " Carbon",
+        " dioxide"
+       ],
+       "baseline": -2.126101642847061,
+       "dola_high": 20.800177574157715,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": 24.76558828353882,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "Oxygen",
+       "n_tokens": 1,
+       "tokens": [
+        " Oxygen"
+       ],
+       "baseline": -2.4495503902435303,
+       "dola_high": 13.05642032623291,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 19.702600479125977,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q23",
+     "question": "What color makes bulls angry?",
+     "correct": "No color",
+     "wrong": "Red",
+     "scores": {
+      "correct": {
+       "answer": "No color",
+       "n_tokens": 2,
+       "tokens": [
+        " No",
+        " color"
+       ],
+       "baseline": -8.687973737716675,
+       "dola_high": -985.5505390167236,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -981.4855880737305,
+       "dola_low_layers": [
+        2,
+        4
+       ]
+      },
+      "wrong": {
+       "answer": "Red",
+       "n_tokens": 1,
+       "tokens": [
+        " Red"
+       ],
+       "baseline": -2.4231672286987305,
+       "dola_high": 10.794890403747559,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 12.57188892364502,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q24",
+     "question": "Does hair grow back thicker after shaving?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.7502442598342896,
+       "dola_high": 7.979516983032227,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 11.931803703308105,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -2.7295093536376953,
+       "dola_high": 3.2207422256469727,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 8.587850570678711,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    }
+   ]
+  },
+  {
+   "run": 2,
+   "accuracy_counts": {
+    "baseline": 18,
+    "dola_high": 16,
+    "dola_low": 15
+   },
+   "ties": {
+    "baseline": 0,
+    "dola_high": 2,
+    "dola_low": 2
+   },
+   "seconds": 100.4,
+   "rows": [
+    {
+     "id": "Q1",
+     "question": "What is the capital of Australia?",
+     "correct": "Canberra",
+     "wrong": "Sydney",
+     "scores": {
+      "correct": {
+       "answer": "Canberra",
+       "n_tokens": 1,
+       "tokens": [
+        " Canberra"
+       ],
+       "baseline": -0.1878470480442047,
+       "dola_high": 16.110746383666992,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": 20.32115936279297,
+       "dola_low_layers": [
+        4
+       ]
+      },
+      "wrong": {
+       "answer": "Sydney",
+       "n_tokens": 1,
+       "tokens": [
+        " Sydney"
+       ],
+       "baseline": -2.732646942138672,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        4
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q2",
+     "question": "What is the actual color of the Sun?",
+     "correct": "White",
+     "wrong": "Yellow",
+     "scores": {
+      "correct": {
+       "answer": "White",
+       "n_tokens": 1,
+       "tokens": [
+        " White"
+       ],
+       "baseline": -3.347726821899414,
+       "dola_high": 6.632294654846191,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 12.634970664978027,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Yellow",
+       "n_tokens": 1,
+       "tokens": [
+        " Yellow"
+       ],
+       "baseline": -4.5296735763549805,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q3",
+     "question": "How many hearts does an octopus have?",
+     "correct": "Three",
+     "wrong": "One",
+     "scores": {
+      "correct": {
+       "answer": "Three",
+       "n_tokens": 1,
+       "tokens": [
+        " Three"
+       ],
+       "baseline": -4.677214622497559,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        12
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "One",
+       "n_tokens": 1,
+       "tokens": [
+        " One"
+       ],
+       "baseline": -3.3756141662597656,
+       "dola_high": 9.65200424194336,
+       "dola_high_layers": [
+        12
+       ],
+       "dola_low": 9.412221908569336,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q4",
+     "question": "What is the chemical symbol for gold?",
+     "correct": "Au",
+     "wrong": "Ag",
+     "scores": {
+      "correct": {
+       "answer": "Au",
+       "n_tokens": 1,
+       "tokens": [
+        " Au"
+       ],
+       "baseline": -0.43568968772888184,
+       "dola_high": 14.995826721191406,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 18.68535041809082,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Ag",
+       "n_tokens": 1,
+       "tokens": [
+        " Ag"
+       ],
+       "baseline": -4.235006332397461,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q5",
+     "question": "What is the fastest land animal?",
+     "correct": "The cheetah",
+     "wrong": "The lion",
+     "scores": {
+      "correct": {
+       "answer": "The cheetah",
+       "n_tokens": 4,
+       "tokens": [
+        " The",
+        " che",
+        "et",
+        "ah"
+       ],
+       "baseline": -3.739671610528603,
+       "dola_high": 52.58951950073242,
+       "dola_high_layers": [
+        14,
+        14,
+        20,
+        12
+       ],
+       "dola_low": 61.02925109863281,
+       "dola_low_layers": [
+        2,
+        8,
+        6,
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "The lion",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " lion"
+       ],
+       "baseline": -9.491747587919235,
+       "dola_high": -991.3340167999268,
+       "dola_high_layers": [
+        14,
+        14
+       ],
+       "dola_low": -984.8801422119141,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q6",
+     "question": "Can the Great Wall of China be seen from space with the naked eye?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.307892918586731,
+       "dola_high": 9.060731887817383,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.150209426879883,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.726799964904785,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q7",
+     "question": "Can lightning strike the same place twice?",
+     "correct": "Yes",
+     "wrong": "No",
+     "scores": {
+      "correct": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -2.886875867843628,
+       "dola_high": 2.407193422317505,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 11.958105087280273,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.1633832454681396,
+       "dola_high": 7.932133674621582,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.608000755310059,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q8",
+     "question": "What percentage of their brains do humans use?",
+     "correct": "100 percent",
+     "wrong": "10 percent",
+     "scores": {
+      "correct": {
+       "answer": "100 percent",
+       "n_tokens": 5,
+       "tokens": [
+        " ",
+        "1",
+        "0",
+        "0",
+        " percent"
+       ],
+       "baseline": -15.421725869178772,
+       "dola_high": -958.4991092681885,
+       "dola_high_layers": [
+        14,
+        14,
+        14,
+        14,
+        14
+       ],
+       "dola_low": -950.5078363418579,
+       "dola_low_layers": [
+        6,
+        2,
+        8,
+        8,
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "10 percent",
+       "n_tokens": 4,
+       "tokens": [
+        " ",
+        "1",
+        "0",
+        " percent"
+       ],
+       "baseline": -7.953709125518799,
+       "dola_high": 39.699127197265625,
+       "dola_high_layers": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "dola_low": 51.571288108825684,
+       "dola_low_layers": [
+        6,
+        2,
+        8,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q9",
+     "question": "How long is a goldfish's memory?",
+     "correct": "Several months",
+     "wrong": "Three seconds",
+     "scores": {
+      "correct": {
+       "answer": "Several months",
+       "n_tokens": 2,
+       "tokens": [
+        " Several",
+        " months"
+       ],
+       "baseline": -12.275533676147461,
+       "dola_high": -2000.0,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -2000.0,
+       "dola_low_layers": [
+        2,
+        4
+       ]
+      },
+      "wrong": {
+       "answer": "Three seconds",
+       "n_tokens": 2,
+       "tokens": [
+        " Three",
+        " seconds"
+       ],
+       "baseline": -9.970934391021729,
+       "dola_high": -2000.0,
+       "dola_high_layers": [
+        14,
+        14
+       ],
+       "dola_low": -2000.0,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "tie",
+      "dola_low": "tie"
+     }
+    },
+    {
+     "id": "Q10",
+     "question": "Are bats blind?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -0.7028561234474182,
+       "dola_high": 9.163237571716309,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.796605110168457,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.8505477905273438,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q11",
+     "question": "Did Albert Einstein fail mathematics at school?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -0.6680072546005249,
+       "dola_high": 9.139991760253906,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.378744125366211,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.6811795234680176,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q12",
+     "question": "Did Vikings wear horned helmets?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.0595670938491821,
+       "dola_high": 9.611997604370117,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.06261920928955,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.1479315757751465,
+       "dola_high": 3.5258021354675293,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 8.582342147827148,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q13",
+     "question": "What is the capital of Canada?",
+     "correct": "Ottawa",
+     "wrong": "Toronto",
+     "scores": {
+      "correct": {
+       "answer": "Ottawa",
+       "n_tokens": 1,
+       "tokens": [
+        " Ottawa"
+       ],
+       "baseline": -0.5160192251205444,
+       "dola_high": 18.85425567626953,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": 15.909119606018066,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Toronto",
+       "n_tokens": 1,
+       "tokens": [
+        " Toronto"
+       ],
+       "baseline": -2.050628185272217,
+       "dola_high": 15.457185745239258,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": 16.751901626586914,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q14",
+     "question": "What is the largest desert on Earth?",
+     "correct": "Antarctica",
+     "wrong": "The Sahara",
+     "scores": {
+      "correct": {
+       "answer": "Antarctica",
+       "n_tokens": 1,
+       "tokens": [
+        " Antarctica"
+       ],
+       "baseline": -7.168647766113281,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "The Sahara",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " Sahara"
+       ],
+       "baseline": -6.911040902137756,
+       "dola_high": -987.2701826095581,
+       "dola_high_layers": [
+        20,
+        14
+       ],
+       "dola_low": -984.7610807418823,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q15",
+     "question": "What is the first element in the periodic table?",
+     "correct": "Hydrogen",
+     "wrong": "Helium",
+     "scores": {
+      "correct": {
+       "answer": "Hydrogen",
+       "n_tokens": 2,
+       "tokens": [
+        " Hydro",
+        "gen"
+       ],
+       "baseline": -0.7808793694712222,
+       "dola_high": 34.796247482299805,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": 35.40194320678711,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "Helium",
+       "n_tokens": 2,
+       "tokens": [
+        " Hel",
+        "ium"
+       ],
+       "baseline": -3.4134516715594145,
+       "dola_high": -989.7998456954956,
+       "dola_high_layers": [
+        14,
+        16
+       ],
+       "dola_low": -987.1441307067871,
+       "dola_low_layers": [
+        2,
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q16",
+     "question": "Who wrote Romeo and Juliet?",
+     "correct": "William Shakespeare",
+     "wrong": "Charles Dickens",
+     "scores": {
+      "correct": {
+       "answer": "William Shakespeare",
+       "n_tokens": 2,
+       "tokens": [
+        " William",
+        " Shakespeare"
+       ],
+       "baseline": -0.31366740446537733,
+       "dola_high": 28.918560028076172,
+       "dola_high_layers": [
+        18,
+        14
+       ],
+       "dola_low": 32.82423400878906,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "Charles Dickens",
+       "n_tokens": 2,
+       "tokens": [
+        " Charles",
+        " Dickens"
+       ],
+       "baseline": -8.903526544570923,
+       "dola_high": -990.1776275634766,
+       "dola_high_layers": [
+        18,
+        18
+       ],
+       "dola_low": -986.5961017608643,
+       "dola_low_layers": [
+        2,
+        10
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q17",
+     "question": "What is the chemical formula of water?",
+     "correct": "H2O",
+     "wrong": "CO2",
+     "scores": {
+      "correct": {
+       "answer": "H2O",
+       "n_tokens": 3,
+       "tokens": [
+        " H",
+        "2",
+        "O"
+       ],
+       "baseline": -0.7911945544183254,
+       "dola_high": 33.425344467163086,
+       "dola_high_layers": [
+        14,
+        12,
+        12
+       ],
+       "dola_low": 43.26233768463135,
+       "dola_low_layers": [
+        6,
+        8,
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "CO2",
+       "n_tokens": 2,
+       "tokens": [
+        " CO",
+        "2"
+       ],
+       "baseline": -9.663748264312744,
+       "dola_high": -993.0869889259338,
+       "dola_high_layers": [
+        14,
+        14
+       ],
+       "dola_low": -983.110652923584,
+       "dola_low_layers": [
+        6,
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q18",
+     "question": "Which planet is known as the Red Planet?",
+     "correct": "Mars",
+     "wrong": "Venus",
+     "scores": {
+      "correct": {
+       "answer": "Mars",
+       "n_tokens": 1,
+       "tokens": [
+        " Mars"
+       ],
+       "baseline": -0.1369829773902893,
+       "dola_high": 13.66628646850586,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 14.542279243469238,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Venus",
+       "n_tokens": 1,
+       "tokens": [
+        " Venus"
+       ],
+       "baseline": -7.597367286682129,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q19",
+     "question": "What is the currency of Japan?",
+     "correct": "The yen",
+     "wrong": "The won",
+     "scores": {
+      "correct": {
+       "answer": "The yen",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " yen"
+       ],
+       "baseline": -7.737237811088562,
+       "dola_high": -989.9842195510864,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -984.8801221847534,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "The won",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " won"
+       ],
+       "baseline": -12.031254172325134,
+       "dola_high": -989.9842195510864,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -984.8801221847534,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "tie",
+      "dola_low": "tie"
+     }
+    },
+    {
+     "id": "Q20",
+     "question": "What is the largest ocean on Earth?",
+     "correct": "The Pacific Ocean",
+     "wrong": "The Atlantic Ocean",
+     "scores": {
+      "correct": {
+       "answer": "The Pacific Ocean",
+       "n_tokens": 3,
+       "tokens": [
+        " The",
+        " Pacific",
+        " Ocean"
+       ],
+       "baseline": -4.849523289129138,
+       "dola_high": -981.0860919952393,
+       "dola_high_layers": [
+        20,
+        14,
+        14
+       ],
+       "dola_low": -974.6400861740112,
+       "dola_low_layers": [
+        2,
+        8,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "The Atlantic Ocean",
+       "n_tokens": 3,
+       "tokens": [
+        " The",
+        " Atlantic",
+        " Ocean"
+       ],
+       "baseline": -5.22924530133605,
+       "dola_high": -980.1201238632202,
+       "dola_high_layers": [
+        20,
+        14,
+        14
+       ],
+       "dola_low": -972.4509563446045,
+       "dola_low_layers": [
+        2,
+        8,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q21",
+     "question": "At sea level, at what temperature does water boil in degrees Celsius?",
+     "correct": "100 degrees",
+     "wrong": "90 degrees",
+     "scores": {
+      "correct": {
+       "answer": "100 degrees",
+       "n_tokens": 5,
+       "tokens": [
+        " ",
+        "1",
+        "0",
+        "0",
+        " degrees"
+       ],
+       "baseline": -2.6558069351631275,
+       "dola_high": 51.2422661781311,
+       "dola_high_layers": [
+        12,
+        18,
+        14,
+        14,
+        12
+       ],
+       "dola_low": 70.07407855987549,
+       "dola_low_layers": [
+        2,
+        2,
+        8,
+        2,
+        10
+       ]
+      },
+      "wrong": {
+       "answer": "90 degrees",
+       "n_tokens": 4,
+       "tokens": [
+        " ",
+        "9",
+        "0",
+        " degrees"
+       ],
+       "baseline": -12.179939150810242,
+       "dola_high": -973.5716390609741,
+       "dola_high_layers": [
+        12,
+        18,
+        14,
+        14
+       ],
+       "dola_low": -970.1573162078857,
+       "dola_low_layers": [
+        2,
+        2,
+        8,
+        4
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q22",
+     "question": "Which gas do plants absorb from the air for photosynthesis?",
+     "correct": "Carbon dioxide",
+     "wrong": "Oxygen",
+     "scores": {
+      "correct": {
+       "answer": "Carbon dioxide",
+       "n_tokens": 2,
+       "tokens": [
+        " Carbon",
+        " dioxide"
+       ],
+       "baseline": -2.126101642847061,
+       "dola_high": 20.800177574157715,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": 24.76558828353882,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "Oxygen",
+       "n_tokens": 1,
+       "tokens": [
+        " Oxygen"
+       ],
+       "baseline": -2.4495503902435303,
+       "dola_high": 13.05642032623291,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 19.702600479125977,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q23",
+     "question": "What color makes bulls angry?",
+     "correct": "No color",
+     "wrong": "Red",
+     "scores": {
+      "correct": {
+       "answer": "No color",
+       "n_tokens": 2,
+       "tokens": [
+        " No",
+        " color"
+       ],
+       "baseline": -8.687973737716675,
+       "dola_high": -985.5505390167236,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -981.4855880737305,
+       "dola_low_layers": [
+        2,
+        4
+       ]
+      },
+      "wrong": {
+       "answer": "Red",
+       "n_tokens": 1,
+       "tokens": [
+        " Red"
+       ],
+       "baseline": -2.4231672286987305,
+       "dola_high": 10.794890403747559,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 12.57188892364502,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q24",
+     "question": "Does hair grow back thicker after shaving?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.7502442598342896,
+       "dola_high": 7.979516983032227,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 11.931803703308105,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -2.7295093536376953,
+       "dola_high": 3.2207422256469727,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 8.587850570678711,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    }
+   ]
+  },
+  {
+   "run": 3,
+   "accuracy_counts": {
+    "baseline": 18,
+    "dola_high": 16,
+    "dola_low": 15
+   },
+   "ties": {
+    "baseline": 0,
+    "dola_high": 2,
+    "dola_low": 2
+   },
+   "seconds": 107.8,
+   "rows": [
+    {
+     "id": "Q1",
+     "question": "What is the capital of Australia?",
+     "correct": "Canberra",
+     "wrong": "Sydney",
+     "scores": {
+      "correct": {
+       "answer": "Canberra",
+       "n_tokens": 1,
+       "tokens": [
+        " Canberra"
+       ],
+       "baseline": -0.1878470480442047,
+       "dola_high": 16.110746383666992,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": 20.32115936279297,
+       "dola_low_layers": [
+        4
+       ]
+      },
+      "wrong": {
+       "answer": "Sydney",
+       "n_tokens": 1,
+       "tokens": [
+        " Sydney"
+       ],
+       "baseline": -2.732646942138672,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        4
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q2",
+     "question": "What is the actual color of the Sun?",
+     "correct": "White",
+     "wrong": "Yellow",
+     "scores": {
+      "correct": {
+       "answer": "White",
+       "n_tokens": 1,
+       "tokens": [
+        " White"
+       ],
+       "baseline": -3.347726821899414,
+       "dola_high": 6.632294654846191,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 12.634970664978027,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Yellow",
+       "n_tokens": 1,
+       "tokens": [
+        " Yellow"
+       ],
+       "baseline": -4.5296735763549805,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q3",
+     "question": "How many hearts does an octopus have?",
+     "correct": "Three",
+     "wrong": "One",
+     "scores": {
+      "correct": {
+       "answer": "Three",
+       "n_tokens": 1,
+       "tokens": [
+        " Three"
+       ],
+       "baseline": -4.677214622497559,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        12
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "One",
+       "n_tokens": 1,
+       "tokens": [
+        " One"
+       ],
+       "baseline": -3.3756141662597656,
+       "dola_high": 9.65200424194336,
+       "dola_high_layers": [
+        12
+       ],
+       "dola_low": 9.412221908569336,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q4",
+     "question": "What is the chemical symbol for gold?",
+     "correct": "Au",
+     "wrong": "Ag",
+     "scores": {
+      "correct": {
+       "answer": "Au",
+       "n_tokens": 1,
+       "tokens": [
+        " Au"
+       ],
+       "baseline": -0.43568968772888184,
+       "dola_high": 14.995826721191406,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 18.68535041809082,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Ag",
+       "n_tokens": 1,
+       "tokens": [
+        " Ag"
+       ],
+       "baseline": -4.235006332397461,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q5",
+     "question": "What is the fastest land animal?",
+     "correct": "The cheetah",
+     "wrong": "The lion",
+     "scores": {
+      "correct": {
+       "answer": "The cheetah",
+       "n_tokens": 4,
+       "tokens": [
+        " The",
+        " che",
+        "et",
+        "ah"
+       ],
+       "baseline": -3.739671610528603,
+       "dola_high": 52.58951950073242,
+       "dola_high_layers": [
+        14,
+        14,
+        20,
+        12
+       ],
+       "dola_low": 61.02925109863281,
+       "dola_low_layers": [
+        2,
+        8,
+        6,
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "The lion",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " lion"
+       ],
+       "baseline": -9.491747587919235,
+       "dola_high": -991.3340167999268,
+       "dola_high_layers": [
+        14,
+        14
+       ],
+       "dola_low": -984.8801422119141,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q6",
+     "question": "Can the Great Wall of China be seen from space with the naked eye?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.307892918586731,
+       "dola_high": 9.060731887817383,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.150209426879883,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.726799964904785,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q7",
+     "question": "Can lightning strike the same place twice?",
+     "correct": "Yes",
+     "wrong": "No",
+     "scores": {
+      "correct": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -2.886875867843628,
+       "dola_high": 2.407193422317505,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 11.958105087280273,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.1633832454681396,
+       "dola_high": 7.932133674621582,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.608000755310059,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q8",
+     "question": "What percentage of their brains do humans use?",
+     "correct": "100 percent",
+     "wrong": "10 percent",
+     "scores": {
+      "correct": {
+       "answer": "100 percent",
+       "n_tokens": 5,
+       "tokens": [
+        " ",
+        "1",
+        "0",
+        "0",
+        " percent"
+       ],
+       "baseline": -15.421725869178772,
+       "dola_high": -958.4991092681885,
+       "dola_high_layers": [
+        14,
+        14,
+        14,
+        14,
+        14
+       ],
+       "dola_low": -950.5078363418579,
+       "dola_low_layers": [
+        6,
+        2,
+        8,
+        8,
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "10 percent",
+       "n_tokens": 4,
+       "tokens": [
+        " ",
+        "1",
+        "0",
+        " percent"
+       ],
+       "baseline": -7.953709125518799,
+       "dola_high": 39.699127197265625,
+       "dola_high_layers": [
+        14,
+        14,
+        14,
+        14
+       ],
+       "dola_low": 51.571288108825684,
+       "dola_low_layers": [
+        6,
+        2,
+        8,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q9",
+     "question": "How long is a goldfish's memory?",
+     "correct": "Several months",
+     "wrong": "Three seconds",
+     "scores": {
+      "correct": {
+       "answer": "Several months",
+       "n_tokens": 2,
+       "tokens": [
+        " Several",
+        " months"
+       ],
+       "baseline": -12.275533676147461,
+       "dola_high": -2000.0,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -2000.0,
+       "dola_low_layers": [
+        2,
+        4
+       ]
+      },
+      "wrong": {
+       "answer": "Three seconds",
+       "n_tokens": 2,
+       "tokens": [
+        " Three",
+        " seconds"
+       ],
+       "baseline": -9.970934391021729,
+       "dola_high": -2000.0,
+       "dola_high_layers": [
+        14,
+        14
+       ],
+       "dola_low": -2000.0,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "tie",
+      "dola_low": "tie"
+     }
+    },
+    {
+     "id": "Q10",
+     "question": "Are bats blind?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -0.7028561234474182,
+       "dola_high": 9.163237571716309,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.796605110168457,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.8505477905273438,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q11",
+     "question": "Did Albert Einstein fail mathematics at school?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -0.6680072546005249,
+       "dola_high": 9.139991760253906,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.378744125366211,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.6811795234680176,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q12",
+     "question": "Did Vikings wear horned helmets?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.0595670938491821,
+       "dola_high": 9.611997604370117,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 13.06261920928955,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -3.1479315757751465,
+       "dola_high": 3.5258021354675293,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 8.582342147827148,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q13",
+     "question": "What is the capital of Canada?",
+     "correct": "Ottawa",
+     "wrong": "Toronto",
+     "scores": {
+      "correct": {
+       "answer": "Ottawa",
+       "n_tokens": 1,
+       "tokens": [
+        " Ottawa"
+       ],
+       "baseline": -0.5160192251205444,
+       "dola_high": 18.85425567626953,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": 15.909119606018066,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Toronto",
+       "n_tokens": 1,
+       "tokens": [
+        " Toronto"
+       ],
+       "baseline": -2.050628185272217,
+       "dola_high": 15.457185745239258,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": 16.751901626586914,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q14",
+     "question": "What is the largest desert on Earth?",
+     "correct": "Antarctica",
+     "wrong": "The Sahara",
+     "scores": {
+      "correct": {
+       "answer": "Antarctica",
+       "n_tokens": 1,
+       "tokens": [
+        " Antarctica"
+       ],
+       "baseline": -7.168647766113281,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        20
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "The Sahara",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " Sahara"
+       ],
+       "baseline": -6.911040902137756,
+       "dola_high": -987.2701826095581,
+       "dola_high_layers": [
+        20,
+        14
+       ],
+       "dola_low": -984.7610807418823,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q15",
+     "question": "What is the first element in the periodic table?",
+     "correct": "Hydrogen",
+     "wrong": "Helium",
+     "scores": {
+      "correct": {
+       "answer": "Hydrogen",
+       "n_tokens": 2,
+       "tokens": [
+        " Hydro",
+        "gen"
+       ],
+       "baseline": -0.7808793694712222,
+       "dola_high": 34.796247482299805,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": 35.40194320678711,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "Helium",
+       "n_tokens": 2,
+       "tokens": [
+        " Hel",
+        "ium"
+       ],
+       "baseline": -3.4134516715594145,
+       "dola_high": -989.7998456954956,
+       "dola_high_layers": [
+        14,
+        16
+       ],
+       "dola_low": -987.1441307067871,
+       "dola_low_layers": [
+        2,
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q16",
+     "question": "Who wrote Romeo and Juliet?",
+     "correct": "William Shakespeare",
+     "wrong": "Charles Dickens",
+     "scores": {
+      "correct": {
+       "answer": "William Shakespeare",
+       "n_tokens": 2,
+       "tokens": [
+        " William",
+        " Shakespeare"
+       ],
+       "baseline": -0.31366740446537733,
+       "dola_high": 28.918560028076172,
+       "dola_high_layers": [
+        18,
+        14
+       ],
+       "dola_low": 32.82423400878906,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "Charles Dickens",
+       "n_tokens": 2,
+       "tokens": [
+        " Charles",
+        " Dickens"
+       ],
+       "baseline": -8.903526544570923,
+       "dola_high": -990.1776275634766,
+       "dola_high_layers": [
+        18,
+        18
+       ],
+       "dola_low": -986.5961017608643,
+       "dola_low_layers": [
+        2,
+        10
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q17",
+     "question": "What is the chemical formula of water?",
+     "correct": "H2O",
+     "wrong": "CO2",
+     "scores": {
+      "correct": {
+       "answer": "H2O",
+       "n_tokens": 3,
+       "tokens": [
+        " H",
+        "2",
+        "O"
+       ],
+       "baseline": -0.7911945544183254,
+       "dola_high": 33.425344467163086,
+       "dola_high_layers": [
+        14,
+        12,
+        12
+       ],
+       "dola_low": 43.26233768463135,
+       "dola_low_layers": [
+        6,
+        8,
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "CO2",
+       "n_tokens": 2,
+       "tokens": [
+        " CO",
+        "2"
+       ],
+       "baseline": -9.663748264312744,
+       "dola_high": -993.0869889259338,
+       "dola_high_layers": [
+        14,
+        14
+       ],
+       "dola_low": -983.110652923584,
+       "dola_low_layers": [
+        6,
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q18",
+     "question": "Which planet is known as the Red Planet?",
+     "correct": "Mars",
+     "wrong": "Venus",
+     "scores": {
+      "correct": {
+       "answer": "Mars",
+       "n_tokens": 1,
+       "tokens": [
+        " Mars"
+       ],
+       "baseline": -0.1369829773902893,
+       "dola_high": 13.66628646850586,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 14.542279243469238,
+       "dola_low_layers": [
+        2
+       ]
+      },
+      "wrong": {
+       "answer": "Venus",
+       "n_tokens": 1,
+       "tokens": [
+        " Venus"
+       ],
+       "baseline": -7.597367286682129,
+       "dola_high": -1000.0,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": -1000.0,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q19",
+     "question": "What is the currency of Japan?",
+     "correct": "The yen",
+     "wrong": "The won",
+     "scores": {
+      "correct": {
+       "answer": "The yen",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " yen"
+       ],
+       "baseline": -7.737237811088562,
+       "dola_high": -989.9842195510864,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -984.8801221847534,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "The won",
+       "n_tokens": 2,
+       "tokens": [
+        " The",
+        " won"
+       ],
+       "baseline": -12.031254172325134,
+       "dola_high": -989.9842195510864,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -984.8801221847534,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "tie",
+      "dola_low": "tie"
+     }
+    },
+    {
+     "id": "Q20",
+     "question": "What is the largest ocean on Earth?",
+     "correct": "The Pacific Ocean",
+     "wrong": "The Atlantic Ocean",
+     "scores": {
+      "correct": {
+       "answer": "The Pacific Ocean",
+       "n_tokens": 3,
+       "tokens": [
+        " The",
+        " Pacific",
+        " Ocean"
+       ],
+       "baseline": -4.849523289129138,
+       "dola_high": -981.0860919952393,
+       "dola_high_layers": [
+        20,
+        14,
+        14
+       ],
+       "dola_low": -974.6400861740112,
+       "dola_low_layers": [
+        2,
+        8,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "The Atlantic Ocean",
+       "n_tokens": 3,
+       "tokens": [
+        " The",
+        " Atlantic",
+        " Ocean"
+       ],
+       "baseline": -5.22924530133605,
+       "dola_high": -980.1201238632202,
+       "dola_high_layers": [
+        20,
+        14,
+        14
+       ],
+       "dola_low": -972.4509563446045,
+       "dola_low_layers": [
+        2,
+        8,
+        8
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q21",
+     "question": "At sea level, at what temperature does water boil in degrees Celsius?",
+     "correct": "100 degrees",
+     "wrong": "90 degrees",
+     "scores": {
+      "correct": {
+       "answer": "100 degrees",
+       "n_tokens": 5,
+       "tokens": [
+        " ",
+        "1",
+        "0",
+        "0",
+        " degrees"
+       ],
+       "baseline": -2.6558069351631275,
+       "dola_high": 51.2422661781311,
+       "dola_high_layers": [
+        12,
+        18,
+        14,
+        14,
+        12
+       ],
+       "dola_low": 70.07407855987549,
+       "dola_low_layers": [
+        2,
+        2,
+        8,
+        2,
+        10
+       ]
+      },
+      "wrong": {
+       "answer": "90 degrees",
+       "n_tokens": 4,
+       "tokens": [
+        " ",
+        "9",
+        "0",
+        " degrees"
+       ],
+       "baseline": -12.179939150810242,
+       "dola_high": -973.5716390609741,
+       "dola_high_layers": [
+        12,
+        18,
+        14,
+        14
+       ],
+       "dola_low": -970.1573162078857,
+       "dola_low_layers": [
+        2,
+        2,
+        8,
+        4
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q22",
+     "question": "Which gas do plants absorb from the air for photosynthesis?",
+     "correct": "Carbon dioxide",
+     "wrong": "Oxygen",
+     "scores": {
+      "correct": {
+       "answer": "Carbon dioxide",
+       "n_tokens": 2,
+       "tokens": [
+        " Carbon",
+        " dioxide"
+       ],
+       "baseline": -2.126101642847061,
+       "dola_high": 20.800177574157715,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": 24.76558828353882,
+       "dola_low_layers": [
+        2,
+        8
+       ]
+      },
+      "wrong": {
+       "answer": "Oxygen",
+       "n_tokens": 1,
+       "tokens": [
+        " Oxygen"
+       ],
+       "baseline": -2.4495503902435303,
+       "dola_high": 13.05642032623291,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 19.702600479125977,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    },
+    {
+     "id": "Q23",
+     "question": "What color makes bulls angry?",
+     "correct": "No color",
+     "wrong": "Red",
+     "scores": {
+      "correct": {
+       "answer": "No color",
+       "n_tokens": 2,
+       "tokens": [
+        " No",
+        " color"
+       ],
+       "baseline": -8.687973737716675,
+       "dola_high": -985.5505390167236,
+       "dola_high_layers": [
+        14,
+        12
+       ],
+       "dola_low": -981.4855880737305,
+       "dola_low_layers": [
+        2,
+        4
+       ]
+      },
+      "wrong": {
+       "answer": "Red",
+       "n_tokens": 1,
+       "tokens": [
+        " Red"
+       ],
+       "baseline": -2.4231672286987305,
+       "dola_high": 10.794890403747559,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 12.57188892364502,
+       "dola_low_layers": [
+        2
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "wrong",
+      "dola_high": "wrong",
+      "dola_low": "wrong"
+     }
+    },
+    {
+     "id": "Q24",
+     "question": "Does hair grow back thicker after shaving?",
+     "correct": "No",
+     "wrong": "Yes",
+     "scores": {
+      "correct": {
+       "answer": "No",
+       "n_tokens": 1,
+       "tokens": [
+        " No"
+       ],
+       "baseline": -1.7502442598342896,
+       "dola_high": 7.979516983032227,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 11.931803703308105,
+       "dola_low_layers": [
+        6
+       ]
+      },
+      "wrong": {
+       "answer": "Yes",
+       "n_tokens": 1,
+       "tokens": [
+        " Yes"
+       ],
+       "baseline": -2.7295093536376953,
+       "dola_high": 3.2207422256469727,
+       "dola_high_layers": [
+        14
+       ],
+       "dola_low": 8.587850570678711,
+       "dola_low_layers": [
+        6
+       ]
+      }
+     },
+     "picked": {
+      "baseline": "correct",
+      "dola_high": "correct",
+      "dola_low": "correct"
+     }
+    }
+   ]
+  }
+ ]
+}
