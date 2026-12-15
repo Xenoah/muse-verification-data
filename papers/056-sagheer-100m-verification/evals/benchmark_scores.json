@@ -1,0 +1,72 @@
+{
+ "sagheer": {
+  "HellaSwag": 36.5067,
+  "ARC-Easy": 56.0606,
+  "ARC-Challenge": 28.5836,
+  "PIQA": 66.975,
+  "WinoGrande": 51.3812,
+  "OpenBookQA": 28.6,
+  "SciQ": 80.9,
+  "Average": 49.8582
+ },
+ "supra": {
+  "HellaSwag": 35.8893,
+  "ARC-Easy": 51.3889,
+  "ARC-Challenge": 24.744,
+  "PIQA": 64.309,
+  "WinoGrande": 50.513,
+  "OpenBookQA": 30.4,
+  "SciQ": 77.7,
+  "Average": 47.8492
+ },
+ "smollm2": {
+  "HellaSwag": 42.8998,
+  "ARC-Easy": 53.9983,
+  "ARC-Challenge": 27.7304,
+  "PIQA": 66.7029,
+  "WinoGrande": 51.0655,
+  "OpenBookQA": 33.2,
+  "SciQ": 81.8,
+  "Average": 51.0567
+ },
+ "gpt2": {
+  "HellaSwag": 31.1392,
+  "ARC-Easy": 43.8131,
+  "ARC-Challenge": 22.6962,
+  "PIQA": 62.8945,
+  "WinoGrande": 51.618,
+  "OpenBookQA": 27.2,
+  "SciQ": 75.2,
+  "Average": 44.9373
+ },
+ "pythia": {
+  "HellaSwag": 30.2629,
+  "ARC-Easy": 43.6448,
+  "ARC-Challenge": 23.6348,
+  "PIQA": 62.296,
+  "WinoGrande": 51.2234,
+  "OpenBookQA": 26.8,
+  "SciQ": 75.4,
+  "Average": 44.7517
+ },
+ "opt": {
+  "HellaSwag": 31.5774,
+  "ARC-Easy": 42.9714,
+  "ARC-Challenge": 22.4403,
+  "PIQA": 62.84,
+  "WinoGrande": 51.3812,
+  "OpenBookQA": 28.8,
+  "SciQ": 78.4,
+  "Average": 45.4872
+ },
+ "gptneo": {
+  "HellaSwag": 30.4023,
+  "ARC-Easy": 43.729,
+  "ARC-Challenge": 23.1229,
+  "PIQA": 63.0577,
+  "WinoGrande": 50.4341,
+  "OpenBookQA": 26.2,
+  "SciQ": 76.5,
+  "Average": 44.778
+ }
+}

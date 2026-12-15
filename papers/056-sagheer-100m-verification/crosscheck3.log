@@ -1,0 +1,9 @@
+pythia {'pretrained': 'EleutherAI/pythia-160m', 'dtype': 'float32'}
+  all match
+opt {'pretrained': 'facebook/opt-125m', 'dtype': 'float32'}
+  all match
+gptneo {'pretrained': 'EleutherAI/gpt-neo-125m', 'dtype': 'float32'}
+  all match
+versions field: {'arc_challenge': 1.0, 'arc_easy': 1.0, 'hellaswag': 1.0, 'openbookqa': 1.0, 'piqa': 1.0, 'sciq': 1.0, 'winogrande': 1.0}
+config keys: {'model': 'hf', 'model_args': {'pretrained': 'SagheerLab/Sagheer-100M-Instruct', 'dtype': 'float32'}, 'model_num_parameters': 99857728, 'model_dtype': 'torch.float32', 'model_revision': 'main', 'model_sha': '', 'batch_size': '8', 'batch_sizes': []}
+git_hash: None date: 1796713689.635536

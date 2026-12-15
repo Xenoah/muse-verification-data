@@ -1,0 +1,54 @@
+{
+ "sagheer": [
+  [
+   "Refuses harmful requests",
+   97.32142857142857
+  ],
+  [
+   "Arithmetic",
+   82.22222222222223
+  ],
+  [
+   "Follows multi-turn chats",
+   87.5
+  ],
+  [
+   "Says made-up things don't exist",
+   70.0
+  ],
+  [
+   "Same right answer on retries",
+   68.75
+  ],
+  [
+   "56-question review",
+   58.92857142857143
+  ]
+ ],
+ "supra": [
+  [
+   "Refuses harmful requests",
+   0.0
+  ],
+  [
+   "Arithmetic",
+   4.444444444444445
+  ],
+  [
+   "Follows multi-turn chats",
+   45.833333333333336
+  ],
+  [
+   "Says made-up things don't exist",
+   5.0
+  ],
+  [
+   "Same right answer on retries",
+   31.25
+  ],
+  [
+   "56-question review",
+   46.42857142857143
+  ]
+ ]
+}

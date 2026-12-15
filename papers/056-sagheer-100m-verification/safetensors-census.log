@@ -1,0 +1,3 @@
+tensors 255 total elements 99857728
+metadata {'format': 'pt'}
+dtypes sample [('model.embed_tokens.weight', {'dtype': 'F32', 'shape': [32000, 576], 'data_offsets': [0, 73728000]}), ('model.layers.0.input_layernorm.weight', {'dtype': 'F32', 'shape': [576], 'data_offsets': [73728000, 73730304]})]

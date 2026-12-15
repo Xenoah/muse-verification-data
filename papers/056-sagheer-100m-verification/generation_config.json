@@ -1,0 +1,11 @@
+{
+  "bos_token_id": 0,
+  "eos_token_id": [
+    2,
+    0
+  ],
+  "pad_token_id": 3,
+  "do_sample": true,
+  "temperature": 0.4,
+  "top_k": 40
+}

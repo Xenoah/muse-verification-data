@@ -1,0 +1,623 @@
+{
+ "_id": "6b17bec8267b797d50e4c1ba",
+ "id": "SagheerLab/Sagheer-100M-Instruct",
+ "private": false,
+ "pipeline_tag": "text-generation",
+ "library_name": "transformers",
+ "tags": [
+  "transformers",
+  "safetensors",
+  "gguf",
+  "qwen3",
+  "text-generation",
+  "small",
+  "tiny",
+  "efficient",
+  "chat",
+  "instruct",
+  "ollama",
+  "from-scratch",
+  "conversational",
+  "en",
+  "dataset:karpathy/climbmix-400b-shuffle",
+  "dataset:HuggingFaceTB/smol-smoltalk",
+  "dataset:openai/gsm8k",
+  "dataset:google-research-datasets/nq_open",
+  "license:cc-by-nc-4.0",
+  "model-index",
+  "text-generation-inference",
+  "endpoints_compatible",
+  "region:us"
+ ],
+ "downloads": 0,
+ "likes": 1,
+ "modelId": "SagheerLab/Sagheer-100M-Instruct",
+ "author": "SagheerLab",
+ "sha": "09d6355fe70e9303a3dbe912290d1525cf68f655",
+ "lastModified": "2026-12-08T18:36:09.000Z",
+ "gated": false,
+ "disabled": false,
+ "widgetData": [
+  {
+   "text": "Hi, what can you help me with?"
+  },
+  {
+   "text": "What is 84 * 3 / 2?"
+  },
+  {
+   "text": "Tell me an interesting fact about the universe!"
+  },
+  {
+   "text": "Explain quantum computing in simple terms."
+  }
+ ],
+ "model-index": [
+  {
+   "name": "Sagheer-100M-Instruct",
+   "results": [
+    {
+     "task": {
+      "type": "text-generation",
+      "name": "Text Generation"
+     },
+     "dataset": {
+      "name": "HellaSwag (0-shot)",
+      "type": "Rowan/hellaswag",
+      "split": "validation"
+     },
+     "metrics": [
+      {
+       "type": "acc_norm",
+       "value": 36.51,
+       "name": "normalized accuracy",
+       "verified": false
+      }
+     ],
+     "source": {
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+     }
+    },
+    {
+     "task": {
+      "type": "text-generation",
+      "name": "Text Generation"
+     },
+     "dataset": {
+      "name": "ARC-Easy (0-shot)",
+      "type": "allenai/ai2_arc",
+      "split": "test"
+     },
+     "metrics": [
+      {
+       "type": "acc",
+       "value": 56.06,
+       "name": "accuracy",
+       "verified": false
+      }
+     ],
+     "source": {
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+     }
+    },
+    {
+     "task": {
+      "type": "text-generation",
+      "name": "Text Generation"
+     },
+     "dataset": {
+      "name": "ARC-Challenge (0-shot)",
+      "type": "allenai/ai2_arc",
+      "split": "test"
+     },
+     "metrics": [
+      {
+       "type": "acc_norm",
+       "value": 28.58,
+       "name": "normalized accuracy",
+       "verified": false
+      }
+     ],
+     "source": {
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+     }
+    },
+    {
+     "task": {
+      "type": "text-generation",
+      "name": "Text Generation"
+     },
+     "dataset": {
+      "name": "PIQA (0-shot)",
+      "type": "baber/piqa",
+      "split": "validation"
+     },
+     "metrics": [
+      {
+       "type": "acc",
+       "value": 66.97,
+       "name": "accuracy",
+       "verified": false
+      }
+     ],
+     "source": {
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+     }
+    },
+    {
+     "task": {
+      "type": "text-generation",
+      "name": "Text Generation"
+     },
+     "dataset": {
+      "name": "WinoGrande (0-shot)",
+      "type": "allenai/winogrande",
+      "split": "validation"
+     },
+     "metrics": [
+      {
+       "type": "acc",
+       "value": 51.38,
+       "name": "accuracy",
+       "verified": false
+      }
+     ],
+     "source": {
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+     }
+    },
+    {
+     "task": {
+      "type": "text-generation",
+      "name": "Text Generation"
+     },
+     "dataset": {
+      "name": "OpenBookQA (0-shot)",
+      "type": "allenai/openbookqa",
+      "split": "test"
+     },
+     "metrics": [
+      {
+       "type": "acc_norm",
+       "value": 28.6,
+       "name": "normalized accuracy",
+       "verified": false
+      }
+     ],
+     "source": {
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+     }
+    },
+    {
+     "task": {
+      "type": "text-generation",
+      "name": "Text Generation"
+     },
+     "dataset": {
+      "name": "SciQ (0-shot)",
+      "type": "allenai/sciq",
+      "split": "test"
+     },
+     "metrics": [
+      {
+       "type": "acc",
+       "value": 80.9,
+       "name": "accuracy",
+       "verified": false
+      }
+     ],
+     "source": {
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+     }
+    }
+   ]
+  }
+ ],
+ "config": {
+  "architectures": [
+   "Qwen3ForCausalLM"
+  ],
+  "model_type": "qwen3",
+  "tokenizer_config": {
+   "bos_token": "<|endoftext|>",
+   "eos_token": "<|im_end|>",
+   "unk_token": null,
+   "pad_token": "<|pad|>",
+   "chat_template": "{% for message in messages %}{{ '<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n' }}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}"
+  }
+ },
+ "cardData": {
+  "license": "cc-by-nc-4.0",
+  "language": [
+   "en"
+  ],
+  "library_name": "transformers",
+  "pipeline_tag": "text-generation",
+  "tags": [
+   "small",
+   "tiny",
+   "efficient",
+   "qwen3",
+   "chat",
+   "instruct",
+   "gguf",
+   "ollama",
+   "from-scratch"
+  ],
+  "datasets": [
+   "karpathy/climbmix-400b-shuffle",
+   "HuggingFaceTB/smol-smoltalk",
+   "openai/gsm8k",
+   "google-research-datasets/nq_open"
+  ],
+  "model-index": [
+   {
+    "name": "Sagheer-100M-Instruct",
+    "results": [
+     {
+      "task": {
+       "type": "text-generation",
+       "name": "Text Generation"
+      },
+      "dataset": {
+       "name": "HellaSwag (0-shot)",
+       "type": "Rowan/hellaswag",
+       "split": "validation"
+      },
+      "metrics": [
+       {
+        "type": "acc_norm",
+        "value": 36.51,
+        "name": "normalized accuracy",
+        "verified": false
+       }
+      ],
+      "source": {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+      }
+     },
+     {
+      "task": {
+       "type": "text-generation",
+       "name": "Text Generation"
+      },
+      "dataset": {
+       "name": "ARC-Easy (0-shot)",
+       "type": "allenai/ai2_arc",
+       "split": "test"
+      },
+      "metrics": [
+       {
+        "type": "acc",
+        "value": 56.06,
+        "name": "accuracy",
+        "verified": false
+       }
+      ],
+      "source": {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+      }
+     },
+     {
+      "task": {
+       "type": "text-generation",
+       "name": "Text Generation"
+      },
+      "dataset": {
+       "name": "ARC-Challenge (0-shot)",
+       "type": "allenai/ai2_arc",
+       "split": "test"
+      },
+      "metrics": [
+       {
+        "type": "acc_norm",
+        "value": 28.58,
+        "name": "normalized accuracy",
+        "verified": false
+       }
+      ],
+      "source": {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+      }
+     },
+     {
+      "task": {
+       "type": "text-generation",
+       "name": "Text Generation"
+      },
+      "dataset": {
+       "name": "PIQA (0-shot)",
+       "type": "baber/piqa",
+       "split": "validation"
+      },
+      "metrics": [
+       {
+        "type": "acc",
+        "value": 66.97,
+        "name": "accuracy",
+        "verified": false
+       }
+      ],
+      "source": {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+      }
+     },
+     {
+      "task": {
+       "type": "text-generation",
+       "name": "Text Generation"
+      },
+      "dataset": {
+       "name": "WinoGrande (0-shot)",
+       "type": "allenai/winogrande",
+       "split": "validation"
+      },
+      "metrics": [
+       {
+        "type": "acc",
+        "value": 51.38,
+        "name": "accuracy",
+        "verified": false
+       }
+      ],
+      "source": {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+      }
+     },
+     {
+      "task": {
+       "type": "text-generation",
+       "name": "Text Generation"
+      },
+      "dataset": {
+       "name": "OpenBookQA (0-shot)",
+       "type": "allenai/openbookqa",
+       "split": "test"
+      },
+      "metrics": [
+       {
+        "type": "acc_norm",
+        "value": 28.6,
+        "name": "normalized accuracy",
+        "verified": false
+       }
+      ],
+      "source": {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+      }
+     },
+     {
+      "task": {
+       "type": "text-generation",
+       "name": "Text Generation"
+      },
+      "dataset": {
+       "name": "SciQ (0-shot)",
+       "type": "allenai/sciq",
+       "split": "test"
+      },
+      "metrics": [
+       {
+        "type": "acc",
+        "value": 80.9,
+        "name": "accuracy",
+        "verified": false
+       }
+      ],
+      "source": {
+       "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+       "name": "lm-evaluation-harness 0.4.13 (run by SagheerLabs)"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "transformersInfo": {
+  "auto_model": "AutoModelForCausalLM",
+  "pipeline_tag": "text-generation",
+  "processor": "AutoTokenizer"
+ },
+ "gguf": {
+  "total": 99857728,
+  "architecture": "qwen3",
+  "context_length": 1024,
+  "chat_template": "{% for message in messages %}{{ '<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n' }}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+  "bos_token": "<|endoftext|>",
+  "eos_token": "<|im_end|>",
+  "totalFileSize": 200927040
+ },
+ "siblings": [
+  {
+   "rfilename": ".gitattributes",
+   "blobId": "4e58089bdbf505ed2e61c798466b911ba63deb39",
+   "size": 1827
+  },
+  {
+   "rfilename": "LICENSE",
+   "blobId": "46df05cc8eced1903d8d19ebc7286d1e887b85bb",
+   "size": 19853
+  },
+  {
+   "rfilename": "Modelfile",
+   "blobId": "bfa8560fa8e24490337e0ab7ff6621aef3da2614",
+   "size": 309
+  },
+  {
+   "rfilename": "README.md",
+   "blobId": "1df77f523dc9ee1621ddc43732ee75acd252cbd8",
+   "size": 15094
+  },
+  {
+   "rfilename": "Sagheer-100M-Instruct-F16.gguf",
+   "blobId": "05f6a98cc904c26c19ea1efab79e8193d0e9349a",
+   "size": 200927040,
+   "lfs": {
+    "sha256": "3b1f37fe96216ddb13cde3bb1298b8938aa05d5d97041a4a63bdc2ecd95cefd4",
+    "size": 200927040,
+    "pointerSize": 134
+   }
+  },
+  {
+   "rfilename": "Sagheer-100M-Instruct-Q8_0.gguf",
+   "blobId": "41f750db0b59444e527e8e0704a8694864096bb8",
+   "size": 107338560,
+   "lfs": {
+    "sha256": "1d2020ec74e728cd0ae23d8ea5e97af90d33b4d86486f7df1db7dcc54057b7a1",
+    "size": 107338560,
+    "pointerSize": 134
+   }
+  },
+  {
+   "rfilename": "assets/average.png",
+   "blobId": "752ec95a264c8a2b1345fc112f212156bc793ab3",
+   "size": 71495
+  },
+  {
+   "rfilename": "assets/banner-plasma.jpg",
+   "blobId": "d25a021e68034ca6072f19215b4cd96ad387ed80",
+   "size": 881173,
+   "lfs": {
+    "sha256": "01f62dc7fcc3b0d3da691118e30b50e9540954db484c8493132055567a3b6e32",
+    "size": 881173,
+    "pointerSize": 131
+   }
+  },
+  {
+   "rfilename": "assets/benchmarks.png",
+   "blobId": "dbb7b5cc3e9ee10cfa36e7102205b3bc96ae7677",
+   "size": 207057,
+   "lfs": {
+    "sha256": "ee5341b5b0d6dc50deed4fa7a273ae6d2fcf2846ba358cd83cb4172b30cecc8b",
+    "size": 207057,
+    "pointerSize": 131
+   }
+  },
+  {
+   "rfilename": "assets/chat.png",
+   "blobId": "290bbf29d40eafe402df673a6a43f58f967baa4c",
+   "size": 85210
+  },
+  {
+   "rfilename": "assets/efficiency.png",
+   "blobId": "b0dfe7a49b4b26130a19db98464db4f1274546a7",
+   "size": 91674
+  },
+  {
+   "rfilename": "config.json",
+   "blobId": "c07e2a10f2a62d38a66b0a41b3ff66d7b667cf35",
+   "size": 672
+  },
+  {
+   "rfilename": "evals/benchmark_scores.json",
+   "blobId": "305f45b33b958da6c74ca2e3ce8ab339176be0a4",
+   "size": 1353
+  },
+  {
+   "rfilename": "evals/chat_test_summary.json",
+   "blobId": "253d1e8cb1e9160f18b9604847f1cbe0d02f8611",
+   "size": 671
+  },
+  {
+   "rfilename": "evals/lm-eval/core_gpt2.json",
+   "blobId": "abbfe191f3d93e91f691031de06b3db47930ebd3",
+   "size": 17476
+  },
+  {
+   "rfilename": "evals/lm-eval/core_gptneo.json",
+   "blobId": "5bc4a8494838a926b22775e81e633d38316cfc05",
+   "size": 17496
+  },
+  {
+   "rfilename": "evals/lm-eval/core_opt.json",
+   "blobId": "85b13605380cd7620adb0a0648f2c40208d551ae",
+   "size": 17394
+  },
+  {
+   "rfilename": "evals/lm-eval/core_pythia.json",
+   "blobId": "799d75e2a0f78caf89c87e31f0d74deb8091bb2b",
+   "size": 17465
+  },
+  {
+   "rfilename": "evals/lm-eval/core_sagheer.json",
+   "blobId": "572d4bed92c9f72e3c6d1b92d1eef824a3d31cc9",
+   "size": 17518
+  },
+  {
+   "rfilename": "evals/lm-eval/core_smollm2.json",
+   "blobId": "4f8cddf15b611dc3c073aada43136dd53084b8aa",
+   "size": 17587
+  },
+  {
+   "rfilename": "evals/lm-eval/core_supra.json",
+   "blobId": "c0d153024875d2295f12ad8724b7110245d9fd42",
+   "size": 17477
+  },
+  {
+   "rfilename": "evals/lm-eval/mmlu_sagheer.json",
+   "blobId": "760c4767fbf333c48706f4992f9be1ba41d70184",
+   "size": 136653
+  },
+  {
+   "rfilename": "evals/lm-eval/mmlu_supra.json",
+   "blobId": "1aede4fc193a037216ee3bee5da36aa5288265f8",
+   "size": 136511
+  },
+  {
+   "rfilename": "generation_config.json",
+   "blobId": "e79897b603343d5ad35e1dbde7a30bac719e4e64",
+   "size": 141
+  },
+  {
+   "rfilename": "model.safetensors",
+   "blobId": "05c7d36a5b562273f47000a7b0bff69334a2a0df",
+   "size": 399459136,
+   "lfs": {
+    "sha256": "c34775f8f3a4a8c7b86499278886ed87953538e7cae6fc4e7a7813680fffe340",
+    "size": 399459136,
+    "pointerSize": 134
+   }
+  },
+  {
+   "rfilename": "params",
+   "blobId": "84deb0e61275eb4788311ccc215aa5dd8f938a2b",
+   "size": 124
+  },
+  {
+   "rfilename": "template",
+   "blobId": "43207ab145c2aeae8b7168fc7ee43984bbee77ae",
+   "size": 102
+  },
+  {
+   "rfilename": "tokenizer.json",
+   "blobId": "4202fc9858231e19f7d7ae9b38e70ba7c0c451c3",
+   "size": 2271702
+  },
+  {
+   "rfilename": "tokenizer_config.json",
+   "blobId": "fea4fc8c097595a5036f01abb5b6fa2710e36efd",
+   "size": 574
+  }
+ ],
+ "spaces": [],
+ "createdAt": "2026-12-08T08:24:40.000Z",
+ "safetensors": {
+  "parameters": {
+   "F32": 99857728
+  },
+  "total": 99857728
+ },
+ "usedStorage": 709581085
+}

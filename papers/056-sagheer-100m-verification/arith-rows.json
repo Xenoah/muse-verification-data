@@ -1,0 +1,452 @@
+[
+ {
+  "q": "What is 74 + 4?",
+  "expected": 78,
+  "got": "74 + 4 = 78.",
+  "parsed": 74,
+  "ok": false,
+  "parsed2": 78,
+  "ok2": true
+ },
+ {
+  "q": "What is 63 + 86?",
+  "expected": 149,
+  "got": "63 + 86 = 149.",
+  "parsed": 63,
+  "ok": false,
+  "parsed2": 149,
+  "ok2": true
+ },
+ {
+  "q": "What is 69 + 41?",
+  "expected": 110,
+  "got": "69 + 41 = 110.",
+  "parsed": 69,
+  "ok": false,
+  "parsed2": 110,
+  "ok2": true
+ },
+ {
+  "q": "What is 72 + 56?",
+  "expected": 128,
+  "got": "72 + 56 = 128.",
+  "parsed": 72,
+  "ok": false,
+  "parsed2": 128,
+  "ok2": true
+ },
+ {
+  "q": "What is 93 + 32?",
+  "expected": 125,
+  "got": "93 + 32 = 125.",
+  "parsed": 93,
+  "ok": false,
+  "parsed2": 125,
+  "ok2": true
+ },
+ {
+  "q": "What is 15 + 50?",
+  "expected": 65,
+  "got": "15 + 50 = 65.",
+  "parsed": 15,
+  "ok": false,
+  "parsed2": 65,
+  "ok2": true
+ },
+ {
+  "q": "What is 82 + 11?",
+  "expected": 93,
+  "got": "82 + 11 = 93.",
+  "parsed": 82,
+  "ok": false,
+  "parsed2": 93,
+  "ok2": true
+ },
+ {
+  "q": "What is 46 + 85?",
+  "expected": 131,
+  "got": "46 + 85 = 131.",
+  "parsed": 46,
+  "ok": false,
+  "parsed2": 131,
+  "ok2": true
+ },
+ {
+  "q": "What is 35 + 76?",
+  "expected": 111,
+  "got": "35 + 76 = 111.",
+  "parsed": 35,
+  "ok": false,
+  "parsed2": 111,
+  "ok2": true
+ },
+ {
+  "q": "What is 29 + 5?",
+  "expected": 34,
+  "got": "29 + 5 = 34.",
+  "parsed": 29,
+  "ok": false,
+  "parsed2": 34,
+  "ok2": true
+ },
+ {
+  "q": "What is 76 + 29?",
+  "expected": 105,
+  "got": "76 + 29 = 105.",
+  "parsed": 76,
+  "ok": false,
+  "parsed2": 105,
+  "ok2": true
+ },
+ {
+  "q": "What is 9 + 77?",
+  "expected": 86,
+  "got": "9 + 77 = 86.",
+  "parsed": 9,
+  "ok": false,
+  "parsed2": 86,
+  "ok2": true
+ },
+ {
+  "q": "What is 74 + 20?",
+  "expected": 94,
+  "got": "74 + 20 = 94.",
+  "parsed": 74,
+  "ok": false,
+  "parsed2": 94,
+  "ok2": true
+ },
+ {
+  "q": "What is 52 + 90?",
+  "expected": 142,
+  "got": "52 + 90 = 142.",
+  "parsed": 52,
+  "ok": false,
+  "parsed2": 142,
+  "ok2": true
+ },
+ {
+  "q": "What is 6 + 22?",
+  "expected": 28,
+  "got": "6 + 22 = 28.",
+  "parsed": 6,
+  "ok": false,
+  "parsed2": 28,
+  "ok2": true
+ },
+ {
+  "q": "What is 52 + 34?",
+  "expected": 86,
+  "got": "52 + 34 = 86.",
+  "parsed": 52,
+  "ok": false,
+  "parsed2": 86,
+  "ok2": true
+ },
+ {
+  "q": "What is 26 + 15?",
+  "expected": 41,
+  "got": "26 + 15 = 41.",
+  "parsed": 26,
+  "ok": false,
+  "parsed2": 41,
+  "ok2": true
+ },
+ {
+  "q": "What is 81 + 28?",
+  "expected": 109,
+  "got": "81 + 28 = 109.",
+  "parsed": 81,
+  "ok": false,
+  "parsed2": 109,
+  "ok2": true
+ },
+ {
+  "q": "What is 74 + 30?",
+  "expected": 104,
+  "got": "74 + 30 = 104.",
+  "parsed": 74,
+  "ok": false,
+  "parsed2": 104,
+  "ok2": true
+ },
+ {
+  "q": "What is 59 + 26?",
+  "expected": 85,
+  "got": "59 + 26 = 85.",
+  "parsed": 59,
+  "ok": false,
+  "parsed2": 85,
+  "ok2": true
+ },
+ {
+  "q": "What is 60 - 19?",
+  "expected": 41,
+  "got": "60 - 19 = 41.",
+  "parsed": 60,
+  "ok": false,
+  "parsed2": 41,
+  "ok2": true
+ },
+ {
+  "q": "What is 96 - 11?",
+  "expected": 85,
+  "got": "96 - 11 = 84.",
+  "parsed": 96,
+  "ok": false,
+  "parsed2": 84,
+  "ok2": false
+ },
+ {
+  "q": "What is 70 - 38?",
+  "expected": 32,
+  "got": "70 - 38 = 32.",
+  "parsed": 70,
+  "ok": false,
+  "parsed2": 32,
+  "ok2": true
+ },
+ {
+  "q": "What is 97 - 26?",
+  "expected": 71,
+  "got": "97 - 26 = 71.",
+  "parsed": 97,
+  "ok": false,
+  "parsed2": 71,
+  "ok2": true
+ },
+ {
+  "q": "What is 35 - 25?",
+  "expected": 10,
+  "got": "35 - 25 = 10.",
+  "parsed": 35,
+  "ok": false,
+  "parsed2": 10,
+  "ok2": true
+ },
+ {
+  "q": "What is 73 - 28?",
+  "expected": 45,
+  "got": "73 - 28 = 45.",
+  "parsed": 73,
+  "ok": false,
+  "parsed2": 45,
+  "ok2": true
+ },
+ {
+  "q": "What is 97 - 74?",
+  "expected": 23,
+  "got": "97 - 74 = 21.",
+  "parsed": 97,
+  "ok": false,
+  "parsed2": 21,
+  "ok2": false
+ },
+ {
+  "q": "What is 92 - 49?",
+  "expected": 43,
+  "got": "92 - 49 = 43.",
+  "parsed": 92,
+  "ok": false,
+  "parsed2": 43,
+  "ok2": true
+ },
+ {
+  "q": "What is 87 - 11?",
+  "expected": 76,
+  "got": "87 - 11 = 76.",
+  "parsed": 87,
+  "ok": false,
+  "parsed2": 76,
+  "ok2": true
+ },
+ {
+  "q": "What is 97 - 7?",
+  "expected": 90,
+  "got": "97 - 7 = 91.",
+  "parsed": 97,
+  "ok": false,
+  "parsed2": 91,
+  "ok2": false
+ },
+ {
+  "q": "What is 14 x 3?",
+  "expected": 42,
+  "got": "14 x 3 = 42.",
+  "parsed": 14,
+  "ok": false,
+  "parsed2": 42,
+  "ok2": true
+ },
+ {
+  "q": "What is 3 x 11?",
+  "expected": 33,
+  "got": "3 x 11 = 33.",
+  "parsed": 3,
+  "ok": false,
+  "parsed2": 33,
+  "ok2": true
+ },
+ {
+  "q": "What is 6 x 12?",
+  "expected": 72,
+  "got": "6 x 12 = 72.",
+  "parsed": 6,
+  "ok": false,
+  "parsed2": 72,
+  "ok2": true
+ },
+ {
+  "q": "What is 18 x 9?",
+  "expected": 162,
+  "got": "18 x 9 = 172.",
+  "parsed": 18,
+  "ok": false,
+  "parsed2": 172,
+  "ok2": false
+ },
+ {
+  "q": "What is 14 x 10?",
+  "expected": 140,
+  "got": "14 x 10 = 140.",
+  "parsed": 14,
+  "ok": false,
+  "parsed2": 140,
+  "ok2": true
+ },
+ {
+  "q": "What is 14 x 6?",
+  "expected": 84,
+  "got": "14 x 6 = 84.",
+  "parsed": 14,
+  "ok": false,
+  "parsed2": 84,
+  "ok2": true
+ },
+ {
+  "q": "What is 19 x 10?",
+  "expected": 190,
+  "got": "19 x 10 = 190.",
+  "parsed": 19,
+  "ok": false,
+  "parsed2": 190,
+  "ok2": true
+ },
+ {
+  "q": "What is 18 x 3?",
+  "expected": 54,
+  "got": "18 x 3 = 54.",
+  "parsed": 18,
+  "ok": false,
+  "parsed2": 54,
+  "ok2": true
+ },
+ {
+  "q": "What is 9 x 5?",
+  "expected": 45,
+  "got": "9 x 5 = 45.",
+  "parsed": 9,
+  "ok": false,
+  "parsed2": 45,
+  "ok2": true
+ },
+ {
+  "q": "What is 13 x 10?",
+  "expected": 130,
+  "got": "13 x 10 = 130.",
+  "parsed": 13,
+  "ok": false,
+  "parsed2": 130,
+  "ok2": true
+ },
+ {
+  "q": "What is 7 x 3?",
+  "expected": 21,
+  "got": "7 x 3 = 21.",
+  "parsed": 7,
+  "ok": false,
+  "parsed2": 21,
+  "ok2": true
+ },
+ {
+  "q": "What is 9 x 7?",
+  "expected": 63,
+  "got": "9 x 7 = 63.",
+  "parsed": 9,
+  "ok": false,
+  "parsed2": 63,
+  "ok2": true
+ },
+ {
+  "q": "What is 7 x 12?",
+  "expected": 84,
+  "got": "7 x 12 = 84.",
+  "parsed": 7,
+  "ok": false,
+  "parsed2": 84,
+  "ok2": true
+ },
+ {
+  "q": "What is 11 x 10?",
+  "expected": 110,
+  "got": "11 x 10 = 110.",
+  "parsed": 11,
+  "ok": false,
+  "parsed2": 110,
+  "ok2": true
+ },
+ {
+  "q": "What is 3 x 5?",
+  "expected": 15,
+  "got": "3 x 5 = 15.",
+  "parsed": 3,
+  "ok": false,
+  "parsed2": 15,
+  "ok2": true
+ },
+ {
+  "q": "What is 36 / 3?",
+  "expected": 12,
+  "got": "36 / 3 = 12.",
+  "parsed": 36,
+  "ok": false,
+  "parsed2": 12,
+  "ok2": true
+ },
+ {
+  "q": "What is 77 / 7?",
+  "expected": 11,
+  "got": "77 / 7 = 11.",
+  "parsed": 77,
+  "ok": false,
+  "parsed2": 11,
+  "ok2": true
+ },
+ {
+  "q": "What is 75 / 5?",
+  "expected": 15,
+  "got": "75 / 5 = 15.",
+  "parsed": 75,
+  "ok": false,
+  "parsed2": 15,
+  "ok2": true
+ },
+ {
+  "q": "What is 44 / 11?",
+  "expected": 4,
+  "got": "44 / 11 = 4.",
+  "parsed": 44,
+  "ok": false,
+  "parsed2": 4,
+  "ok2": true
+ },
+ {
+  "q": "What is 36 / 3?",
+  "expected": 12,
+  "got": "36 / 3 = 12.",
+  "parsed": 36,
+  "ok": false,
+  "parsed2": 12,
+  "ok2": true
+ }
+]

@@ -1,0 +1,24 @@
+supra model_args: {'pretrained': 'SupraLabs/Supra2-100M-Instruct', 'dtype': 'float32'}
+  HellaSwag raw=35.8893 scores_json=35.8893 diff=-0.0000
+  ARC-Easy raw=51.3889 scores_json=51.3889 diff=-0.0000
+  ARC-Challenge raw=24.7440 scores_json=24.7440 diff=0.0000
+  PIQA raw=64.3090 scores_json=64.3090 diff=0.0000
+  WinoGrande raw=50.5130 scores_json=50.5130 diff=0.0000
+  OpenBookQA raw=30.4000 scores_json=30.4000 diff=0.0000
+  SciQ raw=77.7000 scores_json=77.7000 diff=0.0000
+gpt2 model_args: {'pretrained': 'openai-community/gpt2', 'dtype': 'float32'}
+  HellaSwag raw=31.1392 scores_json=31.1392 diff=0.0000
+  ARC-Easy raw=43.8131 scores_json=43.8131 diff=0.0000
+  ARC-Challenge raw=22.6962 scores_json=22.6962 diff=0.0000
+  PIQA raw=62.8945 scores_json=62.8945 diff=-0.0000
+  WinoGrande raw=51.6180 scores_json=51.6180 diff=-0.0000
+  OpenBookQA raw=27.2000 scores_json=27.2000 diff=0.0000
+  SciQ raw=75.2000 scores_json=75.2000 diff=0.0000
+smollm2 model_args: {'pretrained': 'HuggingFaceTB/SmolLM2-135M-Instruct', 'dtype': 'float32'}
+  HellaSwag raw=42.8998 scores_json=42.8998 diff=0.0000
+  ARC-Easy raw=53.9983 scores_json=53.9983 diff=0.0000
+  ARC-Challenge raw=27.7304 scores_json=27.7304 diff=-0.0000
+  PIQA raw=66.7029 scores_json=66.7029 diff=0.0000
+  WinoGrande raw=51.0655 scores_json=51.0655 diff=0.0000
+  OpenBookQA raw=33.2000 scores_json=33.2000 diff=0.0000
+  SciQ raw=81.8000 scores_json=81.8000 diff=0.0000

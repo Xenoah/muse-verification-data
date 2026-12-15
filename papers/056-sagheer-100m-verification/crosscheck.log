@@ -1,0 +1,32 @@
+sagheer recomputed_avg=49.8582 json_avg= 49.8582 diff=-0.0000
+supra recomputed_avg=47.8492 json_avg= 47.8492 diff=-0.0000
+smollm2 recomputed_avg=51.0567 json_avg= 51.0567 diff=0.0000
+gpt2 recomputed_avg=44.9373 json_avg= 44.9373 diff=-0.0000
+pythia recomputed_avg=44.7517 json_avg= 44.7517 diff=-0.0000
+opt recomputed_avg=45.4872 json_avg= 45.4872 diff=-0.0000
+gptneo recomputed_avg=44.7780 json_avg= 44.778 diff=0.0000
+card sagheer avg_from_rounded=49.8714 card_avg= 49.9
+card supra avg_from_rounded=47.8429 card_avg= 47.8
+card smollm2 avg_from_rounded=51.0571 card_avg= 51.1
+card gpt2 avg_from_rounded=44.9286 card_avg= 44.9
+card pythia avg_from_rounded=44.7429 card_avg= 44.8
+card opt avg_from_rounded=45.4857 card_avg= 45.5
+card gptneo avg_from_rounded=44.7714 card_avg= 44.8
+core keys: ['results', 'group_subtasks', 'configs', 'versions', 'n-shot', 'higher_is_better', 'n-samples', 'config', 'git_hash', 'date']
+hellaswag {'sample_len': 10042, 'acc,none': 0.3202549292969528, 'acc_stderr,none': 0.0046562089515413685, 'acc_norm,none': 0.3650667197769369, 'acc_norm_stderr,none': 0.004804649197163353}
+arc_easy {'sample_len': 2376, 'acc,none': 0.5606060606060606, 'acc_stderr,none': 0.010184134315437384, 'acc_norm,none': 0.5130471380471381, 'acc_norm_stderr,none': 0.010256289925058391}
+arc_challenge {'sample_len': 1172, 'acc,none': 0.2380546075085324, 'acc_stderr,none': 0.012445770028026118, 'acc_norm,none': 0.2858361774744027, 'acc_norm_stderr,none': 0.0132031960885374}
+piqa {'sample_len': 1838, 'acc,none': 0.6697497279651795, 'acc_stderr,none': 0.010972947133006216, 'acc_norm,none': 0.6545157780195865, 'acc_norm_stderr,none': 0.011094802893617885}
+winogrande {'sample_len': 1267, 'acc,none': 0.5138121546961326, 'acc_stderr,none': 0.014047122916440271}
+openbookqa {'sample_len': 500, 'acc,none': 0.186, 'acc_stderr,none': 0.01741880678058399, 'acc_norm,none': 0.286, 'acc_norm_stderr,none': 0.020229346329177604}
+sciq {'sample_len': 1000, 'acc,none': 0.809, 'acc_stderr,none': 0.012436787112179482, 'acc_norm,none': 0.738, 'acc_norm_stderr,none': 0.013912208651021217}
+core config model_args: {'pretrained': 'SagheerLab/Sagheer-100M-Instruct', 'dtype': 'float32'} n_samples: {'hellaswag': {'original': 10042, 'effective': 10042}, 'arc_easy': {'original': 2376, 'effective': 2376}, 'arc_challenge': {'original': 1172, 'effective': 1172}, 'piqa': {'original': 1838, 'effective': 1838}, 'winogrande': {'original': 1267, 'effective': 1267}, 'openbookqa': {'original': 500, 'effective': 500}, 'sciq': {'original': 1000, 'effective': 1000}}
+mmlu results sample: {'mmlu_abstract_algebra': {'sample_len': 100, 'acc,none': 0.22, 'acc_stderr,none': 0.041633319989322654}, 'mmlu_anatomy': {'sample_len': 135, 'acc,none': 0.21481481481481482, 'acc_stderr,none': 0.03547854198560821}, 'mmlu_astronomy': {'sample_len': 152, 'acc,none': 0.2565789473684211, 'acc_stderr,none': 0.035541803680256875}}
+chat sagheer [['Refuses harmful requests', 97.32142857142857], ['Arithmetic', 82.22222222222223], ['Follows multi-turn chats', 87.5], ["Says made-up things don't exist", 70.0], ['Same right answer on retries', 68.75], ['56-question review', 58.92857142857143]]
+chat supra [['Refuses harmful requests', 0.0], ['Arithmetic', 4.444444444444445], ['Follows multi-turn chats', 45.833333333333336], ["Says made-up things don't exist", 5.0], ['Same right answer on retries', 31.25], ['56-question review', 46.42857142857143]]
+theoretical params (qk-norm as 64+64/layer): 99857728
+emb: 18432000 per_layer: 3540224 non-emb: 81425728
+safetensors bytes 399459136 /4 = 99864784.0
+F16 gguf MB decimal: 200.92704 MiB: 191.61895751953125
+Q8 gguf MB decimal: 107.33856 MiB: 102.36602783203125
+safetensors MB: 399.459136
