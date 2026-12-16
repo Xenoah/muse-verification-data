@@ -1,0 +1,8 @@
+error while handling argument "-f": error: failed to open file 'tinystories-validation-sample.txt'
+
+
+usage:
+-f,    --file FNAME                     a file containing the prompt (default: none)
+
+
+to show complete usage, run with -h

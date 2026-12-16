@@ -1,0 +1,13 @@
+0.00.075.077 W load: control-looking token:      7 '<|end|>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.076.793 W load: control-looking token:      3 '<|endoftext|>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.00.203.955 I cmn          init: llama threadpool init, n_threads = 4
+0.00.213.803 W llama_perplexity: model was trained on only 512 context tokens (2048 specified)
+0.00.213.815 I 
+0.00.213.954 I system_info: n_threads = 4 (n_threads_batch = 4) / 4 | CPU : SSE3 = 1 | SSSE3 = 1 | AVX = 1 | AVX2 = 1 | F16C = 1 | FMA = 1 | BMI2 = 1 | AVX512 = 1 | AVX512_VBMI = 1 | AVX512_VNNI = 1 | AVX512_BF16 = 1 | LLAMAFILE = 1 | OPENMP = 1 | REPACK = 1 | 
+0.00.213.976 I perplexity: tokenizing the input ..
+0.00.287.714 I perplexity: tokenization took 73.718 ms
+0.00.287.758 I perplexity: calculating perplexity over 33 chunks, n_ctx=512, batch_size=2048, n_seq=4
+0.11.510.755 I perplexity: 11.22 seconds per pass - ETA 1.53 minutes
+[1]7894.7742,[2]6751.8009,[3]6239.2508,[4]6584.3600,[5]6491.1581,[6]6339.0534,[7]6341.5499,[8]6248.7348,[9]6096.6013,[10]6076.5151,[11]5919.8811,[12]5787.1163,[13]5712.6862,[14]5727.1506,[15]5879.2795,[16]5859.5311,[17]5802.8997,[18]5872.8921,[19]5835.4803,[20]5938.8156,[21]5968.5735,[22]5951.9875,[23]6002.5583,[24]5964.2883,[25]5874.3049,[26]5954.7255,[27]5933.3503,[28]5948.6225,[29]6000.5398,[30]5949.5446,[31]5911.5833,[32]5866.7110,[33]5860.2385,
+3.48.792.874 I Final estimate: PPL = 5860.2385 +/- 135.32171
+

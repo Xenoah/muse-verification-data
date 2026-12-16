@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/128 [00:00<?, ?it/s]Loading weights:  35%|███▌      | 45/128 [00:00<00:00, 384.49it/s]Loading weights:  66%|██████▌   | 84/128 [00:00<00:00, 117.60it/s]Loading weights:  82%|████████▏ | 105/128 [00:00<00:00, 107.52it/s]Loading weights: 100%|██████████| 128/128 [00:00<00:00, 132.69it/s]
+prompt ids: [[439, 447, 268, 410]] ['▁Once', '▁upon', '▁a', '▁time']
+GREEDY ORIGINAL:
+Once upon a time, there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big, red ball in her yard. Lily was very happy and wanted to play with the ball. Lily kicked the ball and it went far away. She ran to get it and saw a big tree. Under the tree, she found a small, green plant. It was a mint plant. Lily picked some mint leaves and smelled them. They were very nice. Lily took the mint leaves home and showed her mom. Her mom was grateful and said, "Thank you, Lily! We can use these mint leaves to make a yummy drink." They made a sweet drink and shared it with the whole family. Everyone loved the drink and they all said, "Thank you, Lily!"<|endoftext|>
+next-token cand: 8160 , 16.447
+next-token cand: 413 ▁there 13.869
+next-token cand: 325 ▁in 9.568
+next-token cand: 268 ▁a 8.617
+next-token cand: 1072 ▁two 7.106

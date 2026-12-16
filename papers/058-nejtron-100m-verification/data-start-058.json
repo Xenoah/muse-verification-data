@@ -1,0 +1,272 @@
+{
+ "Nejtron-100M-Base-F16.gguf": {
+  "data_start": 199840,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 16.0034,
+  "card_bpw": 16.0,
+  "match": true,
+  "src": "models/Nejtron-100M-Base-F16.gguf"
+ },
+ "Nejtron-100M-Base-Q8_0.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 8.505,
+  "card_bpw": 8.5,
+  "match": true,
+  "src": "models/Nejtron-100M-Base-Q8_0.gguf"
+ },
+ "Nejtron-100M-Base-Q6_K.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 6.5679,
+  "card_bpw": 6.6,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q6_K.gguf"
+ },
+ "Nejtron-100M-Base-Q5_K_M.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 5.6998,
+  "card_bpw": 5.7,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q5_K_M.gguf"
+ },
+ "Nejtron-100M-Base-Q5_K_S.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 5.569,
+  "card_bpw": 5.6,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q5_K_S.gguf"
+ },
+ "Nejtron-100M-Base-Q5_1.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 6.0391,
+  "card_bpw": 6.0,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q5_1.gguf"
+ },
+ "Nejtron-100M-Base-Q5_0.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 5.5765,
+  "card_bpw": 5.6,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q5_0.gguf"
+ },
+ "Nejtron-100M-Base-Q4_K_M.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 4.8828,
+  "card_bpw": 4.9,
+  "match": true,
+  "src": "models/Nejtron-100M-Base-Q4_K_M.gguf"
+ },
+ "Nejtron-100M-Base-Q4_K_S.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 4.6662,
+  "card_bpw": 4.7,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q4_K_S.gguf"
+ },
+ "Nejtron-100M-Base-Q4_1.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 5.099,
+  "card_bpw": 5.1,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q4_1.gguf"
+ },
+ "Nejtron-100M-Base-Q4_0.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 4.6364,
+  "card_bpw": 4.6,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q4_0.gguf"
+ },
+ "Nejtron-100M-Base-IQ4_NL.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 4.6289,
+  "card_bpw": 4.6,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-IQ4_NL.gguf"
+ },
+ "Nejtron-100M-Base-IQ4_XS.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 4.3939,
+  "card_bpw": 4.4,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-IQ4_XS.gguf"
+ },
+ "Nejtron-100M-Base-Q3_K_L.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 4.3841,
+  "card_bpw": 4.4,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q3_K_L.gguf"
+ },
+ "Nejtron-100M-Base-Q3_K_M.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 4.0297,
+  "card_bpw": 4.0,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q3_K_M.gguf"
+ },
+ "Nejtron-100M-Base-Q3_K_S.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 3.6301,
+  "card_bpw": 3.6,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q3_K_S.gguf"
+ },
+ "Nejtron-100M-Base-IQ3_M.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 3.8124,
+  "card_bpw": 3.8,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-IQ3_M.gguf"
+ },
+ "Nejtron-100M-Base-IQ3_S.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 3.6301,
+  "card_bpw": 3.6,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-IQ3_S.gguf"
+ },
+ "Nejtron-100M-Base-IQ3_XS.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 3.4482,
+  "card_bpw": 3.4,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-IQ3_XS.gguf"
+ },
+ "Nejtron-100M-Base-IQ3_XXS.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 3.1651,
+  "card_bpw": 3.2,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-IQ3_XXS.gguf"
+ },
+ "Nejtron-100M-Base-Q2_K.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 3.1633,
+  "card_bpw": 3.2,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q2_K.gguf"
+ },
+ "Nejtron-100M-Base-Q2_K_S.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 2.8942,
+  "card_bpw": 2.9,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q2_K_S.gguf"
+ },
+ "Nejtron-100M-Base-Q2_0.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 2.5137,
+  "card_bpw": 2.5,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-Q2_0.gguf"
+ },
+ "Nejtron-100M-Base-IQ2_M.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 2.8942,
+  "card_bpw": 2.9,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-IQ2_M.gguf"
+ },
+ "Nejtron-100M-Base-IQ2_S.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 2.7021,
+  "card_bpw": 2.7,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-IQ2_S.gguf"
+ },
+ "Nejtron-100M-Base-IQ2_XS.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 2.5382,
+  "card_bpw": 2.5,
+  "match": true,
+  "src": "headers/Nejtron-100M-Base-IQ2_XS.gguf"
+ },
+ "Nejtron-100M-Base-IQ2_XXS.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 2.3265,
+  "card_bpw": 2.3,
+  "match": true,
+  "src": "models/Nejtron-100M-Base-IQ2_XXS.gguf"
+ },
+ "Nejtron-100M-Base-IQ1_M.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 2.0863,
+  "card_bpw": 2.1,
+  "match": true,
+  "src": "models/Nejtron-100M-Base-IQ1_M.gguf"
+ },
+ "Nejtron-100M-Base-IQ1_S.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 1.9422,
+  "card_bpw": 1.9,
+  "match": true,
+  "src": "models/Nejtron-100M-Base-IQ1_S.gguf"
+ },
+ "Nejtron-100M-Base-Q1_0.gguf": {
+  "data_start": 200064,
+  "total": 105404160,
+  "n_tensors": 128,
+  "bpw_tensor": 1.4561,
+  "card_bpw": 1.5,
+  "match": true,
+  "src": "models/Nejtron-100M-Base-Q1_0.gguf"
+ }
+}

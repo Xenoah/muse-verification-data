@@ -1,0 +1,31 @@
+tensors: 128 total_elems: 105404160
+types: {'F16': 99, 'F32': 29}
+general.architecture = llama
+general.basename = nejtron
+general.file_type = 1
+general.finetune = base
+general.name = Nejtron 100M Base
+general.quantization_version = 2
+general.size_label = 100M
+general.type = model
+llama.attention.head_count = 12
+llama.attention.head_count_kv = 12
+llama.attention.key_length = 64
+llama.attention.layer_norm_rms_epsilon = 9.999999974752427e-07
+llama.attention.value_length = 64
+llama.block_count = 14
+llama.context_length = 512
+llama.embedding_length = 768
+llama.feed_forward_length = 2048
+llama.rope.dimension_count = 64
+llama.rope.freq_base = 10000.0
+llama.vocab_size = 8192
+tokenizer.ggml.add_bos_token = 0
+tokenizer.ggml.add_eos_token = 0
+tokenizer.ggml.bos_token_id = 1
+tokenizer.ggml.eos_token_id = 3
+tokenizer.ggml.model = llama
+tokenizer.ggml.pre = default
+tokenizer.ggml.scores = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+tokenizer.ggml.token_type = [2, 3, 3, 1, 1, 1, 1, 1, 1, 1, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6
+tokenizer.ggml.tokens = ['<unk>', '<s>', '</s>', '<|endoftext|>', '<|system|>', '<|user|>', '<|assistant|>', '<|end|>', '<|tool_call|>', '<|tool_result|>', '<0x00>', '<0x01>', '<0x02>', '<0x03>', '<0x04>', '<0x05>', '<0x06>'

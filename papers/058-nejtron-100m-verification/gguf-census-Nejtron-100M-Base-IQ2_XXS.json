@@ -1,0 +1,1435 @@
+{
+ "file": "models/Nejtron-100M-Base-IQ2_XXS.gguf",
+ "version": 3,
+ "n_tensors_declared": 128,
+ "n_kv": 33,
+ "metadata": {
+  "general.architecture": "llama",
+  "general.type": "model",
+  "general.name": "Nejtron 100M Base",
+  "general.finetune": "base",
+  "general.basename": "nejtron",
+  "general.size_label": "100M",
+  "llama.block_count": 14,
+  "llama.context_length": 512,
+  "llama.embedding_length": 768,
+  "llama.feed_forward_length": 2048,
+  "llama.attention.head_count": 12,
+  "llama.attention.head_count_kv": 12,
+  "llama.rope.freq_base": 10000.0,
+  "llama.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+  "llama.attention.key_length": 64,
+  "llama.attention.value_length": 64,
+  "llama.vocab_size": 8192,
+  "llama.rope.dimension_count": 64,
+  "tokenizer.ggml.model": "llama",
+  "tokenizer.ggml.pre": "default",
+  "tokenizer.ggml.tokens": "['<unk>', '<s>', '</s>', '<|endoftext|>', '<|system|>', '<|user|>', '<|assistant|>', '<|end|>', '<|tool_call|>', '<|tool_result|>', '<0x00>', '<0x01>', '<0x02>', '<0x03>', '<0x04>', '<0x05>', '<0x06>', '<0x07>', '<0x08>', '<0x09>', '<0x0A>', '<0x0B>', '<0x0C>', '<0x0D>', '<0x0E>', '<0x0F>', '<0x10>', '<0x11>', '<0x12>', '<0x13>', '<0x14>', '<0x15>', '<0x16>', '<0x17>', '<0x18>', '<0x19>', '<0x1A>', '<0x1B>', '<0x1C>', '<0x1D>', '<0x1E>', '<0x1F>', '<0x20>', '<0x21>', '<0x22>', '<0x23>', '<0x24>'",
+  "tokenizer.ggml.scores": "[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,",
+  "tokenizer.ggml.token_type": "[2, 3, 3, 1, 1, 1, 1, 1, 1, 1, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6",
+  "tokenizer.ggml.bos_token_id": 1,
+  "tokenizer.ggml.eos_token_id": 3,
+  "tokenizer.ggml.add_bos_token": 0,
+  "tokenizer.ggml.add_eos_token": 0,
+  "general.quantization_version": 2,
+  "general.file_type": 19,
+  "quantize.imatrix.file": "Nejtron-100M-Base.imatrix.gguf",
+  "quantize.imatrix.dataset": "calibration.txt",
+  "quantize.imatrix.entries_count": 98,
+  "quantize.imatrix.chunks_count": 300
+ },
+ "total_tensor_elements": 105404160,
+ "tensor_type_counts": {
+  "F32": 29,
+  "Q5_K": 1,
+  "IQ2_XXS": 83,
+  "Q2_K": 15
+ },
+ "tensor_type_elements": {
+  "F32": 22272,
+  "Q5_K": 6291456,
+  "IQ2_XXS": 89260032,
+  "Q2_K": 9830400
+ },
+ "tensors": [
+  {
+   "name": "output_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 0
+  },
+  {
+   "name": "token_embd.weight",
+   "dims": [
+    768,
+    8192
+   ],
+   "type": "Q5_K",
+   "type_id": 13,
+   "elems": 6291456,
+   "offset": 3072
+  },
+  {
+   "name": "blk.0.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 4328448
+  },
+  {
+   "name": "blk.0.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 4480512
+  },
+  {
+   "name": "blk.0.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 4483584
+  },
+  {
+   "name": "blk.0.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 4635648
+  },
+  {
+   "name": "blk.0.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 4787712
+  },
+  {
+   "name": "blk.0.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 1572864,
+   "offset": 4981248
+  },
+  {
+   "name": "blk.0.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 5497344
+  },
+  {
+   "name": "blk.0.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 5902848
+  },
+  {
+   "name": "blk.0.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 5905920
+  },
+  {
+   "name": "blk.1.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 6311424
+  },
+  {
+   "name": "blk.1.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 6463488
+  },
+  {
+   "name": "blk.1.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 6466560
+  },
+  {
+   "name": "blk.1.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 6618624
+  },
+  {
+   "name": "blk.1.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 6770688
+  },
+  {
+   "name": "blk.1.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 6964224
+  },
+  {
+   "name": "blk.1.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 7369728
+  },
+  {
+   "name": "blk.1.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 7775232
+  },
+  {
+   "name": "blk.1.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 7778304
+  },
+  {
+   "name": "blk.2.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 8183808
+  },
+  {
+   "name": "blk.2.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 8335872
+  },
+  {
+   "name": "blk.2.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 8338944
+  },
+  {
+   "name": "blk.2.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 8491008
+  },
+  {
+   "name": "blk.2.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 8643072
+  },
+  {
+   "name": "blk.2.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 8836608
+  },
+  {
+   "name": "blk.2.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 9242112
+  },
+  {
+   "name": "blk.2.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 9647616
+  },
+  {
+   "name": "blk.2.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 9650688
+  },
+  {
+   "name": "blk.3.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 10056192
+  },
+  {
+   "name": "blk.3.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 10208256
+  },
+  {
+   "name": "blk.3.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 10211328
+  },
+  {
+   "name": "blk.3.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 10363392
+  },
+  {
+   "name": "blk.3.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 10515456
+  },
+  {
+   "name": "blk.3.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 10708992
+  },
+  {
+   "name": "blk.3.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 11114496
+  },
+  {
+   "name": "blk.3.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 11520000
+  },
+  {
+   "name": "blk.3.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 11523072
+  },
+  {
+   "name": "blk.4.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 11928576
+  },
+  {
+   "name": "blk.4.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 12080640
+  },
+  {
+   "name": "blk.4.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 12083712
+  },
+  {
+   "name": "blk.4.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 12235776
+  },
+  {
+   "name": "blk.4.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 12387840
+  },
+  {
+   "name": "blk.4.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 12581376
+  },
+  {
+   "name": "blk.4.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 12986880
+  },
+  {
+   "name": "blk.4.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 13392384
+  },
+  {
+   "name": "blk.4.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 13395456
+  },
+  {
+   "name": "blk.5.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 13800960
+  },
+  {
+   "name": "blk.5.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 13953024
+  },
+  {
+   "name": "blk.5.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 13956096
+  },
+  {
+   "name": "blk.5.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 14108160
+  },
+  {
+   "name": "blk.5.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 14260224
+  },
+  {
+   "name": "blk.5.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 14453760
+  },
+  {
+   "name": "blk.5.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 14859264
+  },
+  {
+   "name": "blk.5.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 15264768
+  },
+  {
+   "name": "blk.5.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 15267840
+  },
+  {
+   "name": "blk.6.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 15673344
+  },
+  {
+   "name": "blk.6.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 15825408
+  },
+  {
+   "name": "blk.6.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 15828480
+  },
+  {
+   "name": "blk.6.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 15980544
+  },
+  {
+   "name": "blk.6.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 16132608
+  },
+  {
+   "name": "blk.6.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 16326144
+  },
+  {
+   "name": "blk.6.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 16731648
+  },
+  {
+   "name": "blk.6.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 17137152
+  },
+  {
+   "name": "blk.6.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 17140224
+  },
+  {
+   "name": "blk.7.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 17545728
+  },
+  {
+   "name": "blk.7.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 17697792
+  },
+  {
+   "name": "blk.7.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 17700864
+  },
+  {
+   "name": "blk.7.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 17852928
+  },
+  {
+   "name": "blk.7.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 18004992
+  },
+  {
+   "name": "blk.7.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 18198528
+  },
+  {
+   "name": "blk.7.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 18604032
+  },
+  {
+   "name": "blk.7.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 19009536
+  },
+  {
+   "name": "blk.7.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 19012608
+  },
+  {
+   "name": "blk.8.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 19418112
+  },
+  {
+   "name": "blk.8.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 19570176
+  },
+  {
+   "name": "blk.8.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 19573248
+  },
+  {
+   "name": "blk.8.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 19725312
+  },
+  {
+   "name": "blk.8.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 19877376
+  },
+  {
+   "name": "blk.8.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 20070912
+  },
+  {
+   "name": "blk.8.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 20476416
+  },
+  {
+   "name": "blk.8.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 20881920
+  },
+  {
+   "name": "blk.8.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 20884992
+  },
+  {
+   "name": "blk.9.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 21290496
+  },
+  {
+   "name": "blk.9.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 21442560
+  },
+  {
+   "name": "blk.9.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 21445632
+  },
+  {
+   "name": "blk.9.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 21597696
+  },
+  {
+   "name": "blk.9.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 21749760
+  },
+  {
+   "name": "blk.9.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 21943296
+  },
+  {
+   "name": "blk.9.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 22348800
+  },
+  {
+   "name": "blk.9.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 22754304
+  },
+  {
+   "name": "blk.9.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 22757376
+  },
+  {
+   "name": "blk.10.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 23162880
+  },
+  {
+   "name": "blk.10.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 23314944
+  },
+  {
+   "name": "blk.10.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 23318016
+  },
+  {
+   "name": "blk.10.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 23470080
+  },
+  {
+   "name": "blk.10.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 23622144
+  },
+  {
+   "name": "blk.10.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 23815680
+  },
+  {
+   "name": "blk.10.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 24221184
+  },
+  {
+   "name": "blk.10.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 24626688
+  },
+  {
+   "name": "blk.10.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 24629760
+  },
+  {
+   "name": "blk.11.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 25035264
+  },
+  {
+   "name": "blk.11.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 25187328
+  },
+  {
+   "name": "blk.11.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 25190400
+  },
+  {
+   "name": "blk.11.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 25342464
+  },
+  {
+   "name": "blk.11.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 25494528
+  },
+  {
+   "name": "blk.11.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 25688064
+  },
+  {
+   "name": "blk.11.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 26093568
+  },
+  {
+   "name": "blk.11.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 26499072
+  },
+  {
+   "name": "blk.11.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 26502144
+  },
+  {
+   "name": "blk.12.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 26907648
+  },
+  {
+   "name": "blk.12.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 27059712
+  },
+  {
+   "name": "blk.12.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 27062784
+  },
+  {
+   "name": "blk.12.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 27214848
+  },
+  {
+   "name": "blk.12.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 27366912
+  },
+  {
+   "name": "blk.12.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 27560448
+  },
+  {
+   "name": "blk.12.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 27965952
+  },
+  {
+   "name": "blk.12.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 28371456
+  },
+  {
+   "name": "blk.12.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 28374528
+  },
+  {
+   "name": "blk.13.attn_k.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 28780032
+  },
+  {
+   "name": "blk.13.attn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 28932096
+  },
+  {
+   "name": "blk.13.attn_output.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 28935168
+  },
+  {
+   "name": "blk.13.attn_q.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 589824,
+   "offset": 29087232
+  },
+  {
+   "name": "blk.13.attn_v.weight",
+   "dims": [
+    768,
+    768
+   ],
+   "type": "Q2_K",
+   "type_id": 10,
+   "elems": 589824,
+   "offset": 29239296
+  },
+  {
+   "name": "blk.13.ffn_down.weight",
+   "dims": [
+    2048,
+    768
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 29432832
+  },
+  {
+   "name": "blk.13.ffn_gate.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 29838336
+  },
+  {
+   "name": "blk.13.ffn_norm.weight",
+   "dims": [
+    768
+   ],
+   "type": "F32",
+   "type_id": 0,
+   "elems": 768,
+   "offset": 30243840
+  },
+  {
+   "name": "blk.13.ffn_up.weight",
+   "dims": [
+    768,
+    2048
+   ],
+   "type": "IQ2_XXS",
+   "type_id": 16,
+   "elems": 1572864,
+   "offset": 30246912
+  }
+ ]
+}

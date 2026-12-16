@@ -1,0 +1,24 @@
+census totals across GGUFs: {105404160}
+size mismatches: 0
+bpw mismatches: [('Nejtron-100M-Base-Q5_1.gguf', '6.0', 6.054), ('Nejtron-100M-Base-Q4_0.gguf', '4.6', 4.652), ('Nejtron-100M-Base-IQ3_XS.gguf', '3.4', 3.463), ('Nejtron-100M-Base-IQ2_XS.gguf', '2.5', 2.553), ('Nejtron-100M-Base-IQ1_S.gguf', '1.9', 1.957)]
+ppl-F16.log ['9.0025']
+ppl-IQ1_S.log ['14.5552']
+ppl-Q1_0.log ['5860.2385']
+ppl-nosep-f16.log ['6.7027']
+ppl-stories3-q8.log ['5.5331']
+ppl-stories3-deperm.log ['150.7099']
+ppl-stories3-f32own.log ['5.5203']
+stories3 IQ1_S ['8.7754']
+stories3 Q1_0 ['5397.3533']
+stories3 Q4_K_M ['5.5789']
+losses: stories3 llama ln(5.5203)= 1.7084  nosep80 ln(6.7027)= 1.9025  sep80 ln(9.0025)= 2.1975
+gaps: stories3 0.512  nosep80 0.62
+gen-greedy-Q1_0.txt 200 0.005 1.0 200
+gen-sample-Q1_0.txt 200 0.03 0.71 142
+gen-greedy-IQ1_S.txt 166 0.392 0.084 1
+gen-sample-IQ1_S.txt 138 0.493 0.051 2
+steps tokens: 2099994624 per param: 19.92 exp(1.004): 2.729 safetensors MB: 421.63084
+bench-f16.json pp 54.83 n_params: 105404160
+bench-f16.json tg 34.06 n_params: 105404160
+bench-q4km.json pp 443.87 n_params: 105404160
+bench-q4km.json tg 91.29 n_params: 105404160

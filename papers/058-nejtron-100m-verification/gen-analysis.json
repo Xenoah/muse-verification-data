@@ -1,0 +1,146 @@
+{
+ "gen-greedy-F16.txt": {
+  "chars": 687,
+  "words": 138,
+  "distinct_ratio": 0.543,
+  "top_word": [
+   "and",
+   8
+  ],
+  "top_share": 0.058,
+  "max_same_word_run": 1,
+  "text": ", there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big, red ball in her yard. Lily was very happy and wanted to play with the ball. Lily kicked the ball and it went far away. She ran to get it and saw a big tree. Under the tree, she found a small, green plant. It was a mint plant. Lily picked some mint leaves and smelled them. They were very nice. Lily took the mint leaves home and showed her mom. Her mom was grateful and said, \"Thank you, Lily! We can use these mint leaves to make a yummy drink.\" They made a sweet drink and shared it with the whole family. Everyone loved the drink and they all said, \"Thank you, Lily!\" [end of text]\n\n\n"
+ },
+ "gen-greedy-IQ1_M.txt": {
+  "chars": 667,
+  "words": 139,
+  "distinct_ratio": 0.46,
+  "top_word": [
+   "to",
+   9
+  ],
+  "top_share": 0.065,
+  "max_same_word_run": 2,
+  "text": ", there was a little girl named Lily. She loved to play with her toys and eat yummy food. One day, she saw a big, red apple on the table. She wanted to eat it, but she was too small to reach it. Lily had a big brother named Tom. She asked Tom to help her get the apple. Tom was very tall and could reach the apple. He tried to reach it, but he was not able to. Tom was sad because he could not help Lily. Lily had an idea. She asked Tom to help her. They worked together to get the apple. Tom was very strong and he could reach the apple. He gave the apple to Lily, and they both were very happy. They ate the yummy apple and played together all day. [end of text]\n\n\n"
+ },
+ "gen-greedy-IQ1_S.txt": {
+  "chars": 771,
+  "words": 166,
+  "distinct_ratio": 0.392,
+  "top_word": [
+   "she",
+   14
+  ],
+  "top_share": 0.084,
+  "max_same_word_run": 1,
+  "text": ", there was a little girl named Lily. She loved to play with her toys and eat yummy food. One day, she saw a big, red apple on the table. She wanted to eat it, but her mom said, \"No, Lily! That apple is spoiled. It has a bad smell.\" Lily did not listen to her mom. She thought the apple looked good. She took a big bite and it tasted bad. She did not like the taste. She wanted to eat the whole apple, but she did not want to eat it. She thought maybe she would not eat it. Then, Lily saw a small bug on the table. The bug was eating the apple. Lily did not want the bug to eat her apple. She tried to shoo the bug away, but it did not move. She was sad. She did not want to eat the apple, but she did not want the bug to eat it. Lily's mom saw her and said, \"Lily, you\n\n"
+ },
+ "gen-greedy-IQ2_XXS.txt": {
+  "chars": 659,
+  "words": 139,
+  "distinct_ratio": 0.496,
+  "top_word": [
+   "to",
+   9
+  ],
+  "top_share": 0.065,
+  "max_same_word_run": 1,
+  "text": ", there was a little girl named Lily. She loved to play with her toys and have fun. One day, Lily found a big, red ball in her room. She was very happy and wanted to play with it. Lily took the ball outside to play. She threw the ball up in the air and tried to catch it. But, the ball was too big and heavy. It made her fall on the soft grass. Lily was not hurt, but she was surprised. She laughed and tried to pick up the ball. Lily's mom saw her fall and came to help. She picked up the ball and gave it to Lily. They played together and had lots of fun. Lily learned that it was okay to fall and that her mom was always there to help her. [end of text]\n\n\n"
+ },
+ "gen-greedy-Q1_0.txt": {
+  "chars": 1002,
+  "words": 200,
+  "distinct_ratio": 0.005,
+  "top_word": [
+   "time",
+   200
+  ],
+  "top_share": 1.0,
+  "max_same_word_run": 200,
+  "text": " time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time time\n\n"
+ },
+ "gen-greedy-Q4_K_M.txt": {
+  "chars": 627,
+  "words": 130,
+  "distinct_ratio": 0.569,
+  "top_word": [
+   "she",
+   10
+  ],
+  "top_share": 0.077,
+  "max_same_word_run": 1,
+  "text": ", there was a little girl named Lily. She loved to play outside in the sun. One day, she saw a big tree with a lot of shade. Lily thought it would be a good place to play. Lily ran to the tree and started to play. She found a small, sour fruit on the ground. She picked it up and took a bite. \"Yuck!\" she said. \"This fruit is very sour!\" Lily did not like the sour taste, but she still wanted to play. Lily played in the shade all day. She was very happy. She did not want to stop playing, but she was getting tired. When it was time to go home, Lily said, \"I will come back to the tree tomorrow!\" And she did. [end of text]\n\n\n"
+ },
+ "gen-sample-F16.txt": {
+  "chars": 762,
+  "words": 145,
+  "distinct_ratio": 0.51,
+  "top_word": [
+   "the",
+   8
+  ],
+  "top_share": 0.055,
+  "max_same_word_run": 1,
+  "text": ", there was a little girl named Lily. She loved to help her mommy in the kitchen. One day, Lily's mommy asked her to make a salad for dinner. Lily was very excited and started to make the salad. Lily put many things in the salad like lettuce, tomatoes, and carrots. She also found a big, red tomato. Lily thought the tomato was very pretty and wanted to make it even prettier. So, she decided to cut the tomato into small pieces. Lily was very careful when she cut the tomato. She cut it into small pieces and put them in a big bowl. Then, she added some other things like cheese and cheese. When the salad was ready, Lily and her mommy ate it together. They both thought the salad was very yummy, and they were happy that they made it together. [end of text]\n\n\n"
+ },
+ "gen-sample-IQ1_M.txt": {
+  "chars": 561,
+  "words": 116,
+  "distinct_ratio": 0.5,
+  "top_word": [
+   "a",
+   8
+  ],
+  "top_share": 0.069,
+  "max_same_word_run": 1,
+  "text": ", there was a little girl named Lily. She loved to read books about animals. One day, she found a book about a big, green melon. She was so excited to read it. Lily read the book and saw a picture of a melon with a big smile on it. She was happy to see the pictures. She showed the book to her mom and dad. They were very happy too. They all went to the park to find a melon. When they found one, they were very proud. They took the melon home and made a yummy snack. Lily, her mom, and her dad ate the melon together. They were all very happy. [end of text]\n\n\n"
+ },
+ "gen-sample-IQ1_S.txt": {
+  "chars": 689,
+  "words": 138,
+  "distinct_ratio": 0.493,
+  "top_word": [
+   "lily",
+   7
+  ],
+  "top_share": 0.051,
+  "max_same_word_run": 2,
+  "text": ", there was a little girl named Lily. She loved to create things with her hands. One day, she went to the garden to see a vine. The vine was very long and green. Lily wanted to create something with the vine. Lily asked her mom, \"Mom, can I use the vine to create?\" Her mom said, \"Yes, you can. Let's see what we can make with it.\" Lily was very happy and started to play with the vine. Lily and her mom worked hard to create a big swing with the vine. They made a swing that was safe and strong. Lily was so happy with her new swing. She played on it every day. Lily and her mom were very happy that they created the swing. They knew that they could do anything together. [end of text]\n\n\n"
+ },
+ "gen-sample-IQ2_XXS.txt": {
+  "chars": 767,
+  "words": 152,
+  "distinct_ratio": 0.493,
+  "top_word": [
+   "she",
+   11
+  ],
+  "top_share": 0.072,
+  "max_same_word_run": 1,
+  "text": ", there was a little girl named Lily. She loved to draw with her pastel colors. One day, she made a big, pretty picture with her pastel colors. It was a picture of a happy sun, a blue sky, and a green tree. Lily was very happy with her picture. But, Lily was worried. She did not want her picture to be spoiled. She thought that if she left her picture outside, it would get dirty or not pretty. So, she took her picture inside the house and put it on the wall. The next day, Lily saw her picture on the wall. She remembered that she left it outside. She was happy that her picture was not spoiled. Lily learned that it is better to take care of her things and keep them safe. And from that day on, she always put her drawings away when she was done. [end of text]\n\n\n"
+ },
+ "gen-sample-Q1_0.txt": {
+  "chars": 1335,
+  "words": 200,
+  "distinct_ratio": 0.03,
+  "top_word": [
+   "hidden",
+   142
+  ],
+  "top_share": 0.71,
+  "max_same_word_run": 142,
+  "text": " time time seek seek seek seek seek seek seek seek seek seek hide hide hid hid hid hid hid hid hid hid hid hid hid hid hid hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hiding hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden hidden\n\n"
+ },
+ "gen-sample-Q4_K_M.txt": {
+  "chars": 549,
+  "words": 114,
+  "distinct_ratio": 0.526,
+  "top_word": [
+   "the",
+   12
+  ],
+  "top_share": 0.105,
+  "max_same_word_run": 1,
+  "text": ", there was a little girl named Lily. She loved to eat pasta. One day, she saw a big bag of pasta in the kitchen. She wanted to eat it all. Lily tried to open the bag, but it was too hard. She tried and tried, but she could not do it. Then, a little mouse came out from behind the bag. The mouse wanted to help Lily open the bag. The mouse used its sharp teeth to bite the bag. The bag opened, and the pasta fell out. Lily was so happy to see the pasta. She shared it with the mouse. They both ate the pasta and became good friends. [end of text]\n\n\n"
+ }
+}
