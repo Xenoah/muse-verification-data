@@ -119,6 +119,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 054 | akal-rerank-verification | https://note.com/xenoah_memo/n/nc1b805f1a935 |
 | 055 | mido-70m-v4-verification | https://note.com/xenoah_memo/n/n07dfb6dd87ec |
 | 056 | sagheer-100m-verification | https://note.com/xenoah_memo/n/nf74f8ab7c2a5 |
+| 057 | tinybrainbot-100m-verification | https://note.com/xenoah_memo/n/nc68da2e7adcd |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |
@@ -135,3 +136,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-13 | Press et al. 2022, Measuring and Narrowing the Compositionality Gap in Language Models (arXiv:2210.03350) | https://note.com/xenoah_memo/n/na09019c8caa9 |
 | 2026-12-14 | Nye et al. 2021, Show Your Work: Scratchpads for Intermediate Computation with Language Models (arXiv:2112.00114) | https://note.com/xenoah_memo/n/n49c81be88a53 |
 | 2026-12-15 | Chuang et al. 2023, DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models (arXiv:2309.03883) | https://note.com/xenoah_memo/n/n210de4597ca9 |
+| 2026-12-16 | Khot et al. 2022, Decomposed Prompting: A Modular Approach for Solving Complex Tasks (arXiv:2210.02406) | https://note.com/xenoah_memo/n/n15ef83c9662a |

@@ -1,0 +1,211 @@
+{
+ "model": "Qwen2.5-1.5B-Instruct Q4_K_M (llama.cpp)",
+ "k": 3,
+ "tests": [
+  {
+   "input": "Herbert Alexander Simon Parker",
+   "n_words": 4,
+   "gold": "r e m r",
+   "cot_raw": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Herbert\", \"Alexander\", \"Simon\", \"Parker\"]",
+    "words": [
+     "Herbert",
+     "Alexander",
+     "Simon",
+     "Parker"
+    ],
+    "letters_raw": [
+     "[(H, 1), (e, 2), (r, 3), (b, 4), (e, 5), (t, 6), (h, 7), (r, 8), (t, 9)]",
+     "[(A, 1), (l, 2), (e, 3), (s, 4), (t, 5), (i, 6), (n, 7), (c, 8), (h, 9), (o, 10)]",
+     "[(S, 1), (i, 2), (m, 3), (o, 4), (n, 5)]",
+     "[(P, 1), (a, 2), (r, 3), (k, 4), (e, 5), (p, 6)]"
+    ],
+    "select_raw": [
+     "r",
+     "e",
+     "m",
+     "r"
+    ],
+    "merge_raw": "r e m r",
+    "letters": [
+     "r",
+     "e",
+     "m",
+     "r"
+    ]
+   },
+   "decomp_pred": "r e m r",
+   "decomp_correct": true,
+   "decomp_error_type": null
+  },
+  {
+   "input": "Margaret Wilson Barbara Johnson",
+   "n_words": 4,
+   "gold": "r l r h",
+   "cot_raw": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Margaret\", \"Wilson\", \"Barbara\", \"Johnson\"]",
+    "words": [
+     "Margaret",
+     "Wilson",
+     "Barbara",
+     "Johnson"
+    ],
+    "letters_raw": [
+     "[(M, 1), (a, 2), (r, 3), (o, 4), (t, 5), (e, 6), (p, 7), (r, 8), (t, 9), (e, 10)]",
+     "[(W, 1), (i, 2), (l, 3), (o, 4), (n, 5), (s, 6)]",
+     "[(B, 1), (a, 2), (r, 3), (b, 4), (a, 5), (r, 6), (a, 7)]",
+     "[(J, 1), (o, 2), (h, 3), (n, 4), (a, 5), (n, 6)]"
+    ],
+    "select_raw": [
+     "r",
+     "l",
+     "r",
+     "h"
+    ],
+    "merge_raw": "r l r h",
+    "letters": [
+     "r",
+     "l",
+     "r",
+     "h"
+    ]
+   },
+   "decomp_pred": "r l r h",
+   "decomp_correct": true,
+   "decomp_error_type": null
+  },
+  {
+   "input": "Charles Darwin Alfred Wallace",
+   "n_words": 4,
+   "gold": "a r f l",
+   "cot_raw": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Charles\", \"Darwin\", \"Alfred\", \"Wallace\"]",
+    "words": [
+     "Charles",
+     "Darwin",
+     "Alfred",
+     "Wallace"
+    ],
+    "letters_raw": [
+     "[(C, 1), (h, 2), (e, 3), (r, 4), (a, 5), (l, 6), (s, 7)]",
+     "[(D, 1), (a, 2), (r, 3), (u, 4), (i, 5), (n, 6)]",
+     "[(A, 1), (l, 2), (f, 3), (r, 4), (e, 5), (d, 6), (u, 7), (r, 8)]",
+     "[(W, 1), (a, 2), (l, 3), (e, 4), (w, 5), (e, 6)]"
+    ],
+    "select_raw": [
+     "A: h",
+     "r",
+     "A: f",
+     "l"
+    ],
+    "merge_raw": "A: A r A l",
+    "letters": [
+     "A",
+     "r",
+     "A",
+     "l"
+    ]
+   },
+   "decomp_pred": "A A r A l",
+   "decomp_correct": false,
+   "decomp_error_type": "content"
+  },
+  {
+   "input": "Florence Nightingale Clara Barton",
+   "n_words": 4,
+   "gold": "o g a r",
+   "cot_raw": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Florence\", \"Nightingale\", \"Clara\", \"Barton\"]",
+    "words": [
+     "Florence",
+     "Nightingale",
+     "Clara",
+     "Barton"
+    ],
+    "letters_raw": [
+     "[(F, 1), (l, 2), (o, 3), (e, 4), (n, 5), (t, 6), (i, 7), (u, 8), (r, 9)]",
+     "[(N, 1), (i, 2), (g, 3), (n, 4), (t, 5), (e, 6), (a, 7), (l, 8), (e, 9)]",
+     "[(C, 1), (l, 2), (a, 3), (r, 4)]",
+     "[(B, 1), (a, 2), (r, 3), (t, 4), (o, 5), (n, 6)]"
+    ],
+    "select_raw": [
+     "A: o",
+     "g",
+     "A: l",
+     "r"
+    ],
+    "merge_raw": "A: A g A r",
+    "letters": [
+     "A",
+     "g",
+     "A",
+     "r"
+    ]
+   },
+   "decomp_pred": "A A g A r",
+   "decomp_correct": false,
+   "decomp_error_type": "content"
+  },
+  {
+   "input": "Thomas Edison Nikola Tesla Graham",
+   "n_words": 5,
+   "gold": "o i k s a",
+   "cot_raw": "Loading model... |\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b|\b/\b-\b\\\b \b",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Thomas\", \"Edison\", \"Nikola\", \"Tesla\", \"Graham\"]",
+    "words": [
+     "Thomas",
+     "Edison",
+     "Nikola",
+     "Tesla",
+     "Graham"
+    ],
+    "letters_raw": [
+     "[(T, 1), (h, 2), (o, 3), (s, 4), (a, 5), (n, 6)]",
+     "[(E, 1), (d, 2), (i, 3), (s, 4), (e, 5)]",
+     "[(N, 1), (i, 2), (k, 3), (n, 4), (a, 5), (l, 6), (o, 7)]",
+     "[(T, 1), (e, 2), (s, 3), (e, 4), (a, 5), (c, 6)]",
+     "[(G, 1), (r, 2), (a, 3), (h, 4), (m, 5)]"
+    ],
+    "select_raw": [
+     "o",
+     "i",
+     "A: k",
+     "A: s",
+     "A: a"
+    ],
+    "merge_raw": "o i A A A",
+    "letters": [
+     "o",
+     "i",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "decomp_pred": "o i A A A",
+   "decomp_correct": false,
+   "decomp_error_type": null
+  }
+ ],
+ "started": "2026-12-16 03:22:54 UTC"
+}

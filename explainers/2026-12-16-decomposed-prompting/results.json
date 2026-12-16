@@ -1,0 +1,582 @@
+{
+ "model": "Qwen2.5-1.5B-Instruct Q4_K_M (llama.cpp)",
+ "k": 3,
+ "tests": [
+  {
+   "input": "Herbert Alexander Simon Parker",
+   "n_words": 4,
+   "gold": "r e m r",
+   "cot_raw": "The words in \"Herbert Alexander Simon Parker\" are \"Herbert\", \"Alexander\", \"Simon\", and \"Parker\". The letters and their positions in \"Herbert\" are [(H, 1), (e, 2), (r, 3), (b, 4), (e, 5), (r, 6), (t, 7)]. The letter at position 3 of \"Herbert\" is \"r\". The letters and their positions in \"Alexander\" are [(A, 1), (l, 2), (e, 3), (x, 4), (a, 5), (n, 6), (d, 7), (e, 8), (r, 9)]. The letter at position 3 of \"Alexander\" is \"x\". The letters and their positions in \"Simon\" are [(S, 1), (i, 2), (m, 3), (o, 4), (n, 5)]. The letter at position 3 of \"Simon\" is \"m\". The letters and their positions in \"Parker\" are [(P, 1), (a, 2), (r, 3), (e, 4), (n, 5), (k, 6), (e, 7), (r, 8), (o, 9)]. The letter at position 3 of \"Parker\" is \"r\". Concatenating \"r\", \"x\", \"m\", \"r\" using a space leads to \"r x m r\". So the answer is r x m r.",
+   "cot_pred": "r x m r",
+   "cot_correct": false,
+   "cot_error_type": "content",
+   "decomp_steps": {
+    "split_raw": "[\"Herbert\", \"Alexander\", \"Simon\", \"Parker\"]",
+    "words": [
+     "Herbert",
+     "Alexander",
+     "Simon",
+     "Parker"
+    ],
+    "letters_raw": [
+     "[(H, 1), (e, 2), (r, 3), (b, 4), (e, 5), (t, 6), (h, 7), (r, 8), (t, 9)]",
+     "[(A, 1), (l, 2), (e, 3), (s, 4), (t, 5), (i, 6), (n, 7), (c, 8), (h, 9), (o, 10)]",
+     "[(S, 1), (i, 2), (m, 3), (o, 4), (n, 5)]",
+     "[(P, 1), (a, 2), (r, 3), (k, 4), (e, 5), (p, 6)]"
+    ],
+    "select_raw": [
+     "r",
+     "e",
+     "m",
+     "r"
+    ],
+    "merge_raw": "r e m r",
+    "letters": [
+     "r",
+     "e",
+     "m",
+     "r"
+    ]
+   },
+   "decomp_pred": "r e m r",
+   "decomp_correct": true,
+   "decomp_error_type": null
+  },
+  {
+   "input": "Margaret Wilson Barbara Johnson",
+   "n_words": 4,
+   "gold": "r l r h",
+   "cot_raw": "The words in \"Margaret Wilson Barbara Johnson\" are \"Margaret\", \"Wilson\", and \"Barbara Johnson\". The letters and their positions in \"Margaret\" are [(M, 1), (a, 2), (r, 3), (g, 4), (e, 5), (t, 6)]. The letter at position 3 of \"Margaret\" is \"r\". The letters and their positions in \"Wilson\" are [(W, 1), (i, 2), (l, 3), (l, 4), (o, 5), (n, 6)]. The letter at position 3 of \"Wilson\" is \"l\". The letters and their positions in \"Barbara Johnson\" are [(B, 1), (a, 2), (r, 3), (a, 4), (b, 5), (n, 6), (j, 7), (o, 8), (n, 9)]. The letter at position 3 of \"Barbara Johnson\" is \"r\". Concatenating \"r\", \"l\", \"r\" using a space leads to \"r l r\". So the answer is r l r.",
+   "cot_pred": "r l r",
+   "cot_correct": false,
+   "cot_error_type": "content",
+   "decomp_steps": {
+    "split_raw": "[\"Margaret\", \"Wilson\", \"Barbara\", \"Johnson\"]",
+    "words": [
+     "Margaret",
+     "Wilson",
+     "Barbara",
+     "Johnson"
+    ],
+    "letters_raw": [
+     "[(M, 1), (a, 2), (r, 3), (o, 4), (t, 5), (e, 6), (p, 7), (r, 8), (t, 9), (e, 10)]",
+     "[(W, 1), (i, 2), (l, 3), (o, 4), (n, 5), (s, 6)]",
+     "[(B, 1), (a, 2), (r, 3), (b, 4), (a, 5), (r, 6), (a, 7)]",
+     "[(J, 1), (o, 2), (h, 3), (n, 4), (a, 5), (n, 6)]"
+    ],
+    "select_raw": [
+     "r",
+     "l",
+     "r",
+     "h"
+    ],
+    "merge_raw": "r l r h",
+    "letters": [
+     "r",
+     "l",
+     "r",
+     "h"
+    ]
+   },
+   "decomp_pred": "r l r h",
+   "decomp_correct": true,
+   "decomp_error_type": null
+  },
+  {
+   "input": "Charles Darwin Alfred Wallace",
+   "n_words": 4,
+   "gold": "a r f l",
+   "cot_raw": "The words in \"Charles Darwin Alfred Wallace\" are \"Charles\", \"Darwin\", and \"Alfred Wallace\". The letters and their positions in \"Charles\" are [(C, 1), (h, 2), (e, 3), (l, 4), (s, 5)]. The letter at position 3 of \"Charles\" is \"l\". The letters and their positions in \"Darwin\" are [(D, 1), (a, 2), (r, 3), (i, 4), (v, 5), (n, 6)]. The letter at position 3 of \"Darwin\" is \"r\". The letters and their positions in \"Alfred Wallace\" are [(A, 1), (l, 2), (f, 3), (r, 4), (e, 5), (l, 6), (a, 7), (w, 8), (e, 9), (l, 10), (a, 11), (d, 12), (l, 13), (o, 14), (w, 15), (e, 16)]. The letter at position 3 of \"Alfred Wallace\" is \"r\". Concatenating \"l\", \"r\", \"r\" using a space leads to \"l r r\". So the answer is l r r.",
+   "cot_pred": "l r r",
+   "cot_correct": false,
+   "cot_error_type": "content",
+   "decomp_steps": {
+    "split_raw": "[\"Charles\", \"Darwin\", \"Alfred\", \"Wallace\"]",
+    "words": [
+     "Charles",
+     "Darwin",
+     "Alfred",
+     "Wallace"
+    ],
+    "letters_raw": [
+     "[(C, 1), (h, 2), (e, 3), (r, 4), (a, 5), (l, 6), (s, 7)]",
+     "[(D, 1), (a, 2), (r, 3), (u, 4), (i, 5), (n, 6)]",
+     "[(A, 1), (l, 2), (f, 3), (r, 4), (e, 5), (d, 6), (u, 7), (r, 8)]",
+     "[(W, 1), (a, 2), (l, 3), (e, 4), (w, 5), (e, 6)]"
+    ],
+    "select_raw": [
+     "A: h",
+     "r",
+     "A: f",
+     "l"
+    ],
+    "merge_raw": "A: A r A l",
+    "letters": [
+     "A",
+     "r",
+     "A",
+     "l"
+    ]
+   },
+   "decomp_pred": "A A r A l",
+   "decomp_correct": false,
+   "decomp_error_type": "content"
+  },
+  {
+   "input": "Florence Nightingale Clara Barton",
+   "n_words": 4,
+   "gold": "o g a r",
+   "cot_raw": "The words in \"Florence Nightingale Clara Barton\" are \"Florence\", \"Nightingale\", and \"Clara Barton\". The letters and their positions in \"Florence\" are [(F, 1), (l, 2), (o, 3), (r, 4), (e, 5), (n, 6), (t, 7), (e, 8), (c, 9), (e, 10), (t, 11), (e, 12)]. The letter at position 3 of \"Florence\" is \"r\". The letters and their positions in \"Nightingale\" are [(N, 1), (i, 2), (g, 3), (n, 4), (i, 5), (g, 6), (t, 7), (e, 8), (a, 9), (n, 10), (t, 11), (e, 12), (l, 13), (o, 14), (v, 15), (e, 16)]. The letter at position 3 of \"Nightingale\" is \"n\". The letters and their positions in \"Clara Barton\" are [(C, 1), (l, 2), (r, 3), (a, 4), (l, 5), (a, 6), (b, 7), (t, 8), (n, 9), (t, 10), (e, 11), (r, 12), (a, 13), (t, 14), (e, 15), (n, 16), (t, 17), (e, 18), (o, 19), (n,",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Florence\", \"Nightingale\", \"Clara\", \"Barton\"]",
+    "words": [
+     "Florence",
+     "Nightingale",
+     "Clara",
+     "Barton"
+    ],
+    "letters_raw": [
+     "[(F, 1), (l, 2), (o, 3), (e, 4), (n, 5), (t, 6), (i, 7), (u, 8), (r, 9)]",
+     "[(N, 1), (i, 2), (g, 3), (n, 4), (t, 5), (e, 6), (a, 7), (l, 8), (e, 9)]",
+     "[(C, 1), (l, 2), (a, 3), (r, 4)]",
+     "[(B, 1), (a, 2), (r, 3), (t, 4), (o, 5), (n, 6)]"
+    ],
+    "select_raw": [
+     "A: o",
+     "g",
+     "A: l",
+     "r"
+    ],
+    "merge_raw": "A: A g A r",
+    "letters": [
+     "A",
+     "g",
+     "A",
+     "r"
+    ]
+   },
+   "decomp_pred": "A A g A r",
+   "decomp_correct": false,
+   "decomp_error_type": "content"
+  },
+  {
+   "input": "Thomas Edison Nikola Tesla Graham",
+   "n_words": 5,
+   "gold": "o i k s a",
+   "cot_raw": "The words in \"Thomas Edison Nikola Tesla Graham\" are \"Thomas\", \"Edison\", \"Nikola\", \"Tesla\", and \"Graham\". The letters and their positions in \"Thomas\" are [(T, 1), (h, 2), (a, 3), (s, 4), (t, 5)]. The letter at position 3 of \"Thomas\" is \"s\". The letters and their positions in \"Edison\" are [(E, 1), (d, 2), (i, 3), (n, 4), (s, 5)]. The letter at position 3 of \"Edison\" is \"i\". The letters and their positions in \"Nikola\" are [(N, 1), (i, 2), (k, 3), (l, 4), (a, 5), (o, 6), (k, 7), (e, 8)]. The letter at position 3 of \"Nikola\" is \"k\". The letters and their positions in \"Tesla\" are [(T, 1), (e, 2), (s, 3), (e, 4), (t, 5)]. The letter at position 3 of \"Tesla\" is \"s\". The letters and their positions in \"Graham\" are [(G, 1), (r, 2), (h, 3), (a, 4), (m, 5), (n, 6)]. The letter at position 3 of \"Graham\" is \"h\". Concatenating \"s\", \"i\", \"k\", \"s\", \"h\" using a space leads to \"s i k s h\". So the answer is s i k s h.",
+   "cot_pred": "s i k s h",
+   "cot_correct": false,
+   "cot_error_type": "content",
+   "decomp_steps": {
+    "split_raw": "[\"Thomas\", \"Edison\", \"Nikola\", \"Tesla\", \"Graham\"]",
+    "words": [
+     "Thomas",
+     "Edison",
+     "Nikola",
+     "Tesla",
+     "Graham"
+    ],
+    "letters_raw": [
+     "[(T, 1), (h, 2), (o, 3), (s, 4), (a, 5), (n, 6)]",
+     "[(E, 1), (d, 2), (i, 3), (s, 4), (e, 5)]",
+     "[(N, 1), (i, 2), (k, 3), (n, 4), (a, 5), (l, 6), (o, 7)]",
+     "[(T, 1), (e, 2), (s, 3), (e, 4), (a, 5), (c, 6)]",
+     "[(G, 1), (r, 2), (a, 3), (h, 4), (m, 5)]"
+    ],
+    "select_raw": [
+     "o",
+     "i",
+     "A: k",
+     "A: s",
+     "A: a"
+    ],
+    "merge_raw": "o i A A A",
+    "letters": [
+     "o",
+     "i",
+     "A",
+     "A",
+     "A"
+    ]
+   },
+   "decomp_pred": "o i A A A",
+   "decomp_correct": false,
+   "decomp_error_type": null
+  },
+  {
+   "input": "Marie Curie Pierre Curie Irene",
+   "n_words": 5,
+   "gold": "r r e r e",
+   "cot_raw": "The words in \"Marie Curie Pierre Curie Irene\" are \"Marie\", \"Curie\", \"Pierre\", \"Curie\", and \"Irene\". The letters and their positions in \"Marie\" are [(M, 1), (a, 2), (r, 3), (e, 4)]. The letter at position 3 of \"Marie\" is \"r\". The letters and their positions in \"Curie\" are [(C, 1), (u, 2), (r, 3), (i, 4)]. The letter at position 3 of \"Curie\" is \"r\". The letters and their positions in \"Pierre\" are [(P, 1), (e, 2), (r, 3), (i, 4)]. The letter at position 3 of \"Pierre\" is \"r\". The letters and their positions in \"Curie\" are [(C, 1), (u, 2), (r, 3), (i, 4)]. The letter at position 3 of \"Curie\" is \"r\". The letters and their positions in \"Irene\" are [(I, 1), (n, 2), (e, 3), (r, 4)]. The letter at position 3 of \"Irene\" is \"r\". Concatenating \"r\", \"r\", \"r\", \"r\" using a space leads to \"r r r r\". So the answer is r r r r.",
+   "cot_pred": "r r r r",
+   "cot_correct": false,
+   "cot_error_type": "content",
+   "decomp_steps": {
+    "split_raw": "[\"Marie\", \"Curie\", \"Pierre\", \"Curie\", \"Irene\"]",
+    "words": [
+     "Marie",
+     "Curie",
+     "Pierre",
+     "Curie",
+     "Irene"
+    ],
+    "letters_raw": [
+     "[(M, 1), (a, 2), (r, 3), (e, 4)]",
+     "[(C, 1), (u, 2), (r, 3), (i, 4), (e, 5)]",
+     "[(P, 1), (i, 2), (r, 3), (e, 4)]",
+     "[(C, 1), (u, 2), (r, 3), (i, 4), (e, 5)]",
+     "[(I, 1), (n, 2), (e, 3), (r, 4), (i, 5)]"
+    ],
+    "select_raw": [
+     "r",
+     "r",
+     "r",
+     "r",
+     "e"
+    ],
+    "merge_raw": "r r r r e",
+    "letters": [
+     "r",
+     "r",
+     "r",
+     "r",
+     "e"
+    ]
+   },
+   "decomp_pred": "r r r r e",
+   "decomp_correct": false,
+   "decomp_error_type": null
+  },
+  {
+   "input": "Albert Einstein Niels Bohr Werner Heisenberg",
+   "n_words": 6,
+   "gold": "b n e h r i",
+   "cot_raw": "The words in \"Albert Einstein Niels Bohr Werner Heisenberg\" are \"Albert\", \"Einstein\", \"Niels\", \"Bohr\", \"Werner\", \"Heisenberg\". The letters and their positions in \"Albert\" are [(A, 1), (l, 2), (b, 3), (r, 4), (t, 5), (e, 6), (r, 7), (t, 8)]. The letter at position 3 of \"Albert\" is \"b\". The letters and their positions in \"Einstein\" are [(E, 1), (i, 2), (n, 3), (t, 4), (s, 5), (i, 6), (n, 7), (e, 8), (t, 9), (h, 10), (e, 11), (r, 12), (i, 13), (n, 14), (e, 15), (t, 16), (a, 17), (l, 18), (o, 19), (v, 20), (e, 21), (r, 22), (t, 23), (i, 24), (n, 25), (e, 26), (t, 27), (a, 28), (l, 29), (o, 30), (v, 31), (e, 32), (r, 33), (t, 34), (i, 35), (n, 36), (e, 37), (t, 38), (a, 39), (l, 40), (o, 41",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Albert\", \"Einstein\", \"Niels\", \"Bohr\", \"Werner\", \"Heisenberg\"]",
+    "words": [
+     "Albert",
+     "Einstein",
+     "Niels",
+     "Bohr",
+     "Werner",
+     "Heisenberg"
+    ],
+    "letters_raw": [
+     "[(A, 1), (l, 2), (e, 3), (r, 4), (t, 5), (o, 6), (l, 7)]",
+     "[(E, 1), (i, 2), (n, 3), (s, 4), (t, 5), (i, 6), (n, 7)]",
+     "[(N, 1), (i, 2), (n, 3), (s, 4)]",
+     "[(B, 1), (o, 2), (h, 3), (r, 4)]",
+     "[(W, 1), (e, 2), (r, 3), (n, 4), (e, 5)]",
+     "[(H, 1), (e, 2), (i, 3), (s, 4), (e, 5), (n, 6), (g, 7), (h, 8), (b, 9)]"
+    ],
+    "select_raw": [
+     "A: e",
+     "A: n",
+     "i",
+     "h",
+     "r",
+     "A: i"
+    ],
+    "merge_raw": "A: A A i h r A",
+    "letters": [
+     "A",
+     "A",
+     "i",
+     "h",
+     "r",
+     "A"
+    ]
+   },
+   "decomp_pred": "A A A i h r A",
+   "decomp_correct": false,
+   "decomp_error_type": "content"
+  },
+  {
+   "input": "Leonardo Vinci Michelangelo Buonarroti Raphael Sanzio",
+   "n_words": 6,
+   "gold": "o n c o p n",
+   "cot_raw": "The words in \"Leonardo Vinci Michelangelo Buonarroti Raphael Sanzio\" are \"Leonardo\", \"Vinci\", \"Michelangelo\", \"Buonarroti\", \"Raphael\", and \"Sanzio\". The letters and their positions in \"Leonardo\" are [(L, 1), (e, 2), (n, 3), (o, 4), (d, 5), (a, 6), (r, 7), (o, 8), (n, 9), (a, 10), (d, 11)]. The letter at position 3 of \"Leonardo\" is \"n\". The letters and their positions in \"Vinci\" are [(V, 1), (i, 2), (c, 3), (i, 4)]. The letter at position 3 of \"Vinci\" is \"c\". The letters and their positions in \"Michelangelo\" are [(M, 1), (i, 2), (c, 3), (h, 4), (e, 5), (l, 6), (a, 7), (m, 8), (e, 9), (l, 10), (o, 11), (a, 12), (n, 13), (t, 14), (g, 15)]. The letter at position 3 of \"Michelangelo\" is \"h\". The letters and their positions in \"Buonarroti\" are [(B, 1), (u, 2), (o, 3), (n, 4), (a, 5), (r, 6), (o, 7), (r, 8), (t, 9), (i, 10), (a, 11),",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Leonardo\", \"Vinci\", \"Michelangelo\", \"Buonarroti\", \"Raphael\", \"Sanzio\"]",
+    "words": [
+     "Leonardo",
+     "Vinci",
+     "Michelangelo",
+     "Buonarroti",
+     "Raphael",
+     "Sanzio"
+    ],
+    "letters_raw": [
+     "[(L, 1), (e, 2), (o, 3), (n, 4), (a, 5), (r, 6), (d, 7), (i, 8), (o, 9), (n, 10)]",
+     "[(V, 1), (i, 2), (c, 3), (i, 4)]",
+     "[(M, 1), (i, 2), (c, 3), (h, 4), (e, 5), (l, 6), (a, 7), (n, 8), (g, 9), (l, 10), (o, 11), (f, 12), (a, 1",
+     "[(B, 1), (u, 2), (o, 3), (n, 4), (a, 5), (r, 6), (o, 7), (r, 8), (t, 9), (i, 10), (a, 11), (t, 12), (i, 1",
+     "[(R, 1), (a, 2), (p, 3), (h, 4), (e, 5), (l, 6), (f, 7)]",
+     "[(S, 1), (a, 2), (n, 3), (z, 4), (i, 5), (o, 6)]"
+    ],
+    "select_raw": [
+     "o",
+     "c",
+     "c",
+     "u",
+     "A: p",
+     "n"
+    ],
+    "merge_raw": "o c c u A n",
+    "letters": [
+     "o",
+     "c",
+     "c",
+     "u",
+     "A",
+     "n"
+    ]
+   },
+   "decomp_pred": "o c c u A n",
+   "decomp_correct": false,
+   "decomp_error_type": null
+  },
+  {
+   "input": "William Shakespeare Charles Dickens Jane Austen Emily",
+   "n_words": 7,
+   "gold": "l a a c n s i",
+   "cot_raw": "The words in \"William Shakespeare Charles Dickens Jane Austen Emily\" are \"William\", \"Shakespeare\", \"Charles\", \"Dickens\", \"Jane\", \"Austen\", \"Emily\". The letters and their positions in \"William\" are [(W, 1), (i, 2), (l, 3), (l, 4), (e, 5)]. The letter at position 3 of \"William\" is \"l\". The letters and their positions in \"Shakespeare\" are [(S, 1), (h, 2), (w, 3), (e, 4), (k, 5), (e, 6), (r, 7), (a, 8), (h, 9), (t, 10), (e, 11), (n, 12), (g, 13), (i, 14), (t, 15), (e, 16), (s, 17), (h, 18), (o, 19), (w, 20), (e, 21), (r, 22), (e, 23), (t, 24), (i, 25), (n, 26), (g, 27), (e, 28), (s, 29), (h, 30), (o, 31), (w, 32), (e, 33), (r, 34), (e, 35), (t, 36), (i, 37), (n, 38), (g, 39), (e, 40), (s, 41), (h, 42), (o, 43), (w,",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"William\", \"Shakespeare\", \"Charles\", \"Dickens\", \"Jane\", \"Austen\", \"Emily\"]",
+    "words": [
+     "William",
+     "Shakespeare",
+     "Charles",
+     "Dickens",
+     "Jane",
+     "Austen",
+     "Emily"
+    ],
+    "letters_raw": [
+     "[(W, 1), (i, 2), (i, 3), (l, 4), (l, 5), (o, 6), (b, 7)]",
+     "[(S, 1), (h, 2), (e, 3), (b, 4), (k, 5), (s, 6), (w, 7), (e, 8), (r, 9), (a, 10), (l, 11), (e, 12)]",
+     "[(C, 1), (h, 2), (e, 3), (r, 4), (a, 5), (l, 6), (s, 7)]",
+     "[(D, 1), (i, 2), (r, 3), (c, 4), (k, 5), (s, 6), (e, 7), (n, 8)]",
+     "[(J, 1), (a, 2), (n, 3)]",
+     "[(A, 1), (u, 2), (s, 3), (t, 4), (e, 5), (n, 6)]",
+     "[(E, 1), (i, 2), (m, 3), (r, 4), (y, 5)]"
+    ],
+    "select_raw": [
+     "A: i",
+     "A: h",
+     "A: h",
+     "r",
+     "J",
+     "s",
+     "r"
+    ],
+    "merge_raw": "A: A A A r J s r",
+    "letters": [
+     "A",
+     "A",
+     "A",
+     "r",
+     "J",
+     "s",
+     "r"
+    ]
+   },
+   "decomp_pred": "A A A A r J s r",
+   "decomp_correct": false,
+   "decomp_error_type": "content"
+  },
+  {
+   "input": "Isaac Newton Gottfried Leibniz Blaise Pascal Rene",
+   "n_words": 7,
+   "gold": "a w t i a s n",
+   "cot_raw": "The words in \"Isaac Newton Gottfried Leibniz Blaise Pascal Rene\" are \"Isaac\", \"Newton\", \"Gottfried\", \"Leibniz\", \"Blaise\", \"Pascal\", and \"Rene\". The letters and their positions in \"Isaac\" are [(I, 1), (s, 2), (a, 3), (c, 4), (t, 5), (i, 6)]. The letter at position 3 of \"Isaac\" is \"c\". The letters and their positions in \"Newton\" are [(N, 1), (o, 2), (t, 3), (w, 4), (e, 5), (t, 6), (i, 7), (n, 8), (t, 9)]. The letter at position 3 of \"Newton\" is \"t\". The letters and their positions in \"Gottfried\" are [(G, 1), (o, 2), (t, 3), (f, 4), (r, 5), (d, 6), (t, 7)]. The letter at position 3 of \"Gottfried\" is \"r\". The letters and their positions in \"Leibniz\" are [(L, 1), (e, 2), (i, 3), (b, 4), (n, 5), (l, 6), (i, 7), (z, 8)]. The letter at position 3 of \"Leibniz\" is \"i\". The letters and their positions in \"Blaise\" are [(B, 1), (l, 2), (a, 3), (s, 4), (e, 5), (i, 6), (b, 7)]. The letter at position 3 of \"Bl",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Isaac\", \"Newton\", \"Gottfried\", \"Leibniz\", \"Blaise\", \"Pascal\", \"Rene\"]",
+    "words": [
+     "Isaac",
+     "Newton",
+     "Gottfried",
+     "Leibniz",
+     "Blaise",
+     "Pascal",
+     "Rene"
+    ],
+    "letters_raw": [
+     "[(I, 1), (s, 2), (a, 3), (i, 4), (c, 5)]",
+     "[(N, 1), (e, 2), (w, 3), (t, 4), (n, 5), (t, 6), (o, 7)]",
+     "[(G, 1), (o, 2), (t, 3), (f, 4), (r, 5), (d, 6), (i, 7), (n, 8), (t, 9), (r, 10), (e, 11), (w, 12)]",
+     "[(L, 1), (e, 2), (i, 3), (b, 4), (n, 5), (z, 6)]",
+     "[(B, 1), (l, 2), (a, 3), (s, 4), (e, 5), (i, 6), (s, 7)]",
+     "[(P, 1), (a, 2), (s, 3), (c, 4), (l, 5), (e, 6)]",
+     "[(R, 1), (e, 2), (n, 3), (e, 4)]"
+    ],
+    "select_raw": [
+     "A: a",
+     "w",
+     "t",
+     "i",
+     "A: l",
+     "c",
+     "n"
+    ],
+    "merge_raw": "A: A w t i A c n",
+    "letters": [
+     "A",
+     "w",
+     "t",
+     "i",
+     "A",
+     "c",
+     "n"
+    ]
+   },
+   "decomp_pred": "A A w t i A c n",
+   "decomp_correct": false,
+   "decomp_error_type": "content"
+  },
+  {
+   "input": "Alexander Graham Bell Thomas Watson Antonio Meucci Elisha",
+   "n_words": 8,
+   "gold": "e a l o t t u i",
+   "cot_raw": "The words in \"Alexander Graham Bell Thomas Watson Antonio Meucci Elisha\" are \"Alexander\", \"Graham\", \"Bell\", \"Thomas\", \"Watson\", \"Antonio\", \"Meucci\", \"Elisha\". The letters and their positions in \"Alexander\" are [(A, 1), (l, 2), (e, 3), (c, 4), (t, 5), (h, 6), (i, 7), (a, 8)]. The letter at position 3 of \"Alexander\" is \"c\". The letters and their positions in \"Graham\" are [(G, 1), (r, 2), (h, 3)]. The letter at position 3 of \"Graham\" is \"h\". The letters and their positions in \"Bell\" are [(B, 1), (e, 2), (l, 3), (l, 4), (a, 5), (g, 6)]. The letter at position 3 of \"Bell\" is \"l\". The letters and their positions in \"Thomas\" are [(T, 1), (h, 2), (o, 3), (s, 4), (t, 5)]. The letter at position 3 of \"Thomas\" is \"s\". The letters and their positions in \"Watson\" are [(W, 1), (a, 2), (t, 3), (o, 4), (s, 5)]. The letter at position 3 of \"Watson\" is \"t\". The letters and their positions in \"Antonio\" are [(A, 1), (n, 2), (t, 3), (o, 4), (i, 5), (n, 6)]. The letter at position 3 of \"Antonio\" is \"t\". The letters and their positions",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Alexander\", \"Graham\", \"Bell\", \"Thomas\", \"Watson\", \"Antonio\", \"Meucci\", \"Elisha\"]",
+    "words": [
+     "Alexander",
+     "Graham",
+     "Bell",
+     "Thomas",
+     "Watson",
+     "Antonio",
+     "Meucci",
+     "Elisha"
+    ],
+    "letters_raw": [
+     "[(A, 1), (l, 2), (e, 3), (s, 4), (t, 5), (i, 6), (n, 7), (c, 8), (h, 9), (o, 10)]",
+     "[(G, 1), (r, 2), (a, 3), (h, 4), (m, 5)]",
+     "[(B, 1), (e, 2), (l, 3), (l, 4)]",
+     "[(T, 1), (h, 2), (o, 3), (s, 4), (a, 5), (n, 6)]",
+     "[(W, 1), (a, 2), (t, 3), (s, 4), (o, 5), (n, 6)]",
+     "[(A, 1), (n, 2), (t, 3), (o, 4), (i, 5), (a, 6), (n, 7)]",
+     "[(M, 1), (e, 2), (u, 3), (c, 4), (i, 5), (c, 6)]",
+     "[(E, 1), (l, 2), (i, 3), (s, 4), (h, 5), (a, 6), (a, 7)]"
+    ],
+    "select_raw": [
+     "e",
+     "A: a",
+     "A: l",
+     "o",
+     "t",
+     "t",
+     "u",
+     "i"
+    ],
+    "merge_raw": "e A A o t t u i",
+    "letters": [
+     "e",
+     "A",
+     "A",
+     "o",
+     "t",
+     "t",
+     "u",
+     "i"
+    ]
+   },
+   "decomp_pred": "e A A o t t u i",
+   "decomp_correct": false,
+   "decomp_error_type": null
+  },
+  {
+   "input": "Katherine Johnson Dorothy Vaughan Mary Jackson Christine Darden",
+   "n_words": 8,
+   "gold": "t h r u r c r r",
+   "cot_raw": "The words in \"Katherine Johnson Dorothy Vaughan Mary Jackson Christine Darden\" are \"Katherine\", \"Johnson\", \"Dorothy\", \"Vaughan\", \"Mary\", \"Jackson\", and \"Christine Darden\". The letters and their positions in \"Katherine\" are [(K, 1), (e, 2), (t, 3), (h, 4), (e, 5), (a, 6), (n, 7), (i, 8), (k, 9), (e, 10), (r, 11), (y, 12)]. The letter at position 3 of \"Katherine\" is \"t\". The letters and their positions in \"Johnson\" are [(J, 1), (o, 2), (n, 3), (s, 4), (h, 5), (i, 6), (n, 7), (g, 8), (r, 9), (o, 10), (n, 11), (j, 12), (k, 13), (e, 14), (y, 15)]. The letter at position 3 of \"Johnson\" is \"s\". The letters and their positions in \"Dorothy\" are [(D, 1), (o, 2), (r, 3), (y, 4), (h, 5), (o, 6), (r, 7), (t, 8), (y, 9), (d, 10), (e, 11), (r, 12), (o, 13), (n, 14), (g, 15), (i, 16), (a, 17), (l, 18), (e,",
+   "cot_pred": null,
+   "cot_correct": false,
+   "cot_error_type": "format",
+   "decomp_steps": {
+    "split_raw": "[\"Katherine\", \"Johnson\", \"Dorothy\", \"Vaughan\", \"Mary\", \"Jackson\", \"Christine\", \"Darden\"]",
+    "words": [
+     "Katherine",
+     "Johnson",
+     "Dorothy",
+     "Vaughan",
+     "Mary",
+     "Jackson",
+     "Christine",
+     "Darden"
+    ],
+    "letters_raw": [
+     "[(K, 1), (e, 2), (t, 3), (h, 4), (i, 5), (a, 6), (r, 7), (w, 8), (e, 9), (t, 10)]",
+     "[(J, 1), (o, 2), (h, 3), (n, 4), (a, 5), (n, 6)]",
+     "[(D, 1), (o, 2), (r, 3), (o, 4), (t, 5), (y, 6)]",
+     "[(V, 1), (a, 2), (u, 3), (h, 4), (o, 5), (n, 6), (v, 7)]",
+     "[(M, 1), (a, 2), (r, 3), (y, 4)]",
+     "[(J, 1), (a, 2), (c, 3), (k, 4), (n, 5), (s, 6)]",
+     "[(C, 1), (h, 2), (i, 3), (t, 4), (e, 5), (n, 6), (i, 7), (t, 8), (e, 9)]",
+     "[(D, 1), (a, 2), (r, 3), (d, 4), (e, 5), (n, 6)]"
+    ],
+    "select_raw": [
+     "t",
+     "h",
+     "r",
+     "u",
+     "r",
+     "c",
+     "i",
+     "r"
+    ],
+    "merge_raw": "t h r u r c i r",
+    "letters": [
+     "t",
+     "h",
+     "r",
+     "u",
+     "r",
+     "c",
+     "i",
+     "r"
+    ]
+   },
+   "decomp_pred": "t h r u r c i r",
+   "decomp_correct": false,
+   "decomp_error_type": null
+  }
+ ],
+ "started": "2026-12-16 03:38:22 UTC",
+ "cot_summary": {
+  "correct": 0,
+  "total": 12,
+  "accuracy": 0.0,
+  "n4": "0/4",
+  "n5": "0/2"
+ },
+ "decomp_summary": {
+  "correct": 2,
+  "total": 12,
+  "accuracy": 0.16666666666666666,
+  "n4": "2/4",
+  "n5": "0/2"
+ },
+ "finished": "2026-12-16 04:07:23 UTC"
+}
