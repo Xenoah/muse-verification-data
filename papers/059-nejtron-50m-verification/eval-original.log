@@ -1,0 +1,6 @@
+Loading weights:   0%|          | 0/128 [00:00<?, ?it/s]Loading weights:  15%|█▍        | 19/128 [00:00<00:00, 139.10it/s]Loading weights:  29%|██▉       | 37/128 [00:00<00:01, 48.25it/s] Loading weights:  44%|████▍     | 56/128 [00:00<00:00, 72.88it/s]Loading weights:  54%|█████▍    | 69/128 [00:00<00:00, 84.26it/s]Loading weights:  74%|███████▍  | 95/128 [00:01<00:00, 123.08it/s]Loading weights: 100%|██████████| 128/128 [00:01<00:00, 117.53it/s]
+params: 51919360
+validation: stories=80 packed_loss=1.0815 ppl=2.9490 tokens=15841 | perstory_loss=1.0227 ppl=2.7808 tokens=15980
+validation: sp total tokens (incl eos) = 16060
+train: stories=80 packed_loss=1.0127 ppl=2.7531 tokens=14819 | perstory_loss=0.9661 ppl=2.6277 tokens=15263
+train: sp total tokens (incl eos) = 15343

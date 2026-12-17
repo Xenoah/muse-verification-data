@@ -1,0 +1,3 @@
+stories3.txt: hf_loss=1.2617 ppl=3.5313 scored_tokens=1022 total_tokens=1137
+valid-nosep.txt: hf_loss=1.3099 ppl=3.7060 scored_tokens=15841 total_tokens=15980
+stories3 perstory+EOS: loss=1.0363 ppl=2.8187 tokens=728

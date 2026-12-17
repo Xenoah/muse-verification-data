@@ -1,0 +1,381 @@
+{
+ "_id": "6b19800740fc7f6debda7c65",
+ "id": "Jadro-ML/Nejtron-50M-Base-GGUF",
+ "private": false,
+ "pipeline_tag": "text-generation",
+ "tags": [
+  "gguf",
+  "llama.cpp",
+  "tinystories",
+  "small-language-model",
+  "text-generation",
+  "en",
+  "arxiv:2305.07759",
+  "base_model:Jadro-ML/Nejtron-50M-Base",
+  "base_model:quantized:Jadro-ML/Nejtron-50M-Base",
+  "license:apache-2.0",
+  "endpoints_compatible",
+  "region:us"
+ ],
+ "downloads": 409,
+ "likes": 0,
+ "modelId": "Jadro-ML/Nejtron-50M-Base-GGUF",
+ "author": "Jadro-ML",
+ "sha": "92e16c930f61b2a5a0a9ce0b08015ebdff3eedad",
+ "lastModified": "2026-12-09T16:26:11.000Z",
+ "gated": false,
+ "disabled": false,
+ "widgetData": [
+  {
+   "text": "Hi, what can you help me with?"
+  },
+  {
+   "text": "What is 84 * 3 / 2?"
+  },
+  {
+   "text": "Tell me an interesting fact about the universe!"
+  },
+  {
+   "text": "Explain quantum computing in simple terms."
+  }
+ ],
+ "model-index": null,
+ "config": {},
+ "cardData": {
+  "license": "apache-2.0",
+  "language": [
+   "en"
+  ],
+  "base_model": "Jadro-ML/Nejtron-50M-Base",
+  "pipeline_tag": "text-generation",
+  "tags": [
+   "gguf",
+   "llama.cpp",
+   "tinystories",
+   "small-language-model"
+  ]
+ },
+ "gguf": {
+  "total": 51919360,
+  "architecture": "llama",
+  "context_length": 512,
+  "bos_token": "<s>",
+  "eos_token": "<|endoftext|>",
+  "totalFileSize": 104068256
+ },
+ "siblings": [
+  {
+   "rfilename": ".gitattributes",
+   "blobId": "c94d31b1fad8d23138be9ea4a48b97aa5994f90a",
+   "size": 3444
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-F16.gguf",
+   "blobId": "577a98790c092e0b82f831aa7aab925aca3293fb",
+   "size": 104068256,
+   "lfs": {
+    "sha256": "24114d830297b3126b232f2dd6c3c6d4134cd16c768b55182375ca531ad340d5",
+    "size": 104068256,
+    "pointerSize": 134
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ1_M.gguf",
+   "blobId": "bb675157ed1e5fc9f085b8c4b161448e1897c7ca",
+   "size": 14210432,
+   "lfs": {
+    "sha256": "b21b420633bf52e623bf48c14fd05562249bcebb95d6e89d0dec643dc3b3fcb7",
+    "size": 14210432,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ1_S.gguf",
+   "blobId": "e76af3fa0638563bc50f3173e3294c16f0b65098",
+   "size": 13282688,
+   "lfs": {
+    "sha256": "623d9a0255bf18fb4308f129cf03ea68b36bc9c8b20fafc1ce1280be0cd1deb4",
+    "size": 13282688,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ2_M.gguf",
+   "blobId": "299e14375c14646287d3be1a90564dee79ab33a2",
+   "size": 19314048,
+   "lfs": {
+    "sha256": "74a60e2115d42ab250e981349f81a2fb231183f8e5a9a64be3273a77236c10b3",
+    "size": 19314048,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ2_S.gguf",
+   "blobId": "24f67e18b3e8505b13521c2e69f6a99ee2bad9a3",
+   "size": 18077056,
+   "lfs": {
+    "sha256": "3fbfc4222c721caa44e7cbdab229f24803380936ee1acdf225445ae30b7a07d2",
+    "size": 18077056,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ2_XS.gguf",
+   "blobId": "e280f03fb1e9545e07b67386a177c0480a02fb32",
+   "size": 17108352,
+   "lfs": {
+    "sha256": "b240a76b99e1426abb99fdfec88e653b077a346f3ef4f396a0a353c406e28620",
+    "size": 17108352,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ2_XXS.gguf",
+   "blobId": "b07c06e4a6be0801e89573550fd013594ab9ffb7",
+   "size": 15756672,
+   "lfs": {
+    "sha256": "11a71957e6a9a5ac9277cf2bb7f32fdab0ede549754acfc9b6bba081b5381b1a",
+    "size": 15756672,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ3_M.gguf",
+   "blobId": "2e83d1629923bd9c25497b334646a1218013e0c7",
+   "size": 25279872,
+   "lfs": {
+    "sha256": "d815a8d178e579a1bf11af2133222eb73048cc961a0f34586beded7a4ca13a0a",
+    "size": 25279872,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ3_S.gguf",
+   "blobId": "a38ad0aa7007ba36b3b2ce8dd5cdc2f7264c2ba6",
+   "size": 24200576,
+   "lfs": {
+    "sha256": "0b28fa91d413be9080cce1590ac6b17456d169e24e38c335fdff07725ce86caa",
+    "size": 24200576,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ3_XS.gguf",
+   "blobId": "c21945ffd1f6d7702215635565308a534a6398e2",
+   "size": 23045504,
+   "lfs": {
+    "sha256": "d37d5d08759ad914d710af2912a22199d4c413aa8f7571410d4c89ce6d532e04",
+    "size": 23045504,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ3_XXS.gguf",
+   "blobId": "08a6384c0b9763351ac811a515967880b46dba7d",
+   "size": 21120384,
+   "lfs": {
+    "sha256": "f035525710725165e0ee39f1fbe67b0e461903f5049108abf41e9e4c7cd8fab1",
+    "size": 21120384,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ4_NL.gguf",
+   "blobId": "50a189f70d3f269ad52d0d6e9546b298a2c12772",
+   "size": 30537088,
+   "lfs": {
+    "sha256": "aff1774b588c19f518977507a9ce1da66b9da5d6b32f08530f20da4939121faf",
+    "size": 30537088,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-IQ4_XS.gguf",
+   "blobId": "935758048bec7de325e1831b79953c816f4114ff",
+   "size": 29046144,
+   "lfs": {
+    "sha256": "9c9d2a5c10bd7eb87abd03edcd2b4ceb169a532460fa85cabce3ad7a29466bbc",
+    "size": 29046144,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q1_0.gguf",
+   "blobId": "a7a13d4cd01bdbbddac0fe6b452b3f4627bf1788",
+   "size": 10409344,
+   "lfs": {
+    "sha256": "0ae913231c1aab9bbe5ba0cde0d675bb1c52f07cdc85587a86f83bd7a70efd10",
+    "size": 10409344,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q2_0.gguf",
+   "blobId": "f43ba196c1b3152b50438d58607c62805e2705da",
+   "size": 17118592,
+   "lfs": {
+    "sha256": "9d015da29486a108413db12e4365876011001a0e9fedfde53f4b8c1f93dd14c8",
+    "size": 17118592,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q2_K.gguf",
+   "blobId": "cab91e97a38cc3126fa6f94e5b16a6a50959cc1e",
+   "size": 21218688,
+   "lfs": {
+    "sha256": "14006408df59610054827ebae4130bae5b16344fe88d73d30a53b0fd8b90c0bd",
+    "size": 21218688,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q2_K_S.gguf",
+   "blobId": "770c4f70a527e6788e7c1d36ee7ac62f6c4f6a22",
+   "size": 19539328,
+   "lfs": {
+    "sha256": "935c74ff7d2397e81a0f699d74665e97f41d06773a7f9fa50269dbee5213838d",
+    "size": 19539328,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q3_K_L.gguf",
+   "blobId": "c15f1ae2bf5b3db0555e53de18d28a957d1d18d0",
+   "size": 28931456,
+   "lfs": {
+    "sha256": "306497ce06a62a984638f1dfce7304e7e5d6002b42165a1431ebbe40ef30b5e6",
+    "size": 28931456,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q3_K_M.gguf",
+   "blobId": "f992c8ecf419ccb15ac39780436733d2e03051bf",
+   "size": 26703232,
+   "lfs": {
+    "sha256": "77cecd5441929ae045cd5071f0d170e0fe672b4528b3452db10eddad601143a8",
+    "size": 26703232,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q3_K_S.gguf",
+   "blobId": "f9a0ccd739606df9c96955b09ee138b9f153b4ed",
+   "size": 24200576,
+   "lfs": {
+    "sha256": "dbfa3eccfc90567879440f21fff0015514c960f105b7b2ee4328daef3e47c955",
+    "size": 24200576,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q4_0.gguf",
+   "blobId": "66bfe887888dfbf084bf8cbde426c915f93495cd",
+   "size": 30586240,
+   "lfs": {
+    "sha256": "2ad1bdb6a939ebdedcb514c9699d2aea563ca93d95a0978c33001f106249fe7b",
+    "size": 30586240,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q4_1.gguf",
+   "blobId": "fb1bf04a5c9117005b00e37c9d4c4aa5a14e8b4b",
+   "size": 33518976,
+   "lfs": {
+    "sha256": "5bf8ce83d75355d1149ed2664ff11af3dcfbae315516a64b232b09159fdeb25f",
+    "size": 33518976,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q4_K_M.gguf",
+   "blobId": "30561aec94d2ed98c9132a3ed43f97841bf3892b",
+   "size": 32159104,
+   "lfs": {
+    "sha256": "6060c6e617283c00f54e0e3803d121ce553acf2bf1b2b16e39ffe43cd67eef4d",
+    "size": 32159104,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q4_K_S.gguf",
+   "blobId": "0151a1a1ca862f822f3333ee109344b4edc6615a",
+   "size": 30766464,
+   "lfs": {
+    "sha256": "4ae75a434f985dca538e3c1b95aa6358be6320126e6f44b36053b21ad86d6696",
+    "size": 30766464,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q5_0.gguf",
+   "blobId": "24e9b9b3ee8e562bd81d21167168b002f9e12af6",
+   "size": 36550016,
+   "lfs": {
+    "sha256": "76304c327c0470493aa44b24560f81fcee4808f837267b69ae5ede1b5e06c372",
+    "size": 36550016,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q5_1.gguf",
+   "blobId": "eb7bebc305df8437ebd209234f5c09cd063d0081",
+   "size": 39482752,
+   "lfs": {
+    "sha256": "aef4db99eaac9a2dc2f79dca11a9f19afb671b547ca4ef0117c5b54fcf896e3f",
+    "size": 39482752,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q5_K_M.gguf",
+   "blobId": "069e2d03de8f5240f42d71a2b9af522557a5fb7c",
+   "size": 37336448,
+   "lfs": {
+    "sha256": "8df6e0a6cea8cf54422ecbbc639e07eff921aa6b5c51faddc8cc129fbe7d91f3",
+    "size": 37336448,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q5_K_S.gguf",
+   "blobId": "02239864388bc5cacbdaf6c4cd1cfab19ba4fcd0",
+   "size": 36500864,
+   "lfs": {
+    "sha256": "dcc0dafeec7ac00698b228253c5dc1e570298aa732eed8a8911ec216c5df4b3a",
+    "size": 36500864,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q6_K.gguf",
+   "blobId": "56a92ff2610b522c06ba759b5f6b94db2f5de0e9",
+   "size": 42837376,
+   "lfs": {
+    "sha256": "c3ac05b5dc53be34274f3dca2594b9cf00167e0e781178aa6da9bb7aec20744b",
+    "size": 42837376,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "Nejtron-50M-Base-Q8_0.gguf",
+   "blobId": "f296e0bf3b3c8f9c8882d3626af8395de7203537",
+   "size": 55408000,
+   "lfs": {
+    "sha256": "7c5db33924177e289535a37aa6fbbc19ae08ca0a4d39048a7199f576e08cee99",
+    "size": 55408000,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "README.md",
+   "blobId": "bdcbabcc8a611c0c782470138585dd6ffaf5b0bd",
+   "size": 3946
+  }
+ ],
+ "spaces": [],
+ "createdAt": "2026-12-09T16:21:27.000Z",
+ "usedStorage": 878314528
+}

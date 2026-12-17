@@ -1,0 +1,186 @@
+{
+ "rows": [
+  [
+   "Nejtron-50M-Base-F16.gguf",
+   "16.0",
+   "104.1"
+  ],
+  [
+   "Nejtron-50M-Base-Q8_0.gguf",
+   "8.5",
+   "55.4"
+  ],
+  [
+   "Nejtron-50M-Base-Q6_K.gguf",
+   "6.6",
+   "42.8"
+  ],
+  [
+   "Nejtron-50M-Base-Q5_K_M.gguf",
+   "5.7",
+   "37.3"
+  ],
+  [
+   "Nejtron-50M-Base-Q5_K_S.gguf",
+   "5.6",
+   "36.5"
+  ],
+  [
+   "Nejtron-50M-Base-Q5_1.gguf",
+   "6.1",
+   "39.5"
+  ],
+  [
+   "Nejtron-50M-Base-Q5_0.gguf",
+   "5.6",
+   "36.6"
+  ],
+  [
+   "Nejtron-50M-Base-Q4_K_M.gguf",
+   "4.9",
+   "32.2"
+  ],
+  [
+   "Nejtron-50M-Base-Q4_K_S.gguf",
+   "4.7",
+   "30.8"
+  ],
+  [
+   "Nejtron-50M-Base-Q4_1.gguf",
+   "5.1",
+   "33.5"
+  ],
+  [
+   "Nejtron-50M-Base-Q4_0.gguf",
+   "4.7",
+   "30.6"
+  ],
+  [
+   "Nejtron-50M-Base-IQ4_NL.gguf",
+   "4.7",
+   "30.5"
+  ],
+  [
+   "Nejtron-50M-Base-IQ4_XS.gguf",
+   "4.4",
+   "29.0"
+  ],
+  [
+   "Nejtron-50M-Base-Q3_K_L.gguf",
+   "4.4",
+   "28.9"
+  ],
+  [
+   "Nejtron-50M-Base-Q3_K_M.gguf",
+   "4.1",
+   "26.7"
+  ],
+  [
+   "Nejtron-50M-Base-Q3_K_S.gguf",
+   "3.7",
+   "24.2"
+  ],
+  [
+   "Nejtron-50M-Base-IQ3_M.gguf",
+   "3.9",
+   "25.3"
+  ],
+  [
+   "Nejtron-50M-Base-IQ3_S.gguf",
+   "3.7",
+   "24.2"
+  ],
+  [
+   "Nejtron-50M-Base-IQ3_XS.gguf",
+   "3.5",
+   "23.0"
+  ],
+  [
+   "Nejtron-50M-Base-IQ3_XXS.gguf",
+   "3.2",
+   "21.1"
+  ],
+  [
+   "Nejtron-50M-Base-Q2_K.gguf",
+   "3.2",
+   "21.2"
+  ],
+  [
+   "Nejtron-50M-Base-Q2_K_S.gguf",
+   "3.0",
+   "19.5"
+  ],
+  [
+   "Nejtron-50M-Base-Q2_0.gguf",
+   "2.6",
+   "17.1"
+  ],
+  [
+   "Nejtron-50M-Base-IQ2_M.gguf",
+   "2.9",
+   "19.3"
+  ],
+  [
+   "Nejtron-50M-Base-IQ2_S.gguf",
+   "2.8",
+   "18.1"
+  ],
+  [
+   "Nejtron-50M-Base-IQ2_XS.gguf",
+   "2.6",
+   "17.1"
+  ],
+  [
+   "Nejtron-50M-Base-IQ2_XXS.gguf",
+   "2.4",
+   "15.8"
+  ],
+  [
+   "Nejtron-50M-Base-IQ1_M.gguf",
+   "2.2",
+   "14.2"
+  ],
+  [
+   "Nejtron-50M-Base-IQ1_S.gguf",
+   "2.0",
+   "13.3"
+  ],
+  [
+   "Nejtron-50M-Base-Q1_0.gguf",
+   "1.6",
+   "10.4"
+  ]
+ ],
+ "lfs": {
+  "Nejtron-50M-Base-F16.gguf": 104068256,
+  "Nejtron-50M-Base-IQ1_M.gguf": 14210432,
+  "Nejtron-50M-Base-IQ1_S.gguf": 13282688,
+  "Nejtron-50M-Base-IQ2_M.gguf": 19314048,
+  "Nejtron-50M-Base-IQ2_S.gguf": 18077056,
+  "Nejtron-50M-Base-IQ2_XS.gguf": 17108352,
+  "Nejtron-50M-Base-IQ2_XXS.gguf": 15756672,
+  "Nejtron-50M-Base-IQ3_M.gguf": 25279872,
+  "Nejtron-50M-Base-IQ3_S.gguf": 24200576,
+  "Nejtron-50M-Base-IQ3_XS.gguf": 23045504,
+  "Nejtron-50M-Base-IQ3_XXS.gguf": 21120384,
+  "Nejtron-50M-Base-IQ4_NL.gguf": 30537088,
+  "Nejtron-50M-Base-IQ4_XS.gguf": 29046144,
+  "Nejtron-50M-Base-Q1_0.gguf": 10409344,
+  "Nejtron-50M-Base-Q2_0.gguf": 17118592,
+  "Nejtron-50M-Base-Q2_K.gguf": 21218688,
+  "Nejtron-50M-Base-Q2_K_S.gguf": 19539328,
+  "Nejtron-50M-Base-Q3_K_L.gguf": 28931456,
+  "Nejtron-50M-Base-Q3_K_M.gguf": 26703232,
+  "Nejtron-50M-Base-Q3_K_S.gguf": 24200576,
+  "Nejtron-50M-Base-Q4_0.gguf": 30586240,
+  "Nejtron-50M-Base-Q4_1.gguf": 33518976,
+  "Nejtron-50M-Base-Q4_K_M.gguf": 32159104,
+  "Nejtron-50M-Base-Q4_K_S.gguf": 30766464,
+  "Nejtron-50M-Base-Q5_0.gguf": 36550016,
+  "Nejtron-50M-Base-Q5_1.gguf": 39482752,
+  "Nejtron-50M-Base-Q5_K_M.gguf": 37336448,
+  "Nejtron-50M-Base-Q5_K_S.gguf": 36500864,
+  "Nejtron-50M-Base-Q6_K.gguf": 42837376,
+  "Nejtron-50M-Base-Q8_0.gguf": 55408000
+ }
+}

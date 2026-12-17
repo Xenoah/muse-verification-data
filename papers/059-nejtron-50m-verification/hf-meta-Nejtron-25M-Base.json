@@ -1,0 +1,132 @@
+{
+ "_id": "6b189b7dd5ce5fb56eb6fefe",
+ "id": "Jadro-ML/Nejtron-25M-Base",
+ "private": false,
+ "pipeline_tag": "text-generation",
+ "library_name": "transformers",
+ "tags": [
+  "transformers",
+  "safetensors",
+  "llama",
+  "text-generation",
+  "tinystories",
+  "small-language-model",
+  "base-model",
+  "en",
+  "dataset:roneneldan/TinyStories",
+  "arxiv:2305.07759",
+  "arxiv:2302.13971",
+  "license:apache-2.0",
+  "text-generation-inference",
+  "endpoints_compatible",
+  "region:us"
+ ],
+ "downloads": 75,
+ "likes": 0,
+ "modelId": "Jadro-ML/Nejtron-25M-Base",
+ "author": "Jadro-ML",
+ "sha": "e77563acc17007d084d3eb471e9d02a5b7c5ad3c",
+ "lastModified": "2026-12-09T16:15:09.000Z",
+ "gated": false,
+ "disabled": false,
+ "widgetData": [
+  {
+   "text": "Hi, what can you help me with?"
+  },
+  {
+   "text": "What is 84 * 3 / 2?"
+  },
+  {
+   "text": "Tell me an interesting fact about the universe!"
+  },
+  {
+   "text": "Explain quantum computing in simple terms."
+  }
+ ],
+ "model-index": null,
+ "config": {
+  "architectures": [
+   "LlamaForCausalLM"
+  ],
+  "model_type": "llama",
+  "tokenizer_config": {}
+ },
+ "cardData": {
+  "license": "apache-2.0",
+  "language": [
+   "en"
+  ],
+  "library_name": "transformers",
+  "pipeline_tag": "text-generation",
+  "datasets": [
+   "roneneldan/TinyStories"
+  ],
+  "tags": [
+   "llama",
+   "tinystories",
+   "small-language-model",
+   "base-model"
+  ]
+ },
+ "transformersInfo": {
+  "auto_model": "AutoModelForCausalLM",
+  "pipeline_tag": "text-generation",
+  "processor": "AutoTokenizer"
+ },
+ "siblings": [
+  {
+   "rfilename": ".gitattributes",
+   "blobId": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+   "size": 1519
+  },
+  {
+   "rfilename": "README.md",
+   "blobId": "cee3278ce1cc3344a1f8994efc2302f77ac4888a",
+   "size": 3848
+  },
+  {
+   "rfilename": "config.json",
+   "blobId": "32cc382aa2cf295dcfe2c9d864c634cd73665b2e",
+   "size": 691
+  },
+  {
+   "rfilename": "generation_config.json",
+   "blobId": "7efde920e17ff28c1b16732e20fe10d610bec156",
+   "size": 117
+  },
+  {
+   "rfilename": "model.safetensors",
+   "blobId": "2ea98b52803693812d0ad2c4e01494fc84e5d3ba",
+   "size": 98598872,
+   "lfs": {
+    "sha256": "bb5fb3c1b65269b0e23a886c41688e371f634965b7d8e41a795caf95bf8da210",
+    "size": 98598872,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "tokenizer.model",
+   "blobId": "e5e190ae9170ab57d47fac3c4b1c1ca85579a83d",
+   "size": 374473,
+   "lfs": {
+    "sha256": "d11b906588855fad1384b5ecc679b23abc5610939a991a6322f45251279911bb",
+    "size": 374473,
+    "pointerSize": 131
+   }
+  },
+  {
+   "rfilename": "tokenizer_config.json",
+   "blobId": "b708b9d34d34381bf1cb8fac452f87dcbb89eb63",
+   "size": 59
+  }
+ ],
+ "spaces": [],
+ "createdAt": "2026-12-09T00:06:21.000Z",
+ "safetensors": {
+  "parameters": {
+   "F32": 24648192
+  },
+  "total": 24648192
+ },
+ "usedStorage": 98973345
+}

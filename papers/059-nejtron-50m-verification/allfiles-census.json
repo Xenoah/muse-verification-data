@@ -1,0 +1,182 @@
+{
+ "Nejtron-50M-Base-F16.gguf": {
+  "emb_type": "F16",
+  "data_start": 199840,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ1_M.gguf": {
+  "emb_type": "Q5_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ1_S.gguf": {
+  "emb_type": "Q5_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ2_XXS.gguf": {
+  "emb_type": "Q5_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q1_0.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q4_K_M.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q8_0.gguf": {
+  "emb_type": "Q8_0",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ2_M.gguf": {
+  "emb_type": "Q5_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ2_S.gguf": {
+  "emb_type": "Q5_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ2_XS.gguf": {
+  "emb_type": "Q5_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ3_M.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ3_S.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ3_XS.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ3_XXS.gguf": {
+  "emb_type": "Q5_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ4_NL.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-IQ4_XS.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q2_0.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q2_K.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q2_K_S.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q3_K_L.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q3_K_M.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q3_K_S.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q4_0.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q4_1.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q4_K_S.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q5_0.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q5_1.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q5_K_M.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q5_K_S.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ },
+ "Nejtron-50M-Base-Q6_K.gguf": {
+  "emb_type": "Q6_K",
+  "data_start": 200064,
+  "total": 51919360,
+  "n_tensors": 128
+ }
+}

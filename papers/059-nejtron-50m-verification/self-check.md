@@ -1,0 +1,8 @@
+# Paper 059 self-check (separate pass from writing)
+- All headline numbers recomputed from raw evidence: census total 51,919,360 (7 full files + 23 header parses, all 128 tensors); safetensors 207,691,576 B = 207.7 MB -> "208 MB" OK; size table 30/30 (decimal MB); bpw file-based 21/30, truncation 26/30, denominator scan best 27/30, data-only (data_start 200,064 / 199,840) 30/30; 058 retro-check data-only 30/30 (was 25/30).
+- Training arithmetic: 126,953*8,192 = 1,039,998,976; /51,919,360 = 20.03; exp(1.068) = 2.910; 25M ratios 14/6 = 2.33, 1.04B/500M = 2.08; tokenizer.model SHA256 identical 25M vs 50M.
+- Losses: transformers validation per-story 1.0227 / packed 1.0815 (claim 1.068 inside); stories3 HF 1.2617 vs llama ln(5.5501) = 1.7138 (gap +0.4521); valid-nosep HF 1.3099 vs ln(7.6383) = 2.0332 (gap +0.7233); ladder deltas Q4_K_M +0.0248, IQ1_S +0.4719.
+- Generation metrics are word-based over the full output incl. prompt (definition now stated in 4.6); Q1_0 greedy top word "called" 136/204 = 0.667, max run 136 (final block; output also contains earlier "time"/"together" repetition blocks — text describes the final block and the all-repetition character).
+- Greedy generation transformers vs llama.cpp F16: identical story text (Lily/frog/celery), both EOS-terminated. Tokenizer IDs [439,447,268,410] identical both tokenizers.
+- No personal email addresses in paper/evidence (pattern scan: none). No grey-area automation details. Free publication (default).
+- Interrupted runs (runtime restart) excluded: first transformers eval and first bench JSONs were discarded and re-measured cleanly; disclosed in ch.7.

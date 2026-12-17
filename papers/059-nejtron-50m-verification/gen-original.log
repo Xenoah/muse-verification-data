@@ -1,0 +1,9 @@
+Loading weights:   0%|          | 0/128 [00:00<?, ?it/s]Loading weights: 100%|██████████| 128/128 [00:00<00:00, 7419.03it/s]
+prompt ids: [[439, 447, 268, 410]] ['▁Once', '▁upon', '▁a', '▁time']
+GREEDY ORIGINAL:
+Once upon a time, there was a little girl named Lily. She had a big, red ball that she loved to play with. One day, she saw a small, green frog near her house. The frog was very hungry, so Lily wanted to help him. Lily went to her house and found some celery. She thought the frog might like to eat the celery. So, she took the celery and went back to the frog. She said, "Here, Mr. Frog, eat this celery. It is very yummy!" The frog looked at the celery and then at Lily. He was not sure if he should eat it. But he was very hungry, so he took a small bite. The celery was very yummy, and the frog was very happy. Lily and the frog became good friends, and they played with the big, red ball together every day.<|endoftext|>
+next-token cand: 8160 , 16.364
+next-token cand: 413 ▁there 13.865
+next-token cand: 325 ▁in 10.396
+next-token cand: 268 ▁a 8.795
+next-token cand: 1072 ▁two 7.253

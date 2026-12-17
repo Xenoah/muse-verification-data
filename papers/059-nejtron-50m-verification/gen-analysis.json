@@ -1,0 +1,170 @@
+{
+ "gen-greedy-F16.txt": {
+  "chars": 730,
+  "words": 149,
+  "distinct_ratio": 0.503,
+  "top_word": [
+   "the",
+   11
+  ],
+  "top_share": 0.074,
+  "max_same_word_run": 1,
+  "text": " Once upon a time, there was a little girl named Lily. She had a big, red ball that she loved to play with. One day, she saw a small, green frog near her house. The frog was very hungry, so Lily wanted to help him. Lily went to her house and found some celery. She thought the frog might like to eat the celery. So, she took the celery and went back to the frog. She said, \"Here, Mr. Frog, eat this celery. It is very yummy!\" The frog looked at the celery and then at Lily. He was not sure if he should eat it. But he was very hungry, so he took a small bite. The celery was very yummy, and the frog was very happy. Lily and the frog became good friends, and they played with the big, red ball together every day. [end of text]\n\n\n"
+ },
+ "gen-greedy-IQ1_M.txt": {
+  "chars": 707,
+  "words": 148,
+  "distinct_ratio": 0.473,
+  "top_word": [
+   "she",
+   12
+  ],
+  "top_share": 0.081,
+  "max_same_word_run": 1,
+  "text": " Once upon a time, there was a little girl named Lily. She loved to play with her toys. One day, she found a big box in her room. She did not know what was inside, so she decided to open it. Inside the box, Lily found a small box. She thought it was a magic box. She wanted to see what was inside, so she tried to open it. She used her hands to pull the box open. Inside the box, there was a lot of dust. Lily was very happy. She thought she was very lucky. She wanted to show her friends her lucky box. She ran to her friends and showed them the box. They all played with the magic box. They had so much fun. They knew that the magic box was a gift from a kind fairy. They were very happy. [end of text]\n\n\n"
+ },
+ "gen-greedy-IQ1_S.txt": {
+  "chars": 793,
+  "words": 166,
+  "distinct_ratio": 0.446,
+  "top_word": [
+   "tim",
+   10
+  ],
+  "top_share": 0.06,
+  "max_same_word_run": 2,
+  "text": " Once upon a time, there was a little boy named Tim. Tim was a very obedient boy. He always did what his mom and dad told him. One day, Tim went to the park with his mom. He saw a big tree and wanted to play near it. Tim's mom said, \"Be careful, Tim. Don't go too close to the tree.\" Tim played near the tree and saw a small bird. The bird was sad because it could not find its friends. Tim wanted to help the bird, so he asked his mom if he could help. Tim's mom said, \"Yes, you can help the bird. But you must be careful.\" Tim was very happy and went to help the bird. He was very obedient and listened to his mom. Tim found the bird and said, \"Bird, I will help you find your friends.\" The bird was happy and flew away. Tim was very happy and went back to his mom. She told her, \"Tim, you\n\n"
+ },
+ "gen-greedy-IQ2_XXS.txt": {
+  "chars": 719,
+  "words": 139,
+  "distinct_ratio": 0.525,
+  "top_word": [
+   "lily",
+   8
+  ],
+  "top_share": 0.058,
+  "max_same_word_run": 1,
+  "text": " Once upon a time, there was a little girl named Lily. She had a big, soft bed with a soft mattress. Lily loved to jump on her mattress and play with her toys. One day, Lily's mom said, \"Lily, you need to behave and be careful on the mattress.\" Lily tried to be careful, but she was too excited. She jumped and jumped, and then she fell off the mattress. \"Oh no, I am sorry, Mom!\" said Lily. Her mom came to help her up. \"It's okay, Lily. Just remember to behave and be careful on the mattress.\" Lily hugged her mom and promised to be more careful. From that day on, Lily was always careful on the mattress. She learned that it was important to behave and be careful. And they lived happily ever after. [end of text]\n\n\n"
+ },
+ "gen-greedy-Q1_0.txt": {
+  "chars": 1467,
+  "words": 204,
+  "distinct_ratio": 0.029,
+  "top_word": [
+   "called",
+   136
+  ],
+  "top_share": 0.667,
+  "max_same_word_run": 136,
+  "text": " Once upon a time time time time time time time time time time time time time time time time time time time time time together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together together called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called called\n\n"
+ },
+ "gen-greedy-Q4_K_M.txt": {
+  "chars": 725,
+  "words": 154,
+  "distinct_ratio": 0.383,
+  "top_word": [
+   "tim",
+   10
+  ],
+  "top_share": 0.065,
+  "max_same_word_run": 2,
+  "text": " Once upon a time, there was a little girl named Lily. She had a big, red ball. One day, she went to the park to play with her ball. She saw a boy named Tim. Tim had a toy car. Lily wanted to play with Tim's car. Lily asked Tim, \"Can I play with your car?\" Tim said, \"No, it's mine.\" Lily was sad. She wanted to play with the car, but Tim would not share. Lily's mom saw her and said, \"Why don't you ask Tim if you can play with his car?\" Lily went to Tim and asked, \"Can I play with your car?\" Tim said, \"No, it's mine.\" Lily was sad again. She went back to her mom and told her what happened. Her mom said, \"It's okay, Lily. You can ask Tim if you can play with his car.\" Lily went back to Tim and asked, \"Can I play with\n\n"
+ },
+ "gen-greedy-Q8_0.txt": {
+  "chars": 742,
+  "words": 155,
+  "distinct_ratio": 0.471,
+  "top_word": [
+   "the",
+   11
+  ],
+  "top_share": 0.071,
+  "max_same_word_run": 1,
+  "text": " Once upon a time, there was a little girl named Lily. She had a big, red ball that she loved to play with. One day, she saw a small, green frog near her house. The frog was very hungry and wanted to eat. Lily wanted to help the frog, so she gave it some food. The frog was very happy and ate the food. Lily felt good because she helped the frog. She knew that if she could help the frog, it would give her a reward. Lily went home and asked her mom for a reward. Her mom gave her a big, green leaf. Lily took the leaf to the frog and said, \"Here, frog, this is for you.\" The frog ate the leaf and was very happy. It gave Lily a big, green kiss on her cheek. Lily felt happy too, because she helped the frog and got a reward. [end of text]\n\n\n"
+ },
+ "gen-sample-F16.txt": {
+  "chars": 691,
+  "words": 140,
+  "distinct_ratio": 0.536,
+  "top_word": [
+   "mr",
+   8
+  ],
+  "top_share": 0.057,
+  "max_same_word_run": 1,
+  "text": " Once upon a time, there was a little girl named Lily. She had a favorite toy named Mr. Bear. Mr. Bear had a big pocket on his belly. Lily loved to fill the pocket with pretty things. One day, Lily found a shiny rock. She put it in Mr. Bear's pocket. The next day, Lily saw a big, disgusting bug. She was scared, but Mr. Bear had an idea. He took the shiny rock out of Mr. Bear's pocket. The bug went away, and Lily was happy. From that day on, Lily knew that Mr. Bear was not just an ordinary toy. He was a magic bear who could make things disappear. Lily and Mr. Bear had many more fun days together, and they always kept the shiny rock safe in the big pocket of Mr. Bear. [end of text]\n\n\n"
+ },
+ "gen-sample-IQ1_M.txt": {
+  "chars": 821,
+  "words": 176,
+  "distinct_ratio": 0.375,
+  "top_word": [
+   "the",
+   20
+  ],
+  "top_share": 0.114,
+  "max_same_word_run": 2,
+  "text": " Once upon a time, there was a little girl named Sue. Sue loved to help her mom in the kitchen. One day, mom was making a big bowl for a family. She called it the \"mixer\". Sue wanted to help her mom. She asked her mom, \"Can I help you, Mom?\" Mom said, \"Yes, Sue. You can help me pour the cake mix in the bowl.\" Sue was very happy and helped her mom pour the cake mix into the bowl. They put the mix in the bowl and put the cake back in the cupboard. Sue was very happy to help her mom. Sue and her mom went to the cupboard and got the cake mix. They poured the cake mix into the bowl, and they put it in the cupboard. Sue felt very useful and proud to help her mom. She knew that the cake was going to be something special for her. At the end of the day, Sue was so happy to see her mom and the cake mix in the cupboard\n\n"
+ },
+ "gen-sample-IQ1_S.txt": {
+  "chars": 611,
+  "words": 125,
+  "distinct_ratio": 0.528,
+  "top_word": [
+   "to",
+   9
+  ],
+  "top_share": 0.072,
+  "max_same_word_run": 2,
+  "text": " Once upon a time, there was a little boy named Tim. Tim was very creative. He liked to make up games and play with his friends. One day, Tim wanted to play with his friends. He asked his mom, \"Mom, can I play with my friends?\" His mom said, \"Yes, Tim. But you need to learn how to play well. I will teach you.\" Tim was excited and started to learn how to play. Tim and his mom went to a big tree. Tim's mom taught him how to play. They played and had lots of fun. Tim was happy that he could play with his friends. He was proud to learn and be creative. And they all played happily ever after. [end of text]\n\n\n"
+ },
+ "gen-sample-IQ2_XXS.txt": {
+  "chars": 577,
+  "words": 119,
+  "distinct_ratio": 0.571,
+  "top_word": [
+   "sue",
+   7
+  ],
+  "top_share": 0.059,
+  "max_same_word_run": 2,
+  "text": " Once upon a time, there was a little girl named Sue. Sue loved to eat tasty cookies. One day, she saw a jar of cookies on the shelf. Sue wanted to eat them, but she was too small to reach the shelf. Sue had an idea. She would use a chair to stand on, but she would struggle and fall. Sue tried to get the jar of cookies, but she fell and fell. She was sad and cried. Sue's friend, Tom, heard her cry and came to help. Tom was tall and strong. Tom got the jar of cookies for Sue. Sue said, \"Thank you, Tom!\" They both ate the tasty cookies and were very happy. [end of text]\n\n\n"
+ },
+ "gen-sample-Q1_0.txt": {
+  "chars": 641,
+  "words": 148,
+  "distinct_ratio": 0.068,
+  "top_word": [
+   "as",
+   109
+  ],
+  "top_share": 0.736,
+  "max_same_word_run": 109,
+  "text": " Once upon a time time timeinginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginginging,,,,,,,, and and and and and had had had had had had had had had had had had had had was was had had had had had had had had had had had felt as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as as\n\n"
+ },
+ "gen-sample-Q4_K_M.txt": {
+  "chars": 654,
+  "words": 128,
+  "distinct_ratio": 0.555,
+  "top_word": [
+   "the",
+   8
+  ],
+  "top_share": 0.062,
+  "max_same_word_run": 1,
+  "text": " Once upon a time, there was a little girl named Lily. She had a sister named Mia. They loved to play together. Lily was very flexible, she could bend and twist in many ways. Mia liked to watch her sister play. One day, Lily and Mia went to the park. They saw a big tree with lots of pretty leaves. Lily had an idea. She wanted to pick the leaves for a surprise. Mia was excited too. They both picked the leaves from the tree. When they picked the leaves, they saw a big surprise. There were many little toys under the leaves! Lily and Mia were so happy. They played with the toys all day long. The surprise made their day even more fun. [end of text]\n\n\n"
+ },
+ "gen-sample-Q8_0.txt": {
+  "chars": 840,
+  "words": 167,
+  "distinct_ratio": 0.551,
+  "top_word": [
+   "and",
+   9
+  ],
+  "top_share": 0.054,
+  "max_same_word_run": 1,
+  "text": " Once upon a time, there was a little girl named Lily. She had a favorite toy named Mr. Bear. Mr. Bear had a big head and soft, blue eyes. Lily and Mr. Bear were best friends. One day, Lily's mom made a yummy cake. It was a big, tasty cake with lots of frosting. Lily wanted to share the cake with Mr. Bear. So, she called him and said, \"Mr. Bear, come and taste the cake!\" Mr. Bear came running to Lily. He looked at the cake with his big eyes and took a small bite. It was so tasty! Lily and Mr. Bear ate the whole cake together. They were very happy and full. After eating the cake, they went outside to play. They played all day long. When the sun began to set, Lily and Mr. Bear went back inside. They were tired but very happy. They knew they would have many more fun days together. And they lived happily ever after. [end of text]\n\n\n"
+ }
+}
