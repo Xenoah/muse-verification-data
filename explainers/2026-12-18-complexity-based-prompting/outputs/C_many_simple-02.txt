@@ -1,0 +1,6 @@
+1. First, calculate the distance traveled at 68 kilometers per hour for 2.5 hours: 68 * 2.5 = 170 kilometers.
+2. Next, calculate the distance traveled at 84 kilometers per hour for 1.5 hours: 84 * 1.5 = 126 kilometers.
+3. Add the two distances together: 170 + 126 = 296 kilometers.
+4. Subtract the total distance traveled from the total route length: 400 - 296 = 104 kilometers.
+
+The answer is 104 kilometers of the route are still left.

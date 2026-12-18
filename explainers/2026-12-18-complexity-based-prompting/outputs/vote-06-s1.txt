@@ -1,0 +1,11 @@
+1. First, let's find the total number of people going on the trip: 247 students + 18 teachers = 265 people.
+
+2. Each bus can carry 42 people, so we need to divide the total number of people by the number of people each bus can carry: 265 ÷ 42 = 6 with a remainder of 4. This means we need 7 buses to fit everyone.
+
+3. Now, we know that 6 buses can carry 252 people (6 × 42 = 252), and we still have 4 people left to transport.
+
+4. Since we have a remainder of 4 people, we need 1 more bus to accommodate the remaining people: 42 + 4 = 46 people per bus.
+
+5. Now, we need to calculate the total number of empty seats: 7 buses × 46 people per bus = 322 empty seats.
+
+The answer is 322 empty seats.

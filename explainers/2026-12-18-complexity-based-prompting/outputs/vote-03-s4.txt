@@ -1,0 +1,29 @@
+1. First, we need to calculate the discount on the original price. The jacket is 25% off, so we calculate 25% of 160:
+   \[
+   0.25 \times 160 = 40
+   \]
+   So, the jacket is discounted by 40 dollars.
+
+2. Next, we subtract the discount from the original price:
+   \[
+   160 - 40 = 120
+   \]
+   After the 25% discount, the price is 120 dollars.
+
+3. The store then applies a 10-dollar coupon. We subtract this coupon from the price:
+   \[
+   120 - 10 = 110
+   \]
+   After the coupon, the price is 110 dollars.
+
+4. Finally, we calculate the tax on the remaining price. The tax rate is 10%, so we calculate 10% of 110:
+   \[
+   0.10 \times 110 = 11
+   \]
+   We add this tax to the price:
+   \[
+   110 + 11 = 121
+   \]
+   After the 10% tax, the price is 121 dollars.
+
+The final price the customer pays is 121 dollars.

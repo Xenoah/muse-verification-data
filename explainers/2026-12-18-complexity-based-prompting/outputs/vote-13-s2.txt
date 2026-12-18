@@ -1,0 +1,21 @@
+1. **Determine the time it takes for Printer A to finish the job alone:**
+   - Printer A prints 18 pages per minute.
+   - The job has 630 pages.
+   - Time for Printer A alone = Total pages / Printer A's printing speed
+   - Time for Printer A alone = 630 / 18 = 35 minutes
+
+2. **Determine the time it takes for Printer B to finish the job alone:**
+   - Printer B prints 12 pages per minute.
+   - The job has 630 pages.
+   - Time for Printer B alone = Total pages / Printer B's printing speed
+   - Time for Printer B alone = 630 / 12 = 52.5 minutes
+
+3. **Determine how much of the job is completed before Printer B joins:**
+   - Printer A finishes 35 pages in the first 10 minutes.
+   - Remaining pages = Total pages - Printer A's initial pages
+   - Remaining pages = 630 - 35 = 600 pages
+
+4. **Determine the time it takes for both printers to finish the remaining job:**
+   - When Printer B joins, the combined speed is 18 pages/min + 12 pages/min = 30 pages/min.
+   - Time for both printers to finish the remaining job = Remaining pages / Combined printing speed
+   - Time for both printers to finish the remaining job = 600 / 30

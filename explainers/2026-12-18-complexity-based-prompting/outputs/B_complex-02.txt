@@ -1,0 +1,16 @@
+1. First, we need to calculate the distance the train travels at 68 kilometers per hour for 2.5 hours.
+   Distance = Speed × Time
+   Distance at 68 km/h = 68 km/h × 2.5 hours = 170 kilometers
+
+2. Next, we calculate the distance the train travels at 84 kilometers per hour for 1.5 hours.
+   Distance = Speed × Time
+   Distance at 84 km/h = 84 km/h × 1.5 hours = 126 kilometers
+
+3. Now, we add the two distances together to find the total distance traveled.
+   Total distance traveled = 170 kilometers + 126 kilometers = 296 kilometers
+
+4. The whole route is 400 kilometers long. To find out how many kilometers are still left, we subtract the distance traveled from the total length of the route.
+   Kilometers left = Total length of the route - Total distance traveled
+   Kilometers left = 400 kilometers - 296 kilometers = 104 kilometers
+
+The answer is 104 kilometers.

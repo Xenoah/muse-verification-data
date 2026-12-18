@@ -1,0 +1,14 @@
+1. First, calculate the discount on the jacket:
+   160 * 0.25 = 40 dollars
+   So, the jacket is now priced at: 160 - 40 = 120 dollars
+
+2. Apply the 10-dollar coupon:
+   120 - 10 = 110 dollars
+
+3. Calculate the tax on the remaining price:
+   110 * 0.10 = 11 dollars
+
+4. Finally, add the tax to the discounted price:
+   110 + 11 = 121 dollars
+
+The customer pays 121 dollars for the jacket.

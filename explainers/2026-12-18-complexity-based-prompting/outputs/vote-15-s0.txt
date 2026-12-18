@@ -1,0 +1,13 @@
+1. Calculate Emma's regular pay:
+   Regular pay = 22 dollars/hour * 36 hours = 792 dollars
+
+2. Calculate Emma's overtime pay:
+   Overtime pay = 4 hours * (22 dollars/hour * 1.5) = 4 hours * 33 dollars/hour = 132 dollars
+
+3. Calculate Emma's total pay before taxes:
+   Total pay = Regular pay + Overtime pay = 792 dollars + 132 dollars = 924 dollars
+
+4. Subtract the tax deduction:
+   Total pay after taxes = 924 dollars - 80 dollars = 844 dollars
+
+So, Emma takes home 844 dollars after taxes.

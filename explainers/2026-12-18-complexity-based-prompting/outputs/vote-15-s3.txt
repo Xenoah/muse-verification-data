@@ -1,0 +1,13 @@
+1. First, we need to find out how much Emma earns in regular hours. She works 36 hours at $22 per hour, so:
+   36 hours * $22/hour = $816
+
+2. Next, we calculate how much she earns in overtime hours. She works 4 hours at $22 * 1.5 = $33 per hour, so:
+   4 hours * $33/hour = $132
+
+3. Now we add her regular earnings and overtime earnings to find her total pay before taxes:
+   $816 + $132 = $948
+
+4. Finally, we subtract the $80 deducted for taxes from her total pay to find her take-home pay:
+   $948 - $80 = $868
+
+Emma takes home $868 after taxes.

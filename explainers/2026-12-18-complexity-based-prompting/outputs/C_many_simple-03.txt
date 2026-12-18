@@ -1,0 +1,7 @@
+1. First, calculate the discount: 160 * 0.25 = 40 dollars.
+2. Subtract the discount from the original price: 160 - 40 = 120 dollars.
+3. Apply the coupon: 120 - 10 = 110 dollars.
+4. Calculate the tax: 110 * 0.10 = 11 dollars.
+5. Add the tax to the remaining price: 110 + 11 = 121 dollars.
+
+The customer pays 121 dollars.

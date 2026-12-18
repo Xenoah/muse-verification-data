@@ -1,0 +1,21 @@
+1. **Calculate the time it takes printer A to finish the job alone:**
+
+   Since printer A prints 18 pages per minute, we can find the total time it takes to print 630 pages by dividing the total pages by the printing rate:
+   \[
+   \text{Time for printer A} = \frac{630 \text{ pages}}{18 \text{ pages per minute}} = 35 \text{ minutes}
+   \]
+
+2. **Determine how much of the job printer A has completed by the time printer B joins:**
+
+   Printer A prints 18 pages per minute, so in 10 minutes, printer A prints:
+   \[
+   \text{Pages printed by printer A in 10 minutes} = 18 \text{ pages per minute} \times 10 \text{ minutes} = 180 \text{ pages}
+   \]
+
+   This means that printer A has completed 180 pages and started printing the remaining 450 pages (since 630 - 180 = 450).
+
+3. **Calculate the time it takes for printer A and B to finish the remaining job:**
+
+   Now, both printers work together to finish the remaining 450 pages. Since printer A is printing at 18 pages per minute and printer B is printing at 12 pages per minute, the combined printing rate is:
+   \[
+   \text{Combined printing rate} = 18 \

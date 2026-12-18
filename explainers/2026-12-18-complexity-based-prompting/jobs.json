@@ -1,0 +1,968 @@
+[
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 1,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-01",
+  "prompt_chars": 1286
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 2,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-02",
+  "prompt_chars": 1230
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 3,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-03",
+  "prompt_chars": 1238
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 4,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-04",
+  "prompt_chars": 1321
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 5,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-05",
+  "prompt_chars": 1172
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 6,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-06",
+  "prompt_chars": 1227
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 7,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-07",
+  "prompt_chars": 1202
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 8,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-08",
+  "prompt_chars": 1140
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 9,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-09",
+  "prompt_chars": 1209
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 10,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-10",
+  "prompt_chars": 1239
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 11,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-11",
+  "prompt_chars": 1261
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 12,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-12",
+  "prompt_chars": 1205
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 13,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-13",
+  "prompt_chars": 1297
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 14,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-14",
+  "prompt_chars": 1287
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 15,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-15",
+  "prompt_chars": 1261
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 16,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-16",
+  "prompt_chars": 1218
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 17,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-17",
+  "prompt_chars": 1232
+ },
+ {
+  "kind": "greedy",
+  "condition": "A_simple",
+  "id": 18,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "A_simple-18",
+  "prompt_chars": 1288
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 1,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-01",
+  "prompt_chars": 3769
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 2,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-02",
+  "prompt_chars": 3713
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 3,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-03",
+  "prompt_chars": 3721
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 4,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-04",
+  "prompt_chars": 3804
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 5,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-05",
+  "prompt_chars": 3655
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 6,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-06",
+  "prompt_chars": 3710
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 7,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-07",
+  "prompt_chars": 3685
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 8,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-08",
+  "prompt_chars": 3623
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 9,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-09",
+  "prompt_chars": 3692
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 10,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-10",
+  "prompt_chars": 3722
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 11,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-11",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 12,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-12",
+  "prompt_chars": 3688
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 13,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-13",
+  "prompt_chars": 3780
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 14,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-14",
+  "prompt_chars": 3770
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 15,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-15",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 16,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-16",
+  "prompt_chars": 3701
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 17,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-17",
+  "prompt_chars": 3715
+ },
+ {
+  "kind": "greedy",
+  "condition": "B_complex",
+  "id": 18,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "B_complex-18",
+  "prompt_chars": 3771
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 1,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-01",
+  "prompt_chars": 4558
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 2,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-02",
+  "prompt_chars": 4502
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 3,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-03",
+  "prompt_chars": 4510
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 4,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-04",
+  "prompt_chars": 4593
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 5,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-05",
+  "prompt_chars": 4444
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 6,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-06",
+  "prompt_chars": 4499
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 7,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-07",
+  "prompt_chars": 4474
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 8,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-08",
+  "prompt_chars": 4412
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 9,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-09",
+  "prompt_chars": 4481
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 10,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-10",
+  "prompt_chars": 4511
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 11,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-11",
+  "prompt_chars": 4533
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 12,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-12",
+  "prompt_chars": 4477
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 13,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-13",
+  "prompt_chars": 4569
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 14,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-14",
+  "prompt_chars": 4559
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 15,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-15",
+  "prompt_chars": 4533
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 16,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-16",
+  "prompt_chars": 4490
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 17,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-17",
+  "prompt_chars": 4504
+ },
+ {
+  "kind": "greedy",
+  "condition": "C_many_simple",
+  "id": 18,
+  "temp": 0.0,
+  "seed": 42,
+  "name": "C_many_simple-18",
+  "prompt_chars": 4560
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 1,
+  "sample": 0,
+  "temp": 0.7,
+  "seed": 1010,
+  "name": "vote-01-s0",
+  "prompt_chars": 3769
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 1,
+  "sample": 1,
+  "temp": 0.7,
+  "seed": 1011,
+  "name": "vote-01-s1",
+  "prompt_chars": 3769
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 1,
+  "sample": 2,
+  "temp": 0.7,
+  "seed": 1012,
+  "name": "vote-01-s2",
+  "prompt_chars": 3769
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 1,
+  "sample": 3,
+  "temp": 0.7,
+  "seed": 1013,
+  "name": "vote-01-s3",
+  "prompt_chars": 3769
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 1,
+  "sample": 4,
+  "temp": 0.7,
+  "seed": 1014,
+  "name": "vote-01-s4",
+  "prompt_chars": 3769
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 1,
+  "sample": 5,
+  "temp": 0.7,
+  "seed": 1015,
+  "name": "vote-01-s5",
+  "prompt_chars": 3769
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 3,
+  "sample": 0,
+  "temp": 0.7,
+  "seed": 1030,
+  "name": "vote-03-s0",
+  "prompt_chars": 3721
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 3,
+  "sample": 1,
+  "temp": 0.7,
+  "seed": 1031,
+  "name": "vote-03-s1",
+  "prompt_chars": 3721
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 3,
+  "sample": 2,
+  "temp": 0.7,
+  "seed": 1032,
+  "name": "vote-03-s2",
+  "prompt_chars": 3721
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 3,
+  "sample": 3,
+  "temp": 0.7,
+  "seed": 1033,
+  "name": "vote-03-s3",
+  "prompt_chars": 3721
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 3,
+  "sample": 4,
+  "temp": 0.7,
+  "seed": 1034,
+  "name": "vote-03-s4",
+  "prompt_chars": 3721
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 3,
+  "sample": 5,
+  "temp": 0.7,
+  "seed": 1035,
+  "name": "vote-03-s5",
+  "prompt_chars": 3721
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 4,
+  "sample": 0,
+  "temp": 0.7,
+  "seed": 1040,
+  "name": "vote-04-s0",
+  "prompt_chars": 3804
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 4,
+  "sample": 1,
+  "temp": 0.7,
+  "seed": 1041,
+  "name": "vote-04-s1",
+  "prompt_chars": 3804
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 4,
+  "sample": 2,
+  "temp": 0.7,
+  "seed": 1042,
+  "name": "vote-04-s2",
+  "prompt_chars": 3804
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 4,
+  "sample": 3,
+  "temp": 0.7,
+  "seed": 1043,
+  "name": "vote-04-s3",
+  "prompt_chars": 3804
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 4,
+  "sample": 4,
+  "temp": 0.7,
+  "seed": 1044,
+  "name": "vote-04-s4",
+  "prompt_chars": 3804
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 4,
+  "sample": 5,
+  "temp": 0.7,
+  "seed": 1045,
+  "name": "vote-04-s5",
+  "prompt_chars": 3804
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 6,
+  "sample": 0,
+  "temp": 0.7,
+  "seed": 1060,
+  "name": "vote-06-s0",
+  "prompt_chars": 3710
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 6,
+  "sample": 1,
+  "temp": 0.7,
+  "seed": 1061,
+  "name": "vote-06-s1",
+  "prompt_chars": 3710
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 6,
+  "sample": 2,
+  "temp": 0.7,
+  "seed": 1062,
+  "name": "vote-06-s2",
+  "prompt_chars": 3710
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 6,
+  "sample": 3,
+  "temp": 0.7,
+  "seed": 1063,
+  "name": "vote-06-s3",
+  "prompt_chars": 3710
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 6,
+  "sample": 4,
+  "temp": 0.7,
+  "seed": 1064,
+  "name": "vote-06-s4",
+  "prompt_chars": 3710
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 6,
+  "sample": 5,
+  "temp": 0.7,
+  "seed": 1065,
+  "name": "vote-06-s5",
+  "prompt_chars": 3710
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 9,
+  "sample": 0,
+  "temp": 0.7,
+  "seed": 1090,
+  "name": "vote-09-s0",
+  "prompt_chars": 3692
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 9,
+  "sample": 1,
+  "temp": 0.7,
+  "seed": 1091,
+  "name": "vote-09-s1",
+  "prompt_chars": 3692
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 9,
+  "sample": 2,
+  "temp": 0.7,
+  "seed": 1092,
+  "name": "vote-09-s2",
+  "prompt_chars": 3692
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 9,
+  "sample": 3,
+  "temp": 0.7,
+  "seed": 1093,
+  "name": "vote-09-s3",
+  "prompt_chars": 3692
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 9,
+  "sample": 4,
+  "temp": 0.7,
+  "seed": 1094,
+  "name": "vote-09-s4",
+  "prompt_chars": 3692
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 9,
+  "sample": 5,
+  "temp": 0.7,
+  "seed": 1095,
+  "name": "vote-09-s5",
+  "prompt_chars": 3692
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 11,
+  "sample": 0,
+  "temp": 0.7,
+  "seed": 1110,
+  "name": "vote-11-s0",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 11,
+  "sample": 1,
+  "temp": 0.7,
+  "seed": 1111,
+  "name": "vote-11-s1",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 11,
+  "sample": 2,
+  "temp": 0.7,
+  "seed": 1112,
+  "name": "vote-11-s2",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 11,
+  "sample": 3,
+  "temp": 0.7,
+  "seed": 1113,
+  "name": "vote-11-s3",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 11,
+  "sample": 4,
+  "temp": 0.7,
+  "seed": 1114,
+  "name": "vote-11-s4",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 11,
+  "sample": 5,
+  "temp": 0.7,
+  "seed": 1115,
+  "name": "vote-11-s5",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 13,
+  "sample": 0,
+  "temp": 0.7,
+  "seed": 1130,
+  "name": "vote-13-s0",
+  "prompt_chars": 3780
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 13,
+  "sample": 1,
+  "temp": 0.7,
+  "seed": 1131,
+  "name": "vote-13-s1",
+  "prompt_chars": 3780
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 13,
+  "sample": 2,
+  "temp": 0.7,
+  "seed": 1132,
+  "name": "vote-13-s2",
+  "prompt_chars": 3780
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 13,
+  "sample": 3,
+  "temp": 0.7,
+  "seed": 1133,
+  "name": "vote-13-s3",
+  "prompt_chars": 3780
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 13,
+  "sample": 4,
+  "temp": 0.7,
+  "seed": 1134,
+  "name": "vote-13-s4",
+  "prompt_chars": 3780
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 13,
+  "sample": 5,
+  "temp": 0.7,
+  "seed": 1135,
+  "name": "vote-13-s5",
+  "prompt_chars": 3780
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 15,
+  "sample": 0,
+  "temp": 0.7,
+  "seed": 1150,
+  "name": "vote-15-s0",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 15,
+  "sample": 1,
+  "temp": 0.7,
+  "seed": 1151,
+  "name": "vote-15-s1",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 15,
+  "sample": 2,
+  "temp": 0.7,
+  "seed": 1152,
+  "name": "vote-15-s2",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 15,
+  "sample": 3,
+  "temp": 0.7,
+  "seed": 1153,
+  "name": "vote-15-s3",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 15,
+  "sample": 4,
+  "temp": 0.7,
+  "seed": 1154,
+  "name": "vote-15-s4",
+  "prompt_chars": 3744
+ },
+ {
+  "kind": "voting",
+  "condition": "B_complex",
+  "id": 15,
+  "sample": 5,
+  "temp": 0.7,
+  "seed": 1155,
+  "name": "vote-15-s5",
+  "prompt_chars": 3744
+ }
+]

@@ -1,0 +1,13 @@
+1. First, calculate how many pages Printer A can print in the first 10 minutes:
+   18 pages/minute * 10 minutes = 180 pages
+
+2. Subtract the pages printed by Printer A from the total pages to find out how many pages Printer B needs to print:
+   630 pages - 180 pages = 450 pages
+
+3. Now, calculate how many minutes it takes for Printer B to print the remaining 450 pages:
+   450 pages / 12 pages/minute = 37.5 minutes
+
+4. Add the 10 minutes that Printer A worked alone to the time Printer B worked:
+   10 minutes + 37.5 minutes = 47.5 minutes
+
+The answer is 47.5 minutes.

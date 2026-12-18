@@ -1,0 +1,9 @@
+1. First, calculate the perimeter of the yard excluding the gate. The length and width of the yard are 18 meters and 12 meters respectively, so the total length of the fence excluding the gate is (18 + 12) * 2 = 48 meters.
+
+2. Then, subtract the length of the gate to get the total length of the fence: 48 - 4 = 44 meters.
+
+3. Now, divide the total length by the length of each fence panel to find the number of panels required: 44 / 2 = 22 panels.
+
+4. Finally, multiply the number of panels by the cost of each panel to find the total cost: 22 * 35 = 770 dollars.
+
+The answer is 770 dollars.

@@ -1,0 +1,6 @@
+1. The first cyclist travels at 18 km/h and the second cyclist travels at 12 km/h. When they meet, the total distance they have covered is 150 km.
+2. The combined speed at which they are closing the distance between them is 18 km/h + 12 km/h = 30 km/h.
+3. After they meet, they will be 30 km apart. Since they started 150 km apart, they will have covered 150 km - 30 km = 120 km together.
+4. To find out how long it will take them to cover 120 km at a combined speed of 30 km/h, we divide 120 km by 30 km/h = 4 hours.
+
+The answer is 4 hours.

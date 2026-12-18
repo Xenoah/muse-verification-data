@@ -1,0 +1,4 @@
+1. The combined speed at which they are closing the distance is 18 + 12 = 30 kilometers per hour.
+2. They start 150 kilometers apart and need to be 150 - 30 = 120 kilometers apart.
+3. To find out how long it takes to close the 120 kilometers at 30 kilometers per hour, we divide 120 by 30, which equals 4 hours.
+The answer is 4 hours.

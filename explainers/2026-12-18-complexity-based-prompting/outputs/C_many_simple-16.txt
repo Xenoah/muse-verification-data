@@ -1,0 +1,6 @@
+1. The ratio of red to blue marbles is 3:5, which means there are 3 parts red and 5 parts blue, making a total of 8 parts.
+2. Since there are 96 marbles in total, each part represents 96 / 8 = 12 marbles.
+3. There are 3 parts red, so there are 3 * 12 = 36 red marbles initially.
+4. After adding 12 more red marbles, the total number of red marbles becomes 36 + 12 = 48 red marbles.
+
+The answer is 48 red marbles.

@@ -1,0 +1,7 @@
+1. The jacket originally costs $160.
+2. The store takes 25% off, so the discount is 25/100 * $160 = $40. The price after the discount is $160 - $40 = $120.
+3. The store applies a $10 coupon, so the price after the coupon is $120 - $10 = $110.
+4. The store adds a 10% tax on the remaining price, so the tax is 10/100 * $110 = $11. The final price is $110 + $11 = $121.
+
+The customer pays $121 for the jacket.
+Answer: $121

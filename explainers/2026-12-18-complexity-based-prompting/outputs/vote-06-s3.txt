@@ -1,0 +1,7 @@
+1. Calculate the total number of people: 247 students + 18 teachers = 265 people.
+2. Determine how many buses are needed: 265 people / 42 people per bus = 6.28 buses.
+3. Since we can't rent a fraction of a bus, we need to round up to the next whole number: 7 buses.
+4. Calculate the total number of seats available: 7 buses * 42 seats per bus = 294 seats.
+5. Calculate the number of empty seats: 294 seats - 265 people = 29 empty seats.
+
+The answer is 29 empty seats.

@@ -1,0 +1,6 @@
+1. First, calculate the total cost of buying the mugs: 120 mugs * $6/mug = $720.
+2. Next, calculate the total revenue from selling 85 mugs at $11 each: 85 mugs * $11/mug = $935.
+3. Then, calculate the revenue from selling the remaining 35 mugs at $8 each: 35 mugs * $8/mug = $280.
+4. Finally, calculate the total profit: $935 (revenue from 85 mugs) + $280 (revenue from 35 mugs) - $720 (total cost) = $515.
+
+The answer is $515.

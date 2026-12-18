@@ -1,0 +1,28 @@
+<|im_start|>user
+Question: Liam has 47 stickers. He buys 4 packs with 6 stickers in each pack. How many stickers does he have now?
+Let's think step by step.
+1. The 4 packs contain 4 * 6 = 24 stickers.
+2. Liam now has 47 + 24 = 71 stickers.
+The answer is 71
+
+Question: Nora reads 18 pages of a 150-page book every day. How many pages are left after 6 days?
+Let's think step by step.
+1. In 6 days Nora reads 18 * 6 = 108 pages.
+2. The book has 150 - 108 = 42 pages left.
+The answer is 42
+
+Question: A farmer packs 5 crates with 24 apples in each crate, then removes 17 bruised apples. How many apples remain?
+Let's think step by step.
+1. The crates hold 5 * 24 = 120 apples at first.
+2. After removing the bruised ones, 120 - 17 = 103 apples remain.
+The answer is 103
+
+Question: A shirt costs 60 dollars and is on sale for 20 percent off. How much does the shirt cost on sale?
+Let's think step by step.
+1. The discount is 20 percent of 60, which is 12 dollars.
+2. The sale price is 60 - 12 = 48 dollars.
+The answer is 48
+
+Question: Sara is three times as old as Ben. In 8 years, the sum of their ages will be 72. How old is Sara now?
+Let's think step by step.<|im_end|>
+<|im_start|>assistant

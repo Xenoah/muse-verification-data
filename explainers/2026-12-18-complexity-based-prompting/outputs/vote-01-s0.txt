@@ -1,0 +1,11 @@
+1. First, calculate the total number of books in the library: 9 shelves * 36 books per shelf = 324 books.
+2. One sixth of the books are taken away for repair: 324 books / 6 = 54 books.
+3. Subtract the number of books taken for repair from the total number of books: 324 books - 54 books = 270 books left.
+4. These 270 books are then split equally among 5 reading rooms: 270 books / 5 rooms = 54 books per room.
+5. Each reading room receives 12 new books, but we need to find out how many books each room ends up with after receiving new books.
+
+Since the books are split equally among the rooms and each room initially had 54 books, we need to add the new books to find the total:
+
+54 books + 12 new books = 66 books per room in the end.
+
+So, each room has 66 books in the end.

@@ -1,0 +1,11 @@
+1. First, we calculate the number of pages Printer A prints in the first 10 minutes. Printer A prints 18 pages per minute, so in 10 minutes, it prints 18 * 10 = 180 pages.
+
+2. Now the total number of pages left to be printed is 630 - 180 = 450 pages.
+
+3. After the 10-minute period, Printer B joins in and they print together at a rate of 18 + 12 = 30 pages per minute.
+
+4. To find out how long it takes for them to print the remaining 450 pages, we divide the remaining pages by the combined printing speed: 450 / 30 = 15 minutes.
+
+5. Adding the initial 10 minutes, the total time is 10 + 15 = 25 minutes.
+
+The answer is 25 minutes.

@@ -1,0 +1,8 @@
+1. The cost of buying 120 mugs is 120 * 6 = 720 dollars.
+2. The shop sells 85 mugs for 11 * 85 = 935 dollars.
+3. The remaining mugs are 120 - 85 = 35 mugs.
+4. The shop sells these 35 mugs for 35 * 8 = 280 dollars.
+5. The total revenue from selling mugs is 935 + 280 = 1215 dollars.
+6. The profit is the total revenue minus the cost, which is 1215 - 720 = 495 dollars.
+
+The answer is 495.

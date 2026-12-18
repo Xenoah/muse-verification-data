@@ -1,0 +1,13 @@
+1. First, we need to calculate Emma's regular pay. She works 36 hours at a rate of 22 dollars per hour, so her regular pay is:
+   36 hours * 22 dollars/hour = 816 dollars.
+
+2. Next, we calculate her overtime pay. She works 4 hours at an overtime rate which is 1.5 times her regular rate, so her overtime pay is:
+   4 hours * 1.5 * 22 dollars/hour = 132 dollars.
+
+3. Now, add her regular pay and overtime pay to find her total gross pay:
+   816 dollars + 132 dollars = 948 dollars.
+
+4. Finally, we subtract the tax deduction of 80 dollars to find the net pay:
+   948 dollars - 80 dollars = 868 dollars.
+
+Emma will take home 868 dollars after taxes are deducted.

@@ -1,0 +1,6 @@
+1. First, we need to calculate the perimeter of the yard. The formula for the perimeter of a rectangle is 2 * (length + width). So, the perimeter is 2 * (18 + 12) = 2 * 30 = 60 meters.
+2. Since the fence will go around the whole yard except for the 4-meter gate, we need to subtract the length of the gate from the perimeter. So, the length of the fence is 60 - 4 = 56 meters.
+3. Now, we need to calculate how many fence panels are needed. The formula for the number of fence panels is length of the fence / length of each panel. So, we need 56 / 2 = 28 panels.
+4. Finally, we need to calculate the total cost of the fence panels. The formula for the total cost is number of panels * cost per panel. So, the total cost is 28 * 35 = 980 dollars.
+
+The answer is 980 dollars.

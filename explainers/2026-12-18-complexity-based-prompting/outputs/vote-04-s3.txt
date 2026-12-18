@@ -1,0 +1,19 @@
+1. Calculate the amount of water used on Monday:
+   480 liters * (3/8) = 180 liters
+
+2. Calculate the amount of water used on Tuesday:
+   180 liters + 70 liters = 250 liters
+
+3. Calculate the amount of water left after the first two days:
+   480 liters - 180 liters - 250 liters = 50 liters
+
+4. Add the 40 liters pumped back in on Wednesday:
+   50 liters + 40 liters = 90 liters
+
+5. Calculate the daily usage after the third day:
+   90 liters - (25 liters/day * 3 days) = 90 liters - 75 liters = 15 liters
+
+6. Calculate the number of full days the water will last:
+   90 liters / 15 liters/day = 6 days
+
+The water in the tank will last for 6 full days.

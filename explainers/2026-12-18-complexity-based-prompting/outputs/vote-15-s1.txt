@@ -1,0 +1,17 @@
+1. First, let's calculate Emma's regular earnings:
+   Regular hourly rate: $22/hour
+   Regular hours: 36 hours
+   Regular earnings: $22/hour × 36 hours = $792
+
+2. Next, let's calculate her overtime earnings:
+   Overtime hourly rate: $22/hour × 1.5 = $33/hour
+   Overtime hours: 4 hours
+   Overtime earnings: $33/hour × 4 hours = $132
+
+3. Now, let's add her regular and overtime earnings:
+   Total earnings: $792 + $132 = $924
+
+4. Finally, let's subtract the tax deduction:
+   Total earnings after tax: $924 - $80 = $844
+
+So, Emma takes home $844.

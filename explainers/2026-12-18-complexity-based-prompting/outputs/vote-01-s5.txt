@@ -1,0 +1,31 @@
+1. **Calculate the total number of books initially:**
+   \[
+   \text{Total books} = 9 \text{ shelves} \times 36 \text{ books per shelf} = 324 \text{ books}
+   \]
+
+2. **Determine the number of books taken for repair:**
+   \[
+   \text{Books taken for repair} = \frac{1}{6} \times 324 = 54 \text{ books}
+   \]
+
+3. **Calculate the number of books left after repair:**
+   \[
+   \text{Books left} = 324 - 54 = 270 \text{ books}
+   \]
+
+4. **Split the remaining books equally among the 5 reading rooms:**
+   \[
+   \text{Books per room} = \frac{270}{5} = 54 \text{ books per room}
+   \]
+
+5. **Each reading room receives 12 new books:**
+   \[
+   \text{Books already on shelves} = 12 \text{ new books per room}
+   \]
+
+6. **Calculate the total number of books in each room in the end:**
+   \[
+   \text{Total books per room} = 54 \text{ books per room} + 12 \text{ new books per room} = 66 \text{ books}
+   \]
+
+The final answer is that each room has 66 books

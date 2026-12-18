@@ -1,0 +1,29 @@
+1. Calculate the total cost for buying the mugs:
+   Total cost = Number of mugs × Cost per mug
+              = 120 mugs × $6/mug
+              = $720
+
+2. Calculate the total revenue from selling 85 mugs:
+   Revenue from 85 mugs = Number of mugs × Selling price per mug
+                        = 85 mugs × $11/mug
+                        = $935
+
+3. Calculate the revenue from selling the remaining mugs:
+   Remaining mugs = Total mugs - 85 mugs
+                 = 120 mugs - 85 mugs
+                 = 35 mugs
+   Revenue from 35 mugs = Number of mugs × Selling price per mug
+                        = 35 mugs × $8/mug
+                        = $280
+
+4. Calculate the total revenue:
+   Total revenue = Revenue from 85 mugs + Revenue from 35 mugs
+                 = $935 + $280
+                 = $1215
+
+5. Calculate the profit:
+   Profit = Total revenue - Total cost
+          = $1215 - $720
+          = $495
+
+The shop makes a profit of $495.

@@ -1,0 +1,6 @@
+1. Emma earns 22 * 36 = 792 dollars for her regular hours.
+2. She works 4 overtime hours, earning 22 * 1.5 = 33 dollars per hour for those hours.
+3. Her total earnings before taxes are 792 + 33 * 4 = 852 dollars.
+4. After 80 dollars are deducted for taxes, Emma takes home 852 - 80 = 772 dollars.
+
+The answer is 772.

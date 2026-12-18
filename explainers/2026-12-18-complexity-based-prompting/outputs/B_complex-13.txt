@@ -1,0 +1,20 @@
+1. First, we need to determine how many pages Printer A can print in the first 10 minutes.
+   - Printer A prints 18 pages per minute.
+   - In 10 minutes, Printer A prints 18 * 10 = 180 pages.
+
+2. Now, we need to find out how many pages are left after Printer A has printed 180 pages.
+   - The total job is 630 pages.
+   - After 10 minutes, there are 630 - 180 = 450 pages left.
+
+3. Now, both printers start printing together. We need to find out how long it takes for both printers to print the remaining 450 pages.
+   - Printer A prints 18 pages per minute.
+   - Printer B prints 12 pages per minute.
+   - Together, they print 18 + 12 = 30 pages per minute.
+
+4. Now, we need to find out how many minutes it takes for both printers to print the remaining 450 pages.
+   - Since they print 30 pages per minute together, it will take 450 / 30 = 15 minutes for both printers to finish printing the remaining pages.
+
+5. Finally, we need to add the initial 10 minutes that Printer A worked alone to the 15 minutes that both printers worked together.
+   - Total time = 10 + 15 = 25 minutes.
+
+The whole job takes

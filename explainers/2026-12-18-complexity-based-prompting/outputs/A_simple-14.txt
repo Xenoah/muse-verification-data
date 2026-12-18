@@ -1,0 +1,8 @@
+1. First, we need to find out how many eggs the farmer has in total. Since he collects 15 dozen eggs, that's 15 * 12 = 180 eggs.
+2. Next, we subtract the broken eggs from the total. So, 180 - 12 = 168 eggs are usable.
+3. The farmer uses 24 eggs for baking, so we subtract that from the usable eggs. That leaves us with 168 - 24 = 144 eggs.
+4. The farmer packs these eggs into cartons of 6 eggs each. To find out how many cartons he has, we divide the total number of eggs by the number of eggs per carton: 144 / 6 = 24 cartons.
+5. The farmer keeps 4 cartons, so he sells the remaining 24 - 4 = 20 cartons.
+6. Each carton is sold for 3 dollars, so the total earnings are 20 * 3 = 60 dollars.
+
+The farmer earns 60 dollars from selling the cartons of eggs.

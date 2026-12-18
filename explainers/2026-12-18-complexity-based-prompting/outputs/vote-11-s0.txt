@@ -1,0 +1,13 @@
+1. First, calculate the perimeter of the rectangular yard:
+   Perimeter = 2 * (length + width) = 2 * (18 + 12) = 2 * 30 = 60 meters.
+
+2. Subtract the 4-meter gate from the perimeter:
+   Perimeter - gate = 60 - 4 = 56 meters.
+
+3. Determine how many fence panels are needed by dividing the total perimeter by the length of each panel:
+   Panels needed = 56 / 2 = 28 panels.
+
+4. Calculate the cost of the fence panels by multiplying the number of panels by the cost per panel:
+   Cost = 28 * 35 = 980 dollars.
+
+The answer is 980 dollars.

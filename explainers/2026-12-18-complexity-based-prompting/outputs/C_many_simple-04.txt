@@ -1,0 +1,10 @@
+1. On Monday, the farm uses 3/8 * 480 = 180 liters of water.
+2. On Tuesday, the farm uses 70 more liters, so the total is 180 + 70 = 250 liters.
+3. On Wednesday morning, 40 liters are pumped back in, so the total is 250 - 40 = 210 liters.
+4. From then on, the farm uses 25 liters per day.
+5. The tank has 480 liters of water initially.
+6. We need to find out how many full days the water will last.
+7. The total amount of water used per day is 25 liters.
+8. The tank has 480 liters of water initially.
+9. To find out how many full days the water will last, we divide the total amount of water by the daily usage: 480 / 25 = 19.2 days.
+10. Since the water will last for 19 full days and there will be some water left over, the answer is 19 days.

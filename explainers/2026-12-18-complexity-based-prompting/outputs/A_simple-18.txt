@@ -1,0 +1,6 @@
+1. First, calculate the total number of bottles in the warehouse: 26 boxes * 18 bottles/box = 468 bottles.
+2. Subtract the 30 cracked bottles: 468 bottles - 30 bottles = 438 bottles.
+3. Subtract the 126 bottles shipped out: 438 bottles - 126 bottles = 312 bottles.
+4. Finally, divide the remaining bottles by the number of bottles per crate: 312 bottles / 24 bottles/crate = 13 crates.
+
+The answer is 13 full crates.

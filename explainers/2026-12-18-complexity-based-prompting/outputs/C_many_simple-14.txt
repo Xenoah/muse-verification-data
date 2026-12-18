@@ -1,0 +1,7 @@
+1. First, convert the total number of eggs to individual eggs: 15 dozen = 15 * 12 = 180 eggs.
+2. Subtract the broken eggs: 180 - 12 = 168 eggs.
+3. Subtract the eggs used for baking: 168 - 24 = 144 eggs.
+4. The farmer keeps 4 cartons, so the number of cartons sold is 144 / 6 = 24 cartons.
+5. Calculate the earnings from selling the cartons: 24 * 3 = 72 dollars.
+
+The farmer earns 72 dollars.

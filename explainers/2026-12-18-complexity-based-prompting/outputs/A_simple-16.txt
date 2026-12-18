@@ -1,0 +1,5 @@
+1. First, we need to find out how many red and blue marbles are in the box initially. The ratio of red to blue marbles is 3:5, which means for every 3 red marbles, there are 5 blue marbles. This makes a total of 3 + 5 = 8 parts.
+2. Since there are 96 marbles in total, we can divide 96 by 8 to find out how many marbles are in each part: 96 / 8 = 12 marbles per part.
+3. Now, we can find out how many red marbles are in the box initially: 3 parts * 12 marbles per part = 36 red marbles.
+4. Then, 12 more red marbles are added to the box: 36 + 12 = 48 red marbles.
+The answer is 48 red marbles.

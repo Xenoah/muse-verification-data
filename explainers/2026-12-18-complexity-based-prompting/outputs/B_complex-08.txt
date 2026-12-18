@@ -1,0 +1,11 @@
+1. Let's denote Ben's current age as \( B \).
+2. According to the problem, Sara is three times as old as Ben, so Sara's current age is \( 3B \).
+3. In 8 years, Ben's age will be \( B + 8 \) and Sara's age will be \( 3B + 8 \).
+4. The sum of their ages in 8 years will be 72, so we can write the equation: \( (B + 8) + (3B + 8) = 72 \).
+5. Simplify the equation: \( 4B + 16 = 72 \).
+6. Subtract 16 from both sides: \( 4B = 56 \).
+7. Divide both sides by 4: \( B = 14 \).
+8. Now we know Ben's current age is 14.
+9. Since Sara is three times as old as Ben, Sara's current age is \( 3 \times 14 = 42 \).
+
+Therefore, Sara is 42 years old now.

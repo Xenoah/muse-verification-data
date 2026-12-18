@@ -1,0 +1,6 @@
+1. First, calculate Emma's regular earnings: 22 dollars/hour * 36 hours = 792 dollars.
+2. Next, calculate her overtime earnings: 22 dollars/hour * 1.5 * 4 hours = 132 dollars.
+3. Add her regular and overtime earnings: 792 dollars + 132 dollars = 924 dollars.
+4. Finally, subtract the tax deduction: 924 dollars - 80 dollars = 844 dollars.
+
+The answer is 844.

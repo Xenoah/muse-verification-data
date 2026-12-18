@@ -1,0 +1,16 @@
+1. First, calculate the discount on the jacket. The jacket is originally priced at $160, and the store offers a 25% discount.
+   \[
+   \text{Discounted Price} = 160 \times (1 - 0.25) = 160 \times 0.75 = 120
+   \]
+
+2. Next, apply the $10 coupon to the discounted price.
+   \[
+   \text{Price After Coupon} = 120 - 10 = 110
+   \]
+
+3. Finally, add a 10% tax to the remaining price.
+   \[
+   \text{Price After Tax} = 110 \times (1 + 0.10) = 110 \times 1.10 = 121
+   \]
+
+The customer pays $121 for the jacket.

@@ -1,0 +1,7 @@
+1. On Monday, Dana runs 12 laps, which is 12 * 400 = 4800 meters.
+2. On Tuesday, Dana runs one and a half times as far as Monday, which is 1.5 * 4800 = 7200 meters.
+3. On Wednesday, Dana runs 3 kilometers, which is 3 * 1000 = 3000 meters.
+4. In total, Dana runs 4800 + 7200 + 3000 = 15000 meters.
+5. Since 1 kilometer is equal to 1000 meters, Dana runs 15000 / 1000 = 15 kilometers.
+
+The answer is 15 kilometers.

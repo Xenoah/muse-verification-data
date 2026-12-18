@@ -1,0 +1,21 @@
+1. **Determine how many pages Printer A has printed in the first 10 minutes:**
+   - Printer A prints 18 pages per minute.
+   - In 10 minutes, Printer A prints \( 18 \times 10 = 180 \) pages.
+
+2. **Calculate the remaining pages to be printed after Printer A has printed 180 pages:**
+   - Total pages needed: 630.
+   - Pages already printed by Printer A: 180.
+   - Pages still needed: \( 630 - 180 = 450 \).
+
+3. **Determine how long it takes for both printers to print the remaining 450 pages together:**
+   - Printer A's printing rate: 18 pages per minute.
+   - Printer B's printing rate: 12 pages per minute.
+   - Combined rate: \( 18 + 12 = 30 \) pages per minute.
+   - Time to print 450 pages: \( \frac{450}{30} = 15 \) minutes.
+
+4. **Calculate the total time for the job:**
+   - Time Printer A worked alone: 10 minutes.
+   - Time both printers worked together: 15 minutes.
+   - Total time: \( 10 + 15 = 25 \) minutes.
+
+The whole job takes 25 minutes.

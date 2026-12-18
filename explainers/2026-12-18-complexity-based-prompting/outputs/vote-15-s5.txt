@@ -1,0 +1,15 @@
+1. First, calculate Emma's regular earnings for 36 hours of work.
+   \[ \text{Regular earnings} = 22 \text{ dollars/hour} \times 36 \text{ hours} \]
+   \[ \text{Regular earnings} = 22 \times 36 = 816 \text{ dollars} \]
+
+2. Then, calculate her overtime earnings for 4 hours at time and a half her regular rate.
+   \[ \text{Overtime rate} = 22 \text{ dollars/hour} \times 1.5 \]
+   \[ \text{Overtime rate} = 22 \times 1.5 = 33 \text{ dollars/hour} \]
+   \[ \text{Overtime earnings} = 33 \text{ dollars/hour} \times 4 \text{ hours} \]
+   \[ \text{Overtime earnings} = 33 \times 4 = 132 \text{ dollars} \]
+
+3. Now, add up all her earnings before taxes.
+   \[ \text{Total earnings before taxes} = 816 \text{ dollars} (regular) + 132 \text{ dollars} (overtime) \]
+   \[ \text{Total earnings before taxes} = 816 + 132 = 948 \text{ dollars} \]
+
+4. Finally, subtract the amount deducted for taxes.

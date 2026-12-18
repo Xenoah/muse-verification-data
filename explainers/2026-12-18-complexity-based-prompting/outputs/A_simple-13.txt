@@ -1,0 +1,9 @@
+1. Printer A prints 18 pages per minute.
+2. Printer B prints 12 pages per minute.
+3. Printer A starts alone for 10 minutes, printing 18 * 10 = 180 pages.
+4. The remaining job is 630 - 180 = 450 pages.
+5. Printer A and B print together at a combined rate of 18 + 12 = 30 pages per minute.
+6. To print the remaining 450 pages, it will take 450 / 30 = 15 minutes.
+7. The total time for the job is 10 minutes (by Printer A alone) + 15 minutes (by both printers together) = 25 minutes.
+
+The answer is 25.

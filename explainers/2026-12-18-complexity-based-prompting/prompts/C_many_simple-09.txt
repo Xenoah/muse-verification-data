@@ -1,0 +1,100 @@
+<|im_start|>user
+Question: Liam has 47 stickers. He buys 4 packs with 6 stickers in each pack. How many stickers does he have now?
+Let's think step by step.
+1. The 4 packs contain 4 * 6 = 24 stickers.
+2. Liam now has 47 + 24 = 71 stickers.
+The answer is 71
+
+Question: Nora reads 18 pages of a 150-page book every day. How many pages are left after 6 days?
+Let's think step by step.
+1. In 6 days Nora reads 18 * 6 = 108 pages.
+2. The book has 150 - 108 = 42 pages left.
+The answer is 42
+
+Question: A farmer packs 5 crates with 24 apples in each crate, then removes 17 bruised apples. How many apples remain?
+Let's think step by step.
+1. The crates hold 5 * 24 = 120 apples at first.
+2. After removing the bruised ones, 120 - 17 = 103 apples remain.
+The answer is 103
+
+Question: A shirt costs 60 dollars and is on sale for 20 percent off. How much does the shirt cost on sale?
+Let's think step by step.
+1. The discount is 20 percent of 60, which is 12 dollars.
+2. The sale price is 60 - 12 = 48 dollars.
+The answer is 48
+
+Question: A bus carries 36 passengers. At a stop, 9 people get off and 14 people get on. How many passengers are on the bus now?
+Let's think step by step.
+1. After 9 people get off, 36 - 9 = 27 passengers remain.
+2. After 14 people get on, there are 27 + 14 = 41 passengers.
+The answer is 41
+
+Question: A teacher shares 144 pencils equally among 8 classes, and then gives each class 5 extra pencils. How many pencils does each class have?
+Let's think step by step.
+1. Each class first receives 144 / 8 = 18 pencils.
+2. With the extra pencils, each class has 18 + 5 = 23 pencils.
+The answer is 23
+
+Question: Sam runs 7 kilometers every morning and 4 kilometers every evening. How many kilometers does he run in 5 days?
+Let's think step by step.
+1. Sam runs 7 + 4 = 11 kilometers each day.
+2. In 5 days he runs 11 * 5 = 55 kilometers.
+The answer is 55
+
+Question: A water tank holds 95 liters. A family uses 8 liters per day for 7 days. How many liters are left in the tank?
+Let's think step by step.
+1. The family uses 8 * 7 = 56 liters in total.
+2. The tank has 95 - 56 = 39 liters left.
+The answer is 39
+
+Question: A hall has 13 rows with 15 chairs in each row. Workers remove 25 chairs for an event. How many chairs remain?
+Let's think step by step.
+1. The hall starts with 13 * 15 = 195 chairs.
+2. After the removal, 195 - 25 = 170 chairs remain.
+The answer is 170
+
+Question: Four friends split an 84-dollar dinner bill equally, and each friend also pays 6 dollars for parking. How much does each friend pay in total?
+Let's think step by step.
+1. Each friend's share of the dinner is 84 / 4 = 21 dollars.
+2. Adding parking, each friend pays 21 + 6 = 27 dollars.
+The answer is 27
+
+Question: A train travels at 90 kilometers per hour for 3 hours on a 350-kilometer route. How many kilometers of the route remain?
+Let's think step by step.
+1. The train covers 90 * 3 = 270 kilometers.
+2. The route has 350 - 270 = 80 kilometers remaining.
+The answer is 80
+
+Question: A baker has 240 grams of sugar and uses 35 grams for each of 4 cakes. How many grams of sugar are left?
+Let's think step by step.
+1. The cakes use 35 * 4 = 140 grams of sugar.
+2. The baker has 240 - 140 = 100 grams left.
+The answer is 100
+
+Question: Mia has 56 trading cards and gives one quarter of them to Ben. How many cards does Mia keep?
+Let's think step by step.
+1. One quarter of 56 is 56 / 4 = 14 cards.
+2. Mia keeps 56 - 14 = 42 cards.
+The answer is 42
+
+Question: A shop stores 9 boxes with 16 cans in each box, plus 13 loose cans. How many cans does the shop have in total?
+Let's think step by step.
+1. The boxes contain 9 * 16 = 144 cans.
+2. Together with the loose cans, the shop has 144 + 13 = 157 cans.
+The answer is 157
+
+Question: Eva earns 15 dollars per hour and works 8 hours. She then spends 35 dollars on groceries. How much money does she have left from her pay?
+Let's think step by step.
+1. Eva earns 15 * 8 = 120 dollars.
+2. After groceries she has 120 - 35 = 85 dollars left.
+The answer is 85
+
+Question: A school needs buses for 180 students, and each bus holds 30 students. If each bus costs 120 dollars to rent, how much does renting the buses cost?
+Let's think step by step.
+1. The school needs 180 / 30 = 6 buses.
+2. Renting them costs 6 * 120 = 720 dollars.
+The answer is 720
+
+Question: A shop buys 120 mugs for 6 dollars each. It sells 85 of them for 11 dollars each and the remaining mugs for 8 dollars each. How many dollars of profit does the shop make?
+Let's think step by step.<|im_end|>
+<|im_start|>assistant

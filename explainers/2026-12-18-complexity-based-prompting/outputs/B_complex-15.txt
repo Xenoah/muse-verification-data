@@ -1,0 +1,13 @@
+1. First, calculate Emma's regular earnings for 36 hours at $22 per hour:
+   36 hours * $22/hour = $816
+
+2. Next, calculate her overtime earnings for 4 hours at 1.5 times her regular rate:
+   4 hours * $22/hour * 1.5 = $132
+
+3. Add her regular and overtime earnings to find her total earnings:
+   $816 + $132 = $948
+
+4. Subtract the $80 tax deduction to find her take-home pay:
+   $948 - $80 = $868
+
+Emma takes home $868.

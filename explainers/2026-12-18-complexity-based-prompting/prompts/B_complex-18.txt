@@ -1,0 +1,52 @@
+<|im_start|>user
+Question: A school fair sells 140 adult tickets at 12 dollars each and 220 child tickets at 7 dollars each. The fair pays 650 dollars for the venue, 380 dollars for prizes, and 170 dollars for printing. The remaining money is divided equally among 4 school clubs, and each club then spends 95 dollars on supplies. How much money does each club have left?
+Let's think step by step.
+1. The adult tickets bring in 140 * 12 = 1680 dollars.
+2. The child tickets bring in 220 * 7 = 1540 dollars.
+3. Total ticket revenue is 1680 + 1540 = 3220 dollars.
+4. The venue and prizes together cost 650 + 380 = 1030 dollars.
+5. Adding printing, total costs are 1030 + 170 = 1200 dollars.
+6. The remaining money is 3220 - 1200 = 2020 dollars.
+7. Each of the 4 clubs receives 2020 / 4 = 505 dollars.
+8. After spending 95 dollars on supplies, each club has 505 - 95 = 410 dollars left.
+The answer is 410
+
+Question: A delivery van drives 145 kilometers on Monday, 210 kilometers on Tuesday, and 165 kilometers on Wednesday. The van uses 1 liter of fuel for every 13 kilometers, and its tank started full with 65 liters on Monday morning. After Wednesday the driver refills the tank to full at 2 dollars per liter. Tolls cost 18 dollars on each of the 3 days. How much does the driver pay in total for fuel and tolls?
+Let's think step by step.
+1. Monday and Tuesday together cover 145 + 210 = 355 kilometers.
+2. Adding Wednesday, the van drives 355 + 165 = 520 kilometers in total.
+3. At 1 liter per 13 kilometers, the van uses 520 / 13 = 40 liters of fuel.
+4. The tank therefore has 65 - 40 = 25 liters left after Wednesday.
+5. Refilling to full takes 65 - 25 = 40 liters.
+6. The fuel costs 40 * 2 = 80 dollars.
+7. The tolls for 3 days cost 18 * 3 = 54 dollars.
+8. In total the driver pays 80 + 54 = 134 dollars.
+The answer is 134
+
+Question: A rectangular garden is 24 meters long and 15 meters wide. One third of the garden is used for vegetables, 90 square meters are lawn, and the rest is split into flower beds of 15 square meters each. Each flower bed needs 24 seedlings. Seedlings are sold in packs of 8, and each pack costs 6 dollars. How much do the seedlings for all the flower beds cost?
+Let's think step by step.
+1. The garden's area is 24 * 15 = 360 square meters.
+2. Vegetables take one third of 360, which is 120 square meters.
+3. The flower beds cover 360 - 120 - 90 = 150 square meters.
+4. At 15 square meters each, there are 150 / 15 = 10 flower beds.
+5. The beds need 10 * 24 = 240 seedlings in total.
+6. That is 240 / 8 = 30 packs of seedlings.
+7. The packs cost 30 * 6 = 180 dollars.
+The answer is 180
+
+Question: A summer camp has 96 children split into groups of 12, and each group has 2 counselors. For lunch, each child gets 2 sandwiches and each counselor gets 1 sandwich. Each sandwich uses 2 slices of bread, and a loaf of bread has 20 slices. A loaf costs 3 dollars, and delivery costs a flat 7 dollars. How much does the camp pay in total for the bread, including delivery?
+Let's think step by step.
+1. The children form 96 / 12 = 8 groups.
+2. There are 8 * 2 = 16 counselors.
+3. The children eat 96 * 2 = 192 sandwiches.
+4. The counselors eat 16 * 1 = 16 sandwiches.
+5. Lunch needs 192 + 16 = 208 sandwiches in total.
+6. Those sandwiches use 208 * 2 = 416 slices of bread.
+7. At 20 slices per loaf, 416 / 20 = 20.8, so the camp must buy 21 whole loaves.
+8. The bread itself costs 21 * 3 = 63 dollars.
+9. Including delivery, the camp pays 63 + 7 = 70 dollars.
+The answer is 70
+
+Question: A warehouse has 26 boxes with 18 bottles in each box. Workers find that 30 bottles are cracked and throw them away, then they ship out 126 bottles. The remaining bottles are repacked into crates of 24 bottles each. How many full crates do they pack?
+Let's think step by step.<|im_end|>
+<|im_start|>assistant

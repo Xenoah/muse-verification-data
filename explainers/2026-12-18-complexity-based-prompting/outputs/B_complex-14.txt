@@ -1,0 +1,19 @@
+1. First, we need to find out how many eggs the farmer has in total. Since he collects 15 dozen eggs, we can calculate this as:
+   15 dozen * 12 eggs/dozen = 180 eggs
+
+2. Next, we need to account for the eggs that break. Since 12 eggs break, we subtract this number from the total:
+   180 eggs - 12 eggs = 168 eggs
+
+3. The farmer uses 24 eggs for baking, so we subtract this number from the remaining eggs:
+   168 eggs - 24 eggs = 144 eggs
+
+4. The rest of the eggs are packed into cartons of 6 eggs each. To find out how many cartons this is, we divide the remaining eggs by the number of eggs per carton:
+   144 eggs / 6 eggs/carton = 24 cartons
+
+5. The farmer keeps 4 cartons, so the number of cartons he sells is:
+   24 cartons - 4 cartons = 20 cartons
+
+6. The farmer sells each carton for 3 dollars, so the total amount he earns is:
+   20 cartons * $3/carton = $60
+
+Therefore, the farmer earns $60 from selling the cartons of eggs.

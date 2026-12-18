@@ -1,0 +1,5 @@
+1. First, we need to find out how many rooms one worker can paint in one day. Since 6 workers can paint 12 rooms in 4 days, one worker can paint 12 / 6 = 2 rooms in 4 days.
+2. Now, we know that one worker can paint 2 rooms in 4 days. To find out how many rooms one worker can paint in one day, we divide the number of rooms by the number of days: 2 / 4 = 0.5 rooms per day.
+3. Now we know that one worker can paint 0.5 rooms in one day. To find out how many rooms 8 workers can paint in 6 days, we multiply the number of rooms one worker can paint in one day by the number of workers and the number of days: 0.5 * 8 * 6 = 24 rooms.
+
+The answer is 24 rooms.

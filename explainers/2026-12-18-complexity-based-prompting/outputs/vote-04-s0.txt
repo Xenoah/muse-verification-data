@@ -1,0 +1,15 @@
+1. On Monday, the farm uses 3/8 of the water:
+   3/8 * 480 = 180 liters
+
+2. On Tuesday, the farm uses 70 more liters:
+   480 - 180 + 70 = 370 liters
+
+3. On Wednesday, 40 liters are pumped back in:
+   370 - 40 = 330 liters
+
+4. From Wednesday onwards, the farm uses 25 liters per day:
+   330 / 25 = 13.2 days (so the water will last for 13 full days)
+
+5. The water will last for 13 full days.
+
+The answer is 13.

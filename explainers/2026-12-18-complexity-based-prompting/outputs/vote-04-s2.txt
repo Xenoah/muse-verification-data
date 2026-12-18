@@ -1,0 +1,19 @@
+1. Calculate the amount of water used on Monday:
+   \( \frac{3}{8} \times 480 = 180 \) liters
+
+2. Calculate the amount of water used on Tuesday:
+   \( 70 \) liters
+
+3. Calculate the amount of water left after Monday and Tuesday:
+   \( 480 - 180 - 70 = 230 \) liters
+
+4. Add back the 40 liters pumped back on Wednesday:
+   \( 230 + 40 = 270 \) liters
+
+5. Calculate how many full days the water will last:
+   \( \frac{270}{25} = 10.8 \)
+
+6. Since the water cannot last for a fraction of a day, round down to the nearest whole number:
+   The water will last for 10 full days.
+
+The answer is 10 full days.

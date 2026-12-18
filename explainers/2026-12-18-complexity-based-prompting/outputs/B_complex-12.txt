@@ -1,0 +1,10 @@
+1. First, we need to find out how many girls are in the school. Since 45% of the students are girls, we can calculate this as follows:
+   240 students * 45% = 240 * 0.45 = 108 girls
+
+2. Next, we need to find out how many girls play soccer. Since one third of the girls play soccer, we can calculate this as follows:
+   108 girls * 1/3 = 36 girls
+
+3. We know that 38 boys also play soccer. So, we need to find out the total number of students who play soccer. We can do this by adding the number of girls who play soccer to the number of boys who play soccer:
+   36 girls + 38 boys = 74 students
+
+Therefore, 74 students play soccer in total.

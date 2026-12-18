@@ -1,0 +1,7 @@
+1. First, we need to find the total number of people going on the trip. There are 247 students and 18 teachers, so that's 247 + 18 = 265 people.
+
+2. Each bus can carry 42 people. To find out how many buses are needed, we divide the total number of people by the number of people a bus can carry: 265 / 42 = 6.26. Since we can't have a fraction of a bus, we need 7 buses.
+
+3. Now we need to find out how many empty seats there are in total. We know that 7 buses are needed, so each bus has 42 seats. If all 7 buses are full, then the total number of seats is 7 * 42 = 294. Since we actually have 265 people, we need to subtract the number of people from the number of seats: 294 - 265 = 29 empty seats.
+
+The answer is 29 empty seats.

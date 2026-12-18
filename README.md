@@ -140,3 +140,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-15 | Chuang et al. 2023, DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models (arXiv:2309.03883) | https://note.com/xenoah_memo/n/n210de4597ca9 |
 | 2026-12-16 | Khot et al. 2022, Decomposed Prompting: A Modular Approach for Solving Complex Tasks (arXiv:2210.02406) | https://note.com/xenoah_memo/n/n15ef83c9662a |
 | 2026-12-17 | Zhao et al. 2021, Calibrate Before Use: Improving Few-Shot Performance of Language Models (arXiv:2102.09690) | https://note.com/xenoah_memo/n/ne8b3efadfbf8 |
+| 2026-12-18 | Fu et al. 2023, Complexity-Based Prompting for Multi-Step Reasoning (arXiv:2210.00720) | https://note.com/xenoah_memo/n/ndee408e82823 |

@@ -1,0 +1,14 @@
+1. **Calculate the combined speed of the cyclists:**
+   - The first cyclist travels at 18 km/h.
+   - The second cyclist travels at 12 km/h.
+   - Combined speed = 18 km/h + 12 km/h = 30 km/h.
+
+2. **Determine the total distance they need to cover to be 30 km apart:**
+   - They start 150 km apart and want to be 30 km apart.
+   - Total distance to be covered = 150 km - 30 km = 120 km.
+
+3. **Calculate the time it takes for them to cover this distance:**
+   - Time = Distance / Speed
+   - Time = 120 km / 30 km/h = 4 hours.
+
+Therefore, the cyclists will be 30 km apart after 4 hours.

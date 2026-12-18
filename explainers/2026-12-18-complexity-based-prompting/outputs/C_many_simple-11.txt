@@ -1,0 +1,6 @@
+1. First, calculate the perimeter of the yard: 2 * (18 + 12) = 2 * 30 = 60 meters.
+2. Subtract the length of the fence panels that will go around the yard: 60 - 4 * 2 = 60 - 8 = 52 meters.
+3. Now, divide the remaining fence length by the length of each panel: 52 / 2 = 26 panels.
+4. Finally, calculate the total cost: 26 * 35 = 910 dollars.
+
+The fence panels cost a total of 910 dollars.

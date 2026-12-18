@@ -1,0 +1,7 @@
+1. First, we need to find out how much flour is needed for 14 servings. Since the original recipe makes 4 servings and uses 300 grams of flour, we can calculate the amount of flour needed for 14 servings by multiplying the original amount by the ratio of servings: 300 grams * (14 servings / 4 servings) = 300 grams * 3.5 = 1050 grams.
+
+2. The cook starts with 2 kilograms of flour. Since 1 kilogram is equal to 1000 grams, 2 kilograms is equal to 2 * 1000 = 2000 grams.
+
+3. Now, we subtract the amount of flour needed for 14 servings from the amount of flour the cook started with: 2000 grams - 1050 grams = 950 grams.
+
+Therefore, the cook will have 950 grams of flour left over.
