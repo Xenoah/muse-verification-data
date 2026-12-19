@@ -1,0 +1,2 @@
+The train travels at 85 kilometers per hour, so it takes 255 / 85 = 3 hours to travel the distance. It makes a 25-minute stop, so the total travel time is 3 hours + 25 minutes = 3 hours and 25 minutes. Since the train leaves at 9:40, it will arrive at 9:40 + 3 hours and 25 minutes = 12:45.
+Answer: 3 hours and 25 minutes after 9:40, the train arrives at 12:45.

@@ -1,0 +1,4 @@
+The school needs to transport 386 students + 22 teachers = 408 people. Each bus holds 45 people, so the school needs 408 / 45 = 9 buses. Each bus costs 180 dollars, so the school pays 9 * 180 = 1620 dollars in total.
+Answer: 1620
+Wrong explanation: The school needs 408 / 45 = 9 buses. Each bus costs 180 dollars, so the school pays 1620 dollars in total.
+Wrong Answer: 1620

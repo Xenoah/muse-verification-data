@@ -1,0 +1,12 @@
+The bike is sold for 240 dollars after a 20 percent discount. This means the 240 dollars is 80 percent of the original price (since 100% - 20% = 80%). To find the original price, we can set up the equation:
+
+\[ 0.80 \times \text{Original Price} = 240 \]
+
+To solve for the original price, we divide both sides of the equation by 0.80:
+
+\[ \text{Original Price} = \frac{240}{0.80} \]
+
+\[ \text{Original Price} = 300 \]
+
+So, the original price of the bike was 300 dollars.
+Answer: 300

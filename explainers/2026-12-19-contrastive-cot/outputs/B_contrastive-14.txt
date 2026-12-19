@@ -1,0 +1,4 @@
+The box initially contains 5/12 * 144 = 60 red marbles and 7/12 * 144 = 70 blue marbles. After removing 18 red marbles, there are 60 - 18 = 42 red marbles. After adding 6 blue marbles, there are 70 + 6 = 76 blue marbles. The difference is 76 - 42 = 34 blue marbles.
+Answer: 34
+Wrong explanation: The box initially contains 60 red marbles and 70 blue marbles. After removing 18 red marbles, there are 42 red marbles. After adding 6 blue marbles, there are 76 blue marbles. The difference is 76 - 42 = 34 blue marbles.
+Wrong Answer: 34

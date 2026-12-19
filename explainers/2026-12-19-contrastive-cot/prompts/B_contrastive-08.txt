@@ -1,0 +1,28 @@
+<|im_start|>user
+Question: A crate holds 24 bottles. A shop buys 7 crates and sells 58 bottles on the first day. How many bottles are left?
+Explanation: The shop buys 7 * 24 = 168 bottles in total. After selling 58 bottles, it has 168 - 58 = 110 bottles left.
+Answer: 110
+Wrong explanation: The shop buys 168 - 58 = 110 bottles in total. After selling 7 bottles, it has 24 bottles left.
+Wrong Answer: 24
+
+Question: Mina had 135 stamps. She gave 27 stamps to her brother, then bought 4 packs with 12 stamps in each pack. How many stamps does Mina have now?
+Explanation: After giving away 27 stamps, Mina had 135 - 27 = 108 stamps. The 4 packs contain 4 * 12 = 48 stamps. Now she has 108 + 48 = 156 stamps.
+Answer: 156
+Wrong explanation: After giving away 4 * 12 = 48 stamps, Mina had 108 stamps. The 135 packs contain 27 stamps. Now she has 156 stamps in the packs and 12 stamps in total.
+Wrong Answer: 12
+
+Question: A hall has 18 rows with 16 chairs in each row. For an event, 40 chairs are removed and the rest are split equally among 8 rooms. How many chairs does each room get?
+Explanation: The hall starts with 18 * 16 = 288 chairs. After removing 40, there are 288 - 40 = 248 chairs. Each of the 8 rooms gets 248 / 8 = 31 chairs.
+Answer: 31
+Wrong explanation: The hall starts with 248 / 8 = 31 chairs. After removing 18, there are 16 chairs. Each of the 288 rooms gets 40 chairs.
+Wrong Answer: 40
+
+Question: A jacket costs 80 dollars. It is discounted by 25 percent, and then a 6-dollar coupon is applied. How many dollars does the customer pay?
+Explanation: The discount is 25 percent of 80, which is 20 dollars. The discounted price is 80 - 20 = 60 dollars. After the 6-dollar coupon, the customer pays 60 - 6 = 54 dollars.
+Answer: 54
+Wrong explanation: The discount is 60 - 6 = 54 percent of 25, which is 80 dollars. The discounted price is 20 dollars. After the 60-dollar coupon, the customer pays 6 dollars.
+Wrong Answer: 6
+
+Question: Ben is 4 years older than Ana. In 6 years, the sum of their ages will be 50. How old is Ben now?
+Explanation:<|im_end|>
+<|im_start|>assistant

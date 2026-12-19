@@ -1,0 +1,7 @@
+The box initially contains 5 parts red and 7 parts blue, making a total of 12 parts. Since there are 144 marbles in total, each part is 144 / 12 = 12 marbles. Therefore, there are 5 * 12 = 60 red marbles and 7 * 12 = 84 blue marbles.
+
+After removing 18 red marbles, there are 60 - 18 = 42 red marbles. After adding 6 blue marbles, there are 84 + 6 = 90 blue marbles.
+
+The difference between the number of blue and red marbles is 90 - 42 = 48.
+
+Answer: 48

@@ -1,0 +1,36 @@
+<|im_start|>user
+Question: A crate holds 24 bottles. A shop buys 7 crates and sells 58 bottles on the first day. How many bottles are left?
+Explanation: The shop buys 7 * 24 = 168 bottles in total. After selling 58 bottles, it has 168 - 58 = 110 bottles left.
+Answer: 110
+
+Question: Mina had 135 stamps. She gave 27 stamps to her brother, then bought 4 packs with 12 stamps in each pack. How many stamps does Mina have now?
+Explanation: After giving away 27 stamps, Mina had 135 - 27 = 108 stamps. The 4 packs contain 4 * 12 = 48 stamps. Now she has 108 + 48 = 156 stamps.
+Answer: 156
+
+Question: A hall has 18 rows with 16 chairs in each row. For an event, 40 chairs are removed and the rest are split equally among 8 rooms. How many chairs does each room get?
+Explanation: The hall starts with 18 * 16 = 288 chairs. After removing 40, there are 288 - 40 = 248 chairs. Each of the 8 rooms gets 248 / 8 = 31 chairs.
+Answer: 31
+
+Question: A jacket costs 80 dollars. It is discounted by 25 percent, and then a 6-dollar coupon is applied. How many dollars does the customer pay?
+Explanation: The discount is 25 percent of 80, which is 20 dollars. The discounted price is 80 - 20 = 60 dollars. After the 6-dollar coupon, the customer pays 60 - 6 = 54 dollars.
+Answer: 54
+
+Question: A baker makes 15 trays with 12 rolls on each tray. He sells 96 rolls in the morning and 45 in the afternoon. How many rolls are left?
+Explanation: The baker makes 15 * 12 = 180 rolls. He sells 96 + 45 = 141 rolls in total. There are 180 - 141 = 39 rolls left.
+Answer: 39
+
+Question: Sara reads 24 pages a day. Her book has 400 pages and she has already read 112 pages. How many more days will she need to finish the book?
+Explanation: Sara still has 400 - 112 = 288 pages to read. At 24 pages a day, she needs 288 / 24 = 12 more days.
+Answer: 12
+
+Question: A school orders 9 boxes of 36 pencils. It gives 44 pencils to the office and splits the rest equally among 7 classes. How many pencils does each class get?
+Explanation: The boxes contain 9 * 36 = 324 pencils. After giving 44 to the office, 324 - 44 = 280 pencils remain. Each of the 7 classes gets 280 / 7 = 40 pencils.
+Answer: 40
+
+Question: A tank holds 300 liters of water. A farm uses 18 liters a day for 9 days, then adds 60 liters. How many liters are in the tank now?
+Explanation: The farm uses 18 * 9 = 162 liters. The tank then has 300 - 162 = 138 liters. After adding 60 liters, it has 138 + 60 = 198 liters.
+Answer: 198
+
+Question: A tank holds 540 liters. On Monday a farm uses two ninths of the water, on Tuesday it uses 80 liters, and on Wednesday 50 liters are pumped back in. From then on it uses 35 liters a day. For how many full days will the water last?
+Explanation:<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,2 @@
+The faster cyclist rides for 30 minutes (0.5 hours) before starting, so they ride for 189 / 22 = 8.636 hours. The slower cyclist rides for 189 / 18 = 10.5 hours. They meet after 10.5 + 8.636 = 19.136 hours.
+Answer: 19.136

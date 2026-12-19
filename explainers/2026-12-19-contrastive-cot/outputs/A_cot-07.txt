@@ -1,0 +1,2 @@
+The farmer starts with 17 dozen eggs, which is 17 * 12 = 204 eggs. He throws away 14 broken eggs, leaving him with 204 - 14 = 190 eggs. He packs these into boxes of 8, so he has 190 / 8 = 23.75 boxes. Since he can't have a fraction of a box, he has 23 full boxes. He sells each full box for 5 dollars, so he earns 23 * 5 = 115 dollars. The leftover eggs are 190 - 23 * 8 = 1 egg, which he keeps.
+Answer: 115

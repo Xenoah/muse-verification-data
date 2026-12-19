@@ -1,0 +1,16 @@
+Let's denote the original price as \( P \).
+
+After a 20% rise, the price becomes \( P + 0.20P = 1.20P \).
+
+Then, after a 20% fall, the price becomes \( 1.20P - 0.20 \times 1.20P = 1.20P \times (1 - 0.20) = 1.20P \times 0.80 = 0.96P \).
+
+We know that after these changes, the price is 192 dollars. So we can set up the equation:
+
+\[ 0.96P = 192 \]
+
+To find the original price \( P \), we divide both sides by 0.96:
+
+\[ P = \frac{192}{0.96} = 200 \]
+
+So, the original price was 200 dollars.
+Answer: 200

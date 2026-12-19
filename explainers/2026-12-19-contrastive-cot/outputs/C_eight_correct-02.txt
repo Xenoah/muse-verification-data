@@ -1,0 +1,2 @@
+Tom cuts off 1/4 of 96 meters, which is 96 * 1/4 = 24 meters. After cutting off 24 meters, he has 96 - 24 = 72 meters left. Then he cuts off 1/3 of the remaining 72 meters, which is 72 * 1/3 = 24 meters. After cutting off 24 meters, he has 72 - 24 = 48 meters left. Finally, he cuts off 8 meters, leaving him with 48 - 8 = 40 meters of rope.
+Answer: 40

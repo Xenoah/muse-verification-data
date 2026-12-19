@@ -1,0 +1,4 @@
+The faster cyclist rides for 30 minutes (0.5 hours) before starting, so they actually ride for 180 minutes (3 hours) before meeting. The slower cyclist rides for 189 kilometers / 18 kilometers per hour = 10.5 hours. The faster cyclist rides for 180 minutes / 60 minutes per hour = 3 hours. So they meet 3 hours after the slower cyclist starts.
+Answer: 3
+Wrong explanation: The faster cyclist rides for 180 minutes / 60 minutes per hour = 3 hours. The slower cyclist rides for 189 kilometers / 18 kilometers per hour = 10.5 hours. They meet 10.5 hours after the slower cyclist starts.
+Wrong Answer: 10.5

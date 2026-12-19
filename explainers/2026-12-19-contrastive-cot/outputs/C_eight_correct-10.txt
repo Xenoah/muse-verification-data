@@ -1,0 +1,2 @@
+The area of the rectangle is 22 * 14 = 308 square meters. The path reduces the length by 2 * 2 = 4 meters. The width is reduced by 2 * 2 = 4 meters. The area inside the path is 22 - 4 = 18 meters long and 14 - 4 = 10 meters wide. The area inside the path is 18 * 10 = 180 square meters.
+Answer: 180

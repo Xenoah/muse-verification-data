@@ -1,0 +1,20 @@
+First, we calculate the number of students who take the bus. Since three eighths of the students take the bus, we have:
+
+\[
+\frac{3}{8} \times 32 = 12 \text{ students}
+\]
+
+Next, we find out how many students walk. Since 5 students walk, we subtract this number from the total number of students:
+
+\[
+32 - 12 - 5 = 15 \text{ students}
+\]
+
+The remaining students are driven by their parents. Since 15 students are driven by parents, we need to determine how many cars are needed. Each car can accommodate 3 students, so we divide the number of students by 3:
+
+\[
+\frac{15}{3} = 5 \text{ cars}
+\]
+
+Therefore, the number of cars needed is 5.
+Answer: 5

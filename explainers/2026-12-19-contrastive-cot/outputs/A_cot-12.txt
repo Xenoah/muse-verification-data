@@ -1,0 +1,2 @@
+Printer B prints 16 pages per minute, so in 10 minutes, it prints 16 * 10 = 160 pages. This leaves 880 - 160 = 720 pages to be printed. Printer A and B together print 16 + 24 = 40 pages per minute. To print the remaining 720 pages, it will take 720 / 40 = 18 minutes. Therefore, the whole job takes 10 + 18 = 28 minutes.
+Answer: 28

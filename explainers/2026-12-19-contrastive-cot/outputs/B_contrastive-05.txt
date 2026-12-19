@@ -1,0 +1,3 @@
+The cost of 3 notebooks is 3 * 7 = 21 dollars. The cost of 2 pens is 2 * 4 = 8 dollars. The total cost is 21 + 8 = 29 dollars. She pays with a 50-dollar bill, so her change is 50 - 29 = 21 dollars. She spends half of her change on a snack, which is 21 / 2 = 10.5 dollars. Therefore, she has 21 - 10.5 = 10.5 dollars left.
+Answer: 10.5
+Wrong explanation: The cost of 3 notebooks is 3 * 7 = 21 dollars. The cost of 2 pens is 2 * 4 = 8 dollars. The total cost is 21 + 8 = 29 dollars. She pays with a 50-dollar bill, so her change is 50 - 29 = 21 dollars. She spends half of her change on a snack, which is 21 / 2 = 10.5 dollars. Therefore, she has 21 - 10.5 = 10.5

@@ -1,0 +1,2 @@
+The class has 32 students, so three eighths of them take the bus, which is 32 * 3/8 = 12 students. The remaining students are 32 - 12 = 20. Five of these students walk, leaving 20 - 5 = 15 students who are driven by their parents. Since 3 students are in each car, the number of cars needed is 15 / 3 = 5 cars.
+Answer: 5

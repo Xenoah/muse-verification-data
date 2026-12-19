@@ -1,0 +1,2 @@
+The shop buys 150 mugs for 5 dollars each, so the total cost is 150 * 5 = 750 dollars. It sells 90 mugs for 12 dollars each, so the revenue from these mugs is 90 * 12 = 1080 dollars. It sells 40 mugs for 9 dollars each, so the revenue from these mugs is 40 * 9 = 360 dollars. The total revenue is 1080 + 360 = 1440 dollars. The profit is the total revenue minus the total cost, which is 1440 - 750 = 690 dollars.
+Answer: 690

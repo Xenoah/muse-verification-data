@@ -1,0 +1,9 @@
+First, let's determine the number of sheds that one worker can build in one day. Since six workers can build 4 sheds in 3 days, one worker can build 4 / 6 = 2/3 sheds in 3 days. Therefore, one worker can build 2/3 / 3 = 2/9 sheds in one day.
+
+Now, if one worker can build 2/9 sheds in one day, then nine workers can build 9 * 2/9 = 2 sheds in one day.
+
+Finally, if nine workers can build 2 sheds in one day, then in 8 days, they can build 2 * 8 = 16 sheds.
+
+Answer: 16
+Wrong explanation: The number of sheds that one worker can build in one day is 2/9. Nine workers can build 2/9 * 9 = 16 sheds in 8 days.
+Wrong Answer: 16

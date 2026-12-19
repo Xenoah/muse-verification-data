@@ -1,0 +1,2 @@
+The faster cyclist rides for 30 minutes (or 0.5 hours) before starting, so they actually start 0.5 hours after the slower cyclist. The combined speed of the two cyclists is 22 + 18 = 40 kilometers per hour. To cover the 189 kilometers, it will take them 189 / 40 = 4.725 hours. Since the faster cyclist starts 0.5 hours after the slower cyclist, they meet 4.725 - 0.5 = 4.225 hours after the slower cyclist starts.
+Answer: 4.225

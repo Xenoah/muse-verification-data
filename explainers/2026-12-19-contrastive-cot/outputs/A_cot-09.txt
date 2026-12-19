@@ -1,0 +1,2 @@
+On Monday, the tank uses 2/9 * 540 = 120 liters. On Tuesday, it uses 80 liters, bringing the total to 120 + 80 = 200 liters. On Wednesday, 50 liters are added back, bringing the total to 200 + 50 = 250 liters. From then on, the tank uses 35 liters a day, so it will last 250 / 35 = 7.14 days. Since the water cannot last for a fraction of a day, the water will last for 7 full days.
+Answer: 7

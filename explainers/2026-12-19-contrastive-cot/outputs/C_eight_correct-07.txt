@@ -1,0 +1,2 @@
+The farmer has 17 dozen eggs, which is 17 * 12 = 204 eggs. He throws away 14 broken eggs, leaving him with 204 - 14 = 190 eggs. He packs these into boxes of 8, so he has 190 / 8 = 23 full boxes and 2 leftover eggs. He sells the 23 full boxes for 5 dollars each, earning 23 * 5 = 115 dollars. The leftover 2 eggs are not sold, so the total earnings are 115 dollars.
+Answer: 115

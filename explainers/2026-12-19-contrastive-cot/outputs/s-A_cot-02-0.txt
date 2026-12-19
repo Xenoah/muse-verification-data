@@ -1,0 +1,1 @@
+Tom cuts off one quarter of the 96 meters, which is 96 * 1/4 = 24 meters. After that, he cuts off one third of the remaining 72 meters, which is 72 * 1/3 = 24 meters. Now, he cuts off 8 meters. So, the total length he cuts off is 24 + 24 + 8 = 

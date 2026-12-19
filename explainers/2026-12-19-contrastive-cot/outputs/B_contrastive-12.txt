@@ -1,0 +1,4 @@
+Printer B prints 16 pages per minute, so in 10 minutes, it prints 16 * 10 = 160 pages. This leaves 880 - 160 = 720 pages for printer A to print. Printer A prints 24 pages per minute, so it takes 720 / 24 = 30 minutes to print the remaining pages. Therefore, the total time for the job is 10 + 30 = 40 minutes.
+Answer: 40
+Wrong explanation: Printer B prints 160 pages in 10 minutes, leaving 720 pages for printer A. Printer A prints 720 / 24 = 30 minutes. Printer B prints 160 / 16 = 10 minutes. The total time is 10 + 30 = 40 minutes.
+Wrong Answer: 30

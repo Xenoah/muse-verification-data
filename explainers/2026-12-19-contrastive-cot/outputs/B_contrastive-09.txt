@@ -1,0 +1,3 @@
+On Monday, the tank uses 2/9 * 540 = 120 liters. On Tuesday, the tank uses 80 liters. On Wednesday, the tank uses 50 liters. So, the total amount of water used in the first three days is 120 + 80 + 50 = 250 liters. The remaining amount of water in the tank is 540 - 250 = 290 liters. From then on, the tank uses 35 liters a day. So, the number of full days the water will last is 290 / 35 = 8 days.
+Answer: 8
+Wrong explanation: On Monday, the tank uses 2/9 * 540 = 120 liters. On Tuesday, the tank uses 80 liters. On Wednesday, the tank uses 50 liters. So, the total amount of water used in the first three days is 120 + 80 + 50 = 250 liters. The remaining amount of water in the tank is 540 - 250 = 290 liters. From then on, the tank uses 3

@@ -1,0 +1,4 @@
+Emma earns 25 * 36 = 900 dollars for her regular hours. She earns 25 * 1.5 = 37.5 dollars for each overtime hour. She earns 37.5 * 8 = 290 dollars for overtime. Her total pay is 900 + 290 = 1190 dollars. She pays 1190 * 0.2 = 238 dollars in taxes. She takes home 1190 - 238 = 952 dollars.
+Answer: 952
+Wrong explanation: Emma earns 25 * 36 = 900 dollars for her regular hours. She earns 25 * 1.5 = 37.5 dollars for each overtime hour. She earns 37.5 * 8 = 290 dollars for overtime. Her total pay is 900 + 290 = 1190 dollars. She pays 1190 * 0.2 = 238 dollars in taxes. She takes home 1190 - 238 = 952 dollars.
+Wrong Answer: 

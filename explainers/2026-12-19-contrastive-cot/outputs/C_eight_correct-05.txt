@@ -1,0 +1,2 @@
+Nora spends 3 * 7 = 21 dollars on notebooks. She spends 2 * 4 = 8 dollars on pens. She spends 21 + 8 = 29 dollars in total. She pays with a 50-dollar bill, so she has 50 - 29 = 21 dollars left. She spends half of her change on a snack, so she spends 21 / 2 = 10.5 dollars on a snack. She has 21 - 10.5 = 10.5 dollars left.
+Answer: 10.5

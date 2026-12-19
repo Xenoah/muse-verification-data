@@ -1,0 +1,2 @@
+The tank starts with 540 liters. On Monday, it uses 2/9 of the water, which is 540 * (2/9) = 120 liters. After Monday, it has 540 - 120 = 420 liters. On Tuesday, it uses 80 liters, leaving 420 - 80 = 340 liters. On Wednesday, it adds 50 liters, so it has 340 + 50 = 390 liters. From then on, it uses 35 liters a day. To find out how many full days the water will last, we divide the remaining liters by the daily usage: 390 / 35 = 11.142857. Since the water will last for 11 full days.
+Answer: 11

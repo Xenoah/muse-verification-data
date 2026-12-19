@@ -1,0 +1,7 @@
+First, let's determine the number of sheds built by one worker in one day. Since six workers can build 4 sheds in 3 days, one worker can build \( \frac{4 \text{ sheds}}{6 \text{ workers}} = \frac{2}{3} \text{ sheds} \) in one day.
+
+Next, we need to find out how many sheds one worker can build in 8 days. Since one worker builds \( \frac{2}{3} \) sheds per day, in 8 days, one worker can build \( \frac{2}{3} \times 8 = \frac{16}{3} \) sheds.
+
+Now, we can calculate how many sheds 9 workers can build in 8 days. Since one worker can build \( \frac{16}{3} \) sheds in 8 days, 9 workers can build \( 9 \times \frac{16}{3} = 48 \) sheds in 8 days.
+
+Answer: 48

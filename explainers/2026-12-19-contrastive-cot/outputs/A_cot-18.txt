@@ -1,0 +1,2 @@
+The original recipe requires 450 grams of flour for 6 servings. For 10 servings, the amount of flour needed is 450 grams * (10/6) = 750 grams. Since the cook starts with 2 kilograms of flour, which is 2000 grams, the amount of flour left over is 2000 - 750 = 1250 grams.
+Answer: 1250

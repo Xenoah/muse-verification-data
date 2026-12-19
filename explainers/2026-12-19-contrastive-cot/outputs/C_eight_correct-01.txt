@@ -1,0 +1,6 @@
+The bike is sold for 240 dollars, which is 80 percent of the original price (since it's 20 percent off). To find the original price, we divide 240 by 0.8 (which is the same as multiplying by 1.25, since 100% - 20% = 80%):
+
+240 / 0.8 = 300 dollars
+
+So, the original price of the bike was 300 dollars.
+Answer: 300

@@ -1,0 +1,2 @@
+The path reduces the length and width of the rectangle by 2 meters on each side. So the new dimensions are 22 - 2*2 = 18 meters long and 14 - 2*2 = 10 meters wide. The area inside the path is 18 * 10 = 180 square meters.
+Answer: 180

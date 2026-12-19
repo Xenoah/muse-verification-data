@@ -1,0 +1,29 @@
+Let's denote Ben's current age as \( B \) and Ana's current age as \( A \). According to the problem, Ben is 4 years older than Ana, so we can write:
+
+\[ B = A + 4 \]
+
+In 6 years, Ben's age will be \( B + 6 \) and Ana's age will be \( A + 6 \). The sum of their ages in 6 years will be 50, so we can write:
+
+\[ (B + 6) + (A + 6) = 50 \]
+
+Simplifying the left side, we get:
+
+\[ B + A + 12 = 50 \]
+
+We already know that \( B = A + 4 \), so we can substitute \( B \) in the equation:
+
+\[ (A + 4) + A + 12 = 50 \]
+
+Combining like terms, we get:
+
+\[ 2A + 16 = 50 \]
+
+Subtract 16 from both sides:
+
+\[ 2A = 34 \]
+
+Divide both sides by 2:
+
+\[ A = 17 \]
+
+Now that we know Ana's current age is 17, we can

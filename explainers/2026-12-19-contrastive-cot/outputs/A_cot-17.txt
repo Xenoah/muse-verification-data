@@ -1,0 +1,2 @@
+Emma earns 25 * 36 = 900 dollars for her regular hours. She works 8 overtime hours at 25 * 1.5 = 37.5 dollars per hour. So she earns 8 * 37.5 = 300 dollars for overtime. Her total pay before tax is 900 + 300 = 1200 dollars. She pays 1200 * 0.2 = 240 dollars in taxes. So she takes home 1200 - 240 = 960 dollars.
+Answer: 960

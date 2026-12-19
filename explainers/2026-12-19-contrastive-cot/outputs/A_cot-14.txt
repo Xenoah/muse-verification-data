@@ -1,0 +1,7 @@
+The ratio of red to blue marbles is 5 to 7, which means there are 5 + 7 = 12 parts in total. Since there are 144 marbles in total, each part represents 144 / 12 = 12 marbles. Therefore, there are 5 * 12 = 60 red marbles and 7 * 12 = 84 blue marbles initially.
+
+After removing 18 red marbles, there are 60 - 18 = 42 red marbles. After adding 6 blue marbles, there are 84 + 6 = 90 blue marbles.
+
+The difference between the number of blue marbles and red marbles now is 90 - 42 = 48.
+
+Answer: 48
