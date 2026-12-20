@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: The first chapter hooked me; the rest reads like a draft nobody bothered to edit.
+Sentiment:<|im_end|>
+<|im_start|>assistant

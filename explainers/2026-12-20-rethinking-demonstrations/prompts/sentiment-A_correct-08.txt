@@ -1,0 +1,30 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: A quietly beautiful film that earns every tear in its final scene.
+Sentiment: Positive
+
+Review: The battery dies before lunch and the screen flickers whenever it gets warm.
+Sentiment: Negative
+
+Review: Service was slow, but the food was so good that we booked again before leaving.
+Sentiment: Positive
+
+Review: I wanted to love this novel, yet the middle two hundred pages go absolutely nowhere.
+Sentiment: Negative
+
+Review: Setup took ten minutes and it has worked flawlessly every day since.
+Sentiment: Positive
+
+Review: Cheap plastic, a wobbly hinge, and a manual that contradicts itself.
+Sentiment: Negative
+
+Review: The cast turns a simple story into something genuinely moving.
+Sentiment: Positive
+
+Review: Two stars for the location; everything else about the hotel disappointed us.
+Sentiment: Negative
+
+Review: I have returned it twice and the replacement has the same fault as the original.
+Sentiment:<|im_end|>
+<|im_start|>assistant

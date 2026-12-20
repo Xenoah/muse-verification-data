@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: It is not cheap, but after six months of daily use it still feels brand new.
+Sentiment:<|im_end|>
+<|im_start|>assistant

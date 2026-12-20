@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: I have returned it twice and the replacement has the same fault as the original.
+Sentiment:<|im_end|>
+<|im_start|>assistant

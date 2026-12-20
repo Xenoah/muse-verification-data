@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: A slow start gives way to the most satisfying final act I have read this year.
+Sentiment:<|im_end|>
+<|im_start|>assistant

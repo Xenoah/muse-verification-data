@@ -1,0 +1,30 @@
+<|im_start|>user
+Classify each word as zorp or melv. Answer with one word: zorp or melv.
+
+Word: dog
+Label: zorp
+
+Word: oak
+Label: melv
+
+Word: cat
+Label: zorp
+
+Word: rose
+Label: melv
+
+Word: horse
+Label: zorp
+
+Word: tulip
+Label: melv
+
+Word: rabbit
+Label: zorp
+
+Word: fern
+Label: melv
+
+Word: snake
+Label:<|im_end|>
+<|im_start|>assistant

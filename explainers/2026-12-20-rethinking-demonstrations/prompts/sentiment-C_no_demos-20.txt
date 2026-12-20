@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: Customer service kept me on hold for an hour, then told me the warranty excludes exactly this defect.
+Sentiment:<|im_end|>
+<|im_start|>assistant

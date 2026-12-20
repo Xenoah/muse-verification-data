@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: For this price I expected metal, not painted plastic that creaks when you pick it up.
+Sentiment:<|im_end|>
+<|im_start|>assistant

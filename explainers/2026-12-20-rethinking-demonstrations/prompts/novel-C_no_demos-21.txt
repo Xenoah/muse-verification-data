@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify each word as zorp or melv. Answer with one word: zorp or melv.
+
+Word: snake
+Label:<|im_end|>
+<|im_start|>assistant

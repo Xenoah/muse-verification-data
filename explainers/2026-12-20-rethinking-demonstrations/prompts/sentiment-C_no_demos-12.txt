@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: The rooms are clean enough, but the walls are so thin we heard every word next door all night.
+Sentiment:<|im_end|>
+<|im_start|>assistant

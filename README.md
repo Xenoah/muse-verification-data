@@ -123,6 +123,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 058 | nejtron-100m-verification | https://note.com/xenoah_memo/n/n3e876a4238fe |
 | 059 | nejtron-50m-verification | https://note.com/xenoah_memo/n/n57b75b282f22 |
 | 060 | pebblelm-verification | https://note.com/xenoah_memo/n/n302003401033 |
+| 061 | noahs-ark-router-verification | https://note.com/xenoah_memo/n/n8b34af60fc9c |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |
@@ -143,3 +144,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-17 | Zhao et al. 2021, Calibrate Before Use: Improving Few-Shot Performance of Language Models (arXiv:2102.09690) | https://note.com/xenoah_memo/n/ne8b3efadfbf8 |
 | 2026-12-18 | Fu et al. 2023, Complexity-Based Prompting for Multi-Step Reasoning (arXiv:2210.00720) | https://note.com/xenoah_memo/n/ndee408e82823 |
 | 2026-12-19 | Chia et al. 2023, Contrastive Chain-of-Thought Prompting (arXiv:2311.09277) | https://note.com/xenoah_memo/n/nc668796233fe |
+| 2026-12-20 | Min et al. 2022, Rethinking the Role of Demonstrations: What Makes In-Context Learning Work? (arXiv:2202.12837) | https://note.com/xenoah_memo/n/n79f9bc9c16b9 |

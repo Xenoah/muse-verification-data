@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: A small, honest film that does exactly what it sets out to do.
+Sentiment:<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: The keyboard is loud, but the typing feel is the best I have had in years.
+Sentiment:<|im_end|>
+<|im_start|>assistant

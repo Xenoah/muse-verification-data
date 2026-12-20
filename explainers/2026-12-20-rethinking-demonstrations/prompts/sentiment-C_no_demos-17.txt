@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: It will not win design awards, but it is fast, quiet, and never gets in my way.
+Sentiment:<|im_end|>
+<|im_start|>assistant

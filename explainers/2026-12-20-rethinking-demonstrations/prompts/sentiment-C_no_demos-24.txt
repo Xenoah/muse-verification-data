@@ -1,0 +1,6 @@
+<|im_start|>user
+Classify the sentiment of each review as Positive or Negative. Answer with one word: Positive or Negative.
+
+Review: I finished it out of stubbornness rather than interest, and I would not wish it on anyone.
+Sentiment:<|im_end|>
+<|im_start|>assistant
