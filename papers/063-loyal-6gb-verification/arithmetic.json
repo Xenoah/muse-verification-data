@@ -1,0 +1,90 @@
+{
+ "margins_vs_qwen": {
+  "IFEval": 0.5,
+  "IFBench": 4.9,
+  "tau2": 1.8,
+  "BFCLv3": 5.0,
+  "BFCLv4": 4.2,
+  "tau3": 11.4
+ },
+ "margins_vs_bonsai": {
+  "IFEval": 1.0,
+  "IFBench": 4.9,
+  "tau2": 0.4,
+  "BFCLv3": 3.6,
+  "BFCLv4": 7.8,
+  "tau3": 10.3
+ },
+ "bfcl": {
+  "subscores": {
+   "non_live_ast": 84.4,
+   "live": 78.2,
+   "irrelevance": 77.9,
+   "multi_turn": 53.0,
+   "memory": 69.3
+  },
+  "mean_of_listed_5": 72.56,
+  "official_if_agentic_is_memory_only": 67.67,
+  "official_max_if_web_search_100": 73.81,
+  "agentic_needed_for_75": 87.625,
+  "web_search_needed_for_75": 105.95,
+  "rounding_slack_max": 0.05
+ },
+ "kv": {
+  "full_attention_layers": 16,
+  "kv_heads": 4,
+  "elems_per_token": 32768,
+  "f16": {
+   "bytes_per_token": 65536.0,
+   "262144_GiB": 16.0,
+   "262144_GB": 17.18,
+   "32768_GiB": 2.0,
+   "65536_GiB": 4.0,
+   "131072_GiB": 8.0
+  },
+  "q8_0": {
+   "bytes_per_token": 34816.0,
+   "262144_GiB": 8.5,
+   "262144_GB": 9.13,
+   "32768_GiB": 1.0625,
+   "65536_GiB": 2.125,
+   "131072_GiB": 4.25
+  },
+  "q4_0": {
+   "bytes_per_token": 18432.0,
+   "262144_GiB": 4.5,
+   "262144_GB": 4.83,
+   "32768_GiB": 0.5625,
+   "65536_GiB": 1.125,
+   "131072_GiB": 2.25
+  },
+  "weights_GiB": 5.741,
+  "total_262k_f16_GiB": 21.74,
+  "total_262k_q8_GiB": 14.24,
+  "total_262k_q4_GiB": 10.24
+ },
+ "universe": {
+  "prism_total": 24,
+  "vision": 7,
+  "text": 17,
+  "loyal_shown": 6,
+  "text_missing": 11,
+  "missing": [
+   "AppWorld",
+   "Terminal-Bench 2.1",
+   "SWE-bench Verified",
+   "DeepSWE",
+   "MMLU-Redux",
+   "GPQA Diamond",
+   "AA-LCR",
+   "AIME26",
+   "HMMT26",
+   "LiveCodeBench v6",
+   "BigCodeBench"
+  ]
+ },
+ "tau_se_points": {
+  "tau3_375_p.75": 2.24,
+  "tau2_278_p.81": 2.35
+ }
+}

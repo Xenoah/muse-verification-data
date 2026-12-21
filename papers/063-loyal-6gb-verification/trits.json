@@ -1,0 +1,36 @@
+{
+ "file_bytes_at_run": 6163839520,
+ "tq_tensors_checked": 400,
+ "blocks": 95027200,
+ "bad_scales": 0,
+ "scale_min": 3.7550926208496094e-06,
+ "scale_max": 0.7412109375,
+ "trit_counts": {
+  "-1": 8171512271,
+  "0": 7982284800,
+  "1": 8173166129
+ },
+ "total_trits": 24326963200,
+ "trit_pct": {
+  "-1": 33.59,
+  "0": 32.812,
+  "1": 33.597
+ },
+ "sample_tensors": {
+  "blk.0.ffn_gate.weight": {
+   "elems": 89128960,
+   "zero_pct": 32.812
+  },
+  "blk.31.ffn_gate.weight": {
+   "elems": 89128960,
+   "zero_pct": 32.812
+  },
+  "blk.63.ffn_gate.weight": {
+   "elems": 89128960,
+   "zero_pct": 32.812
+  }
+ },
+ "zeros_per_block_hist": {
+  "84": 95027200
+ }
+}

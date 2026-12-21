@@ -124,6 +124,8 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 059 | nejtron-50m-verification | https://note.com/xenoah_memo/n/n57b75b282f22 |
 | 060 | pebblelm-verification | https://note.com/xenoah_memo/n/n302003401033 |
 | 061 | noahs-ark-router-verification | https://note.com/xenoah_memo/n/n8b34af60fc9c |
+| 062 | nejtron-100m-instruct-verification | https://note.com/xenoah_memo/n/n790ea9a82172 |
+| 063 | loyal-6gb-verification | https://note.com/xenoah_memo/n/n4d6d878a9be6 |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |

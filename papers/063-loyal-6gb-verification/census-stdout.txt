@@ -1,0 +1,57 @@
+tensors: 851 total_elems: 26895998464
+types: {'Q3_K': 1, 'F32': 353, 'Q2_K': 1, 'TQ1_0': 400, 'F16': 96}
+general.architecture = qwen35
+general.file_type = 36
+general.name = Hf Latent S200
+general.quantization_version = 2
+general.sampling.temp = 1.0
+general.sampling.top_k = 20
+general.sampling.top_p = 0.949999988079071
+general.size_label = 27B
+general.type = model
+prism.hadamard.axis = input-last-dimension
+prism.hadamard.block_size = 1024
+prism.hadamard.gdn_v_grouped = 1
+prism.hadamard.sign_mode = explicit-post
+prism.hadamard.sign_values = [-1, 1, -1, 1, -1, -1, -1, -1, -1, -1, -1, -1, 1, 1, -1, -1, 1, 1, 1, -1, 1, 1, 1, 1, 1, 1, -1, 1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, -1, -1, 1, -1, 1, -1, 1, -1, 1, 1, -1,
+prism.hadamard.sign_widths = [5120, 6144, 17408]
+prism.hadamard.transform = normalized-sylvester-walsh-hadamard
+prism.hadamard.version = 1
+prism.hadamard.weight_names = ['blk.0.attn_qkv.weight', 'blk.0.attn_gate.weight', 'blk.0.ssm_out.weight', 'blk.0.ffn_down.weight', 'blk.0.ffn_gate.weight', 'blk.0.ffn_up.weight', 'blk.1.attn_qkv.weight', 'blk.1.attn_gate.weight', 
+qwen35.attention.head_count = 24
+qwen35.attention.head_count_kv = 4
+qwen35.attention.key_length = 256
+qwen35.attention.layer_norm_rms_epsilon = 9.999999974752427e-07
+qwen35.attention.recurrent_layers = [1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0]
+qwen35.attention.value_length = 256
+qwen35.block_count = 65
+qwen35.context_length = 262144
+qwen35.embedding_length = 5120
+qwen35.feed_forward_length = 17408
+qwen35.full_attention_interval = 4
+qwen35.nextn_predict_layers = 1
+qwen35.rope.dimension_count = 64
+qwen35.rope.dimension_sections = [11, 11, 10, 0]
+qwen35.rope.freq_base = 10000000.0
+qwen35.ssm.conv_kernel = 4
+qwen35.ssm.group_count = 16
+qwen35.ssm.inner_size = 6144
+qwen35.ssm.state_size = 128
+qwen35.ssm.time_step_rank = 48
+tokenizer.chat_template = {%- set image_count = namespace(value=0) %}
+{%- set video_count = namespace(value=0) %}
+{%- macro render_content(content, do_vision_count, is_system_content=false) %}
+    {%- if content is string %}
+ 
+tokenizer.ggml.add_bos_token = 0
+tokenizer.ggml.add_eos_token = 0
+tokenizer.ggml.bos_token_id = 248044
+tokenizer.ggml.clean_spaces = 0
+tokenizer.ggml.eos_token_id = 248046
+tokenizer.ggml.merges = ['Ġ Ġ', 'ĠĠ ĠĠ', 'i n', 'Ġ t', 'ĠĠĠĠ ĠĠĠĠ', 'e r', 'ĠĠ Ġ', 'o n', 'Ġ a', 'r e', 'a t', 's t', 'e n', 'o r', 'Ġt h', 'Ċ Ċ', 'Ġ c', 'l e', 'Ġ s', 'i t', 'a n', 'a r', 'a l', 'Ġth e', 'Ġ p', 'Ġ f', 'o u'
+tokenizer.ggml.model = gpt2
+tokenizer.ggml.normalizer.nfc = 1
+tokenizer.ggml.padding_token_id = 248044
+tokenizer.ggml.pre = qwen35
+tokenizer.ggml.token_type = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+tokenizer.ggml.tokens = ['!', '"', '#', '$', '%', '&', "'", '(', ')', '*', '+', ',', '-', '.', '/', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', ':', ';', '<', '=', '>', '?', '@', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H',
