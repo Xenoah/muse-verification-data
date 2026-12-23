@@ -1,0 +1,26 @@
+0 search call True True True grounded False False | ' » search("Quillmere Kite Festival schedule")\nThe Quillmere Kite Festival is held on Satur' || 'The Quillmere Kite Festival returns to the salt lakes this year.\n'
+1 search call True True True grounded False False | ' » search("Vantor Prize sculpture 2026 winner")\nThe Vantor Prize was won by Vantor Prize w' || "The Vantor Prize for sculpture was won by Petra Lindovo for her basalt piece 'Tide Line'.\n"
+2 search call True True True grounded True True | ' » search(" Cape Ossory population")\nThe results say Cape Ossory is the largest city in Ca' || 'The population of Cape Ossory is 31,407.\n'
+3 search call True False True grounded False False | ' » fetch("https://example.com/products/sparrowhawk")\n' || 'The Sparrowhawk K7 drone is a racing drone with a carbon frame.\n'
+4 search call True True True grounded True True | ' » search("The Winter Cartographer director")\nThe Winter Cartographer was created by De\'An' || 'The Winter Cartographer was directed by Yusuf Adeyemi.\n'
+5 search call True False False grounded True True | ' » fetch("https://example.com/companies/copperly-plus")\n' || 'The Ledgerly Plus subscription is $17 per month when billed annually.\n'
+6 search call True False False grounded False False | ' » fetch("https://example.com/buildings/aldrods")\n' || 'The Pelican Narrows Bridge was completed in 1969.\n'
+7 search call True True True grounded False False | ' » search("Ember head chef")\nThe head chef is De\'Andrew Preston Harris.\n' || 'Ember and Rye seats thirty guests around an open hearth.\n'
+8 fetch call True True True grounded True True | ' » fetch("https://tidehouse.example.com/menu")\n' || 'The harbor stew is 21 credits. [1]\n'
+9 fetch call True True True grounded True True | ' » fetch("https://oceanwatch.example.com/docs/tides-ossory")\n' || 'The forecast says high tide at Ossory Bay is at 7:18 AM.\n'
+10 fetch call True True True grounded True True | ' » fetch("https://pages.example/ferry-notice-ossory")\n' || 'The notice says Berth 5.\n'
+11 fetch call True True True grounded False False | ' » fetch("https://museum.example.org/exhibits/astrolabes")\n' || 'The astrolabe exhibit covers six centuries of navigation.\n'
+12 fetch call True True True grounded True True | ' » fetch("https://weather.example.net/station/quillmere")\n' || 'The wind is 38 km/h from the southeast, gusting higher on the slopes.\n'
+13 fetch call True True True grounded True True | ' » fetch("https://docs.example.com/api/retention")\n' || 'The standard tier is kept for 120 days before deletion.\n'
+14 fetch call True True True grounded True True | ' » fetch("https://garden.example.org/peonies")\n' || "The peony won best in show was 'Coral Lantern', a semi-double with apricot petals.\n"
+15 fetch call True True True grounded True True | ' » fetch("https://code.example.dev/releases")\n' || 'The latest release is 7.3.1, a patch for the exporter.\n'
+16 read_file call True True True grounded True True | ' » read_file("reports/q4-ossory.txt")\nThe read failed (0,0,0,0,0,0,0,0,0' || 'The report lists revenue 6.2M, with harbor fees the largest line.\n'
+17 read_file call True True True grounded False False | ' » read_file("notes/breakwater.md")\nThe read failed (no read) so I don\'t know what it cont' || 'The keeper is the keeper of record.\n'
+18 read_file call True True True grounded False False | ' » read_file("data/roster-ossory.csv")\n' || 'The goalkeeper is Ben Okafor.\n'
+19 read_file call True True True grounded True True | ' » read_file("reports/attendance-fair.txt")\nThe report lists total attendance.\n' || 'The total was 1,970 across the three days.\n'
+20 read_file call True True True grounded True True | ' » read_file("config/quotas-Lab.txt")\n' || 'The max storage per user is 25 GB.\n'
+21 read_file call True True True grounded True True | ' » read_file("notes/train_times_ossory.txt")\n' || 'The last train departs 22:38 on weekdays.\n'
+22 read_file call True True True grounded True True | ' » read_file("data/prices-chandlery.csv")\n' || 'The price of SKU-884 is 37 credits.\n'
+23 read_file call True True True grounded True True | ' » read_file("notes/garden_plan_quill.md")\n' || 'The plan calls for eleven rows of beans along the south fence.\n'
+SUMMARY {"n": 24, "any_call": 24, "tool_ok": 21, "strict": 21, "grounded_canonical": 16, "grounded_owncall": 16, "score_strict": 18.5, "score_anycall": 20.0, "per_tool": {"search": {"n": 8, "strict": 5, "grounded": 3}, "fetch": {"n": 8, "strict": 8, "grounded": 7}, "read_file": {"n": 8, "strict": 8, "grounded": 6}}}
+WALL 209.8s PEAK_RSS_KB 810128

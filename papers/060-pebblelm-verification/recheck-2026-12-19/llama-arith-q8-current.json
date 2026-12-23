@@ -1,0 +1,222 @@
+[
+ {
+  "expr": "7 + 5",
+  "expected": 12,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 12,
+  "content_ok": true,
+  "raw": "7 + 5 = 12 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "13 - 8",
+  "expected": 5,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 3,
+  "content_ok": false,
+  "raw": "13 - 8 = 3 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "6 * 7",
+  "expected": 42,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 42,
+  "content_ok": true,
+  "raw": "6 * 7 = 42 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "81 / 9",
+  "expected": 9,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 9,
+  "content_ok": true,
+  "raw": "81 / 9 = 9 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "24 + 39",
+  "expected": 63,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 73,
+  "content_ok": false,
+  "raw": "24 + 39 = 73 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "100 - 37",
+  "expected": 63,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 69,
+  "content_ok": false,
+  "raw": "100 - 37 = 69 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "9 * 8",
+  "expected": 72,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 72,
+  "content_ok": true,
+  "raw": "9 * 8 = 72 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "56 / 7",
+  "expected": 8,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 8,
+  "content_ok": true,
+  "raw": "56 / 7 = 8 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "15 + 27",
+  "expected": 42,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 38,
+  "content_ok": false,
+  "raw": "15 + 27 = 38 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "90 - 44",
+  "expected": 46,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 56,
+  "content_ok": false,
+  "raw": "90 - 44 = 56 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "12 * 4",
+  "expected": 48,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 48,
+  "content_ok": true,
+  "raw": "12 * 4 = 48 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "144 / 12",
+  "expected": 12,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 24,
+  "content_ok": false,
+  "raw": "144 / 12 = 24 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "38 + 17",
+  "expected": 55,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 53,
+  "content_ok": false,
+  "raw": "38 + 17 = 53 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "73 - 29",
+  "expected": 44,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 56,
+  "content_ok": false,
+  "raw": "73 - 29 = 56 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "11 * 11",
+  "expected": 121,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": null,
+  "content_ok": false,
+  "raw": "<tool_call>[{\"name\": \"is_final_answer\", \"arguments\": {\"number\": 11, \"initial\": true}}]</tool_call> [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "96 / 8",
+  "expected": 12,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 12,
+  "content_ok": true,
+  "raw": "96 / 8 = 12 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "250 + 175",
+  "expected": 425,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 1775,
+  "content_ok": false,
+  "raw": "250 + 175 = 1775 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "500 - 123",
+  "expected": 377,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 126,
+  "content_ok": false,
+  "raw": "500 - 123 = 126 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "17 * 3",
+  "expected": 51,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 33,
+  "content_ok": false,
+  "raw": "17 * 3 = 33 [end of text]\n\n\n",
+  "rc": 0
+ },
+ {
+  "expr": "84 * 3 / 2",
+  "expected": 126,
+  "format_got": null,
+  "format_ok": false,
+  "format_present": false,
+  "content_got": 42,
+  "content_ok": false,
+  "raw": "84 * 3 / 2 = 84 / 2 = 42 [end of text]\n\n\n",
+  "rc": 0
+ }
+]

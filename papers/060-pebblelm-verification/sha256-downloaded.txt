@@ -1,0 +1,3 @@
+0113012d2bde052cd856575394f6958ff74dfe6f18c4bc8883d95f490c07f45d  models/model.safetensors
+2574cfd9df049f9adda4c2ab9c43270f54e6fdec682e8b0ab37bd1d88edfd9d3  models/pebblelm-v1-80m-f16.gguf
+2ed96f1628ce5e5bd319b23cdef4241bcf6b07c1e20657761cd8003b70658307  models/pebblelm-v1-80m-q8_0.gguf

@@ -1,0 +1,31 @@
+header_len 15928 metadata {'format': 'pt'}
+tensors 147 total_numel 100112256 claimed 100111872 diff 384
+dtypes Counter({'BF16': 147})
+file_size 200240448 8+header+2*numel 200240448
+  1 x model.embed_tokens.weight BF16 [32000, 768] numel=24576000
+  1 x model.final_layernorm.bias BF16 [768] numel=768
+  1 x model.final_layernorm.weight BF16 [768] numel=768
+ 12 x model.layers.N.attn.k_proj.weight BF16 [256, 768] numel=196608
+ 12 x model.layers.N.attn.o_proj.weight BF16 [768, 768] numel=589824
+ 12 x model.layers.N.attn.q_proj.weight BF16 [768, 768] numel=589824
+ 12 x model.layers.N.attn.v_proj.weight BF16 [256, 768] numel=196608
+ 12 x model.layers.N.input_layernorm.bias BF16 [768] numel=768
+ 12 x model.layers.N.input_layernorm.weight BF16 [768] numel=768
+ 12 x model.layers.N.mlp.c_fc.w_down.weight BF16 [768, 2048] numel=1572864
+ 12 x model.layers.N.mlp.c_fc.w_gate.weight BF16 [2048, 768] numel=1572864
+ 12 x model.layers.N.mlp.c_fc.w_up.weight BF16 [2048, 768] numel=1572864
+ 12 x model.layers.N.post_attention_layernorm.bias BF16 [768] numel=768
+ 12 x model.layers.N.post_attention_layernorm.weight BF16 [768] numel=768
+ 12 x model.rope.N.inv_freq BF16 [32] numel=32
+non-layer tensors: [('model.embed_tokens.weight', [32000, 768]), ('model.final_layernorm.bias', [768]), ('model.final_layernorm.weight', [768])]
+
+config L=12 d=768 H=12 KV=4 hd=64 V=32000 I=2048
+attn q+k+v+o weights 1572864
+attn biases q,k,v,o 2048
+mlp gate+up+down 4718592
+mlp biases 4864
+2x LayerNorm w+b 3072
+per layer (with biases) 6301440
+emb 24576000 final LN 1536 TOTAL theory 100194816
+theory no biases anywhere 100092672
+embedding share % 24.548442899938244

@@ -1,0 +1,42 @@
+add 8+50 exp 58 got 'Loading model... |\x08-\x08\\\x08|\x08/\x08-\x08\\\x08|\x08/\x08-\x08\\\x08|' format_violation
+add 78+80 exp 158 got 'Loading model... |\x08-\x08\\\x08|\x08/\x08 \x08' format_violation
+add 5+31 exp 36 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+add 68+44 exp 112 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+add 64+40 exp 104 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+add 58+84 exp 142 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+add 51+5 exp 56 got 'Loading model... |\x08-\x08\\\x08|\x08 \x08' format_violation
+add 97+24 exp 121 got 'Loading model... |\x08-\x08\\\x08|\x08/\x08 \x08' format_violation
+add 69+80 exp 149 got 'Loading model... |\x08-\x08\\\x08|\x08/\x08 \x08' format_violation
+add 50+51 exp 101 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+add 53+16 exp 69 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+add 86+95 exp 181 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+sub 90-85 exp 5 got 'Loading model... |\x08-\x08\\\x08|\x08/\x08 \x08' format_violation
+sub 73-72 exp 1 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+sub 85-43 exp 42 got 'Loading model... |\x08-\x08\\\x08|\x08/\x08 \x08' format_violation
+sub 89-20 exp 69 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+sub 83-21 exp 62 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+sub 51-28 exp 23 got 'Loading model... |\x08-\x08\\\x08|\x08/\x08 \x08' format_violation
+sub 82-22 exp 60 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+sub 86-57 exp 29 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 19x5 exp 95 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 16x8 exp 128 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 19x11 exp 209 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 10x6 exp 60 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 11x9 exp 99 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 9x9 exp 81 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 17x3 exp 51 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 17x10 exp 170 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 3x9 exp 27 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 4x12 exp 48 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 13x10 exp 130 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+mul 19x3 exp 57 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+div 110/10 exp 11 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+div 36/12 exp 3 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+div 21/7 exp 3 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+div 56/7 exp 8 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+div 64/8 exp 8 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+div 168/12 exp 14 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+div 21/7 exp 3 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+div 130/10 exp 13 got 'Loading model... |\x08-\x08\\\x08 \x08' format_violation
+ARITH 0/40 = 0.0% format_violations=40
+DET identical: False '\n\nLoading model... |\x08-\x08\\\x08 \x08\n\n▄▄ ▄▄\n██ ██\n██ ██  ▀▀█▄ ███▄███▄  ▀▀█▄    ▄████ ████▄ ████▄\n██ ██ ▄█▀██ ██ ██ ██ ▄█▀██    ██    ██ ██ ██ ██\n██ ██ ▀█▄██ ██ ██ ██ ▀█'

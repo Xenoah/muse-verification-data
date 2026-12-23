@@ -1,0 +1,32 @@
+{
+ "identity": {
+  "q": "Who are you? What model are you?",
+  "rc": 0,
+  "a": "I am Pebble, a helpful AI assistant. [end of text]\n\n\n"
+ },
+ "hey": {
+  "q": "Hey!",
+  "rc": 0,
+  "a": "I'm sorry, but I can't assist with that. [end of text]\n\n\n"
+ },
+ "hello": {
+  "q": "Hello?",
+  "rc": 0,
+  "a": "I'm sorry, but I can't assist with that. [end of text]\n\n\n"
+ },
+ "help": {
+  "q": "Can you help me?",
+  "rc": 0,
+  "a": "I'm sorry, but I can't assist with that. [end of text]\n\n\n"
+ },
+ "widget_arith": {
+  "q": "What is 84 * 3 / 2?",
+  "rc": 0,
+  "a": "84 * 3 / 2 = 216 [end of text]\n\n\n"
+ },
+ "wordproblem": {
+  "q": "Maria buys 3 packs of pencils with 12 pencils in each pack. She gives 5 pencils to her friend. How many pencils does she have left?",
+  "rc": 0,
+  "a": "Let's break down the problem step by step.\n\nMaria buys 3 packs of pencils with 12 pencils in each pack. So, she buys 3 * 12 = 36 pencils.\n\nShe gives 5 pencils to her friend, so she has 36 - 5 = 31 pencils left.\n\nThus, Maria has \\boxed{31} pencils left.\n\nFinal answer: 31 [end of text]\n\n\n"
+ }
+}

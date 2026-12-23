@@ -1,0 +1,902 @@
+[
+ {
+  "name": "sky-greedy",
+  "qid": "sky",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How come the sky looks blue at noon but turns orange near sunset?\nPassage:"
+ },
+ {
+  "name": "sky-sample1",
+  "qid": "sky",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How come the sky looks blue at noon but turns orange near sunset?\nPassage:"
+ },
+ {
+  "name": "sky-sample2",
+  "qid": "sky",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How come the sky looks blue at noon but turns orange near sunset?\nPassage:"
+ },
+ {
+  "name": "sky-sample3",
+  "qid": "sky",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How come the sky looks blue at noon but turns orange near sunset?\nPassage:"
+ },
+ {
+  "name": "sky-sample4",
+  "qid": "sky",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How come the sky looks blue at noon but turns orange near sunset?\nPassage:"
+ },
+ {
+  "name": "chlorophyll-greedy",
+  "qid": "chlorophyll",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do most leaves and grass look green instead of some other color?\nPassage:"
+ },
+ {
+  "name": "chlorophyll-sample1",
+  "qid": "chlorophyll",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do most leaves and grass look green instead of some other color?\nPassage:"
+ },
+ {
+  "name": "chlorophyll-sample2",
+  "qid": "chlorophyll",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do most leaves and grass look green instead of some other color?\nPassage:"
+ },
+ {
+  "name": "chlorophyll-sample3",
+  "qid": "chlorophyll",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do most leaves and grass look green instead of some other color?\nPassage:"
+ },
+ {
+  "name": "chlorophyll-sample4",
+  "qid": "chlorophyll",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do most leaves and grass look green instead of some other color?\nPassage:"
+ },
+ {
+  "name": "tides-greedy",
+  "qid": "tides",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does the sea level at the beach go up and down twice every day?\nPassage:"
+ },
+ {
+  "name": "tides-sample1",
+  "qid": "tides",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does the sea level at the beach go up and down twice every day?\nPassage:"
+ },
+ {
+  "name": "tides-sample2",
+  "qid": "tides",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does the sea level at the beach go up and down twice every day?\nPassage:"
+ },
+ {
+  "name": "tides-sample3",
+  "qid": "tides",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does the sea level at the beach go up and down twice every day?\nPassage:"
+ },
+ {
+  "name": "tides-sample4",
+  "qid": "tides",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does the sea level at the beach go up and down twice every day?\nPassage:"
+ },
+ {
+  "name": "thunder-greedy",
+  "qid": "thunder",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do we always see the flash before we hear the rumble during a storm?\nPassage:"
+ },
+ {
+  "name": "thunder-sample1",
+  "qid": "thunder",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do we always see the flash before we hear the rumble during a storm?\nPassage:"
+ },
+ {
+  "name": "thunder-sample2",
+  "qid": "thunder",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do we always see the flash before we hear the rumble during a storm?\nPassage:"
+ },
+ {
+  "name": "thunder-sample3",
+  "qid": "thunder",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do we always see the flash before we hear the rumble during a storm?\nPassage:"
+ },
+ {
+  "name": "thunder-sample4",
+  "qid": "thunder",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do we always see the flash before we hear the rumble during a storm?\nPassage:"
+ },
+ {
+  "name": "seasons-greedy",
+  "qid": "seasons",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why is it hot in July in one half of the world but cold in the other half?\nPassage:"
+ },
+ {
+  "name": "seasons-sample1",
+  "qid": "seasons",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why is it hot in July in one half of the world but cold in the other half?\nPassage:"
+ },
+ {
+  "name": "seasons-sample2",
+  "qid": "seasons",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why is it hot in July in one half of the world but cold in the other half?\nPassage:"
+ },
+ {
+  "name": "seasons-sample3",
+  "qid": "seasons",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why is it hot in July in one half of the world but cold in the other half?\nPassage:"
+ },
+ {
+  "name": "seasons-sample4",
+  "qid": "seasons",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why is it hot in July in one half of the world but cold in the other half?\nPassage:"
+ },
+ {
+  "name": "rust-greedy",
+  "qid": "rust",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do iron nails left outside turn brown and flaky after a while?\nPassage:"
+ },
+ {
+  "name": "rust-sample1",
+  "qid": "rust",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do iron nails left outside turn brown and flaky after a while?\nPassage:"
+ },
+ {
+  "name": "rust-sample2",
+  "qid": "rust",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do iron nails left outside turn brown and flaky after a while?\nPassage:"
+ },
+ {
+  "name": "rust-sample3",
+  "qid": "rust",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do iron nails left outside turn brown and flaky after a while?\nPassage:"
+ },
+ {
+  "name": "rust-sample4",
+  "qid": "rust",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do iron nails left outside turn brown and flaky after a while?\nPassage:"
+ },
+ {
+  "name": "vaccine-greedy",
+  "qid": "vaccine",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a shot given once protect someone from a disease years later?\nPassage:"
+ },
+ {
+  "name": "vaccine-sample1",
+  "qid": "vaccine",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a shot given once protect someone from a disease years later?\nPassage:"
+ },
+ {
+  "name": "vaccine-sample2",
+  "qid": "vaccine",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a shot given once protect someone from a disease years later?\nPassage:"
+ },
+ {
+  "name": "vaccine-sample3",
+  "qid": "vaccine",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a shot given once protect someone from a disease years later?\nPassage:"
+ },
+ {
+  "name": "vaccine-sample4",
+  "qid": "vaccine",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a shot given once protect someone from a disease years later?\nPassage:"
+ },
+ {
+  "name": "richter-greedy",
+  "qid": "richter",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do scientists assign a number to how strong an earthquake was?\nPassage:"
+ },
+ {
+  "name": "richter-sample1",
+  "qid": "richter",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do scientists assign a number to how strong an earthquake was?\nPassage:"
+ },
+ {
+  "name": "richter-sample2",
+  "qid": "richter",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do scientists assign a number to how strong an earthquake was?\nPassage:"
+ },
+ {
+  "name": "richter-sample3",
+  "qid": "richter",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do scientists assign a number to how strong an earthquake was?\nPassage:"
+ },
+ {
+  "name": "richter-sample4",
+  "qid": "richter",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do scientists assign a number to how strong an earthquake was?\nPassage:"
+ },
+ {
+  "name": "gps-greedy",
+  "qid": "gps",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How does a phone figure out exactly where it is using satellites?\nPassage:"
+ },
+ {
+  "name": "gps-sample1",
+  "qid": "gps",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How does a phone figure out exactly where it is using satellites?\nPassage:"
+ },
+ {
+  "name": "gps-sample2",
+  "qid": "gps",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How does a phone figure out exactly where it is using satellites?\nPassage:"
+ },
+ {
+  "name": "gps-sample3",
+  "qid": "gps",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How does a phone figure out exactly where it is using satellites?\nPassage:"
+ },
+ {
+  "name": "gps-sample4",
+  "qid": "gps",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How does a phone figure out exactly where it is using satellites?\nPassage:"
+ },
+ {
+  "name": "blackhole-greedy",
+  "qid": "blackhole",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What is the point of no return around a black hole called, and why can't light escape?\nPassage:"
+ },
+ {
+  "name": "blackhole-sample1",
+  "qid": "blackhole",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What is the point of no return around a black hole called, and why can't light escape?\nPassage:"
+ },
+ {
+  "name": "blackhole-sample2",
+  "qid": "blackhole",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What is the point of no return around a black hole called, and why can't light escape?\nPassage:"
+ },
+ {
+  "name": "blackhole-sample3",
+  "qid": "blackhole",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What is the point of no return around a black hole called, and why can't light escape?\nPassage:"
+ },
+ {
+  "name": "blackhole-sample4",
+  "qid": "blackhole",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What is the point of no return around a black hole called, and why can't light escape?\nPassage:"
+ },
+ {
+  "name": "antibiotics-greedy",
+  "qid": "antibiotics",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do some bacterial infections stop responding to medicines that used to work?\nPassage:"
+ },
+ {
+  "name": "antibiotics-sample1",
+  "qid": "antibiotics",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do some bacterial infections stop responding to medicines that used to work?\nPassage:"
+ },
+ {
+  "name": "antibiotics-sample2",
+  "qid": "antibiotics",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do some bacterial infections stop responding to medicines that used to work?\nPassage:"
+ },
+ {
+  "name": "antibiotics-sample3",
+  "qid": "antibiotics",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do some bacterial infections stop responding to medicines that used to work?\nPassage:"
+ },
+ {
+  "name": "antibiotics-sample4",
+  "qid": "antibiotics",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why do some bacterial infections stop responding to medicines that used to work?\nPassage:"
+ },
+ {
+  "name": "rainbow-greedy",
+  "qid": "rainbow",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does sunlight sometimes turn into a colored arc after rain?\nPassage:"
+ },
+ {
+  "name": "rainbow-sample1",
+  "qid": "rainbow",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does sunlight sometimes turn into a colored arc after rain?\nPassage:"
+ },
+ {
+  "name": "rainbow-sample2",
+  "qid": "rainbow",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does sunlight sometimes turn into a colored arc after rain?\nPassage:"
+ },
+ {
+  "name": "rainbow-sample3",
+  "qid": "rainbow",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does sunlight sometimes turn into a colored arc after rain?\nPassage:"
+ },
+ {
+  "name": "rainbow-sample4",
+  "qid": "rainbow",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does sunlight sometimes turn into a colored arc after rain?\nPassage:"
+ },
+ {
+  "name": "lift-greedy",
+  "qid": "lift",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What keeps a heavy passenger plane up in the air?\nPassage:"
+ },
+ {
+  "name": "lift-sample1",
+  "qid": "lift",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What keeps a heavy passenger plane up in the air?\nPassage:"
+ },
+ {
+  "name": "lift-sample2",
+  "qid": "lift",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What keeps a heavy passenger plane up in the air?\nPassage:"
+ },
+ {
+  "name": "lift-sample3",
+  "qid": "lift",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What keeps a heavy passenger plane up in the air?\nPassage:"
+ },
+ {
+  "name": "lift-sample4",
+  "qid": "lift",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: What keeps a heavy passenger plane up in the air?\nPassage:"
+ },
+ {
+  "name": "greenhouse-greedy",
+  "qid": "greenhouse",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does adding invisible gases to the air make the whole planet warmer?\nPassage:"
+ },
+ {
+  "name": "greenhouse-sample1",
+  "qid": "greenhouse",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does adding invisible gases to the air make the whole planet warmer?\nPassage:"
+ },
+ {
+  "name": "greenhouse-sample2",
+  "qid": "greenhouse",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does adding invisible gases to the air make the whole planet warmer?\nPassage:"
+ },
+ {
+  "name": "greenhouse-sample3",
+  "qid": "greenhouse",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does adding invisible gases to the air make the whole planet warmer?\nPassage:"
+ },
+ {
+  "name": "greenhouse-sample4",
+  "qid": "greenhouse",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Why does adding invisible gases to the air make the whole planet warmer?\nPassage:"
+ },
+ {
+  "name": "superconductor-greedy",
+  "qid": "superconductor",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Is there a material that can carry electric current forever without losing energy?\nPassage:"
+ },
+ {
+  "name": "superconductor-sample1",
+  "qid": "superconductor",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Is there a material that can carry electric current forever without losing energy?\nPassage:"
+ },
+ {
+  "name": "superconductor-sample2",
+  "qid": "superconductor",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Is there a material that can carry electric current forever without losing energy?\nPassage:"
+ },
+ {
+  "name": "superconductor-sample3",
+  "qid": "superconductor",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Is there a material that can carry electric current forever without losing energy?\nPassage:"
+ },
+ {
+  "name": "superconductor-sample4",
+  "qid": "superconductor",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: Is there a material that can carry electric current forever without losing energy?\nPassage:"
+ },
+ {
+  "name": "dna-greedy",
+  "qid": "dna",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How is the instruction book of a living cell written, and what are its letters?\nPassage:"
+ },
+ {
+  "name": "dna-sample1",
+  "qid": "dna",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How is the instruction book of a living cell written, and what are its letters?\nPassage:"
+ },
+ {
+  "name": "dna-sample2",
+  "qid": "dna",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How is the instruction book of a living cell written, and what are its letters?\nPassage:"
+ },
+ {
+  "name": "dna-sample3",
+  "qid": "dna",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How is the instruction book of a living cell written, and what are its letters?\nPassage:"
+ },
+ {
+  "name": "dna-sample4",
+  "qid": "dna",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How is the instruction book of a living cell written, and what are its letters?\nPassage:"
+ },
+ {
+  "name": "mri-greedy",
+  "qid": "mri",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a hospital machine take pictures of soft tissue inside the body without X-rays?\nPassage:"
+ },
+ {
+  "name": "mri-sample1",
+  "qid": "mri",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a hospital machine take pictures of soft tissue inside the body without X-rays?\nPassage:"
+ },
+ {
+  "name": "mri-sample2",
+  "qid": "mri",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a hospital machine take pictures of soft tissue inside the body without X-rays?\nPassage:"
+ },
+ {
+  "name": "mri-sample3",
+  "qid": "mri",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a hospital machine take pictures of soft tissue inside the body without X-rays?\nPassage:"
+ },
+ {
+  "name": "mri-sample4",
+  "qid": "mri",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a hospital machine take pictures of soft tissue inside the body without X-rays?\nPassage:"
+ },
+ {
+  "name": "fiber-greedy",
+  "qid": "fiber",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a signal travel through a bent glass thread without leaking out?\nPassage:"
+ },
+ {
+  "name": "fiber-sample1",
+  "qid": "fiber",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a signal travel through a bent glass thread without leaking out?\nPassage:"
+ },
+ {
+  "name": "fiber-sample2",
+  "qid": "fiber",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a signal travel through a bent glass thread without leaking out?\nPassage:"
+ },
+ {
+  "name": "fiber-sample3",
+  "qid": "fiber",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a signal travel through a bent glass thread without leaking out?\nPassage:"
+ },
+ {
+  "name": "fiber-sample4",
+  "qid": "fiber",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How can a signal travel through a bent glass thread without leaking out?\nPassage:"
+ },
+ {
+  "name": "penicillin-greedy",
+  "qid": "penicillin",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How was the first famous antibiotic discovered by accident in a laboratory?\nPassage:"
+ },
+ {
+  "name": "penicillin-sample1",
+  "qid": "penicillin",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How was the first famous antibiotic discovered by accident in a laboratory?\nPassage:"
+ },
+ {
+  "name": "penicillin-sample2",
+  "qid": "penicillin",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How was the first famous antibiotic discovered by accident in a laboratory?\nPassage:"
+ },
+ {
+  "name": "penicillin-sample3",
+  "qid": "penicillin",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How was the first famous antibiotic discovered by accident in a laboratory?\nPassage:"
+ },
+ {
+  "name": "penicillin-sample4",
+  "qid": "penicillin",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How was the first famous antibiotic discovered by accident in a laboratory?\nPassage:"
+ },
+ {
+  "name": "bat-greedy",
+  "qid": "bat",
+  "kind": "greedy",
+  "temp": 0.0,
+  "seed": 42,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do bats find flying insects in complete darkness?\nPassage:"
+ },
+ {
+  "name": "bat-sample1",
+  "qid": "bat",
+  "kind": "sample1",
+  "temp": 0.7,
+  "seed": 101,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do bats find flying insects in complete darkness?\nPassage:"
+ },
+ {
+  "name": "bat-sample2",
+  "qid": "bat",
+  "kind": "sample2",
+  "temp": 0.7,
+  "seed": 202,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do bats find flying insects in complete darkness?\nPassage:"
+ },
+ {
+  "name": "bat-sample3",
+  "qid": "bat",
+  "kind": "sample3",
+  "temp": 0.7,
+  "seed": 303,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do bats find flying insects in complete darkness?\nPassage:"
+ },
+ {
+  "name": "bat-sample4",
+  "qid": "bat",
+  "kind": "sample4",
+  "temp": 0.7,
+  "seed": 404,
+  "npred": 140,
+  "prompt": "Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.\n\nQuestion: How do bats find flying insects in complete darkness?\nPassage:"
+ }
+]

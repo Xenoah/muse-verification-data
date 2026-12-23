@@ -1,0 +1,404 @@
+{
+ "_id": "6ae53ea5374cab20b165f18c",
+ "id": "nkthebass/tinybrainbot-100m-v5.1-base",
+ "private": false,
+ "pipeline_tag": "text-generation",
+ "library_name": "transformers",
+ "tags": [
+  "transformers",
+  "safetensors",
+  "gguf",
+  "llama",
+  "text-generation",
+  "small-language-model",
+  "from-scratch",
+  "conversational",
+  "en",
+  "dataset:HuggingFaceFW/fineweb-edu",
+  "dataset:HuggingFaceTB/smollm-corpus",
+  "dataset:HuggingFaceTB/cosmopedia",
+  "dataset:ArrowLabs/DCLM-Ultra-1.1",
+  "dataset:karpathy/climbmix-400b-shuffle",
+  "dataset:wikimedia/wikipedia",
+  "dataset:sentence-transformers/gooaq",
+  "dataset:sentence-transformers/eli5",
+  "dataset:AxiomicLabs/FactBase-DCLM",
+  "dataset:HuggingFaceFW/finephrase",
+  "dataset:microsoft/orca-math-word-problems-200k",
+  "dataset:openbmb/UltraData-Math",
+  "dataset:nkthebass/tinybrainbot-3m-math-data",
+  "license:apache-2.0",
+  "model-index",
+  "text-generation-inference",
+  "endpoints_compatible",
+  "region:us"
+ ],
+ "downloads": 930,
+ "likes": 4,
+ "modelId": "nkthebass/tinybrainbot-100m-v5.1-base",
+ "author": "nkthebass",
+ "sha": "adc9aa2036e900f1aa1d80fcc368998c745639a3",
+ "lastModified": "2026-11-23T23:57:20.000Z",
+ "gated": false,
+ "disabled": false,
+ "widgetData": [
+  {
+   "text": "Hi, what can you help me with?"
+  },
+  {
+   "text": "What is 84 * 3 / 2?"
+  },
+  {
+   "text": "Tell me an interesting fact about the universe!"
+  },
+  {
+   "text": "Explain quantum computing in simple terms."
+  }
+ ],
+ "model-index": [
+  {
+   "name": "TinyBrainBot-100M-v5.1-Base",
+   "results": [
+    {
+     "task": {
+      "type": "text-generation"
+     },
+     "dataset": {
+      "type": "allenai/ai2_arc",
+      "name": "ARC-Easy",
+      "config": "ARC-Easy",
+      "split": "test"
+     },
+     "metrics": [
+      {
+       "type": "acc_norm",
+       "value": 57.15,
+       "name": "acc_norm (0-shot)",
+       "verified": false
+      }
+     ]
+    },
+    {
+     "task": {
+      "type": "text-generation"
+     },
+     "dataset": {
+      "type": "allenai/ai2_arc",
+      "name": "ARC-Challenge",
+      "config": "ARC-Challenge",
+      "split": "test"
+     },
+     "metrics": [
+      {
+       "type": "acc_norm",
+       "value": 34.47,
+       "name": "acc_norm (0-shot)",
+       "verified": false
+      }
+     ]
+    },
+    {
+     "task": {
+      "type": "text-generation"
+     },
+     "dataset": {
+      "type": "Rowan/hellaswag",
+      "name": "HellaSwag",
+      "split": "validation"
+     },
+     "metrics": [
+      {
+       "type": "acc_norm",
+       "value": 34.98,
+       "name": "acc_norm (0-shot)",
+       "verified": false
+      }
+     ]
+    },
+    {
+     "task": {
+      "type": "text-generation"
+     },
+     "dataset": {
+      "type": "ybisk/piqa",
+      "name": "PIQA",
+      "split": "validation"
+     },
+     "metrics": [
+      {
+       "type": "acc_norm",
+       "value": 67.52,
+       "name": "acc_norm (0-shot)",
+       "verified": false
+      }
+     ]
+    },
+    {
+     "task": {
+      "type": "text-generation"
+     },
+     "dataset": {
+      "type": "AxiomicLabs/Arithmark-3.0",
+      "name": "ArithMark-3.0",
+      "split": "test"
+     },
+     "metrics": [
+      {
+       "type": "acc_norm",
+       "value": 47,
+       "name": "acc_norm (0-shot)",
+       "verified": false
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "config": {
+  "architectures": [
+   "LlamaForCausalLM"
+  ],
+  "model_type": "llama",
+  "tokenizer_config": {
+   "bos_token": "<s>",
+   "eos_token": "<|end|>",
+   "unk_token": "<unk>",
+   "pad_token": "<pad>",
+   "chat_template": "{{ ' ' }}{%- for m in messages -%}{{- '<|' + m['role'] + '|> ' + m['content'] + ' <|end|> ' -}}{%- endfor -%}{%- if add_generation_prompt -%}{{- '<|assistant|>' -}}{%- endif -%}"
+  }
+ },
+ "cardData": {
+  "license": "apache-2.0",
+  "language": [
+   "en"
+  ],
+  "library_name": "transformers",
+  "pipeline_tag": "text-generation",
+  "tags": [
+   "small-language-model",
+   "from-scratch",
+   "llama"
+  ],
+  "datasets": [
+   "HuggingFaceFW/fineweb-edu",
+   "HuggingFaceTB/smollm-corpus",
+   "HuggingFaceTB/cosmopedia",
+   "ArrowLabs/DCLM-Ultra-1.1",
+   "karpathy/climbmix-400b-shuffle",
+   "wikimedia/wikipedia",
+   "sentence-transformers/gooaq",
+   "sentence-transformers/eli5",
+   "AxiomicLabs/FactBase-DCLM",
+   "HuggingFaceFW/finephrase",
+   "microsoft/orca-math-word-problems-200k",
+   "openbmb/UltraData-Math",
+   "nkthebass/tinybrainbot-3m-math-data"
+  ],
+  "model-index": [
+   {
+    "name": "TinyBrainBot-100M-v5.1-Base",
+    "results": [
+     {
+      "task": {
+       "type": "text-generation"
+      },
+      "dataset": {
+       "type": "allenai/ai2_arc",
+       "name": "ARC-Easy",
+       "config": "ARC-Easy",
+       "split": "test"
+      },
+      "metrics": [
+       {
+        "type": "acc_norm",
+        "value": 57.15,
+        "name": "acc_norm (0-shot)",
+        "verified": false
+       }
+      ]
+     },
+     {
+      "task": {
+       "type": "text-generation"
+      },
+      "dataset": {
+       "type": "allenai/ai2_arc",
+       "name": "ARC-Challenge",
+       "config": "ARC-Challenge",
+       "split": "test"
+      },
+      "metrics": [
+       {
+        "type": "acc_norm",
+        "value": 34.47,
+        "name": "acc_norm (0-shot)",
+        "verified": false
+       }
+      ]
+     },
+     {
+      "task": {
+       "type": "text-generation"
+      },
+      "dataset": {
+       "type": "Rowan/hellaswag",
+       "name": "HellaSwag",
+       "split": "validation"
+      },
+      "metrics": [
+       {
+        "type": "acc_norm",
+        "value": 34.98,
+        "name": "acc_norm (0-shot)",
+        "verified": false
+       }
+      ]
+     },
+     {
+      "task": {
+       "type": "text-generation"
+      },
+      "dataset": {
+       "type": "ybisk/piqa",
+       "name": "PIQA",
+       "split": "validation"
+      },
+      "metrics": [
+       {
+        "type": "acc_norm",
+        "value": 67.52,
+        "name": "acc_norm (0-shot)",
+        "verified": false
+       }
+      ]
+     },
+     {
+      "task": {
+       "type": "text-generation"
+      },
+      "dataset": {
+       "type": "AxiomicLabs/Arithmark-3.0",
+       "name": "ArithMark-3.0",
+       "split": "test"
+      },
+      "metrics": [
+       {
+        "type": "acc_norm",
+        "value": 47,
+        "name": "acc_norm (0-shot)",
+        "verified": false
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "transformersInfo": {
+  "auto_model": "AutoModelForCausalLM",
+  "pipeline_tag": "text-generation",
+  "processor": "AutoTokenizer"
+ },
+ "gguf": {
+  "total": 100092672,
+  "architecture": "llama",
+  "context_length": 1024,
+  "chat_template": "{{ ' ' }}{%- for m in messages -%}{{- '<|' + m['role'] + '|> ' + m['content'] + ' <|end|> ' -}}{%- endfor -%}{%- if add_generation_prompt -%}{{- '<|assistant|>' -}}{%- endif -%}",
+  "bos_token": "<s>",
+  "eos_token": "<|end|>",
+  "totalFileSize": 200989728
+ },
+ "siblings": [
+  {
+   "rfilename": ".gitattributes",
+   "blobId": "a071a712c89ff662842b58200ac10271212f8053",
+   "size": 1959
+  },
+  {
+   "rfilename": "README.md",
+   "blobId": "b2eb0c2396fc9c27e76b90564750483dfa0a3932",
+   "size": 6271
+  },
+  {
+   "rfilename": "added_tokens.json",
+   "blobId": "d4ed9a73c3b2f9bc71eacd5ff77382659108caf8",
+   "size": 182
+  },
+  {
+   "rfilename": "config.json",
+   "blobId": "9b66debd8101c64842a871fd0bdf0b6c954b0762",
+   "size": 526
+  },
+  {
+   "rfilename": "model.safetensors",
+   "blobId": "cd205d9caa6396a4ba7d5e9f7c81a21478bc35d4",
+   "size": 200197496,
+   "lfs": {
+    "sha256": "33fafcea869e4005def57c9bfed90a0429d7094c6564a656f233e99a85ca0de8",
+    "size": 200197496,
+    "pointerSize": 134
+   }
+  },
+  {
+   "rfilename": "tinybrainbot-100m-v5.1-base-F16.gguf",
+   "blobId": "496f1c42fdac67b667c1fdd02b0312e09bf0b24a",
+   "size": 200989728,
+   "lfs": {
+    "sha256": "be8a0c53dca9df636e39e4ca48a7a3178492b3d83bf46d3caaa554f2358815b6",
+    "size": 200989728,
+    "pointerSize": 134
+   }
+  },
+  {
+   "rfilename": "tinybrainbot-100m-v5.1-base-Q4_K_M.gguf",
+   "blobId": "f2cdfdd5937793e46111caac1bc68e028b4e2d43",
+   "size": 66207264,
+   "lfs": {
+    "sha256": "feb5d887231d10027fde03ed9b98f9c7d1f206c8878ee954bed0f3f90f2feb80",
+    "size": 66207264,
+    "pointerSize": 133
+   }
+  },
+  {
+   "rfilename": "tinybrainbot-100m-v5.1-base-Q8_0.gguf",
+   "blobId": "b8a9a236279113a28c5a4c0e245fa823df48ecc7",
+   "size": 107170848,
+   "lfs": {
+    "sha256": "9a37a028a50d2a1800c8e0fd7859d842ea1bb17f7d83883d36999a3e46c63745",
+    "size": 107170848,
+    "pointerSize": 134
+   }
+  },
+  {
+   "rfilename": "tokenizer.json",
+   "blobId": "8a82d12ea9b95bf13bf2756907606204dfce3282",
+   "size": 3458516
+  },
+  {
+   "rfilename": "tokenizer.model",
+   "blobId": "a95ceb68b9cfe3ab57c8cf694dea20418b39b2ca",
+   "size": 774527,
+   "lfs": {
+    "sha256": "fa18b4f4dfa6e52d24b70ae1e001319b0392049798b956fbdd4c54e04df5a5d1",
+    "size": 774527,
+    "pointerSize": 131
+   }
+  },
+  {
+   "rfilename": "tokenizer_config.json",
+   "blobId": "9b5c9c90af0f3f954045ae0c491abc7750cdba66",
+   "size": 521
+  }
+ ],
+ "spaces": [
+  "Nexus-Labs/Nexus-Open-SLM-Leaderboard"
+ ],
+ "createdAt": "2026-10-31T01:04:37.000Z",
+ "safetensors": {
+  "parameters": {
+   "F16": 100092672
+  },
+  "total": 100092672
+ },
+ "usedStorage": 949707703
+}

@@ -1,0 +1,164 @@
+vocab 32000
+id4776 token= 'ĠÂ»' decode= ' »'
+0 '<|pad|>' '<|pad|>'
+1 '<|unk|>' '<|unk|>'
+2 '<|bos|>' '<|bos|>'
+3 '<|eos|>' '<|eos|>'
+4 '\n' '\n'
+5 '!' '!'
+' »'
+  {'id': 4776, 'tok': 'ĠÂ»', 'offset': (0, 2), 'text': ' »'}
+'»'
+  {'id': 10969, 'tok': 'Â»', 'offset': (0, 1), 'text': '»'}
+' » search("x")'
+  {'id': 4776, 'tok': 'ĠÂ»', 'offset': (0, 2), 'text': ' »'}
+  {'id': 2176, 'tok': 'Ġsearch', 'offset': (2, 9), 'text': ' search'}
+  {'id': 12, 'tok': '(', 'offset': (9, 10), 'text': '('}
+  {'id': 6, 'tok': '"', 'offset': (10, 11), 'text': '"'}
+  {'id': 92, 'tok': 'x', 'offset': (11, 12), 'text': 'x'}
+  {'id': 8766, 'tok': '")', 'offset': (12, 14), 'text': '")'}
+'NeuralAI:'
+  {'id': 4924, 'tok': 'Ne', 'offset': (0, 2), 'text': 'Ne'}
+  {'id': 2160, 'tok': 'ural', 'offset': (2, 6), 'text': 'ural'}
+  {'id': 37, 'tok': 'A', 'offset': (6, 7), 'text': 'A'}
+  {'id': 45, 'tok': 'I', 'offset': (7, 8), 'text': 'I'}
+  {'id': 30, 'tok': ':', 'offset': (8, 9), 'text': ':'}
+'NeuralAI: '
+  {'id': 4924, 'tok': 'Ne', 'offset': (0, 2), 'text': 'Ne'}
+  {'id': 2160, 'tok': 'ural', 'offset': (2, 6), 'text': 'ural'}
+  {'id': 37, 'tok': 'A', 'offset': (6, 7), 'text': 'A'}
+  {'id': 45, 'tok': 'I', 'offset': (7, 8), 'text': 'I'}
+  {'id': 30, 'tok': ':', 'offset': (8, 9), 'text': ':'}
+  {'id': 225, 'tok': 'Ġ', 'offset': (9, 10), 'text': ' '}
+'NeuralAI: » search("Zorvath Lantern Festival date")'
+  {'id': 4924, 'tok': 'Ne', 'offset': (0, 2), 'text': 'Ne'}
+  {'id': 2160, 'tok': 'ural', 'offset': (2, 6), 'text': 'ural'}
+  {'id': 37, 'tok': 'A', 'offset': (6, 7), 'text': 'A'}
+  {'id': 45, 'tok': 'I', 'offset': (7, 8), 'text': 'I'}
+  {'id': 30, 'tok': ':', 'offset': (8, 9), 'text': ':'}
+  {'id': 4776, 'tok': 'ĠÂ»', 'offset': (9, 11), 'text': ' »'}
+  {'id': 2176, 'tok': 'Ġsearch', 'offset': (11, 18), 'text': ' search'}
+  {'id': 12, 'tok': '(', 'offset': (18, 19), 'text': '('}
+  {'id': 6, 'tok': '"', 'offset': (19, 20), 'text': '"'}
+  {'id': 62, 'tok': 'Z', 'offset': (20, 21), 'text': 'Z'}
+  {'id': 276, 'tok': 'or', 'offset': (21, 23), 'text': 'or'}
+  {'id': 90, 'tok': 'v', 'offset': (23, 24), 'text': 'v'}
+  {'id': 882, 'tok': 'ath', 'offset': (24, 27), 'text': 'ath'}
+  {'id': 14868, 'tok': 'ĠLan', 'offset': (27, 31), 'text': ' Lan'}
+  {'id': 740, 'tok': 'tern', 'offset': (31, 35), 'text': 'tern'}
+  {'id': 6151, 'tok': 'ĠFestival', 'offset': (35, 44), 'text': ' Festival'}
+  {'id': 2778, 'tok': 'Ġdate', 'offset': (44, 49), 'text': ' date'}
+  {'id': 8766, 'tok': '")', 'offset': (49, 51), 'text': '")'}
+'User: hello\nNeuralAI:'
+  {'id': 18803, 'tok': 'User', 'offset': (0, 4), 'text': 'User'}
+  {'id': 30, 'tok': ':', 'offset': (4, 5), 'text': ':'}
+  {'id': 24019, 'tok': 'Ġhello', 'offset': (5, 11), 'text': ' hello'}
+  {'id': 203, 'tok': 'Ċ', 'offset': (11, 12), 'text': '\n'}
+  {'id': 4924, 'tok': 'Ne', 'offset': (12, 14), 'text': 'Ne'}
+  {'id': 2160, 'tok': 'ural', 'offset': (14, 18), 'text': 'ural'}
+  {'id': 37, 'tok': 'A', 'offset': (18, 19), 'text': 'A'}
+  {'id': 45, 'tok': 'I', 'offset': (19, 20), 'text': 'I'}
+  {'id': 30, 'tok': ':', 'offset': (20, 21), 'text': ':'}
+'User: hello\nNeuralAI: '
+  {'id': 18803, 'tok': 'User', 'offset': (0, 4), 'text': 'User'}
+  {'id': 30, 'tok': ':', 'offset': (4, 5), 'text': ':'}
+  {'id': 24019, 'tok': 'Ġhello', 'offset': (5, 11), 'text': ' hello'}
+  {'id': 203, 'tok': 'Ċ', 'offset': (11, 12), 'text': '\n'}
+  {'id': 4924, 'tok': 'Ne', 'offset': (12, 14), 'text': 'Ne'}
+  {'id': 2160, 'tok': 'ural', 'offset': (14, 18), 'text': 'ural'}
+  {'id': 37, 'tok': 'A', 'offset': (18, 19), 'text': 'A'}
+  {'id': 45, 'tok': 'I', 'offset': (19, 20), 'text': 'I'}
+  {'id': 30, 'tok': ':', 'offset': (20, 21), 'text': ':'}
+  {'id': 225, 'tok': 'Ġ', 'offset': (21, 22), 'text': ' '}
+'User: hello\nNeuralAI: » search("x")\n'
+  {'id': 18803, 'tok': 'User', 'offset': (0, 4), 'text': 'User'}
+  {'id': 30, 'tok': ':', 'offset': (4, 5), 'text': ':'}
+  {'id': 24019, 'tok': 'Ġhello', 'offset': (5, 11), 'text': ' hello'}
+  {'id': 203, 'tok': 'Ċ', 'offset': (11, 12), 'text': '\n'}
+  {'id': 4924, 'tok': 'Ne', 'offset': (12, 14), 'text': 'Ne'}
+  {'id': 2160, 'tok': 'ural', 'offset': (14, 18), 'text': 'ural'}
+  {'id': 37, 'tok': 'A', 'offset': (18, 19), 'text': 'A'}
+  {'id': 45, 'tok': 'I', 'offset': (19, 20), 'text': 'I'}
+  {'id': 30, 'tok': ':', 'offset': (20, 21), 'text': ':'}
+  {'id': 4776, 'tok': 'ĠÂ»', 'offset': (21, 23), 'text': ' »'}
+  {'id': 2176, 'tok': 'Ġsearch', 'offset': (23, 30), 'text': ' search'}
+  {'id': 12, 'tok': '(', 'offset': (30, 31), 'text': '('}
+  {'id': 6, 'tok': '"', 'offset': (31, 32), 'text': '"'}
+  {'id': 92, 'tok': 'x', 'offset': (32, 33), 'text': 'x'}
+  {'id': 8766, 'tok': '")', 'offset': (33, 35), 'text': '")'}
+  {'id': 203, 'tok': 'Ċ', 'offset': (35, 36), 'text': '\n'}
+"User: hello\nNeuralAI: Hey, I'm NeuralAI — how can I help you today?\n"
+  {'id': 18803, 'tok': 'User', 'offset': (0, 4), 'text': 'User'}
+  {'id': 30, 'tok': ':', 'offset': (4, 5), 'text': ':'}
+  {'id': 24019, 'tok': 'Ġhello', 'offset': (5, 11), 'text': ' hello'}
+  {'id': 203, 'tok': 'Ċ', 'offset': (11, 12), 'text': '\n'}
+  {'id': 4924, 'tok': 'Ne', 'offset': (12, 14), 'text': 'Ne'}
+  {'id': 2160, 'tok': 'ural', 'offset': (14, 18), 'text': 'ural'}
+  {'id': 37, 'tok': 'A', 'offset': (18, 19), 'text': 'A'}
+  {'id': 45, 'tok': 'I', 'offset': (19, 20), 'text': 'I'}
+  {'id': 30, 'tok': ':', 'offset': (20, 21), 'text': ':'}
+  {'id': 15313, 'tok': 'ĠHey', 'offset': (21, 25), 'text': ' Hey'}
+  {'id': 16, 'tok': ',', 'offset': (25, 26), 'text': ','}
+  {'id': 313, 'tok': 'ĠI', 'offset': (26, 28), 'text': ' I'}
+  {'id': 1261, 'tok': "'m", 'offset': (28, 30), 'text': "'m"}
+  {'id': 1986, 'tok': 'ĠNe', 'offset': (30, 33), 'text': ' Ne'}
+  {'id': 2160, 'tok': 'ural', 'offset': (33, 37), 'text': 'ural'}
+  {'id': 37, 'tok': 'A', 'offset': (37, 38), 'text': 'A'}
+  {'id': 45, 'tok': 'I', 'offset': (38, 39), 'text': 'I'}
+  {'id': 1213, 'tok': 'ĠâĢĶ', 'offset': (39, 41), 'text': ' —'}
+  {'id': 709, 'tok': 'Ġhow', 'offset': (41, 45), 'text': ' how'}
+  {'id': 464, 'tok': 'Ġcan', 'offset': (45, 49), 'text': ' can'}
+  {'id': 313, 'tok': 'ĠI', 'offset': (49, 51), 'text': ' I'}
+  {'id': 772, 'tok': 'Ġhelp', 'offset': (51, 56), 'text': ' help'}
+  {'id': 337, 'tok': 'Ġyou', 'offset': (56, 60), 'text': ' you'}
+  {'id': 1390, 'tok': 'Ġtoday', 'offset': (60, 66), 'text': ' today'}
+  {'id': 35, 'tok': '?', 'offset': (66, 67), 'text': '?'}
+  {'id': 203, 'tok': 'Ċ', 'offset': (67, 68), 'text': '\n'}
+prompt_no_space is true prefix of training: True next id 4776
+prompt_trailing_space ids [18803, 30, 24019, 203, 4924, 2160, 37, 45, 30, 225] is prefix: False
+header span (31, 41) assistant span starts 41
+18803 'User' (0, 4) masked-by-span 'User'
+30 ':' (4, 5) masked-by-span ':'
+1759 'ĠWhat' (5, 10) masked-by-span ' What'
+475 'Ġdo' (10, 13) masked-by-span ' do'
+267 'Ġthe' (13, 17) masked-by-span ' the'
+4849 'Ġsources' (17, 25) masked-by-span ' sources'
+1012 'Ġsay' (25, 29) masked-by-span ' say'
+35 '?' (29, 30) masked-by-span '?'
+203 'Ċ' (30, 31) masked-by-span '\n'
+4924 'Ne' (31, 33) masked-by-span 'Ne'
+2160 'ural' (33, 37) masked-by-span 'ural'
+37 'A' (37, 38) masked-by-span 'A'
+45 'I' (38, 39) masked-by-span 'I'
+30 ':' (39, 40) masked-by-span ':'
+4776 'ĠÂ»' (40, 42) masked-by-span ' »'
+2176 'Ġsearch' (42, 49) SUP ' search'
+12 '(' (49, 50) SUP '('
+6 '"' (50, 51) SUP '"'
+92 'x' (51, 52) SUP 'x'
+8766 '")' (52, 54) SUP '")'
+203 'Ċ' (54, 55) SUP '\n'
+32 '<' (55, 56) SUP '<'
+32 '<' (56, 57) SUP '<'
+581 'to' (57, 59) SUP 'to'
+343 'ol' (59, 61) SUP 'ol'
+1571 'Ġname' (61, 66) SUP ' name'
+12287 '="' (66, 68) SUP '="'
+14957 'search' (68, 74) SUP 'search'
+6 '"' (74, 75) SUP '"'
+15388 'Ġquery' (75, 81) SUP ' query'
+12287 '="' (81, 83) SUP '="'
+92 'x' (83, 84) SUP 'x'
+6 '"' (84, 85) SUP '"'
+6480 '>>' (85, 87) SUP '>>'
+3303 'body' (87, 91) SUP 'body'
+1354 'Ġfact' (91, 96) SUP ' fact'
+32 '<' (96, 97) SUP '<'
+18151 '</' (97, 99) SUP '</'
+581 'to' (99, 101) SUP 'to'
+343 'ol' (101, 103) SUP 'ol'
+6480 '>>' (103, 105) SUP '>>'
+203 'Ċ' (105, 106) SUP '\n'
+24210 'Answer' (106, 112) SUP 'Answer'
+18 '.' (112, 113) SUP '.'
+203 'Ċ' (113, 114) SUP '\n'

@@ -1,0 +1,27 @@
+{
+ "n": 24,
+ "any_call": 24,
+ "tool_ok": 21,
+ "strict": 21,
+ "grounded_canonical": 16,
+ "grounded_owncall": 16,
+ "score_strict": 18.5,
+ "score_anycall": 20.0,
+ "per_tool": {
+  "search": {
+   "n": 8,
+   "strict": 5,
+   "grounded": 3
+  },
+  "fetch": {
+   "n": 8,
+   "strict": 8,
+   "grounded": 7
+  },
+  "read_file": {
+   "n": 8,
+   "strict": 8,
+   "grounded": 6
+  }
+ }
+}

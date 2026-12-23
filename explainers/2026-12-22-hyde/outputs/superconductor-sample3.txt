@@ -1,0 +1,3 @@
+As of current knowledge, there is no material that can carry electric current forever without losing energy. Materials that conduct electricity, such as metals, have a natural resistance to the flow of electrons, and this resistance is what causes energy to be lost as heat or other forms of energy. While there are materials that can be used to create superconductors, these materials still have a temperature at which they can become superconducting, and at which point they can no longer conduct electricity without losing energy.
+
+Superconductors are materials that have zero resistance to the flow of current at temperatures that are very close to absolute zero, which is the lowest temperature possible. However, even at these extremely low temperatures, super

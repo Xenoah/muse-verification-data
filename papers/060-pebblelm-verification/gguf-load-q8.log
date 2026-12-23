@@ -1,0 +1,10 @@
+0.00.007.620 I llama_completion: llama backend init
+0.00.701.033 I llama_completion: load the model and apply lora adapter, if any
+0.00.736.064 E llama_model_load: error loading model: error loading model vocabulary: unknown pre-tokenizer type: 'gpt2'
+0.00.736.079 E llama_model_load_from_file_impl: failed to load model
+0.00.736.161 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+0.00.746.768 E llama_model_load: error loading model: error loading model vocabulary: unknown pre-tokenizer type: 'gpt2'
+0.00.746.782 E llama_model_load_from_file_impl: failed to load model
+0.00.746.792 E cmn  common_init_: failed to load model 'models/pebblelm-v1-80m-q8_0.gguf'
+0.00.746.800 E llama_completion: error: unable to create context
+q8 exit=1

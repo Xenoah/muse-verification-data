@@ -1,0 +1,15 @@
+{
+  "tokenizer_class": "PreTrainedTokenizerFast",
+  "bos_token": "<s>",
+  "eos_token": "<|end|>",
+  "unk_token": "<unk>",
+  "pad_token": "<pad>",
+  "add_bos_token": false,
+  "add_eos_token": false,
+  "clean_up_tokenization_spaces": false,
+  "chat_template": "{{ ' ' }}{%- for m in messages -%}{{- '<|' + m['role'] + '|> ' + m['content'] + ' <|end|> ' -}}{%- endfor -%}{%- if add_generation_prompt -%}{{- '<|assistant|>' -}}{%- endif -%}",
+  "model_input_names": [
+    "input_ids",
+    "attention_mask"
+  ]
+}

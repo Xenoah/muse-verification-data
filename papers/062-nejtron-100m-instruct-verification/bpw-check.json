@@ -1,0 +1,51 @@
+{
+ "Nejtron-100M-Instruct-F16.gguf": {
+  "data_start": 200192,
+  "size": 211053056,
+  "bpw_tensor_basis": 16.003,
+  "bpw_file_basis": 16.019,
+  "card_bpw": 16.0
+ },
+ "Nejtron-100M-Instruct-IQ1_M.gguf": {
+  "data_start": 200416,
+  "size": 27688672,
+  "bpw_tensor_basis": 2.086,
+  "bpw_file_basis": 2.102,
+  "card_bpw": 2.1
+ },
+ "Nejtron-100M-Instruct-IQ2_XXS.gguf": {
+  "data_start": 200416,
+  "size": 30852832,
+  "bpw_tensor_basis": 2.326,
+  "bpw_file_basis": 2.342,
+  "card_bpw": 2.3
+ },
+ "Nejtron-100M-Instruct-Q1_0.gguf": {
+  "data_start": 200416,
+  "size": 19385056,
+  "bpw_tensor_basis": 1.456,
+  "bpw_file_basis": 1.471,
+  "card_bpw": 1.5
+ },
+ "Nejtron-100M-Instruct-Q2_0.gguf": {
+  "data_start": 200416,
+  "size": 33319648,
+  "bpw_tensor_basis": 2.514,
+  "bpw_file_basis": 2.529,
+  "card_bpw": 2.5
+ },
+ "Nejtron-100M-Instruct-Q4_K_M.gguf": {
+  "data_start": 200416,
+  "size": 64534240,
+  "bpw_tensor_basis": 4.883,
+  "bpw_file_basis": 4.898,
+  "card_bpw": 4.9
+ },
+ "Nejtron-100M-Instruct-Q8_0.gguf": {
+  "data_start": 200416,
+  "size": 112257760,
+  "bpw_tensor_basis": 8.505,
+  "bpw_file_basis": 8.52,
+  "card_bpw": 8.5
+ }
+}

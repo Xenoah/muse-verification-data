@@ -1,0 +1,6 @@
+<|im_start|>user
+Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.
+
+Question: What is the point of no return around a black hole called, and why can't light escape?
+Passage:<|im_end|>
+<|im_start|>assistant

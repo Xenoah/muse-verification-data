@@ -1,0 +1,6 @@
+<|im_start|>user
+Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.
+
+Question: How was the first famous antibiotic discovered by accident in a laboratory?
+Passage:<|im_end|>
+<|im_start|>assistant

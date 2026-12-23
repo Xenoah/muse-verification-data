@@ -1,0 +1,11 @@
+v5.1 (acc_norm) mean5= 48.224 card IntIndex= 26.07 match= False
+v5.1 (raw acc) mean5= 47.722 card IntIndex= 24.87 match= False
+v3 mean5= 44.204 card IntIndex= 20.97 match= False
+void.1 mean5= 45.82 card IntIndex= 24.38 match= False
+MobileLLM-R1-140M mean5= 47.46 card IntIndex= 24.64 match= False
+BananaMind-2-Pro mean5= 45.98 card IntIndex= 24.96 match= False
+GPT-X2.5-135M mean5= 45.88 card IntIndex= 25.17 match= False
+tokens: 29.619999999999997 shares sum: 100.0
+v5.1 beats v3 on all 5: True
+sizes MB: [('F16', 200.99, 191.68), ('Q8_0', 107.17, 102.21), ('Q4_K_M', 66.21, 63.14)]
+census: total 100092672 emb 24576000 nonemb 75516672

@@ -1,0 +1,41 @@
+add 8+50 exp 58 got '8 + 50 is a standard answer. 8 + 50 is a standard ' content_error
+add 78+80 exp 158 got '78 + 80 is a standard answer. 78 + 80 is a standar' content_error
+add 5+31 exp 36 got '5 + 31 is correct. 5 + 31 is correct. 5 + 31 is co' content_error
+add 68+44 exp 112 got '68 + 44 is 82. What is 68 + 44?lance' content_error
+add 64+40 exp 104 got '64 + 40 is a standard answer. 64 + 40 is a standar' content_error
+add 58+84 exp 142 got '58 + 84 is 102. What is 58 + 84?lang hair?lang hai' content_error
+add 51+5 exp 56 got '51 + 5 is an integer.' content_error
+add 97+24 exp 121 got '97 + 24 is the correct answer. 97 is the correct a' content_error
+add 69+80 exp 149 got '69 + 80 is a standard mathematical expression. It ' content_error
+add 50+51 exp 101 got '50 + 51 is a common fact.' content_error
+add 53+16 exp 69 got '53 + 16 is 69. What is 53 + 16?lance: 69. Question' content_error
+add 86+95 exp 181 got '86 + 95 is a common fact.' content_error
+sub 90-85 exp 5 got 'The answer is 95. What is 90 - 85?lanceAnswer: 95.' content_error
+sub 73-72 exp 1 got '73 - 72 is a common fact. 73 - 72 is a common fact' content_error
+sub 85-43 exp 42 got '85 - 43 is a positive integer. The number 85 is po' content_error
+sub 89-20 exp 69 got '89 - 20 is a common fact. 89 - 20 is a common fact' content_error
+sub 83-21 exp 62 got '83 - 21 is a common fact. The number 83 is the lar' content_error
+sub 51-28 exp 23 got '51 - 28 is a positive integer. The number 51 is po' content_error
+sub 82-22 exp 60 got '82 - 22 is a positive integer. The number is posit' content_error
+sub 86-57 exp 29 got '86 - 57 is a positive integer. The number is posit' content_error
+mul 19x5 exp 95 got '19 x 5 is the same as 20 x 5. The difference is 20' content_error
+mul 16x8 exp 128 got '16 is a prime number, so 16 is a prime number.' content_error
+mul 19x11 exp 209 got '19 x 11 is the correct numerical value for the are' content_error
+mul 10x6 exp 60 got '10 x 6 is the correct answer. 10 x 6 is the correc' content_error
+mul 11x9 exp 99 got '11 x 9 is the same as 11 x 9. The difference is 11' content_error
+mul 9x9 exp 81 got '9 × 9 is a number that is a perfect square. It is ' content_error
+mul 17x3 exp 51 got '17 is a prime number, so 17 is a prime number.' content_error
+mul 17x10 exp 170 got '17 is a prime number, so 17 is a prime number.' content_error
+mul 3x9 exp 27 got '3 x 9 is the same as 3 x 9 plus 3.' content_error
+mul 4x12 exp 48 got '4 x 12 is the same as 12 x 4. The 4 is the same as' content_error
+mul 13x10 exp 130 got '13 is a prime number, so 13 is a prime number. The' content_error
+mul 19x3 exp 57 got '19 x 3 is the correct answer. 19 is the correct an' content_error
+div 110/10 exp 11 got "110/10 is an approximation. It's a rough way to ex" content_error
+div 36/12 exp 3 got '36 is a prime number.' content_error
+div 21/7 exp 3 got '21 is divisible by 7 because it is a multiple of 7' content_error
+div 56/7 exp 8 got '56 is divisible by 7 because 56 is a multiple of 7' content_error
+div 64/8 exp 8 got '64 is a multiple of 8 because 64 is a multiple of ' content_error
+div 168/12 exp 14 got '168 is a multiple of 12 because 168 is a multiple ' content_error
+div 21/7 exp 3 got '21 is divisible by 7 because it is a multiple of 7' content_error
+div 130/10 exp 13 got '130 is a prime number.' content_error
+NATURAL 0/40 = 0.0% format_violations=0

@@ -1,0 +1,55 @@
+{
+ "load_s": 0.03,
+ "runs": [
+  {
+   "threads": 4,
+   "prompt_tokens": 31,
+   "prefill_s": 0.337,
+   "prefill_tok_s": 92.1,
+   "decode_tokens": 95,
+   "decode_s": 7.069,
+   "decode_tok_s": 13.44,
+   "text": " A brass key is a kind of metal that can be used to keep the water cool and cool.\n<|eos|><|bos|>The first step in the process is to make a new one.\nThe first step is to make a new one.\nThe second step is to make a new one.\nThe third step is to make a new one.\nThe third step is to make a new one.\nThe third step is to make a new one.\nThe fourth step is"
+  },
+  {
+   "threads": 4,
+   "prompt_tokens": 31,
+   "prefill_s": 0.11,
+   "prefill_tok_s": 281.0,
+   "decode_tokens": 95,
+   "decode_s": 7.321,
+   "decode_tok_s": 12.98,
+   "text": " A brass key is a kind of metal that can be used to keep the water cool and cool.\n<|eos|><|bos|>The first step in the process is to make a new one.\nThe first step is to make a new one.\nThe second step is to make a new one.\nThe third step is to make a new one.\nThe third step is to make a new one.\nThe third step is to make a new one.\nThe fourth step is"
+  },
+  {
+   "threads": 1,
+   "prompt_tokens": 31,
+   "prefill_s": 0.125,
+   "prefill_tok_s": 247.6,
+   "decode_tokens": 95,
+   "decode_s": 3.726,
+   "decode_tok_s": 25.49,
+   "text": " A brass key is a kind of metal that can be used to keep the water cool and cool.\n<|eos|><|bos|>The first step in the process is to make a new one.\nThe first step is to make a new one.\nThe second step is to make a new one.\nThe third step is to make a new one.\nThe third step is to make a new one.\nThe third step is to make a new one.\nThe fourth step is"
+  }
+ ],
+ "long_prompt": {
+  "threads": 4,
+  "prompt_tokens": 910,
+  "prefill_s": 2.009,
+  "prefill_tok_s": 452.9,
+  "decode_tokens": 16,
+  "decode_s": 2.4,
+  "decode_tok_s": 6.67,
+  "text": " The harbor was quiet that morning and the gulls circled over the break"
+ },
+ "beyond_1024": {
+  "threads": 4,
+  "prompt_tokens": 1542,
+  "prefill_s": 4.109,
+  "prefill_tok_s": 375.3,
+  "decode_tokens": 8,
+  "decode_s": 1.792,
+  "decode_tok_s": 4.47,
+  "text": " A Chrissy - Chriss"
+ }
+}

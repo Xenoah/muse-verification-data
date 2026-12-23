@@ -1,0 +1,78 @@
+{
+ "model": "F16",
+ "format": "few-shot terse",
+ "n": 10,
+ "correct": 0,
+ "rows": [
+  {
+   "expr": "8+50",
+   "expected": 58,
+   "first_line": "The core issue is the **symmetry of the arithmetic sequence**. A sequence of numbers is symmetric if the difference between",
+   "parsed": null,
+   "ok": false
+  },
+  {
+   "expr": "78+80",
+   "expected": 158,
+   "first_line": "The core issue is the **symmetry of the digits**. A digit is a binary 0 or 1 with a specific",
+   "parsed": null,
+   "ok": false
+  },
+  {
+   "expr": "5+31",
+   "expected": 36,
+   "first_line": "The core issue is the **symmetry of the arithmetic sequence**. A sequence of numbers is symmetric if the difference between",
+   "parsed": null,
+   "ok": false
+  },
+  {
+   "expr": "68+44",
+   "expected": 112,
+   "first_line": "The core issue is the **symmetry of the Q-function**. A Q-function is a *symmetric",
+   "parsed": null,
+   "ok": false
+  },
+  {
+   "expr": "64+40",
+   "expected": 104,
+   "first_line": "The core issue is the **symmetry of the problem**. A linear equation of a quadratic function has a unique",
+   "parsed": null,
+   "ok": false
+  },
+  {
+   "expr": "58+84",
+   "expected": 142,
+   "first_line": "The core issue is the **symmetry of the digits**. A digit is a binary 0 or 1 with a specific",
+   "parsed": null,
+   "ok": false
+  },
+  {
+   "expr": "51+5",
+   "expected": 56,
+   "first_line": "The core issue is the **symmetry of the problem**. A linear equation of a quadratic function has a unique",
+   "parsed": null,
+   "ok": false
+  },
+  {
+   "expr": "97+24",
+   "expected": 121,
+   "first_line": "The core issue is the **symmetry of the problem**. A linear equation in two variables can be written as:",
+   "parsed": null,
+   "ok": false
+  },
+  {
+   "expr": "69+80",
+   "expected": 149,
+   "first_line": "The core issue is the **symmetry of the digits**. A digit is a binary 0 or 1 with a specific",
+   "parsed": null,
+   "ok": false
+  },
+  {
+   "expr": "50+51",
+   "expected": 101,
+   "first_line": "The core issue is the **symmetry of the arithmetic sequence**. A sequence of numbers is symmetric if the difference between",
+   "parsed": null,
+   "ok": false
+  }
+ ]
+}

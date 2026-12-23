@@ -1,0 +1,47 @@
+{
+ "identity_q8": {
+  "model": "models/pebblelm-v1-80m-q8_0.gguf",
+  "q": "Who are you? What model are you?",
+  "a": ""
+ },
+ "hey_q8": {
+  "model": "models/pebblelm-v1-80m-q8_0.gguf",
+  "q": "Hey!",
+  "a": ""
+ },
+ "widget_arith_q8": {
+  "model": "models/pebblelm-v1-80m-q8_0.gguf",
+  "q": "What is 84 * 3 / 2?",
+  "a": ""
+ },
+ "widget_universe_q8": {
+  "model": "models/pebblelm-v1-80m-q8_0.gguf",
+  "q": "Tell me an interesting fact about the universe!",
+  "a": ""
+ },
+ "widget_quantum_q8": {
+  "model": "models/pebblelm-v1-80m-q8_0.gguf",
+  "q": "Explain quantum computing in simple terms.",
+  "a": ""
+ },
+ "japanese_q8": {
+  "model": "models/pebblelm-v1-80m-q8_0.gguf",
+  "q": "こんにちは。自己紹介してください。",
+  "a": ""
+ },
+ "wordproblem_q8": {
+  "model": "models/pebblelm-v1-80m-q8_0.gguf",
+  "q": "Maria buys 3 packs of pencils with 12 pencils in each pack. She gives 5 pencils to her friend. How many pencils does she have left?",
+  "a": ""
+ },
+ "identity_f16": {
+  "model": "models/pebblelm-v1-80m-f16.gguf",
+  "q": "Who are you? What model are you?",
+  "a": ""
+ },
+ "widget_arith_f16": {
+  "model": "models/pebblelm-v1-80m-f16.gguf",
+  "q": "What is 84 * 3 / 2?",
+  "a": ""
+ }
+}

@@ -1,0 +1,3 @@
+The phenomenon by which the sky appears blue during the day and then turns orange or red near sunset is due to the scattering of light by the Earth's atmosphere. As sunlight travels through the Earth's atmosphere, it encounters molecules of nitrogen and oxygen, which scatter light in all directions. The shorter wavelengths of light, such as blue and violet, are scattered more frequently and therefore are more easily absorbed by the atmosphere. This results in an increase in the concentration of longer wavelengths, such as red and orange, which are less easily scattered.
+
+Near sunrise and sunset, the angle of sunlight to the Earth's surface is increased, allowing more of the shorter wavelengths to be scattered. This results in a reduction of blue

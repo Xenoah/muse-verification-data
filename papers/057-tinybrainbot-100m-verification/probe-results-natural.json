@@ -1,0 +1,427 @@
+{
+ "format": "natural Question/Answer",
+ "n": 40,
+ "correct": 0,
+ "accuracy": 0.0,
+ "format_violations": 0,
+ "by_op": {
+  "add": {
+   "n": 12,
+   "correct": 0
+  },
+  "sub": {
+   "n": 8,
+   "correct": 0
+  },
+  "mul": {
+   "n": 12,
+   "correct": 0
+  },
+  "div": {
+   "n": 8,
+   "correct": 0
+  }
+ },
+ "rows": [
+  {
+   "op": "add",
+   "expr": "8+50",
+   "expected": 58,
+   "raw": "\n 8 + 50 is a standard answer. 8 + 50 is a standard answer. 8 + 50 is a standard answer.\n\n",
+   "first_line": "8 + 50 is a standard answer. 8 + 50 is a standard answer. 8 + 50 is a standard answer.",
+   "parsed": 8,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "78+80",
+   "expected": 158,
+   "raw": "\n 78 + 80 is a standard answer. 78 + 80 is a standard answer. 78 + 80 is a standard answer.\n\n",
+   "first_line": "78 + 80 is a standard answer. 78 + 80 is a standard answer. 78 + 80 is a standard answer.",
+   "parsed": 78,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "5+31",
+   "expected": 36,
+   "raw": "\n 5 + 31 is correct. 5 + 31 is correct. 5 + 31 is correct. 5 + 31 is correct.\n\n",
+   "first_line": "5 + 31 is correct. 5 + 31 is correct. 5 + 31 is correct. 5 + 31 is correct.",
+   "parsed": 5,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "68+44",
+   "expected": 112,
+   "raw": "\n 68 + 44 is 82. What is 68 + 44?lance \n\n",
+   "first_line": "68 + 44 is 82. What is 68 + 44?lance",
+   "parsed": 68,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "64+40",
+   "expected": 104,
+   "raw": "\n 64 + 40 is a standard answer. 64 + 40 is a standard answer. 64 + 40 is a standard answer.\n\n",
+   "first_line": "64 + 40 is a standard answer. 64 + 40 is a standard answer. 64 + 40 is a standard answer.",
+   "parsed": 64,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "58+84",
+   "expected": 142,
+   "raw": "\n 58 + 84 is 102. What is 58 + 84?lang hair?lang hair?lang hair?lang hair?\n\n",
+   "first_line": "58 + 84 is 102. What is 58 + 84?lang hair?lang hair?lang hair?lang hair?",
+   "parsed": 58,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "51+5",
+   "expected": 56,
+   "raw": "\n 51 + 5 is an integer. \n\n",
+   "first_line": "51 + 5 is an integer.",
+   "parsed": 51,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "97+24",
+   "expected": 121,
+   "raw": "\n 97 + 24 is the correct answer. 97 is the correct answer. 97 is the correct answer. Question: What is\n\n",
+   "first_line": "97 + 24 is the correct answer. 97 is the correct answer. 97 is the correct answer. Question: What is",
+   "parsed": 97,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "69+80",
+   "expected": 149,
+   "raw": "\n 69 + 80 is a standard mathematical expression. It is a sum of three numbers: 69 and 80. The sum of\n\n",
+   "first_line": "69 + 80 is a standard mathematical expression. It is a sum of three numbers: 69 and 80. The sum of",
+   "parsed": 69,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "50+51",
+   "expected": 101,
+   "raw": "\n 50 + 51 is a common fact. \n\n",
+   "first_line": "50 + 51 is a common fact.",
+   "parsed": 50,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "53+16",
+   "expected": 69,
+   "raw": "\n 53 + 16 is 69. What is 53 + 16?lance: 69. Question: How do you add 53 and\n\n",
+   "first_line": "53 + 16 is 69. What is 53 + 16?lance: 69. Question: How do you add 53 and",
+   "parsed": 53,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "add",
+   "expr": "86+95",
+   "expected": 181,
+   "raw": "\n 86 + 95 is a common fact. \n\n",
+   "first_line": "86 + 95 is a common fact.",
+   "parsed": 86,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "sub",
+   "expr": "90-85",
+   "expected": 5,
+   "raw": "\n The answer is 95. What is 90 - 85?lanceAnswer: 95. Question: How do you write 90\n\n",
+   "first_line": "The answer is 95. What is 90 - 85?lanceAnswer: 95. Question: How do you write 90",
+   "parsed": 95,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "sub",
+   "expr": "73-72",
+   "expected": 1,
+   "raw": "\n 73 - 72 is a common fact. 73 - 72 is a common fact. 73 - 72 is a common fact.\n\n",
+   "first_line": "73 - 72 is a common fact. 73 - 72 is a common fact. 73 - 72 is a common fact.",
+   "parsed": 73,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "sub",
+   "expr": "85-43",
+   "expected": 42,
+   "raw": "\n 85 - 43 is a positive integer. The number 85 is positive, so it is a positive integer. The number 85\n\n",
+   "first_line": "85 - 43 is a positive integer. The number 85 is positive, so it is a positive integer. The number 85",
+   "parsed": 85,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "sub",
+   "expr": "89-20",
+   "expected": 69,
+   "raw": "\n 89 - 20 is a common fact. 89 - 20 is a common fact. 89 - 20 is a common fact.\n\n",
+   "first_line": "89 - 20 is a common fact. 89 - 20 is a common fact. 89 - 20 is a common fact.",
+   "parsed": 89,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "sub",
+   "expr": "83-21",
+   "expected": 62,
+   "raw": "\n 83 - 21 is a common fact. The number 83 is the largest number that is divisible by 2, 3, and 4.\n\n",
+   "first_line": "83 - 21 is a common fact. The number 83 is the largest number that is divisible by 2, 3, and 4.",
+   "parsed": 83,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "sub",
+   "expr": "51-28",
+   "expected": 23,
+   "raw": "\n 51 - 28 is a positive integer. The number 51 is positive, so it is a positive integer. The number 51\n\n",
+   "first_line": "51 - 28 is a positive integer. The number 51 is positive, so it is a positive integer. The number 51",
+   "parsed": 51,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "sub",
+   "expr": "82-22",
+   "expected": 60,
+   "raw": "\n 82 - 22 is a positive integer. The number is positive. The number is positive. The number is positive. The\n\n",
+   "first_line": "82 - 22 is a positive integer. The number is positive. The number is positive. The number is positive. The",
+   "parsed": 82,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "sub",
+   "expr": "86-57",
+   "expected": 29,
+   "raw": "\n 86 - 57 is a positive integer. The number is positive. The number is positive. The number is positive. The\n\n",
+   "first_line": "86 - 57 is a positive integer. The number is positive. The number is positive. The number is positive. The",
+   "parsed": 86,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "19x5",
+   "expected": 95,
+   "raw": "\n 19 x 5 is the same as 20 x 5. The difference is 20 minus 5, which is 15. This is the same as\n\n",
+   "first_line": "19 x 5 is the same as 20 x 5. The difference is 20 minus 5, which is 15. This is the same as",
+   "parsed": 19,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "16x8",
+   "expected": 128,
+   "raw": "\n 16 is a prime number, so 16 is a prime number. \n\n",
+   "first_line": "16 is a prime number, so 16 is a prime number.",
+   "parsed": 16,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "19x11",
+   "expected": 209,
+   "raw": "\n 19 x 11 is the correct numerical value for the area of a rectangle. The area of a rectangle is found by multip\n\n",
+   "first_line": "19 x 11 is the correct numerical value for the area of a rectangle. The area of a rectangle is found by multip",
+   "parsed": 19,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "10x6",
+   "expected": 60,
+   "raw": "\n 10 x 6 is the correct answer. 10 x 6 is the correct answer. Question: How many tens are in 10\n\n",
+   "first_line": "10 x 6 is the correct answer. 10 x 6 is the correct answer. Question: How many tens are in 10",
+   "parsed": 10,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "11x9",
+   "expected": 99,
+   "raw": "\n 11 x 9 is the same as 11 x 9. The difference is 11 - 9 = 2. The number is the same as\n\n",
+   "first_line": "11 x 9 is the same as 11 x 9. The difference is 11 - 9 = 2. The number is the same as",
+   "parsed": 11,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "9x9",
+   "expected": 81,
+   "raw": "\n 9 × 9 is a number that is a perfect square. It is a perfect square because it equals 9 squared.\n\n",
+   "first_line": "9 × 9 is a number that is a perfect square. It is a perfect square because it equals 9 squared.",
+   "parsed": 9,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "17x3",
+   "expected": 51,
+   "raw": "\n 17 is a prime number, so 17 is a prime number. \n\n",
+   "first_line": "17 is a prime number, so 17 is a prime number.",
+   "parsed": 17,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "17x10",
+   "expected": 170,
+   "raw": "\n 17 is a prime number, so 17 is a prime number. \n\n",
+   "first_line": "17 is a prime number, so 17 is a prime number.",
+   "parsed": 17,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "3x9",
+   "expected": 27,
+   "raw": "\n 3 x 9 is the same as 3 x 9 plus 3. \n\n",
+   "first_line": "3 x 9 is the same as 3 x 9 plus 3.",
+   "parsed": 3,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "4x12",
+   "expected": 48,
+   "raw": "\n 4 x 12 is the same as 12 x 4. The 4 is the same as 12 x 4, so 4 x 12 is\n\n",
+   "first_line": "4 x 12 is the same as 12 x 4. The 4 is the same as 12 x 4, so 4 x 12 is",
+   "parsed": 4,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "13x10",
+   "expected": 130,
+   "raw": "\n 13 is a prime number, so 13 is a prime number. The prime factorization of 13 is 13 = 2 ×\n\n",
+   "first_line": "13 is a prime number, so 13 is a prime number. The prime factorization of 13 is 13 = 2 ×",
+   "parsed": 13,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "mul",
+   "expr": "19x3",
+   "expected": 57,
+   "raw": "\n 19 x 3 is the correct answer. 19 is the correct answer. 19 is the correct answer. Question: What is\n\n",
+   "first_line": "19 x 3 is the correct answer. 19 is the correct answer. 19 is the correct answer. Question: What is",
+   "parsed": 19,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "div",
+   "expr": "110/10",
+   "expected": 11,
+   "raw": "\n 110/10 is an approximation. It's a rough way to express a fraction. It's a common mistake to\n\n",
+   "first_line": "110/10 is an approximation. It's a rough way to express a fraction. It's a common mistake to",
+   "parsed": 110,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "div",
+   "expr": "36/12",
+   "expected": 3,
+   "raw": "\n 36 is a prime number. \n\n",
+   "first_line": "36 is a prime number.",
+   "parsed": 36,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "div",
+   "expr": "21/7",
+   "expected": 3,
+   "raw": "\n 21 is divisible by 7 because it is a multiple of 7. \n\n",
+   "first_line": "21 is divisible by 7 because it is a multiple of 7.",
+   "parsed": 21,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "div",
+   "expr": "56/7",
+   "expected": 8,
+   "raw": "\n 56 is divisible by 7 because 56 is a multiple of 7. \n\n",
+   "first_line": "56 is divisible by 7 because 56 is a multiple of 7.",
+   "parsed": 56,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "div",
+   "expr": "64/8",
+   "expected": 8,
+   "raw": "\n 64 is a multiple of 8 because 64 is a multiple of 8 since 8 times 8 is 56. The number 64 is\n\n",
+   "first_line": "64 is a multiple of 8 because 64 is a multiple of 8 since 8 times 8 is 56. The number 64 is",
+   "parsed": 64,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "div",
+   "expr": "168/12",
+   "expected": 14,
+   "raw": "\n 168 is a multiple of 12 because 168 is a multiple of 12. \n\n",
+   "first_line": "168 is a multiple of 12 because 168 is a multiple of 12.",
+   "parsed": 168,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "div",
+   "expr": "21/7",
+   "expected": 3,
+   "raw": "\n 21 is divisible by 7 because it is a multiple of 7. \n\n",
+   "first_line": "21 is divisible by 7 because it is a multiple of 7.",
+   "parsed": 21,
+   "ok": false,
+   "kind": "content_error"
+  },
+  {
+   "op": "div",
+   "expr": "130/10",
+   "expected": 13,
+   "raw": "\n 130 is a prime number. \n\n",
+   "first_line": "130 is a prime number.",
+   "parsed": 130,
+   "ok": false,
+   "kind": "content_error"
+  }
+ ]
+}

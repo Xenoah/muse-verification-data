@@ -1,0 +1,1442 @@
+{
+ "paper": "Precise Zero-Shot Dense Retrieval without Relevance Labels (Gao et al., arXiv:2212.10496)",
+ "model": "Qwen2.5-1.5B-Instruct Q4_K_M (GGUF)",
+ "engine": "llama.cpp libllama custom runner.c (same binary as 2026-12-20/21 runs), 1 thread, n_ctx 4096",
+ "environment": "no GPU, shared CPU, 7.8 GiB RAM, local only, zero cost",
+ "generation": "greedy temp0 seed42 + 4 samples temp0.7 seeds 101/202/303/404, n_predict 140, prompt in measure.py PROMPT",
+ "retriever": "BM25 k1=1.5 b=0.75, lowercase alnum tokens, corpus = 20 self-made docs",
+ "collected_at": "2026-12-22 03:37:11 UTC",
+ "missing": [],
+ "aggregate": {
+  "A_query_only": {
+   "recall1": 0.5,
+   "recall5": 0.85,
+   "mrr": 0.6457,
+   "ranks": [
+    1,
+    1,
+    7,
+    1,
+    3,
+    1,
+    3,
+    3,
+    1,
+    1,
+    3,
+    1,
+    5,
+    1,
+    1,
+    6,
+    2,
+    14,
+    2,
+    1
+   ]
+  },
+  "B_query_plus_greedy": {
+   "recall1": 1.0,
+   "recall5": 1.0,
+   "mrr": 1.0,
+   "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "C_query_plus_4samples": {
+   "recall1": 1.0,
+   "recall5": 1.0,
+   "mrr": 1.0,
+   "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "D_greedy_only": {
+   "recall1": 1.0,
+   "recall5": 1.0,
+   "mrr": 1.0,
+   "ranks": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "records": [
+  {
+   "qid": "sky",
+   "query": "How come the sky looks blue at noon but turns orange near sunset?",
+   "gold": "sky",
+   "hypo_greedy": "The sky's appearance changes from blue at noon to orange near sunset due to the scattering of sunlight by the Earth's atmosphere. During the day, the sun's rays pass through more of the atmosphere, which causes shorter wavelengths of light, such as blue and violet, to scatter more than longer wavelengths, such as red and orange. This results in the sky appearing blue. As the sun moves lower in the sky during sunset, the light has to travel through more of the atmosphere, which causes longer wavelengths to scatter more than shorter wavelengths. This results in the sky appearing orange or red.",
+   "hypo_samples": [
+    "The phenomenon by which the sky appears blue during the day and then turns orange or red near sunset is due to the scattering of light by the Earth's atmosphere. As sunlight travels through the Earth's atmosphere, it encounters molecules of nitrogen and oxygen, which scatter light in all directions. The shorter wavelengths of light, such as blue and violet, are scattered more frequently and therefore are more easily absorbed by the atmosphere. This results in an increase in the concentration of longer wavelengths, such as red and orange, which are less easily scattered.\n\nNear sunrise and sunset, the angle of sunlight to the Earth's surface is increased, allowing more of the shorter wavelengths to be scattered. This results in a reduction of blue",
+    "The sky's color changes from blue at noon to orange near sunset primarily due to the scattering of sunlight by molecules in Earth's atmosphere. During the day, when the sun is high in the sky, the light rays travel in the same direction as the sun, and the shorter blue wavelengths of light are scattered more easily by the atmosphere. This results in a blue sky because the blue light is scattered more and reaches our eyes. However, at sunset, the sun is low in the sky, and the light rays must travel through more of the atmosphere before reaching our eyes. The longer red and yellow wavelengths of light are scattered less, and the shorter blue wavelengths are scattered more, giving the sky its characteristic",
+    "The sky's color changes from blue at noon to orange during sunset due to the way light interacts with the atmosphere. When the sun is high in the sky, the light rays travel through the same amount of air as they do at any other time of day. This means that the blue light, which has shorter wavelengths, is mostly scattered by the atmosphere's particles. The red and yellow light, which have longer wavelengths, are more likely to pass through, giving the sky a blue appearance. Near sunset, the sun is lower in the sky, and the light has to travel a longer path through the atmosphere. This increased scattering of light causes more of the shorter blue wavelengths to be scattered, leaving more",
+    "The phenomenon of the sky appearing blue during the day and orange near sunset is explained by the Rayleigh scattering of light by particles in the Earth's atmosphere. During the daytime, sunlight is scattered in all directions by air molecules and dust particles in the atmosphere, and the blue light is scattered more than the red light. This is because blue light has a shorter wavelength and is thus scattered more than the longer wavelength red light. As a result, the sky appears blue during the day. Near sunset, the sun is lower in the sky, and the light has to travel through more of the atmosphere before reaching our eyes. In this case, the blue light is scattered in all directions, but some of it"
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "sky",
+      "gps",
+      "thunder",
+      "chlorophyll",
+      "greenhouse"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "sky",
+      "chlorophyll",
+      "seasons",
+      "greenhouse",
+      "tides"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "sky",
+      "chlorophyll",
+      "seasons",
+      "blackhole",
+      "fiber"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "sky",
+      "chlorophyll",
+      "seasons",
+      "greenhouse",
+      "tides"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "chlorophyll",
+   "query": "Why do most leaves and grass look green instead of some other color?",
+   "gold": "chlorophyll",
+   "hypo_greedy": "Most leaves and grass appear green because they contain a pigment called chlorophyll, which is essential for photosynthesis, the process by which plants convert light energy into chemical energy. Chlorophyll absorbs light primarily in the blue and red parts of the spectrum, reflecting green light back to the viewer, which is why leaves and grass appear green. This coloration is an adaptation that helps plants absorb the most light for photosynthesis, making them more efficient in converting sunlight into energy. Other colors of leaves and grass can be due to variations in the amount of chlorophyll present or the presence of other pigments that absorb or reflect different wavelengths of light.",
+   "hypo_samples": [
+    "Most leaves and grass appear green due to the presence of chlorophyll, a pigment responsible for absorbing light energy in photosynthesis. Chlorophyll reflects green light, making it visible to the human eye. Additionally, many plant leaves have a layer of pigmentation called carotenoids, which gives them a yellow or orange hue. Grass, being a monocotyledon, has a different pigmentation system compared to dicotyledonous plants. Grasses often have a darker green color due to the presence of anthocyanins and other pigments that absorb longer wavelengths of light, thus reducing the green light reflection. This coloration helps in light absorption and energy capture in the plant's photos",
+    "The green color of most leaves and grass is primarily due to the presence of chlorophyll, a pigment essential for photosynthesis. Chlorophyll absorbs light energy from the sun, particularly in the blue and red wavelengths, and reflects green light, making the plant appear green to our eyes. This natural phenomenon is nature's way of maximizing photosynthesis by capturing the most sunlight and minimizing the absorption of harmful wavelengths. While other colors like red and yellow can be seen, they are often masked by the green chlorophyll, which is why plants often appear predominantly green. Other colors may be visible in the leaves due to the presence of other pigments, such as anthocyanins in certain flowers or",
+    "The appearance of most leaves and grass as green is due to the presence of chlorophyll, an essential pigment in plants that facilitates photosynthesis, the process by which plants convert light energy into chemical energy. Chlorophyll absorbs the red and blue wavelengths of light, which are reflected back as green. This selective absorption of light, combined with the reflection of green wavelengths, is what gives leaves and grass their characteristic green color. In some plants, other colors may be evident, such as yellow from carotenoids, but green is the most common and is particularly well-displayed in the natural environment where photosynthesis is most energetically advantageous.",
+    "Most leaves and grass appear green primarily due to the presence of chlorophyll, which is a green pigment found in plants and algae. Chlorophyll absorbs light in the blue and red parts of the spectrum, reflecting green light, which makes the leaves and grass stand out and appear green. This pigmentation system allows plants to efficiently capture light energy for photosynthesis, the process by which plants convert sunlight into chemical energy to fuel the plant's growth and development."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "chlorophyll",
+      "sky",
+      "seasons",
+      "superconductor",
+      "lift"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "chlorophyll",
+      "superconductor",
+      "sky",
+      "blackhole",
+      "rainbow"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "chlorophyll",
+      "sky",
+      "superconductor",
+      "blackhole",
+      "greenhouse"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "chlorophyll",
+      "superconductor",
+      "sky",
+      "blackhole",
+      "rainbow"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "tides",
+   "query": "Why does the sea level at the beach go up and down twice every day?",
+   "gold": "tides",
+   "hypo_greedy": "The sea level at the beach goes up and down twice every day due to the gravitational pull of the moon and the sun on the Earth's oceans. The gravitational force of the moon causes the water to bulge out on the side of the Earth facing the moon, creating high tides. The gravitational force of the sun also causes the water to bulge out on the side of the Earth facing the sun, creating another high tide. The difference between these two high tides is the low tide, which is when the water level is at its lowest. The cycle of high and low tides repeats twice every day, creating the phenomenon known as the tides.",
+   "hypo_samples": [
+    "The phenomenon where the sea level at the beach rises and falls twice every day is due to the gravitational pull of the moon and the sun on the Earth's oceans. As the Earth rotates, the water near the coast experiences a displacement of the Earth's gravitational field, creating high tides during the times when the moon and the sun are aligned with the Earth's surface and low tides when they are not. This cycle of high to low tides repeats approximately every 12 hours, resulting in the sea level at the beach going up and down twice every day.",
+    "The sea level at the beach goes up and down twice every day due to the gravitational pull of the moon on the Earth's oceans. This phenomenon, known as the tides, occurs because the Earth, Moon, and Sun are all not on the same axis, creating a gravitational tug. As the Moon moves around the Earth, it pulls the ocean water towards it, creating high tides. When the Moon is on the opposite side of the Earth, it has the least gravitational pull, causing the water to rise and create low tides. This cycle repeats twice every day, resulting in a high tide followed by a low tide, and then a high tide again.",
+    "The sea level at the beach goes up and down twice every day due to two main factors: the gravitational pull of the moon and the Earth's rotation. The gravitational force exerted by the Moon on the Earth's oceans causes a bulge of water on the side of the Earth facing the Moon, leading to a high tide. Simultaneously, as the Earth rotates, the same bulge of water moves away from the Moon, causing a low tide. This cycle of high and low tide repeats approximately every 12 hours, resulting in the daily rise and fall of the sea level at the beach.",
+    "The rise and fall of the sea level at the beach occurs twice daily due to the gravitational pull of the moon and the rotation of the Earth. At high tide, when the gravitational force of the moon is at its maximum, the water rises, causing the sea level to increase. Conversely, at low tide, when the gravitational force of the moon is at its minimum, the water falls, causing the sea level to decrease. The Earth's rotation also contributes to these tides, as the moon's gravitational pull on the Earth's oceans creates bulges in the sea on both sides of the Earth, leading to the two high tides and two low tides in a cycle. This cyclical variation"
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 7,
+     "recall1": 0.0,
+     "recall5": 0.0,
+     "mrr": 0.14285714285714285,
+     "ranking": [
+      "thunder",
+      "sky",
+      "chlorophyll",
+      "antibiotics",
+      "gps"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "tides",
+      "seasons",
+      "fiber",
+      "rainbow",
+      "mri"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "tides",
+      "seasons",
+      "greenhouse",
+      "fiber",
+      "rainbow"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "tides",
+      "seasons",
+      "fiber",
+      "rainbow",
+      "mri"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "thunder",
+   "query": "Why do we always see the flash before we hear the rumble during a storm?",
+   "gold": "thunder",
+   "hypo_greedy": "When a thunderstorm occurs, the rapid expansion of air due to the intense heating of the ground causes a shock wave that travels outward at the speed of sound. This shock wave is what we perceive as the rumble of thunder. However, the light from the lightning bolt, which travels at the speed of light, reaches our eyes before the sound of the thunder. This is because the speed of light is much greater than the speed of sound, allowing us to see the flash of lightning before we hear the thunder. This phenomenon is due to the fact that the light from the lightning bolt is emitted from the ground, while the sound of the thunder is emitted from the air.",
+   "hypo_samples": [
+    "When lightning strikes, the flash and the rumble of thunder are produced by the same phenomena. Light travels much faster than sound, so the flash appears much faster than the rumble. The time difference between the light flash and the sound of thunder is due to the fact that light travels at approximately 300,000 kilometers per second (km/s), while sound travels at about 343 meters per second (m/s). Therefore, the flash is visible much faster than the sound, which is why we often see the flash before we hear the rumble during a storm.",
+    "The phenomenon of seeing a flash of light before hearing the thunder during a storm is primarily due to the propagation delay between the release of light and sound. When lightning strikes the atmosphere, it generates a rapid release of electrical energy, which quickly travels through the air to the ground. However, the sound of the thunder, which is the result of the air compressing and expanding as the sound waves travel, does not travel as fast as the light. Therefore, we see the flash of light before we hear the rumble of the thunder. This delay is approximately 5 seconds, but it can be as much as 15 seconds. This phenomenon is known as the lightning flash-to-thunder delay and",
+    "The phenomenon of seeing a flash of light before hearing the rumble of thunder during a storm is primarily due to the difference in speed between light and sound. Light travels at approximately 300,000 kilometers per second, while sound travels at about 343 meters per second in air. This means that a flash of light can occur before the sound of thunder, even though the light travels much faster than the sound.\n\nThe reason for this delay is that the eye of the observer must receive the light from the lightning flash, which can take 1/10,000th of a second, before it can hear the sound of the thunder. In contrast, the",
+    "When lightning strikes, it produces intense electromagnetic waves, which propagate through the air with the speed of light. These waves interact with the Earth's atmosphere and ionosphere, generating the distinctive light display known as lightning. As the electromagnetic waves propagate towards the ground, they are absorbed by and ionize the air molecules, causing them to emit light. This process is known as photoionization, and it is what gives lightning its characteristic \"flash.\" The subsequent sound waves produced by the impact of the lightning strike on the ground are referred to as the \"rumble.\" It is this sound that we perceive as the \"rumble\" of the storm, which is generally heard after the flash due to the slower"
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "thunder",
+      "dna",
+      "sky",
+      "vaccine",
+      "rainbow"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "thunder",
+      "blackhole",
+      "sky",
+      "gps",
+      "richter"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "thunder",
+      "sky",
+      "blackhole",
+      "gps",
+      "fiber"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "thunder",
+      "blackhole",
+      "sky",
+      "gps",
+      "richter"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "seasons",
+   "query": "Why is it hot in July in one half of the world but cold in the other half?",
+   "gold": "seasons",
+   "hypo_greedy": "The temperature difference between July in one half of the world and the other half is primarily due to the Earth's axial tilt and its revolution around the Sun. The Earth's axis is tilted at an angle of approximately 23.5 degrees relative to its orbital plane, which causes the Sun to shine at different angles on different parts of the Earth throughout the year. In July, when the Northern Hemisphere is tilted away from the Sun, it experiences less direct sunlight, leading to cooler temperatures. Conversely, the Southern Hemisphere, which is tilted towards the Sun, receives more direct sunlight and experiences warmer temperatures. This seasonal variation in temperature is a result of the Earth's axial tilt and its revolution around the Sun",
+   "hypo_samples": [
+    "The geographical phenomena in July, where one half of the world is experiencing significant warmth while the other half is experiencing cold temperatures, is primarily due to the Earth's axial tilt and its proximity to the Sun. This tilt, or inclination, of the Earth's rotational axis, causes the sun's rays to hit different parts of the planet at different angles throughout the year. During July, which is in the Northern Hemisphere, the Earth's equator is tilted toward the Sun, resulting in longer days and more direct sunlight, leading to warmer temperatures.\n\nIn contrast, during July in the Southern Hemisphere, the Earth's equator is tilted away from the Sun, resulting in shorter days and less direct sunlight, leading",
+    "In July, the Earth's rotation results in one half experiencing the Sun's direct rays, leading to intense sunlight and consequently, hot temperatures. Conversely, the other half remains farther from the Sun, experiencing less direct sunlight and thus cooler temperatures. This seasonal pattern is a result of Earth's orbit around the Sun, causing varying degrees of heating throughout the year.",
+    "In July, the temperature is generally higher in the Northern Hemisphere due to the tilt of the Earth's rotational axis, which causes more direct sunlight to hit the Northern Hemisphere, resulting in increased solar energy absorption and higher temperatures. Conversely, the Southern Hemisphere experiences cooler temperatures in July because it tilts away from the Sun, leading to less direct sunlight and lower temperatures. This phenomenon, known as the Earth's seasons, is caused by the Earth's orbit around the Sun and results in different climates and temperatures across the globe.",
+    "The seasonal temperature difference between the eastern and western hemispheres during July is primarily due to the Earth's axial tilt and its revolution around the Sun. The eastern half experiences summer due to the Earth's tilt, while the western half experiences winter. This is because the Earth's rotation axis is tilted at an angle of approximately 23.5 degrees relative to its orbital plane. As the Earth orbits the Sun, different parts of the planet receive varying amounts of sunlight, leading to temperature variations. The eastern hemispheres receive more direct sunlight during July, resulting in warmer temperatures, while the western hemispheres receive less direct sunlight, leading to cooler temperatures. This seasonal temperature difference is caused by the"
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 3,
+     "recall1": 0.0,
+     "recall5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ranking": [
+      "chlorophyll",
+      "penicillin",
+      "seasons",
+      "thunder",
+      "dna"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "seasons",
+      "tides",
+      "greenhouse",
+      "rainbow",
+      "blackhole"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "seasons",
+      "greenhouse",
+      "tides",
+      "blackhole",
+      "sky"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "seasons",
+      "tides",
+      "rainbow",
+      "greenhouse",
+      "blackhole"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "rust",
+   "query": "Why do iron nails left outside turn brown and flaky after a while?",
+   "gold": "rust",
+   "hypo_greedy": "Iron nails left outside over time can turn brown and flaky due to the action of moisture and oxygen, leading to the formation of rust. Rust is a reddish-brown compound that forms on iron and other iron-based metals when they are exposed to moisture and oxygen. This process, known as corrosion, is a natural phenomenon that occurs when iron reacts with oxygen and moisture in the air, forming iron oxide. The rusting process can be accelerated by exposure to higher humidity and temperatures, as well as by the presence of certain pollutants or contaminants in the environment. The brown and flaky appearance of rust is due to the formation of iron oxide, which is a reddish-brown compound that is often",
+   "hypo_samples": [
+    "Iron nails left out in the open air tend to develop a dark brown color and become brittle over time due to exposure to the elements. This process is primarily due to the oxidation of iron, a chemical reaction where iron reacts with oxygen in the air to form iron oxide, commonly known as rust. This rust formation not only changes the color of the nail but also makes it more prone to damage and flaking as it becomes harder and more brittle. Additionally, the presence of moisture from rain or dew can accelerate this process, further exacerbating the deterioration of the nails.",
+    "Iron nails left outside over time can turn brown and flaky due to the effects of oxygen and moisture exposure. As iron rusts, it forms a layer of brown, flaky compounds known as iron oxides. These oxides are the result of the iron's interaction with atmospheric moisture, leading to the formation of rust. The rate at which this process occurs can vary depending on the environmental conditions, with outdoor settings being more conducive to rust formation due to increased exposure to moisture and oxygen. Over time, the iron nail will continue to deteriorate, potentially becoming thicker and more flaky, and the colors might change to a darker brown or black, depending on the composition of the iron and the environmental",
+    "When iron nails are left outside, they may turn brown and flaky after a while due to rust formation. Iron, being an active metal, readily combines with oxygen in the air to form a protective oxide layer. However, in the presence of moisture and air, this layer can ultimately be replaced by a layer of iron oxide, commonly known as rust. Rust is a highly reactive substance that can further react with water and oxygen, leading to the formation of a brown flaky surface. This process is accelerated by the presence of moisture and is a common problem for uncoated metal items, including nails, that are exposed to the elements over time.",
+    "Iron nails, when exposed to atmospheric conditions over an extended period, gradually oxidize and form a rust layer. This rust deposit, primarily composed of iron oxide (Fe₂O₃), typically appears brown and flaky due to its porous structure and the development of a protective oxide layer on the surface. This process is known as rusting or corrosion, which is a natural chemical reaction between iron and oxygen in the air. The brown coloration is associated with the higher concentration of iron oxide in the rust, while the flaky nature reflects the irregular structure of the oxide layer, which can expose more iron and oxygen to the air. This phenomenon is common in many metals exposed to the atmosphere, particularly"
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "rust",
+      "chlorophyll",
+      "thunder",
+      "seasons",
+      "vaccine"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "rust",
+      "superconductor",
+      "richter",
+      "chlorophyll",
+      "blackhole"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "rust",
+      "blackhole",
+      "greenhouse",
+      "superconductor",
+      "bat"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "rust",
+      "superconductor",
+      "richter",
+      "blackhole",
+      "greenhouse"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "vaccine",
+   "query": "How can a shot given once protect someone from a disease years later?",
+   "gold": "vaccine",
+   "hypo_greedy": "A shot given once can protect someone from a disease years later by providing immunity to the disease. This is achieved through the use of vaccines, which contain weakened or inactive forms of the disease-causing agents. When a person receives a vaccine, their immune system recognizes these agents as foreign and mounts an immune response to them. This response produces antibodies that can recognize and neutralize the actual disease-causing agents if they encounter them later. Therefore, a single dose of a vaccine can provide long-lasting protection against the disease, as the immune system has already been primed to recognize and fight the disease-causing agents.",
+   "hypo_samples": [
+    "A prophylactic shot, given once to protect against a disease, can provide immunity against that disease for years to come, thanks to the body's immune system's ability to remember and respond to the injected antigen. When a community is fully vaccinated, it can protect the population from a disease because the immune system has been exposed to the disease's antigens through multiple vaccinations, building up an immune response. However, if a disease re-emerges later, the immune system may not be able to respond as quickly or effectively due to lack of exposure, potentially leading to outbreaks. Therefore, it is essential to maintain a high level of vaccination coverage to ensure that the population remains protected from new diseases.",
+    "A shot given once can protect someone from a disease years later by enabling the recipient's immune system to recognize and mount an effective response to the specific pathogen or antigen that causes the disease. This process, known as immunization, involves the introduction of a weakened, inactive, or attenuated form of the pathogen into the body, which triggers the production of antibodies that can neutralize the pathogen and prevent infection. The immune system then retains these antibodies for the long-term, providing ongoing protection against future infections with the same pathogen. This strategy ensures that even if the individual is exposed to the pathogen again in the future, their immune system can quickly recognize and eliminate it before it causes illness",
+    "A shot given once can protect someone from a disease years later by providing immunity against the specific pathogen or virus. This method is typically used in the form of vaccines, which stimulate the immune system to recognize and respond to the pathogen, thereby preventing infection or reducing the severity of disease if the individual is exposed to the pathogen later in life.",
+    "A vaccine, a shot given once, can provide immunity against an infectious disease years later, as it stimulates the body's immune system to produce protective antibodies. These antibodies recognize and neutralize specific pathogens, thereby preventing infection and promoting long-term immunity. This method of disease prevention is particularly effective for diseases that have a high mortality rate or have a significant impact on public health. However, it is important to note that vaccine efficacy can wane over time due to mutations or the body's immune system's ability to adapt, necessitating booster shots for sustained protection."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 3,
+     "recall1": 0.0,
+     "recall5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ranking": [
+      "blackhole",
+      "gps",
+      "vaccine",
+      "bat",
+      "penicillin"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "vaccine",
+      "blackhole",
+      "superconductor",
+      "penicillin",
+      "bat"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "vaccine",
+      "blackhole",
+      "gps",
+      "superconductor",
+      "bat"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "vaccine",
+      "superconductor",
+      "penicillin",
+      "blackhole",
+      "bat"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "richter",
+   "query": "How do scientists assign a number to how strong an earthquake was?",
+   "gold": "richter",
+   "hypo_greedy": "Scientists assign a number to the strength of an earthquake using the magnitude scale, which is based on the Richter scale. The Richter scale measures the amplitude of seismic waves, or the height of the waves, and is used to quantify the size of an earthquake. The magnitude scale is logarithmic, meaning that each whole number increase in magnitude represents a tenfold increase in the amplitude of the seismic waves. For example, an earthquake with a magnitude of 6.0 on the Richter scale has an amplitude that is 10 times greater than an earthquake with a magnitude of 5.0. The magnitude scale is widely used in seismology to compare the size of earthquakes and to assess",
+   "hypo_samples": [
+    "Scientists assign numbers, known as the magnitude scale, to quantify the intensity of an earthquake based on various factors including the magnitude, depth, and distance from the epicenter. The most commonly used method is the Richter magnitude scale, which is based on the logarithmic relationship between the energy released by an earthquake and the size of the seismic waves it generates. This scale ranges from 0 to 10, with higher numbers indicating a larger magnitude and hence a more powerful earthquake. Other scales like the moment magnitude scale and the surface-wave magnitude scale may also be used depending on the specific characteristics of the earthquake being studied.",
+    "Scientists assign a number to the strength of an earthquake using the magnitude scale, which measures the amplitude of seismic waves over time. This scale, known as the Richter scale, was developed by Charles Francis Richter in 1935. It is not a direct measure of ground motion but rather an estimate of the total energy released during an earthquake. The scale ranges from 0 to 10 (for the most powerful quakes), but in reality, the magnitudes are rarely reported beyond 5.5. The magnitude scale is crucial for understanding the impact of an earthquake, as it allows scientists to compare the strength of different earthquakes, even if they occurred at different locations.",
+    "Scientists assign a number to how strong an earthquake was using a scale called the Richter magnitude scale. This scale measures the amplitude of seismic waves, which is the distance the waves travel through the ground. The scale ranges from 0 to 10, with a higher number indicating a greater magnitude and thus a more powerful earthquake. For example, a magnitude 6.0 earthquake is generally considered to be moderately strong, while a magnitude 7.0 is considered significantly more powerful. The Richter magnitude scale is just one of several methods used to measure earthquake size, and the most accurate measurements are typically made by seismograph.",
+    "Scientists assign a number to the magnitude of an earthquake based on the magnitude scale, which is a logarithmic measure of the amplitude of the seismic waves recorded by seismographs. This scale is based on the Richter magnitude scale, which measures the maximum displacement of a point on the ground during an earthquake. The magnitude scale is defined as the logarithm of the ratio of the maximum displacement to a reference displacement, usually taken as 1 centimeter. The magnitude scale is used to quantify the size of an earthquake and is commonly used in seismology."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 3,
+     "recall1": 0.0,
+     "recall5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ranking": [
+      "gps",
+      "penicillin",
+      "richter",
+      "mri",
+      "thunder"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "richter",
+      "antibiotics",
+      "blackhole",
+      "rust",
+      "superconductor"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "richter",
+      "gps",
+      "blackhole",
+      "superconductor",
+      "antibiotics"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "richter",
+      "antibiotics",
+      "blackhole",
+      "superconductor",
+      "rust"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "gps",
+   "query": "How does a phone figure out exactly where it is using satellites?",
+   "gold": "gps",
+   "hypo_greedy": "A phone determines its exact location using a combination of GPS satellites and a process called triangulation. GPS satellites orbit the Earth at an altitude of about 12, 000 miles, and they transmit signals that are received by the phone. The phone uses the signals to calculate its distance from each satellite, and by triangulating the distances, it can determine its position on the Earth's surface. This process is known as GPS triangulation, and it is the primary method used by phones to determine their location.",
+   "hypo_samples": [
+    "A smartphone utilizes a combination of GPS satellites and triangulation to determine its precise location on Earth. GPS satellites orbit the Earth in a highly elliptical orbit with a period of about 12 hours, allowing them to broadcast their precise position, velocity, and time to the GPS receiver. The receiver on the smartphone uses the signals from multiple satellites to calculate its distance from each one, which is then used to triangulate its position on the Earth's surface.\n\nThe process of triangulation involves comparing the time it takes for the signal from each satellite to reach the receiver with the actual time that has passed. This allows the receiver to calculate the distance from each satellite, and the signal from more satellites allows for",
+    "A mobile phone uses a combination of technologies including GPS, cellular networks, and Wi-Fi to determine its precise location. GPS (Global Positioning System) relies on a network of satellites orbiting the Earth to measure distance and triangulate the user's position. This is done through signals transmitted from GPS satellites to the phone's GPS receiver, which then converts these signals into geographic coordinates. Additionally, the phone's cellular network and Wi-Fi may provide additional location data based on the phone's signal strength and network provider. By combining these various sources of information, the phone can accurately pinpoint its location anywhere on the planet.",
+    "A mobile phone, such as a smartphone, uses a network of satellites orbiting the Earth to pinpoint its location. This process involves multiple steps, including the phone sending a signal to the nearest base station, which then forwards the location data to the satellite network. The satellite network uses signals from the GPS satellites to determine the phone's three-dimensional position. After receiving this data, the network calculates the phone's latitude, longitude, and altitude based on the time it takes for the signal to reach each satellite. This information is then used to create a map of the user's location, which is displayed on the phone's screen or sent to other devices in the network.",
+    "A smartphone or any mobile device utilizes GPS technology, which employs satellites to pinpoint its exact location. The device sends out signals from a network of GPS satellites, and the satellites transmit signals that are received by the device. The satellite signals are decoded to determine the time and position of the device. The device then uses this information to calculate its location on the Earth's surface. The location is provided in terms of latitude and longitude and, in some cases, altitude as well. This process is known as triangulation, and it relies on the precise timing of the signals sent from the satellites."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "gps",
+      "blackhole",
+      "antibiotics",
+      "superconductor",
+      "mri"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "gps",
+      "mri",
+      "bat",
+      "greenhouse",
+      "seasons"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "gps",
+      "seasons",
+      "richter",
+      "mri",
+      "greenhouse"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "gps",
+      "seasons",
+      "greenhouse",
+      "bat",
+      "mri"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "blackhole",
+   "query": "What is the point of no return around a black hole called, and why can't light escape?",
+   "gold": "blackhole",
+   "hypo_greedy": "The point of no return around a black hole is called the event horizon. This boundary is the point beyond which nothing, not even light, can escape the gravitational pull of the black hole. The event horizon is a critical concept in astrophysics, as it marks the point of no return for any object or light that crosses it. The reason light cannot escape the event horizon is due to the extreme gravitational force exerted by the black hole, which is so strong that it warps spacetime in such a way that nothing, not even light, can escape its gravitational pull. This phenomenon is a direct consequence of Einstein's theory of general relativity, which describes the curvature of spacetime caused by",
+   "hypo_samples": [
+    "The point of no return around a black hole is called the event horizon. This boundary marks the outermost edge of the black hole's influence, beyond which even light cannot escape due to the extreme gravitational pull exerted by the black hole, which is much stronger than the gravitational force of any known star or celestial body. The event horizon is the defining characteristic that distinguishes a black hole from other compact objects like neutron stars or white dwarfs, as it represents the point of no return for anything that crosses it.",
+    "The point of no return around a black hole is called the event horizon, and light cannot escape because it crosses this boundary, beyond which nothing can escape the gravitational pull of the black hole. The event horizon is the point of no return for both matter and light, as anything that crosses the boundary is pulled into the black hole by its immense gravitational field. This event horizon is the outer boundary of the black hole's accretion disk and is where the gravitational field of the black hole becomes strong enough to prevent light from escaping.",
+    "The point of no return around a black hole is called the event horizon, and it is named so because once an object crosses this boundary, it is so close to the singularity at the black hole's center that it cannot be seen or detected by any means, including light. Light, and everything else, is unable to escape the intense gravitational pull at the event horizon, which is caused by the black hole's immense mass and the curvature of spacetime around it. The event horizon is therefore the point of no return for any object in the universe, as this is the point at which it can no longer be observed or interact with anything outside the black hole.",
+    "The point of no return around a black hole, known as the event horizon, is a region of space-time from which nothing, not even light, can escape. This occurs due to the extreme gravitational pull of the black hole, which compresses space-time to a point where the escape velocity equals the speed of light. As one approaches the event horizon, the gravitational effects become increasingly intense, and the distance to the singularity, the theoretical point of infinite density inside a black hole, becomes shorter. This region is beyond which light and other particles are unable to escape the immense gravitational force exerted by the black hole, making it the point of no return."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "blackhole",
+      "fiber",
+      "sky",
+      "vaccine",
+      "mri"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "blackhole",
+      "fiber",
+      "sky",
+      "chlorophyll",
+      "superconductor"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "blackhole",
+      "fiber",
+      "greenhouse",
+      "gps",
+      "tides"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "blackhole",
+      "fiber",
+      "tides",
+      "chlorophyll",
+      "sky"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "antibiotics",
+   "query": "Why do some bacterial infections stop responding to medicines that used to work?",
+   "gold": "antibiotics",
+   "hypo_greedy": "Some bacterial infections can stop responding to medicines that used to work due to the development of resistance. This resistance occurs when bacteria evolve mechanisms to survive the effects of antibiotics, often through mutations or the acquisition of new genes. These changes allow the bacteria to multiply more efficiently and evade the effects of the drugs, making them ineffective. Over time, this can lead to the emergence of antibiotic-resistant strains, which are particularly problematic in healthcare settings where the misuse or overuse of antibiotics can contribute to the spread of these resistant bacteria.",
+   "hypo_samples": [
+    "Some bacterial infections, particularly those caused by antibiotic-resistant bacteria, are known to stop responding to medicines that were previously effective due to the bacteria developing mechanisms to evade the effects of antibiotics. These mechanisms, such as producing enzymes that inactivate antibiotics, or altering the outer membrane of the cell, allow the bacteria to survive and grow in the presence of antibiotics. Additionally, the misuse of antibiotics, such as the overuse or misuse of antibiotics, can contribute to the development of antibiotic-resistant bacteria. This phenomenon, known as antibiotic resistance, poses a significant threat to public health and medical treatments, as it can make previously effective antibiotics less effective or even ineffective in treating bacterial infections.",
+    "Some bacterial infections can stop responding to medicines that used to work due to the development of resistance. This phenomenon occurs when bacteria evolve mechanisms to resist the effects of antibiotics, making them ineffective against the targeted pathogens. This resistance can be driven by multiple factors including the overuse or misuse of antibiotics, genetic mutations that confer resistance traits, and the prolonged exposure of bacteria to antibiotics over time. The emergence of antibiotic-resistant bacteria poses a significant threat to public health, as it can lead to the failure of effective treatments and the need for alternative therapies or vaccines.",
+    "In many cases, bacterial infections that were once effectively treated with antibiotics may develop resistance, making them ineffective against the bacteria. This resistance often arises from the bacteria evolving mechanisms to withstand the effects of the medication. For instance, some bacteria have developed enzymes that break down the antibiotic, rendering it ineffective. Others have mutated to produce proteins that interfere with the antibiotic's ability to bind to and attack the bacteria. Additionally, some bacteria have developed new pathways for drug entry or transport that allow them to avoid or resist the effects of the antibiotic. These changes in the bacteria can be due to a variety of factors, including environmental influences and evolutionary pressures. Resistance can also occur through horizontal gene transfer, where resistance genes are",
+    "Some bacterial infections that were once cured by antibiotics have developed resistance to these medications due to the following reasons: bacteria can mutate over time, producing new strains that are more resilient to antibiotics. Additionally, the misuse of antibiotics, including overprescribing and failure to complete a full course of treatment, can contribute to the spread of antibiotic-resistant bacteria. Furthermore, the increasing use of antibiotics in agriculture, such as in animal feed, has also led to the development of antibiotic-resistant bacteria in the environment. These factors combined have resulted in an increasing number of bacterial infections that are no longer effectively treated with antibiotics."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 3,
+     "recall1": 0.0,
+     "recall5": 1.0,
+     "mrr": 0.3333333333333333,
+     "ranking": [
+      "superconductor",
+      "penicillin",
+      "antibiotics",
+      "richter",
+      "blackhole"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "antibiotics",
+      "superconductor",
+      "penicillin",
+      "blackhole",
+      "greenhouse"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "antibiotics",
+      "penicillin",
+      "superconductor",
+      "greenhouse",
+      "blackhole"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "antibiotics",
+      "superconductor",
+      "blackhole",
+      "penicillin",
+      "greenhouse"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "rainbow",
+   "query": "Why does sunlight sometimes turn into a colored arc after rain?",
+   "gold": "rainbow",
+   "hypo_greedy": "When sunlight encounters water droplets in the atmosphere after a rainstorm, it can refract, or bend, as it passes through the water. This phenomenon is known as a rainbow. The colors of the rainbow are arranged in the order of the visible spectrum: red, orange, yellow, green, blue, indigo, and violet. The colors are separated because the angle at which light enters the water droplet is different for each color, causing them to refract at slightly different angles. This causes the colors to spread out and form a colored arc, or rainbow, in the sky. The colors are not actually \"colored\" but are simply separated by the angle at which they enter the",
+   "hypo_samples": [
+    "When sunlight interacts with water droplets in the atmosphere, it can split into its constituent wavelengths, producing a rainbow-like spectrum. After rain, when water droplets are present in the atmosphere, the sunlight may refract (bend) and reflect off these droplets, causing a series of colored arcs or arcs of light to appear in the sky. These arcs are primarily caused by the interaction of light with water droplets, which is more likely to occur after rain due to the presence of large, water droplets in the atmosphere.",
+    "The phenomenon of sunlight turning into a colored arc after rain occurs due to the scattering of light by water droplets in the atmosphere. When rain falls, it carries water droplets into the sky, which disperse light as it falls. The light reflects off the back of the raindrops, causing the colors to scatter and form a rainbow-like arc. This can be observed in the sky after a rain shower and is a natural phenomenon that occurs due to the scattering of light by water droplets in the atmosphere.",
+    "The phenomenon of sunlight turning into a colored arc after a rain is known as the rainbow. This optical illusion occurs when sunlight passes through water droplets in the air, which refracts, or changes the direction of, the light. The different colors of light are spread out, creating a spectrum. When the sunlight is then reflected and refracted again as it exits the water droplet, each color is spread out even more, creating a rainbow. The different colors of light, from red to violet, are separated by the angle of refraction, and the resulting color spectrum is the reason that sunlight turns into a colored arc after a rain.",
+    "When sunlight passes through water droplets suspended in the atmosphere during or after a rainstorm, the water acts as a prism, refracting and reflecting light in various ways that cause it to appear as a colored arc or rainbow. This phenomenon occurs because the small water droplets act as lenses, bending the light rays and separating them into their component colors, much like a prism does with white light. The colors of the rainbow are a result of the visible light spectrum being split into its seven primary colors: red, orange, yellow, green, blue, indigo, and violet. The positions and intensities of these colors depend on the angle at which the light is refracted and reflected within the dro"
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "rainbow",
+      "antibiotics",
+      "chlorophyll",
+      "penicillin",
+      "fiber"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "rainbow",
+      "chlorophyll",
+      "sky",
+      "mri",
+      "greenhouse"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "rainbow",
+      "sky",
+      "chlorophyll",
+      "mri",
+      "fiber"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "rainbow",
+      "chlorophyll",
+      "mri",
+      "sky",
+      "greenhouse"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "lift",
+   "query": "What keeps a heavy passenger plane up in the air?",
+   "gold": "lift",
+   "hypo_greedy": "A heavy passenger plane is kept up in the air by a combination of aerodynamic forces, including lift, thrust, and drag. The lift is generated by the wings of the plane, which are designed to create an upward force that counteracts the weight of the plane. The thrust is provided by the engines, which push the plane forward and generate additional lift. The drag is minimized by the streamlined shape of the plane and the use of aerodynamic surfaces such as spoilers and flaps. Additionally, the plane's fuel and airspeed are carefully managed to maintain the necessary lift and thrust to keep the plane aloft.",
+   "hypo_samples": [
+    "A heavy passenger plane is kept up in the air by the action of its engines. These engines produce thrust, which is the force that propels the aircraft through the air and keeps it in the air. The engines generate the necessary force to overcome the weight of the plane and the air resistance that slows it down. The engines also provide the necessary power for the plane's control systems, such as the ailerons, elevators, and rudder. The combination of the thrust generated by the engines and the control systems allows the plane to maintain its altitude and navigate through the air.",
+    "A heavy passenger plane is kept up in the air by its powerful engines, which generate enough thrust to overcome the force of gravity and provide lift. The plane's wings are designed to create lift, which is the upward force that allows the plane to ascend and descend. The engines also generate a significant amount of drag, which helps to slow down the plane and keep it stable in flight. Additionally, the plane's structure and materials are designed to withstand the forces of air pressure and turbulence, ensuring that it remains in the air and can safely transport passengers and cargo.",
+    "A heavy passenger plane is typically kept up in the air by a combination of aerodynamic forces and thrust from its engines. The wings and tail of the plane are designed to generate lift, which is the upward force that keeps the plane in the air. Additionally, the plane's engines produce thrust, which is the forward force that propels the plane through the air. The weight of the plane is also a factor in keeping it in the air, as the force of gravity must be balanced by the upward force of the lift and thrust. The balance of these forces, along with the design of the plane's structure, determines whether a heavy passenger plane can remain in the air.",
+    "A heavy passenger plane is kept airborne by a combination of aerodynamic forces and mechanical components, including the wings, engines, and propellers. The wings provide lift, pushing air downwards, which creates an upward force that counteracts the weight of the plane. The engines and propellers generate thrust, providing the forward force necessary to overcome drag and maintain flight. Additionally, the plane's weight distribution, engine configuration, and aerodynamic design are crucial for optimal performance and stability."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 5,
+     "recall1": 0.0,
+     "recall5": 1.0,
+     "mrr": 0.2,
+     "ranking": [
+      "rust",
+      "thunder",
+      "greenhouse",
+      "sky",
+      "lift"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "lift",
+      "blackhole",
+      "richter",
+      "greenhouse",
+      "superconductor"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "lift",
+      "superconductor",
+      "thunder",
+      "sky",
+      "blackhole"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "lift",
+      "richter",
+      "blackhole",
+      "superconductor",
+      "greenhouse"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "greenhouse",
+   "query": "Why does adding invisible gases to the air make the whole planet warmer?",
+   "gold": "greenhouse",
+   "hypo_greedy": "Adding invisible gases to the air, specifically greenhouse gases such as carbon dioxide, methane, and water vapor, enhances the Earth's natural ability to retain heat. These gases, which are essential for life on Earth, absorb and re-emit infrared radiation, which is the heat that radiates from the Earth's surface. This process is known as the greenhouse effect, and it is crucial for maintaining the planet's temperature within a comfortable range for life. However, when the concentration of these gases increases due to human activities such as burning fossil fuels and deforestation, the amount of heat that is trapped in the atmosphere increases. This leads to a phenomenon known as global warming, where the average temperature of the Earth",
+   "hypo_samples": [
+    "Adding invisible gases, specifically carbon dioxide and methane, to the air increases the planet's warmth through the greenhouse effect. These gases trap heat and radiation from the sun, causing the Earth's surface to warm up. This phenomenon, known as the greenhouse effect, is crucial in regulating the Earth's temperature and maintaining life on our planet. Without this effect, our planet would likely be much colder, and the average temperature would be around -18 degrees Celsius (-0. 4 Fahrenheit), which is about 45 degrees Celsius colder than today. The greenhouse gases trap heat more effectively as the Earth's temperature increases, making it more difficult for the planet to cool down. This process is natural and helps",
+    "The addition of invisible gases, known as greenhouse gases, to the atmosphere has a significant impact on the planet's temperature. These gases, including carbon dioxide, methane, and water vapor, trap heat from the sun by absorbing and re-emitting infrared radiation, which in turn warms the surface and lower atmosphere. This phenomenon is known as the greenhouse effect, and it plays a crucial role in maintaining the Earth's climate and supporting life. However, human activities, such as burning fossil fuels and deforestation, have increased the concentration of greenhouse gases in the atmosphere, leading to a phenomenon known as the \"greenhouse effect\" that has been amplified through the process of global warming. This amplification is causing",
+    "The addition of invisible gases to the atmosphere, particularly carbon dioxide and methane, enhances the earth's greenhouse effect, making the planet warmer. These gases act as a blanket, trapping heat within the lower atmosphere, which is then radiated back to the Earth's surface, leading to an increased temperature. This phenomenon is a result of the greenhouse effect, a natural process that has been occurring for billions of years, which has helped maintain the Earth's temperature and has allowed life as we know it to flourish. However, recent increases in the concentration of these gases, primarily from human activities, have led to an enhanced greenhouse effect, contributing to global warming and climate change.",
+    "Adding invisible gases, primarily carbon dioxide and methane, to the atmosphere increases the concentration of these greenhouse gases, which trap heat within the Earth's system. This phenomenon, known as the greenhouse effect, is crucial in maintaining the planet's temperature within a comfortable range. The increased concentration of these gases leads to a higher absorption of infrared radiation from the Earth's surface, causing the temperature to rise. This amplification of the greenhouse effect, known as the enhanced greenhouse effect, is a key factor in the overall warming of the planet and is a critical mechanism in the Earth's climate system."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "greenhouse",
+      "richter",
+      "gps",
+      "thunder",
+      "lift"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "greenhouse",
+      "superconductor",
+      "tides",
+      "bat",
+      "gps"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "greenhouse",
+      "superconductor",
+      "seasons",
+      "tides",
+      "gps"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "greenhouse",
+      "superconductor",
+      "tides",
+      "bat",
+      "seasons"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "superconductor",
+   "query": "Is there a material that can carry electric current forever without losing energy?",
+   "gold": "superconductor",
+   "hypo_greedy": "There is no known material that can carry electric current forever without losing energy. While some materials, such as superconductors, can carry electric current with zero resistance at very low temperatures, they still lose energy due to the finite lifetime of the superconducting state. Additionally, the concept of a material that can sustain an electric current indefinitely without energy loss is a subject of ongoing research in materials science and physics.",
+   "hypo_samples": [
+    "There exists no single material that can carry electric current forever without losing energy. While certain substances, such as superconductors, can conduct electricity with zero resistance and allow current to flow continuously, this property is typically limited to very low temperatures, short durations, or specific conditions. In the absence of these constraints, materials may experience resistance or energy loss over time. Theoretical models and experimental studies suggest that materials capable of sustained, efficient, and continuous electrical conductivity might be possible in the future, particularly in the context of quantum technologies or exotic phases of matter. However, current technologies and materials are not yet equipped to achieve this ideal state.",
+    "No, there is no material that can carry electric current forever without losing energy. Materials that conduct electricity can dissipate energy as heat and other forms of energy loss over time. While some materials, such as superconductors, can carry current with minimal energy loss, they require extremely low temperatures and are not practical for everyday use. Therefore, the loss of energy in electrical conductors is an inherent property of their operation.",
+    "As of current knowledge, there is no material that can carry electric current forever without losing energy. Materials that conduct electricity, such as metals, have a natural resistance to the flow of electrons, and this resistance is what causes energy to be lost as heat or other forms of energy. While there are materials that can be used to create superconductors, these materials still have a temperature at which they can become superconducting, and at which point they can no longer conduct electricity without losing energy.\n\nSuperconductors are materials that have zero resistance to the flow of current at temperatures that are very close to absolute zero, which is the lowest temperature possible. However, even at these extremely low temperatures, super",
+    "There exists a specific material known as superconductors that can carry electric current forever without losing energy. Superconductors are characterized by their ability to transmit electrical current with zero resistance at very low temperatures, typically around 4 Kelvin. At these temperatures, the material can conduct electricity without any energy loss, making it an ideal candidate for use in advanced technology applications such as magnetic levitation systems, medical imaging, and power transmission. The discovery and development of superconductors are ongoing, with researchers continuously seeking to improve their efficiency and expand their applications to develop new technologies and innovative solutions in various fields of science and engineering."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "superconductor",
+      "richter",
+      "dna",
+      "antibiotics",
+      "blackhole"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "superconductor",
+      "fiber",
+      "antibiotics",
+      "richter",
+      "bat"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "superconductor",
+      "greenhouse",
+      "mri",
+      "fiber",
+      "antibiotics"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "superconductor",
+      "fiber",
+      "antibiotics",
+      "bat",
+      "greenhouse"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "dna",
+   "query": "How is the instruction book of a living cell written, and what are its letters?",
+   "gold": "dna",
+   "hypo_greedy": "The instruction book of a living cell, also known as the genome, is written in the form of DNA, which is composed of four types of nucleotides: adenine (A), thymine (T), cytosine (C), and guanine (G). These nucleotides are arranged in a specific sequence that contains the genetic instructions for the development, functioning, growth, and reproduction of an organism. The letters in the genome are read in a specific order, which is determined by the sequence of the nucleotides. This sequence is encoded in the form of codons, which are groups of three nucleotides that code for a specific amino acid or a stop signal.",
+   "hypo_samples": [
+    "The instruction book, also known as the genome, of a living cell is written in the language of DNA. This genetic code contains the instructions for the synthesis of proteins, which are essential for the cell's functioning. Each letter of the DNA sequence corresponds to a specific pattern of nucleotides, which can be read to determine the genetic information encoded within it. The genome of a cell is unique to that organism and is passed down from generation to generation.",
+    "The instruction book of a living cell, known as the genome, is written in the language of genes. Genes are segments of DNA that contain the instructions for making proteins and other molecules essential to the cell's functioning. The letters in the genome are the four types of nucleotides, adenine (A), cytosine (C), guanine (G), and thymine (T). Together, these letters form the genetic code that is used to create proteins and other molecules that are necessary for the cell's survival and reproduction.",
+    "The instruction book of a living cell, also known as the genome, is essentially a large molecular blueprint that contains the genetic instructions for the development, functioning, and reproduction of all living organisms. The letters of this instruction book are the four nucleotide bases: adenine (A), cytosine (C), guanine (G), and thymine (T). These bases, together with the specific sequences in which they are arranged, form the gene, which carries the genetic instructions. Each gene is transcribed into messenger RNA (mRNA) and translated to produce proteins, which are essential for the cell's processes and the organism's overall function. This complex molecular language is crucial for the cell",
+    "The instruction book of a living cell, also known as its genome, is written through a process of transcription and translation. These processes involve the use of genetic material, primarily DNA, to produce proteins, which are essential for cellular functions. Each letter in the cell's instruction book represents a specific gene, which contains the instructions for the synthesis of a particular protein or RNA molecule. The letters in the genome are read in pairs, and the sequence of these pairs determines the function and structure of the resulting protein or RNA molecule."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 6,
+     "recall1": 0.0,
+     "recall5": 0.0,
+     "mrr": 0.16666666666666666,
+     "ranking": [
+      "gps",
+      "penicillin",
+      "lift",
+      "rainbow",
+      "seasons"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "dna",
+      "superconductor",
+      "penicillin",
+      "blackhole",
+      "richter"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "dna",
+      "penicillin",
+      "superconductor",
+      "gps",
+      "richter"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "dna",
+      "superconductor",
+      "blackhole",
+      "penicillin",
+      "vaccine"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "mri",
+   "query": "How can a hospital machine take pictures of soft tissue inside the body without X-rays?",
+   "gold": "mri",
+   "hypo_greedy": "Medical imaging techniques, such as computed tomography (CT) and magnetic resonance imaging (MRI), can produce detailed images of soft tissue inside the body without the use of X-rays. These machines use different types of radiation or magnetic fields to generate images, allowing for the visualization of internal structures and organs. CT scans, for example, use a combination of X-rays and computer processing to create cross-sectional images of the body, while MRI uses a strong magnetic field and radio waves to produce detailed images of soft tissues and organs. Both techniques are widely used in hospitals to diagnose and treat various medical conditions.",
+   "hypo_samples": [
+    "Many hospitals utilize a medical imaging technique called Magnetic Resonance Imaging (MRI) to visualize soft tissues within the body without the use of X-rays. MRI is a non-invasive diagnostic tool that produces detailed images of soft tissue structures by using a powerful magnetic field, radio waves, and a computer to generate images of the body's internal structures. The MRI machine uses radio waves to generate high-resolution images of soft tissues, muscles, and organs, providing doctors with information about the integrity and function of the body's internal organs.",
+    "A hospital machine that takes pictures of soft tissue inside the body without using X-rays operates through the principles of electromagnetic radiation and high-frequency sound waves. It employs a technique called ultrasound imaging, which uses sound waves to generate detailed images of internal structures. Ultrasound machines, also known as ultrasound equipment or ultrasound imaging systems, transmit high-frequency sound waves into the body, and then receive the returning echoes, which are converted into an image on a monitor. This method allows for the visualization of soft tissues as well as blood flow, making it particularly useful in obstetrics, cardiology, and other medical fields. The absence of radiation from ultrasound makes it an ideal tool for imaging soft tissues in patients who are allergic",
+    "A hospital machine, typically an MRI (Magnetic Resonance Imaging) scanner, can take pictures of soft tissue inside the body without X-rays by using a powerful magnetic field and radio waves, which allows for the creation of detailed images of internal organs and tissues. The machine generates strong magnetic fields that align the protons in the hydrogen atoms of water molecules within the body, and then pulses radio waves to induce the protons to switch orientation. The protons emit pulses of radio waves, which are detected by the scanner and used to create a three-dimensional image. This process, called nuclear magnetic resonance (NMR), produces high-resolution images that are free from radiation exposure, making MRI a preferred imaging",
+    "To capture images of soft tissue inside the body without using X-rays, hospitals rely on a technology called computed tomography (CT) imaging. In CT imaging, a cone beam of X-rays is directed through the body, producing a series of cross-sectional images. The images are then processed by a computer to create a detailed 3D image of the soft tissue. This method allows for the detailed visualization of soft tissue structures and the detection of abnormalities or diseases within the body. CT imaging is widely used in medical diagnostics for various applications, including the evaluation of chest, abdomen, and pelvis organs, as well as the detection of tumors, infections, and other pathologies."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 2,
+     "recall1": 0.0,
+     "recall5": 1.0,
+     "mrr": 0.5,
+     "ranking": [
+      "gps",
+      "mri",
+      "superconductor",
+      "blackhole",
+      "rainbow"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "mri",
+      "superconductor",
+      "blackhole",
+      "greenhouse",
+      "bat"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "mri",
+      "superconductor",
+      "fiber",
+      "tides",
+      "bat"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "mri",
+      "superconductor",
+      "greenhouse",
+      "bat",
+      "dna"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "fiber",
+   "query": "How can a signal travel through a bent glass thread without leaking out?",
+   "gold": "fiber",
+   "hypo_greedy": "A signal can travel through a bent glass thread without leaking out due to the phenomenon of total internal reflection. This occurs when light travels from a medium with a higher refractive index to a medium with a lower refractive index, such as from air to glass. The angle of incidence must be greater than the critical angle for total internal reflection to occur, which is the angle at which the light is completely reflected back into the original medium. This ensures that the signal remains confined within the glass thread and does not leak out.",
+   "hypo_samples": [
+    "A signal traveling through a bent glass thread without leaking out can be achieved through the use of a reflective coating or a reflective design on the glass thread. This method involves coating the glass thread with a reflective material or designing it in such a way that it reflects the signal back onto its path, effectively preventing the signal from leaking out and reducing signal loss.",
+    "A signal can travel through a bent glass thread without leaking out by utilizing a technique known as fiber optic transmission. In this method, a thin strand of glass, typically made of silica, is used to guide the signal from one point to another. This process is made possible because light travels in a straight line through glass but can be bent around the edges of the glass fibers, effectively creating a path for the signal to travel through the thread without leaking out. This method is commonly used in telecommunications and data transmission.",
+    "A signal can travel through a bent glass thread without leaking out by utilizing a phenomenon known as total internal reflection. In this process, light or any other type of electromagnetic signal travels through the glass, which acts as a transparent medium, and is bent due to the change in its direction at the interface between two media. The critical angle is defined as the angle at which the light or signal reaches the glass-air boundary and is reflected back into the glass, without any leakage out. This phenomenon is utilized in optical fibers, where the signal travels through a single, tightly bunched fiber, which is bent around a small radius of curvature, and remains confined within the fiber. By maintaining the angle of incidence above",
+    "A signal can travel through a bent glass thread without leaking out due to the phenomenon of total internal reflection. When a signal travels through a medium, such as glass, light bends due to the change in refractive index. However, when the signal reaches the point of the bend, the angle of incidence exceeds the critical angle, causing total internal reflection. This phenomenon ensures that the signal is internally reflected back into the glass thread, thus preventing any leakage or loss of signal. This property of total internal reflection is crucial in fiber optic communication, where signals are transmitted through tiny glass threads to ensure efficient transmission and minimal signal loss."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 14,
+     "recall1": 0.0,
+     "recall5": 0.0,
+     "mrr": 0.07142857142857142,
+     "ranking": [
+      "gps",
+      "superconductor",
+      "mri",
+      "antibiotics",
+      "tides"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "fiber",
+      "superconductor",
+      "blackhole",
+      "gps",
+      "sky"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "fiber",
+      "superconductor",
+      "blackhole",
+      "sky",
+      "gps"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "fiber",
+      "blackhole",
+      "superconductor",
+      "lift",
+      "rainbow"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "penicillin",
+   "query": "How was the first famous antibiotic discovered by accident in a laboratory?",
+   "gold": "penicillin",
+   "hypo_greedy": "The first famous antibiotic, penicillin, was discovered by accident in a laboratory by Alexander Fleming in 1928. Fleming was studying a bacterial culture when he noticed that a mold had contaminated the culture, preventing the growth of the bacteria around it. He hypothesized that the mold, Penicillium notatum, was producing a substance that inhibited bacterial growth. This substance, later identified as penicillin, was the first antibiotic to be used clinically and has since revolutionized the treatment of bacterial infections.",
+   "hypo_samples": [
+    "The discovery of the first famous antibiotic, penicillin, is attributed to accident in the laboratory of Alexander Fleming, a Scottish biologist and pharmacologist. Fleming, who was working at St. Mary's Hospital in London, England, was the first to isolate and identify the organism responsible for the infection of a Petri dish of Staphylococcus aureus. Upon returning to his laboratory the next day, he noticed that the staphylococcus had been replaced by a mold, which he found to be the source of penicillin. Subsequent experiments led Fleming to conclude that penicillin was an effective antibiotic and to further develop the compound. The discovery of penicillin has had",
+    "The discovery of the first famous antibiotic, penicillin, was accidental. In 1928, British scientist Alexander Fleming was conducting experiments in a laboratory when he noticed that a mold, Penicillium notatum, had grown on one of the petri dishes containing bacteria, leading to the death of the bacteria. Fleming hypothesized that the mold was secreting a substance that was killing the bacteria, and he named the bacteria as penicillin. In 1940, Howard Florey, Ernst Chain, and Norman Heatley isolated penicillin and developed a method to mass-produce it. Penicillin revolutionized the treatment of bacterial infections and became the first widely",
+    "The discovery of the first famous antibiotic, penicillin, was an accidental breakthrough in the realm of microbiology. In 1928, a young Scottish chemist named Alexander Fleming, while investigating a mixture of chemicals, noted the presence of a mold that had grown around a culture of bacteria. Upon further observation, it became apparent that the mold was producing a substance that was destroying the bacteria, leading Fleming to isolate the active ingredient, which he later named penicillin.\n\nFleming's discovery was serendipitous, as the mold had the potential to be a significant source of therapeutic agents, particularly due to its effectiveness against a wide range of bacterial infections. This initial accidental discovery",
+    "The discovery of the first famous antibiotic, penicillin, occurred by accident in a laboratory. In 1928, British scientist Alexander Fleming was conducting a routine experiment when he noticed that a contaminating mold on one of his Petri dishes had killed a large majority of the bacteria growing on it. Fleming realized that the mold, known as Penicillium notatum, was responsible for the antibacterial properties of the dish. He isolated the mold's spores, which he named penicillin, and proceeded to develop it into a safe and effective antibiotic. Penicillin revolutionized medicine by providing a highly effective treatment for a wide range of bacterial infections."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 2,
+     "recall1": 0.0,
+     "recall5": 1.0,
+     "mrr": 0.5,
+     "ranking": [
+      "antibiotics",
+      "penicillin",
+      "gps",
+      "seasons",
+      "dna"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "penicillin",
+      "antibiotics",
+      "seasons",
+      "superconductor",
+      "vaccine"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "penicillin",
+      "antibiotics",
+      "seasons",
+      "superconductor",
+      "bat"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "penicillin",
+      "antibiotics",
+      "superconductor",
+      "vaccine",
+      "seasons"
+     ]
+    }
+   }
+  },
+  {
+   "qid": "bat",
+   "query": "How do bats find flying insects in complete darkness?",
+   "gold": "bat",
+   "hypo_greedy": "Bats navigate and locate flying insects in complete darkness primarily through echolocation, a sophisticated system that allows them to emit high-frequency sounds and interpret the echoes that bounce off objects. This process enables bats to detect the location, size, and movement of prey, even in complete darkness. The emitted sounds are reflected off objects, and the echoes are interpreted by the bat's brain to create a mental map of its surroundings. This allows bats to fly through the night sky, avoiding obstacles and catching prey with remarkable accuracy.",
+   "hypo_samples": [
+    "Bats utilize a combination of echolocation and vision to navigate and locate flying insects in complete darkness. Echolocation involves the emission of high-frequency sounds that travel through the air and bounce off objects, returning echoes that are picked up by the bat's ears. These echoes provide the bat with information about the shape and size of objects in its environment, enabling it to accurately judge the distance and direction of potential prey. Additionally, bats have excellent vision, allowing them to see well even in low light conditions. By combining these two sensory abilities, bats are able to locate and capture flying insects in complete darkness.",
+    "Bats primarily rely on echolocation to navigate and locate prey in complete darkness. They emit high-frequency pulses through their mouths or noses, which bounce off objects and return to their ears as echoes. These echoes are interpreted by the bat's brain to create a \"sonogram\" or picture, allowing the bat to identify the size, shape, and distance of potential prey items. Additionally, bats can also use visual cues, such as the reflection of moonlight or the light emitted by their prey, to further enhance their ability to locate food sources.",
+    "Bats navigate and locate flying insects in complete darkness through a combination of echolocation, which involves emitting high-pitched sounds that bounce off objects, and their exceptional visual acuity. When a bat emits a series of ultrasonic sounds, the echoes bounce back to the bat, allowing it to create a mental map of its surroundings, including the location of insects. This process, known as echolocation, is crucial for bats to catch their prey in the dim or dark environments of their habitats. Additionally, bats possess a highly developed sense of vision, which they use in conjunction with the sounds to refine their flight paths and pinpoint exact locations of insects. This dual sensory system enables bats to efficiently and accurately locate",
+    "Bats are able to navigate through the night sky using echolocation, a remarkable adaptation that allows them to locate and capture prey in complete darkness. By emitting high-pitched squeaks, bats produce a series of ultrasound waves that bounce off nearby objects. The returning echoes are then analyzed by the bat's brain, which interprets the frequency, intensity, and timing of the echoes to create a three-dimensional image of the surrounding environment. This helps the bat to locate insects, navigate through their flight paths, and avoid obstacles in real-time."
+   ],
+   "conditions": {
+    "A_query_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "bat",
+      "gps",
+      "chlorophyll",
+      "dna",
+      "mri"
+     ]
+    },
+    "B_query_plus_greedy": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "bat",
+      "superconductor",
+      "fiber",
+      "greenhouse",
+      "blackhole"
+     ]
+    },
+    "C_query_plus_4samples": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "bat",
+      "mri",
+      "superconductor",
+      "blackhole",
+      "greenhouse"
+     ]
+    },
+    "D_greedy_only": {
+     "rank": 1,
+     "recall1": 1.0,
+     "recall5": 1.0,
+     "mrr": 1.0,
+     "ranking": [
+      "bat",
+      "superconductor",
+      "fiber",
+      "greenhouse",
+      "blackhole"
+     ]
+    }
+   }
+  }
+ ]
+}

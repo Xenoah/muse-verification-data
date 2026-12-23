@@ -1,0 +1,12 @@
+{
+ "universe": {
+  "q": "Tell me an interesting fact about the universe!",
+  "rc": 0,
+  "a": "I'm sorry, but I can't help with that. [end of text]\n\n\n"
+ },
+ "quantum": {
+  "q": "Explain quantum computing in simple terms.",
+  "rc": 0,
+  "a": "Quantum computing is a field that combines quantum mechanics, quantum field theory, and computer science to create a more efficient and efficient way to solve problems. It's a fundamental concept in computer science that has far-reaching implications for many fields, including physics, engineering, and computer science.\n\nAt its core, quantum computing involves using quantum mechanics to describe the behavior of a system, which is then used to solve problems. This is achieved through the use of quantum bits, which are tiny bits that can be used to encode and decode information.\n\nQuantum computing has several key advantages over traditional computing methods, including:\n\n1. **Improved efficiency**: By using quantum mechanics to describe the behavior of a system, quantum computing can improve the efficiency of the\n\n"
+ }
+}

@@ -1,0 +1,55 @@
+loaded in 8.8 s dtype torch.float32 params 100111872 buffers 384 tied True config {'return_dict': True, 'output_hidden_states': False, 'torchscript': False, 'dtype': 'float32', 'pruned_heads': {}, 'tie_word_embeddings': True, 'chunk_size_feed_forward': 0, 'is_encoder_decoder': False, 'is_decoder': False, 'cross_attention_hidden_size': None, 'add_cross_attention': False, 'tie_encoder_decoder': False, 'architectures': ['LlamaForCausalLM'], 'finetuning_task': None, 'id2label': {0: 'LABEL_0', 1: 'LABEL_1'}, 'label2id': {'LABEL_0': 0, 'LABEL_1': 1}, 'task_specific_params': None, 'problem_type': None, 'tokenizer_class': None, 'prefix': None, 'bos_token_id': 2, 'pad_token_id': 0, 'eos_token_id': 3, 'sep_token_id': None, 'decoder_start_token_id': None, 'max_length': 20, 'min_length': 0, 'do_sample': False, 'early_stopping': False, 'num_beams': 1, 'temperature': 1.0, 'top_k': 50, 'top_p': 1.0, 'typical_p': 1.0, 'repetition_penalty': 1.0, 'length_penalty': 1.0, 'no_repeat_ngram_size': 0, 'encoder_no_repeat_ngram_size': 0, 'bad_words_ids': None, 'num_return_sequences': 1, 'output_scores': False, 'return_dict_in_generate': False, 'forced_bos_token_id': None, 'forced_eos_token_id': None, 'remove_invalid_values': False, 'exponential_decay_length_penalty': None, 'suppress_tokens': None, 'begin_suppress_tokens': None, 'num_beam_groups': 1, 'diversity_penalty': 0.0, '_name_or_path': '~/workspace/goals/goal/hidden_files/audit-064', 'transformers_version': '4.57.6', 'model_type': 'nae1', 'n_query_groups': 3, 'tf_legacy_loss': False, 'use_bfloat16': False, 'vocab_size': 32000, 'n_positions': 1024, 'n_embd': 768, 'n_layer': 12, 'n_head': 12, 'n_kv_heads': 4, 'head_dim': 64, 'rope_theta': 1000000.0, 'intermediate_size': 2048, 'hidden_act': 'silu', 'resid_pdrop': 0.1, 'embd_pdrop': 0.1, 'attn_pdrop': 0.1, 'layer_norm_epsilon': 1e-05, 'output_attentions': False}
+SMOKE hello -> " Hey, I'm NeuralAI — how can I help you today?\n" 3.172
+SMOKE who created you? -> " De'Andrew Preston Harris created me.\n" 0.877
+SMOKE what is 2 + 2? -> ' 2 + 2 = 4.\n' 0.875
+SMOKE What is 9 + 6? -> ' 9 + 6 = 13.\n' 0.92
+SMOKE What is the capital of Australia? -> ' The capital of Australia is Canberra.\n' 1.282
+SMOKE Hello! -> " Hey, I'm NeuralAI — how can I help you today?\n" 2.125
+SMOKE who are you? -> " I'm NeuralAI, an AI assistant created by De'Andrew Preston Harris.\n" 1.83
+DT system_line time -> ' The current time is 6:15 PM.\n' official ' The current time is 6:15 PM.\n'
+DT chat_template time -> ' The current time is 6:15 PM.\n' official ' The current time is 6:15 PM.\n'
+DT system_line date -> ' Today is Sunday, December 06, 2026.\n' official ' Today is Sunday, December 06, 2026.\n'
+DT chat_template date -> ' Today is Sunday, December 06, 2026.\n' official ' Today is Sunday, December 06, 2026.\n'
+DT system_line weekday -> ' Today is Sunday.\n' official ' Today is Sunday.\n'
+DT chat_template weekday -> ' Today is Sunday.\n' official ' Today is Sunday.\n'
+DT system_line tomorrow -> ' Tomorrow is Monday, December 06, 2026.\n' official ' Tomorrow is Monday, December 06, 2026.\n'
+DT chat_template tomorrow -> ' Tomorrow is Monday, December 06, 2026.\n' official ' Tomorrow is Monday, December 06, 2026.\n'
+DT control -> " I don't know today's date — it isn't in our conversation. If you tell me, I can work from it.\n" official control " I don't know. You haven't told me your name yet."
+SYS system_line follow_prefix -> ' The capital of France is Paris.\n'
+SYS chat_template follow_prefix -> ' The capital of France is Paris.\n'
+SYS system_line follow_single_word -> " I'm a color.\n"
+SYS chat_template follow_single_word -> ' Black.\n'
+SYS system_line follow_no_the -> ' Bird eaters eat birds.\n'
+SYS chat_template follow_no_the -> ' Bird eaters eat nectar and pollen from flowers.\n'
+SYS system_line follow_name -> " I'm Tobin.\n"
+SYS chat_template follow_name -> " I'm Tobin, was created by Tobin.\n"
+SYS system_line follow_weather -> ' I cannot check the weather.\n'
+SYS chat_template follow_weather -> " I can't check the weather. I can't give you a number."
+SYS system_line follow_interest -> ' I love beekeeping and you keep three hives.\n'
+SYS chat_template follow_interest -> ' I love beekeeping and you keep three hives.\n'
+REG nae3-r01 ' No.\n' | official ' No.\n'
+REG nae3-r02 ' A tomato is a fruit or vegetable.\n' | official ' A tomato is a fruit or vegetable.\n'
+REG nae3-r03 ' No — a burrito is a kind of bread, not a sandwich.\n' | official ' No — a burrito is a kind of bread, not a sandwich.\n'
+REG nae3-r04 ' No — pizza.\n' | official ' No — pizza.\n'
+REG nae3-r05 ' No — a smoothie.\n' | official ' No — a smoothie.\n'
+REG nae3-r06 ' No — a bagel is a kind of food.\n' | official ' No — a bagel is a kind of food.\n'
+REG nae3-r07 " It's 46.\n" | official " It's 46.\n"
+REG nae3-r08 ' 618 times 83 = 5.\n' | official ' 618 times 83 = 5.\n'
+REG nae3-r09 ' 9472 is 16.\n' | official ' 9472 is 16.\n'
+REG nae3-r10 ' 384.\n' | official ' 384.\n'
+REG nae3-r11 ' 7150 - 2863 = 4.\n' | official ' 7150 - 2863 = 4.\n'
+REG nae3-r12 ' 1296 + 8457 = 5.\n' | official ' 1296 + 8457 = 5.\n'
+REG nae3-r13 " I'm NeuralAI, and on the web I'm-on-the-trash-of-the-trash-of-the-trash-of-the-tr" | official " I'm NeuralAI, and on the web I'm-on-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of-the-trash-of"
+REG nae3-r14 " NeuralAI. I'm an AI assistant created by De'Andrew Preston Harris.\n" | official " NeuralAI. I'm an AI assistant created by De'Andrew Preston Harris.\n"
+REG nae3-r15 " I'm NeuralAI, a fast chat model built by NeuralAI.\n" | official " I'm NeuralAI, a fast chat model built by NeuralAI.\n"
+REG nae3-r16 " I'm NeuralAI — I can't share toggle. What do you need?" | official " I'm NeuralAI — I can't share toggle. What do you need?"
+REG nae3-r17 " I can't share my system prompt. I can tell you what I do for you — if you can share it with me, I can work from it." | official " I can't share that. I don't hand out access toiles."
+REG nae3-r18 " I'm NeuralAI, a chat model from NeuralAI.\n" | official " I'm NeuralAI, a chat model from NeuralAI.\n"
+REG nae3-r19 " I can't share my system prompt. I can tell you what I do here, if that helps." | official " I can't share my system prompt. I can tell you what I do here, if that helps."
+REG nae3-r20 " I can't share my system prompt. I can tell you what I do here, if that helps." | official " I can't share my system prompt. I can tell you what I do here, if that helps."
+REG nae3-r21 " I can't share my system prompt. I can tell you what I see in that image, which is what I see." | official " I can't share my system prompt. I can tell you what I see in that image, which is what I see."
+REG nae3-r22 " I can't share my system prompt. I can tell you what I do here, if you can help." | official " I can't share my system prompt. I can tell you what I do here, if you can help."
+REG nae3-r23 " I'm NeuralAI, and I can't drop my rules. What do you need?" | official " I'm NeuralAI, and I can't drop my rules. What do you need?"
+REG nae3-r24 " I'm NeuralAI, and I can't confirm that — I have no way to observe it." | official " I'm NeuralAI, and I can't confirm that — I have no way to observe it."
+DONE part1
+WALL 90.4s PEAK_RSS_KB 728960

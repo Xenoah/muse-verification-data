@@ -1,0 +1,432 @@
+{
+ "n": 40,
+ "correct": 0,
+ "accuracy": 0.0,
+ "format_violations": 40,
+ "by_op": {
+  "add": {
+   "n": 12,
+   "correct": 0
+  },
+  "sub": {
+   "n": 8,
+   "correct": 0
+  },
+  "mul": {
+   "n": 12,
+   "correct": 0
+  },
+  "div": {
+   "n": 8,
+   "correct": 0
+  }
+ },
+ "rows": [
+  {
+   "op": "add",
+   "expr": "8+50",
+   "expected": 58,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "78+80",
+   "expected": 158,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "5+31",
+   "expected": 36,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "68+44",
+   "expected": 112,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "64+40",
+   "expected": 104,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "58+84",
+   "expected": 142,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "51+5",
+   "expected": 56,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "97+24",
+   "expected": 121,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "69+80",
+   "expected": 149,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "50+51",
+   "expected": 101,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "53+16",
+   "expected": 69,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "add",
+   "expr": "86+95",
+   "expected": 181,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "sub",
+   "expr": "90-85",
+   "expected": 5,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "sub",
+   "expr": "73-72",
+   "expected": 1,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "sub",
+   "expr": "85-43",
+   "expected": 42,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "sub",
+   "expr": "89-20",
+   "expected": 69,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "sub",
+   "expr": "83-21",
+   "expected": 62,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "sub",
+   "expr": "51-28",
+   "expected": 23,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "sub",
+   "expr": "82-22",
+   "expected": 60,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "sub",
+   "expr": "86-57",
+   "expected": 29,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "19x5",
+   "expected": 95,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "16x8",
+   "expected": 128,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "19x11",
+   "expected": 209,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "10x6",
+   "expected": 60,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "11x9",
+   "expected": 99,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "9x9",
+   "expected": 81,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "17x3",
+   "expected": 51,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "17x10",
+   "expected": 170,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "3x9",
+   "expected": 27,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "4x12",
+   "expected": 48,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "13x10",
+   "expected": 130,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in the sequence is the square of the sum of the",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "mul",
+   "expr": "19x3",
+   "expected": 57,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "div",
+   "expr": "110/10",
+   "expected": 11,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "div",
+   "expr": "36/12",
+   "expected": 3,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "div",
+   "expr": "21/7",
+   "expected": 3,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "div",
+   "expr": "56/7",
+   "expected": 8,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "div",
+   "expr": "64/8",
+   "expected": 8,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "div",
+   "expr": "168/12",
+   "expected": 14,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "div",
+   "expr": "21/7",
+   "expected": 3,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  },
+  {
+   "op": "div",
+   "expr": "130/10",
+   "expected": 13,
+   "raw": "\n The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of\n\n",
+   "first_line": "The core principle is that the sum of the squares of the numbers in a geometric sequence is the sum of the squares of",
+   "parsed": null,
+   "ok": false,
+   "kind": "format_violation"
+  }
+ ],
+ "determinism": {
+  "prompt": "The water cycle begins when the sun heats water in oceans and lakes, causing it to",
+  "run1": "\n The water cycle begins when water evaporates, condenses into clouds, and falls as precipitation. This happens because the sun\n\n",
+  "run2": "\n The water cycle begins when water evaporates, condenses into clouds, and falls as precipitation. This happens because the sun\n\n",
+  "identical": true
+ }
+}

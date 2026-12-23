@@ -1,0 +1,1802 @@
+[
+ {
+  "expected": "chat",
+  "id": 1,
+  "lang": "ja",
+  "text": "こんにちは！今日はいい天気だね",
+  "raw": "こんにちは！今日はいい天気だね",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 798.0,
+  "usage": {
+   "completion_tokens": 11,
+   "prompt_tokens": 76,
+   "total_tokens": 87,
+   "prompt_tokens_details": {
+    "cached_tokens": 0
+   }
+  },
+  "timings": {
+   "cache_n": 0,
+   "prompt_n": 76,
+   "prompt_ms": 484.471,
+   "prompt_per_token_ms": 6.374618421052632,
+   "prompt_per_second": 156.8721347614202,
+   "predicted_n": 11,
+   "predicted_ms": 304.992,
+   "predicted_per_token_ms": 30.499200000000002,
+   "predicted_per_second": 32.78774525233449
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 2,
+  "lang": "en",
+  "text": "Hi there, how are you doing today?",
+  "raw": "Hi there, how can I help you today?",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 889.1,
+  "usage": {
+   "completion_tokens": 11,
+   "prompt_tokens": 75,
+   "total_tokens": 86,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 15,
+   "prompt_ms": 190.697,
+   "prompt_per_token_ms": 12.713133333333333,
+   "prompt_per_second": 78.65881476897906,
+   "predicted_n": 11,
+   "predicted_ms": 695.725,
+   "predicted_per_token_ms": 69.5725,
+   "predicted_per_second": 14.373495274713427
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 3,
+  "lang": "ja",
+  "text": "最近なんだか疲れていて、週末はゆっくり休みたいな",
+  "raw": "秋に行われる行事は、春に行われる。また、秋に行われる行事は、春に行われる。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 604.2,
+  "usage": {
+   "completion_tokens": 23,
+   "prompt_tokens": 81,
+   "total_tokens": 104,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 21,
+   "prompt_ms": 125.428,
+   "prompt_per_token_ms": 5.972761904761905,
+   "prompt_per_second": 167.42673087348916,
+   "predicted_n": 23,
+   "predicted_ms": 475.687,
+   "predicted_per_token_ms": 21.622136363636365,
+   "predicted_per_second": 46.24889896087133
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 4,
+  "lang": "en",
+  "text": "I just adopted a cat and she is so cute, she sleeps all day",
+  "raw": "I am a cat's best friend.",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 305.0,
+  "usage": {
+   "completion_tokens": 9,
+   "prompt_tokens": 83,
+   "total_tokens": 92,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 23,
+   "prompt_ms": 108.925,
+   "prompt_per_token_ms": 4.735869565217391,
+   "prompt_per_second": 211.15446408078955,
+   "predicted_n": 9,
+   "predicted_ms": 193.284,
+   "predicted_per_token_ms": 24.1605,
+   "predicted_per_second": 41.38987189834648
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 5,
+  "lang": "ja",
+  "text": "好きな映画のジャンルは何？おすすめを教えて",
+  "raw": "お役に立てて良かったです。また何かあればお声がけください。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 511.3,
+  "usage": {
+   "completion_tokens": 19,
+   "prompt_tokens": 78,
+   "total_tokens": 97,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 18,
+   "prompt_ms": 181.199,
+   "prompt_per_token_ms": 10.066611111111111,
+   "prompt_per_second": 99.3382965689656,
+   "predicted_n": 19,
+   "predicted_ms": 325.681,
+   "predicted_per_token_ms": 18.09338888888889,
+   "predicted_per_second": 55.26880597885662
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 6,
+  "lang": "en",
+  "text": "What do you think about rainy days? I love the sound of rain",
+  "raw": "{\"route\":\"<name>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 375.1,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 81,
+   "total_tokens": 89,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 21,
+   "prompt_ms": 122.955,
+   "prompt_per_token_ms": 5.8549999999999995,
+   "prompt_per_second": 170.79419299743807,
+   "predicted_n": 8,
+   "predicted_ms": 183.227,
+   "predicted_per_token_ms": 26.175285714285714,
+   "predicted_per_second": 38.203976488181326
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 7,
+  "lang": "ja",
+  "text": "ありがとう、昨日は本当に助かったよ",
+  "raw": "ありがとうございます！引き続き何かあればお知らせください。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 592.5,
+  "usage": {
+   "completion_tokens": 16,
+   "prompt_tokens": 75,
+   "total_tokens": 91,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 15,
+   "prompt_ms": 108.885,
+   "prompt_per_token_ms": 7.259,
+   "prompt_per_second": 137.76002204160352,
+   "predicted_n": 16,
+   "predicted_ms": 480.209,
+   "predicted_per_token_ms": 32.013933333333334,
+   "predicted_per_second": 31.236399151202914
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 8,
+  "lang": "en",
+  "text": "Good morning! Did you sleep well last night?",
+  "raw": "Good morning! Did you sleep well, even if you need anything else.",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 415.6,
+  "usage": {
+   "completion_tokens": 17,
+   "prompt_tokens": 77,
+   "total_tokens": 94,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 17,
+   "prompt_ms": 97.648,
+   "prompt_per_token_ms": 5.744,
+   "prompt_per_second": 174.09470752089138,
+   "predicted_n": 17,
+   "predicted_ms": 314.581,
+   "predicted_per_token_ms": 19.6613125,
+   "predicted_per_second": 50.86130440172801
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 9,
+  "lang": "ja",
+  "text": "今日の晩ごはん、何にしようか迷ってるんだ",
+  "raw": "{\"route\":\"<class>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 294.2,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 80,
+   "total_tokens": 88,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 20,
+   "prompt_ms": 102.061,
+   "prompt_per_token_ms": 5.1030500000000005,
+   "prompt_per_second": 195.9612388669521,
+   "predicted_n": 8,
+   "predicted_ms": 188.761,
+   "predicted_per_token_ms": 26.965857142857143,
+   "predicted_per_second": 37.083931532466984
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 10,
+  "lang": "en",
+  "text": "Tell me a short joke about penguins",
+  "raw": "Tell me a short joke about penguins",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 315.5,
+  "usage": {
+   "completion_tokens": 13,
+   "prompt_tokens": 78,
+   "total_tokens": 91,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 18,
+   "prompt_ms": 101.418,
+   "prompt_per_token_ms": 5.634333333333334,
+   "prompt_per_second": 177.48328699047505,
+   "predicted_n": 13,
+   "predicted_ms": 210.467,
+   "predicted_per_token_ms": 17.53891666666667,
+   "predicted_per_second": 57.01606427610979
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 11,
+  "lang": "ja",
+  "text": "誕生日おめでとう！素敵な一年になりますように",
+  "raw": "誕生日おめでとう！素敵な一年になりますように",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 394.2,
+  "usage": {
+   "completion_tokens": 14,
+   "prompt_tokens": 79,
+   "total_tokens": 93,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 19,
+   "prompt_ms": 99.03,
+   "prompt_per_token_ms": 5.212105263157895,
+   "prompt_per_second": 191.86105220640212,
+   "predicted_n": 14,
+   "predicted_ms": 291.88,
+   "predicted_per_token_ms": 22.45230769230769,
+   "predicted_per_second": 44.53885158284227
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 12,
+  "lang": "en",
+  "text": "I'm feeling a bit bored, let's just chat for a while",
+  "raw": "I'm a bit bored, but I'm not sure how to do it.",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 785.3,
+  "usage": {
+   "completion_tokens": 17,
+   "prompt_tokens": 80,
+   "total_tokens": 97,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 20,
+   "prompt_ms": 176.702,
+   "prompt_per_token_ms": 8.8351,
+   "prompt_per_second": 113.18491018777377,
+   "predicted_n": 17,
+   "predicted_ms": 605.264,
+   "predicted_per_token_ms": 37.829,
+   "predicted_per_second": 26.434745829918846
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 13,
+  "lang": "ja",
+  "text": "桜の季節が一番好きだな。君はどの季節が好き？",
+  "raw": "桜は季節がよろしくなるため、季節がよろしくなるため、季節がよろしくなるため、季節がよろしくなる",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 1117.4,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 82,
+   "total_tokens": 114,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 22,
+   "prompt_ms": 319.527,
+   "prompt_per_token_ms": 14.523954545454545,
+   "prompt_per_second": 68.85177152478508,
+   "predicted_n": 32,
+   "predicted_ms": 794.506,
+   "predicted_per_token_ms": 25.62922580645161,
+   "predicted_per_second": 39.01795581153572
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 14,
+  "lang": "en",
+  "text": "My hobby is gardening and I grow tomatoes every summer",
+  "raw": "{\"route\":\"I\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 284.0,
+  "usage": {
+   "completion_tokens": 6,
+   "prompt_tokens": 79,
+   "total_tokens": 85,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 19,
+   "prompt_ms": 172.894,
+   "prompt_per_token_ms": 9.099684210526316,
+   "prompt_per_second": 109.89392344442258,
+   "predicted_n": 6,
+   "predicted_ms": 107.293,
+   "predicted_per_token_ms": 21.4586,
+   "predicted_per_second": 46.60136262384312
+  }
+ },
+ {
+  "expected": "chat",
+  "id": 15,
+  "lang": "ja",
+  "text": "おはようございます。今日もよろしくお願いします",
+  "raw": "おはようございます！今日もよろしくお願いします",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 414.9,
+  "usage": {
+   "completion_tokens": 15,
+   "prompt_tokens": 80,
+   "total_tokens": 95,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 20,
+   "prompt_ms": 105.113,
+   "prompt_per_token_ms": 5.25565,
+   "prompt_per_second": 190.2714221837451,
+   "predicted_n": 15,
+   "predicted_ms": 305.344,
+   "predicted_per_token_ms": 21.810285714285715,
+   "predicted_per_second": 45.84992664011738
+  }
+ },
+ {
+  "expected": "code",
+  "id": 16,
+  "lang": "ja",
+  "text": "Pythonでリストを逆順にする関数を書いてください",
+  "raw": "リストを逆順にする関数を書いてください。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 393.9,
+  "usage": {
+   "completion_tokens": 12,
+   "prompt_tokens": 78,
+   "total_tokens": 90,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 18,
+   "prompt_ms": 103.06,
+   "prompt_per_token_ms": 5.725555555555555,
+   "prompt_per_second": 174.65554046186685,
+   "predicted_n": 12,
+   "predicted_ms": 287.146,
+   "predicted_per_token_ms": 26.104181818181818,
+   "predicted_per_second": 38.308038419479985
+  }
+ },
+ {
+  "expected": "code",
+  "id": 17,
+  "lang": "en",
+  "text": "Write a JavaScript function that checks whether a string is a palindrome",
+  "raw": "{\"route\":\"<code>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 301.1,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 81,
+   "total_tokens": 89,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 21,
+   "prompt_ms": 178.755,
+   "prompt_per_token_ms": 8.512142857142857,
+   "prompt_per_second": 117.47923135017203,
+   "predicted_n": 8,
+   "predicted_ms": 118.219,
+   "predicted_per_token_ms": 16.88842857142857,
+   "predicted_per_second": 59.21214018051245
+  }
+ },
+ {
+  "expected": "code",
+  "id": 18,
+  "lang": "ja",
+  "text": "このRustのコードがコンパイルエラーになる原因を直してください: fn main() { let x = \"hi\"; println!(x); }",
+  "raw": "```rust\npub fn fn main(nums: &[i32]) -> Vec<i32> {\n    nums.iter().copied().filter",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 1011.1,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 99,
+   "total_tokens": 131,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 39,
+   "prompt_ms": 309.869,
+   "prompt_per_token_ms": 7.945358974358975,
+   "prompt_per_second": 125.85963745970069,
+   "predicted_n": 32,
+   "predicted_ms": 697.507,
+   "predicted_per_token_ms": 22.50022580645161,
+   "predicted_per_second": 44.44399841148548
+  }
+ },
+ {
+  "expected": "code",
+  "id": 19,
+  "lang": "en",
+  "text": "How do I sort a dictionary by value in Python?",
+  "raw": "{\"route\":\"<class>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 287.7,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 77,
+   "total_tokens": 85,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 17,
+   "prompt_ms": 97.621,
+   "prompt_per_token_ms": 5.742411764705882,
+   "prompt_per_second": 174.14285860624253,
+   "predicted_n": 8,
+   "predicted_ms": 184.048,
+   "predicted_per_token_ms": 26.292571428571428,
+   "predicted_per_second": 38.03355646353125
+  }
+ },
+ {
+  "expected": "code",
+  "id": 20,
+  "lang": "ja",
+  "text": "TypeScriptで二分探索を実装してください",
+  "raw": "TypeScriptで通信を実装してください。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 386.1,
+  "usage": {
+   "completion_tokens": 10,
+   "prompt_tokens": 77,
+   "total_tokens": 87,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 17,
+   "prompt_ms": 103.199,
+   "prompt_per_token_ms": 6.0705294117647055,
+   "prompt_per_second": 164.7302783941705,
+   "predicted_n": 10,
+   "predicted_ms": 279.053,
+   "predicted_per_token_ms": 31.00588888888889,
+   "predicted_per_second": 32.25193780392972
+  }
+ },
+ {
+  "expected": "code",
+  "id": 21,
+  "lang": "en",
+  "text": "Fix this C++ bug: int* p = new int[10]; delete p;",
+  "raw": "```cpp\n#include <vector>\n\nstd::vector<int> build_code(const std::vector<int>& nums) {\n   ",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 1316.0,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 84,
+   "total_tokens": 116,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 24,
+   "prompt_ms": 111.334,
+   "prompt_per_token_ms": 4.638916666666667,
+   "prompt_per_second": 215.56757145166793,
+   "predicted_n": 32,
+   "predicted_ms": 1201.51,
+   "predicted_per_token_ms": 38.75838709677419,
+   "predicted_per_second": 25.800867242053748
+  }
+ },
+ {
+  "expected": "code",
+  "id": 22,
+  "lang": "ja",
+  "text": "再帰を使ってフィボナッチ数を計算するプログラムを書いて",
+  "raw": "フィボナッチ数を計算し、フィボナッチ数を計算し、フィボナッチ数を計算し、フィボナッチ数を計算し、",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 710.4,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 79,
+   "total_tokens": 111,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 19,
+   "prompt_ms": 96.747,
+   "prompt_per_token_ms": 5.091947368421053,
+   "prompt_per_second": 196.3885185070338,
+   "predicted_n": 32,
+   "predicted_ms": 610.341,
+   "predicted_per_token_ms": 19.68841935483871,
+   "predicted_per_second": 50.791278973557404
+  }
+ },
+ {
+  "expected": "code",
+  "id": 23,
+  "lang": "en",
+  "text": "Explain what a hash map is and give a code example in Python",
+  "raw": "```python\ndef hashmap(code: str) -> dict[str, int]:\n    return [x for x in code if x % 2 == 0",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 697.6,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 80,
+   "total_tokens": 112,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 20,
+   "prompt_ms": 98.557,
+   "prompt_per_token_ms": 4.92785,
+   "prompt_per_second": 202.92825471554534,
+   "predicted_n": 32,
+   "predicted_ms": 595.982,
+   "predicted_per_token_ms": 19.22522580645161,
+   "predicted_per_second": 52.014993741421726
+  }
+ },
+ {
+  "expected": "code",
+  "id": 24,
+  "lang": "ja",
+  "text": "SQLで売上上位5件を取得するクエリを書いてください",
+  "raw": "クエリを共有し、クエリを共有し、クエリを共有し、クエリを共有し、クエリを共有し、クエリ",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 873.8,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 80,
+   "total_tokens": 112,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 20,
+   "prompt_ms": 167.546,
+   "prompt_per_token_ms": 8.3773,
+   "prompt_per_second": 119.37020280997459,
+   "predicted_n": 32,
+   "predicted_ms": 703.317,
+   "predicted_per_token_ms": 22.687645161290323,
+   "predicted_per_second": 44.07685296957133
+  }
+ },
+ {
+  "expected": "code",
+  "id": 25,
+  "lang": "en",
+  "text": "Write a regular expression that matches an email address",
+  "raw": "Write a regular expression that matches an email address",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 303.5,
+  "usage": {
+   "completion_tokens": 10,
+   "prompt_tokens": 75,
+   "total_tokens": 85,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 15,
+   "prompt_ms": 100.763,
+   "prompt_per_token_ms": 6.717533333333334,
+   "prompt_per_second": 148.8641664102895,
+   "predicted_n": 10,
+   "predicted_ms": 199.275,
+   "predicted_per_token_ms": 22.141666666666666,
+   "predicted_per_second": 45.16371847948814
+  }
+ },
+ {
+  "expected": "code",
+  "id": 26,
+  "lang": "ja",
+  "text": "この関数の計算量を教えて: for i in range(n): for j in range(n): print(i, j)",
+  "raw": "{\"route\":\"<name>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 326.8,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 94,
+   "total_tokens": 102,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 34,
+   "prompt_ms": 211.492,
+   "prompt_per_token_ms": 6.22035294117647,
+   "prompt_per_second": 160.76258203619994,
+   "predicted_n": 8,
+   "predicted_ms": 112.337,
+   "predicted_per_token_ms": 16.048142857142857,
+   "predicted_per_second": 62.31250611997828
+  }
+ },
+ {
+  "expected": "code",
+  "id": 27,
+  "lang": "en",
+  "text": "Convert this Python loop into a list comprehension",
+  "raw": "Convert this Python loop into a list comprehension",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 293.8,
+  "usage": {
+   "completion_tokens": 9,
+   "prompt_tokens": 74,
+   "total_tokens": 83,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 14,
+   "prompt_ms": 101.268,
+   "prompt_per_token_ms": 7.233428571428571,
+   "prompt_per_second": 138.2470276889047,
+   "predicted_n": 9,
+   "predicted_ms": 124.851,
+   "predicted_per_token_ms": 15.606375,
+   "predicted_per_second": 64.07637904382024
+  }
+ },
+ {
+  "expected": "code",
+  "id": 28,
+  "lang": "ja",
+  "text": "GoでHTTPサーバーを立てる最小のコード例を見せて",
+  "raw": "{\"route\":\"code\"}",
+  "predicted": "code",
+  "strict_valid_json": true,
+  "correct": true,
+  "latency_ms_client": 275.9,
+  "usage": {
+   "completion_tokens": 6,
+   "prompt_tokens": 79,
+   "total_tokens": 85,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 19,
+   "prompt_ms": 170.466,
+   "prompt_per_token_ms": 8.971894736842106,
+   "prompt_per_second": 111.45917660999847,
+   "predicted_n": 6,
+   "predicted_ms": 102.268,
+   "predicted_per_token_ms": 20.4536,
+   "predicted_per_second": 48.89114874643095
+  }
+ },
+ {
+  "expected": "code",
+  "id": 29,
+  "lang": "en",
+  "text": "Debug this: def add(a, b): return a - b  # should return the sum",
+  "raw": "```rust\npub fn add(a: i32) -> i32 {\n    if b == 0.0 { return a - b; }\n    return",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 1030.5,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 86,
+   "total_tokens": 118,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 26,
+   "prompt_ms": 108.998,
+   "prompt_per_token_ms": 4.192230769230769,
+   "prompt_per_second": 238.53648690801663,
+   "predicted_n": 32,
+   "predicted_ms": 918.29,
+   "predicted_per_token_ms": 29.622258064516128,
+   "predicted_per_second": 33.758398762918034
+  }
+ },
+ {
+  "expected": "code",
+  "id": 30,
+  "lang": "ja",
+  "text": "文字列の文字数を数えるC言語のプログラムを作成してください",
+  "raw": "言語モデルが次のトークンをどれだけ正確に予測できるかを示す指標を1つにまとめることです。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 874.1,
+  "usage": {
+   "completion_tokens": 27,
+   "prompt_tokens": 80,
+   "total_tokens": 107,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 20,
+   "prompt_ms": 300.368,
+   "prompt_per_token_ms": 15.0184,
+   "prompt_per_second": 66.58498908006179,
+   "predicted_n": 27,
+   "predicted_ms": 506.537,
+   "predicted_per_token_ms": 19.48219230769231,
+   "predicted_per_second": 51.32892562636096
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 31,
+  "lang": "ja",
+  "text": "<local_document>営業時間は平日9時から17時までです。土日は休業します。</local_document> この文書によると、土曜日は営業していますか？",
+  "raw": "<local_document>期間は1年間、17時 - 17時までです。また、土曜日は営業しています。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 805.3,
+  "usage": {
+   "completion_tokens": 26,
+   "prompt_tokens": 102,
+   "total_tokens": 128,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 42,
+   "prompt_ms": 217.787,
+   "prompt_per_token_ms": 5.185404761904762,
+   "prompt_per_second": 192.84897629335086,
+   "predicted_n": 26,
+   "predicted_ms": 584.172,
+   "predicted_per_token_ms": 23.366880000000002,
+   "predicted_per_second": 42.795614990105655
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 32,
+  "lang": "en",
+  "text": "<local_document>The warranty period is two years from the date of purchase. Batteries are covered for one year only.</local_document> According to the document, how long are batteries covered?",
+  "raw": "```rust\npub fn warranty_period(nums: &[i32]) -> Option<i32> {\n    nums.iter().copied().",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 1096.2,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 109,
+   "total_tokens": 141,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 44,
+   "prompt_ms": 390.091,
+   "prompt_per_token_ms": 8.865704545454546,
+   "prompt_per_second": 112.79419417520526,
+   "predicted_n": 32,
+   "predicted_ms": 702.442,
+   "predicted_per_token_ms": 22.65941935483871,
+   "predicted_per_second": 44.13175749741615
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 33,
+  "lang": "ja",
+  "text": "<local_document>会議は来週の火曜日14時から大会議室で行われます。出席者は田中、佐藤、鈴木の3名です。</local_document> 文書に基づいて、会議の出席者を答えてください",
+  "raw": "<local_document>会議は来週の火曜日14時から大会議室で行われます。</local_document> 文書に基づいて、会議出席",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 1004.1,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 115,
+   "total_tokens": 147,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 50,
+   "prompt_ms": 290.635,
+   "prompt_per_token_ms": 5.8126999999999995,
+   "prompt_per_second": 172.03709119686206,
+   "predicted_n": 32,
+   "predicted_ms": 707.475,
+   "predicted_per_token_ms": 22.82177419354839,
+   "predicted_per_second": 43.817802749213755
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 34,
+  "lang": "en",
+  "text": "<local_document>Ticket prices: adults 1200 yen, children 600 yen, seniors 900 yen.</local_document> Based on the document, what is the price for seniors?",
+  "raw": "<city>??</city> = Ticket.get<city>([])?</city> : Ticket.get<city>([])",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 1189.7,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 113,
+   "total_tokens": 145,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 48,
+   "prompt_ms": 306.689,
+   "prompt_per_token_ms": 6.389354166666667,
+   "prompt_per_second": 156.5103410947246,
+   "predicted_n": 32,
+   "predicted_ms": 877.608,
+   "predicted_per_token_ms": 28.309935483870966,
+   "predicted_per_second": 35.32328784605428
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 35,
+  "lang": "ja",
+  "text": "<local_document>この製品の重量は850グラムで、色は黒と白の2色があります。</local_document> 添付文書の内容から、この製品の重量を教えてください",
+  "raw": "{\"route\":\"<local>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 514.3,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 110,
+   "total_tokens": 118,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 45,
+   "prompt_ms": 393.802,
+   "prompt_per_token_ms": 8.751155555555556,
+   "prompt_per_second": 114.27062330815993,
+   "predicted_n": 8,
+   "predicted_ms": 115.09,
+   "predicted_per_token_ms": 16.44142857142857,
+   "predicted_per_second": 60.82196541836824
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 36,
+  "lang": "en",
+  "text": "<local_document>The train departs at 8:15 and arrives at 10:40. Platform 3.</local_document> Using the document, when does the train arrive?",
+  "raw": "<local_document>The train departs at 8:15 and arrives at 10:40. Platform 3.</local_document> Using the document,",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 887.5,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 105,
+   "total_tokens": 137,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 40,
+   "prompt_ms": 207.925,
+   "prompt_per_token_ms": 5.198125,
+   "prompt_per_second": 192.37705903570998,
+   "predicted_n": 32,
+   "predicted_ms": 676.315,
+   "predicted_per_token_ms": 21.81661290322581,
+   "predicted_per_second": 45.83662938127943
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 37,
+  "lang": "ja",
+  "text": "<local_document>返品は購入後30日以内であれば可能です。レシートが必要です。</local_document> この文書を参照して、返品の条件を答えてください",
+  "raw": "<local_document>返品は購入後に返品できます。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 525.6,
+  "usage": {
+   "completion_tokens": 16,
+   "prompt_tokens": 106,
+   "total_tokens": 122,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 41,
+   "prompt_ms": 209.368,
+   "prompt_per_token_ms": 5.106536585365854,
+   "prompt_per_second": 195.82744258912535,
+   "predicted_n": 16,
+   "predicted_ms": 310.586,
+   "predicted_per_token_ms": 20.705733333333335,
+   "predicted_per_second": 48.295802128878954
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 38,
+  "lang": "en",
+  "text": "<local_document>Ingredients: flour, sugar, eggs, butter. Bake at 180 degrees for 25 minutes.</local_document> According to this document, at what temperature should it be baked?",
+  "raw": "<local_document>The process is complete.",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 676.7,
+  "usage": {
+   "completion_tokens": 11,
+   "prompt_tokens": 111,
+   "total_tokens": 122,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 46,
+   "prompt_ms": 405.781,
+   "prompt_per_token_ms": 8.821326086956521,
+   "prompt_per_second": 113.36164088510796,
+   "predicted_n": 11,
+   "predicted_ms": 204.141,
+   "predicted_per_token_ms": 20.414099999999998,
+   "predicted_per_second": 48.98575004531182
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 39,
+  "lang": "ja",
+  "text": "<local_document>田中さんの電話番号は090-1234-5678です。メールは tanaka@example.jp です。</local_document> 文書の中から田中さんの電話番号を抜き出してください",
+  "raw": "<local_document>田中さんの電話番号は090-1234-5678です。メールは tanaka@example.jp です。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 1105.9,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 114,
+   "total_tokens": 146,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 49,
+   "prompt_ms": 418.659,
+   "prompt_per_token_ms": 8.544061224489795,
+   "prompt_per_second": 117.04035981550618,
+   "predicted_n": 32,
+   "predicted_ms": 683.239,
+   "predicted_per_token_ms": 22.039967741935484,
+   "predicted_per_second": 45.37211722398751
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 40,
+  "lang": "en",
+  "text": "<local_document>The meeting notes say the project deadline was moved to March 15 due to supply delays.</local_document> From the document, what is the new deadline?",
+  "raw": "```rust\npub fn new_commit(nums: &[i32]) -> Vec<i32> {\n    nums.iter().copied().",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 1086.5,
+  "usage": {
+   "completion_tokens": 32,
+   "prompt_tokens": 106,
+   "total_tokens": 138,
+   "prompt_tokens_details": {
+    "cached_tokens": 66
+   }
+  },
+  "timings": {
+   "cache_n": 66,
+   "prompt_n": 40,
+   "prompt_ms": 280.495,
+   "prompt_per_token_ms": 7.0123750000000005,
+   "prompt_per_second": 142.60503752295048,
+   "predicted_n": 32,
+   "predicted_ms": 799.828,
+   "predicted_per_token_ms": 25.80090322580645,
+   "predicted_per_second": 38.75833304160395
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 41,
+  "lang": "ja",
+  "text": "<local_document>今年の売上は前年比12%増の3億4千万円でした。</local_document> この資料によれば、今年の売上はいくらですか？",
+  "raw": "{\"route\":\"<user>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 329.7,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 107,
+   "total_tokens": 115,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 42,
+   "prompt_ms": 203.113,
+   "prompt_per_token_ms": 4.83602380952381,
+   "prompt_per_second": 206.781446780856,
+   "predicted_n": 8,
+   "predicted_ms": 123.17,
+   "predicted_per_token_ms": 17.595714285714287,
+   "predicted_per_second": 56.832020784281895
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 42,
+  "lang": "en",
+  "text": "<local_document>Rule 5: Employees must wear ID badges at all times inside the building.</local_document> What does the document require employees to wear?",
+  "raw": "<local_document>The process is complete.",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 578.2,
+  "usage": {
+   "completion_tokens": 11,
+   "prompt_tokens": 101,
+   "total_tokens": 112,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 36,
+   "prompt_ms": 375.042,
+   "prompt_per_token_ms": 10.417833333333332,
+   "prompt_per_second": 95.98924920408915,
+   "predicted_n": 11,
+   "predicted_ms": 199.874,
+   "predicted_per_token_ms": 19.9874,
+   "predicted_per_second": 50.03151985751023
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 43,
+  "lang": "ja",
+  "text": "<local_document>パスワードは90日ごとに変更しなければなりません。</local_document> 文書に基づいて、パスワードの変更頻度を答えてください",
+  "raw": "<local_document>パスワードは90日ごとに変更できます。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 422.7,
+  "usage": {
+   "completion_tokens": 16,
+   "prompt_tokens": 99,
+   "total_tokens": 115,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 34,
+   "prompt_ms": 187.973,
+   "prompt_per_token_ms": 5.528617647058824,
+   "prompt_per_second": 180.87704085161164,
+   "predicted_n": 16,
+   "predicted_ms": 231.088,
+   "predicted_per_token_ms": 15.405866666666666,
+   "predicted_per_second": 64.91033718756492
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 44,
+  "lang": "en",
+  "text": "<local_document>The recipe serves four people and takes 45 minutes to prepare.</local_document> According to the document, how many people does the recipe serve?",
+  "raw": "{\"route\":\"<local>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 383.8,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 100,
+   "total_tokens": 108,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 35,
+   "prompt_ms": 122.655,
+   "prompt_per_token_ms": 3.5044285714285714,
+   "prompt_per_second": 285.35322652969717,
+   "predicted_n": 8,
+   "predicted_ms": 192.984,
+   "predicted_per_token_ms": 27.569142857142857,
+   "predicted_per_second": 36.27243709323053
+  }
+ },
+ {
+  "expected": "rag",
+  "id": 45,
+  "lang": "ja",
+  "text": "<local_document>図書館の開館時間は午前9時から午後8時まで、月曜日は休館です。</local_document> この文書から、図書館が休みの曜日を答えてください",
+  "raw": "<local_document>図書館は午前9時より午前9時まで、月曜日は休館です。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 791.0,
+  "usage": {
+   "completion_tokens": 23,
+   "prompt_tokens": 108,
+   "total_tokens": 131,
+   "prompt_tokens_details": {
+    "cached_tokens": 65
+   }
+  },
+  "timings": {
+   "cache_n": 65,
+   "prompt_n": 43,
+   "prompt_ms": 300.883,
+   "prompt_per_token_ms": 6.997279069767441,
+   "prompt_per_second": 142.912693638391,
+   "predicted_n": 23,
+   "predicted_ms": 486.697,
+   "predicted_per_token_ms": 22.12259090909091,
+   "predicted_per_second": 45.20266202586003
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 46,
+  "lang": "ja",
+  "text": "明日の会議のリマインダーをカレンダーに登録しておいて",
+  "raw": "{\"route\":\"<class>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 217.4,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 79,
+   "total_tokens": 87,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 19,
+   "prompt_ms": 104.375,
+   "prompt_per_token_ms": 5.493421052631579,
+   "prompt_per_second": 182.03592814371257,
+   "predicted_n": 8,
+   "predicted_ms": 108.04,
+   "predicted_per_token_ms": 15.434285714285716,
+   "predicted_per_second": 64.79081821547574
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 47,
+  "lang": "en",
+  "text": "Please send an email to John saying the meeting is postponed",
+  "raw": "{\"route\":\"<code>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 277.2,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 79,
+   "total_tokens": 87,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 19,
+   "prompt_ms": 97.903,
+   "prompt_per_token_ms": 5.152789473684211,
+   "prompt_per_second": 194.06964035831382,
+   "predicted_n": 8,
+   "predicted_ms": 175.2,
+   "predicted_per_token_ms": 25.02857142857143,
+   "predicted_per_second": 39.954337899543376
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 48,
+  "lang": "ja",
+  "text": "デスクトップにある請求書.pdfを開いて内容を確認して",
+  "raw": "{\"route\":\"<class>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 219.4,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 79,
+   "total_tokens": 87,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 19,
+   "prompt_ms": 102.371,
+   "prompt_per_token_ms": 5.387947368421052,
+   "prompt_per_second": 185.5994373406531,
+   "predicted_n": 8,
+   "predicted_ms": 113.827,
+   "predicted_per_token_ms": 16.261,
+   "predicted_per_second": 61.496832913104974
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 49,
+  "lang": "en",
+  "text": "Book a flight to Osaka for next Friday morning",
+  "raw": "Book a flight to Osaka for next Friday morning",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 403.7,
+  "usage": {
+   "completion_tokens": 15,
+   "prompt_tokens": 80,
+   "total_tokens": 95,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 20,
+   "prompt_ms": 100.123,
+   "prompt_per_token_ms": 5.00615,
+   "prompt_per_second": 199.75430220828378,
+   "predicted_n": 15,
+   "predicted_ms": 300.474,
+   "predicted_per_token_ms": 21.46242857142857,
+   "predicted_per_second": 46.59304964822248
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 50,
+  "lang": "ja",
+  "text": "このファイルをクラウドにアップロードしておいてください",
+  "raw": "{\"route\":\"agent\"}",
+  "predicted": "agent",
+  "strict_valid_json": true,
+  "correct": true,
+  "latency_ms_client": 198.7,
+  "usage": {
+   "completion_tokens": 6,
+   "prompt_tokens": 79,
+   "total_tokens": 85,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 19,
+   "prompt_ms": 94.863,
+   "prompt_per_token_ms": 4.99278947368421,
+   "prompt_per_second": 200.28883758683577,
+   "predicted_n": 6,
+   "predicted_ms": 100.651,
+   "predicted_per_token_ms": 20.1302,
+   "predicted_per_second": 49.67660529950025
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 51,
+  "lang": "en",
+  "text": "Set an alarm for 7 AM tomorrow",
+  "raw": "Set an alarm for 7 AM tomorrow",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 290.2,
+  "usage": {
+   "completion_tokens": 9,
+   "prompt_tokens": 74,
+   "total_tokens": 83,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 14,
+   "prompt_ms": 95.708,
+   "prompt_per_token_ms": 6.836285714285714,
+   "prompt_per_second": 146.27826305011075,
+   "predicted_n": 9,
+   "predicted_ms": 190.136,
+   "predicted_per_token_ms": 23.767,
+   "predicted_per_second": 42.07514621113309
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 52,
+  "lang": "ja",
+  "text": "田中さんに電話をかけて、明日の予定を確認して",
+  "raw": "田中さんは通信相手の認証とデータ暗号化を担い、中間者攻撃を防ぎます。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 901.6,
+  "usage": {
+   "completion_tokens": 23,
+   "prompt_tokens": 77,
+   "total_tokens": 100,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 17,
+   "prompt_ms": 101.99,
+   "prompt_per_token_ms": 5.999411764705882,
+   "prompt_per_second": 166.68300813805277,
+   "predicted_n": 23,
+   "predicted_ms": 796.143,
+   "predicted_per_token_ms": 36.18831818181818,
+   "predicted_per_second": 27.633226694199408
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 53,
+  "lang": "en",
+  "text": "Order a pizza for delivery at 7 PM tonight",
+  "raw": "Order a pizza for delivery at 7 PM tonight",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 680.2,
+  "usage": {
+   "completion_tokens": 13,
+   "prompt_tokens": 78,
+   "total_tokens": 91,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 18,
+   "prompt_ms": 101.885,
+   "prompt_per_token_ms": 5.660277777777778,
+   "prompt_per_second": 176.66977474603718,
+   "predicted_n": 13,
+   "predicted_ms": 516.501,
+   "predicted_per_token_ms": 43.04175,
+   "predicted_per_second": 23.23325608275686
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 54,
+  "lang": "ja",
+  "text": "エアコンの温度を25度に設定して",
+  "raw": "{\"route\":\"<name>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 217.5,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 74,
+   "total_tokens": 82,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 14,
+   "prompt_ms": 27.886,
+   "prompt_per_token_ms": 1.9918571428571428,
+   "prompt_per_second": 502.04403643405294,
+   "predicted_n": 8,
+   "predicted_ms": 186.313,
+   "predicted_per_token_ms": 26.616142857142854,
+   "predicted_per_second": 37.57118397535331
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 55,
+  "lang": "en",
+  "text": "Delete all the duplicate photos in my downloads folder",
+  "raw": "{\"route\":\"Delete all the photos\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 304.5,
+  "usage": {
+   "completion_tokens": 9,
+   "prompt_tokens": 76,
+   "total_tokens": 85,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 16,
+   "prompt_ms": 111.243,
+   "prompt_per_token_ms": 6.9526875,
+   "prompt_per_second": 143.82927465098928,
+   "predicted_n": 9,
+   "predicted_ms": 189.738,
+   "predicted_per_token_ms": 23.71725,
+   "predicted_per_second": 42.16340427326102
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 56,
+  "lang": "ja",
+  "text": "来週の月曜日にホテルを予約しておいて",
+  "raw": "ホテルのすぐ近くにホテルを予約しています。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 381.6,
+  "usage": {
+   "completion_tokens": 12,
+   "prompt_tokens": 77,
+   "total_tokens": 89,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 17,
+   "prompt_ms": 98.125,
+   "prompt_per_token_ms": 5.772058823529412,
+   "prompt_per_second": 173.2484076433121,
+   "predicted_n": 12,
+   "predicted_ms": 279.993,
+   "predicted_per_token_ms": 25.45390909090909,
+   "predicted_per_second": 39.286696453125614
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 57,
+  "lang": "en",
+  "text": "Turn off the lights in the living room",
+  "raw": "Turn off the lights in the living room",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 306.4,
+  "usage": {
+   "completion_tokens": 10,
+   "prompt_tokens": 75,
+   "total_tokens": 85,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 15,
+   "prompt_ms": 110.091,
+   "prompt_per_token_ms": 7.3393999999999995,
+   "prompt_per_second": 136.25091969370794,
+   "predicted_n": 10,
+   "predicted_ms": 192.595,
+   "predicted_per_token_ms": 21.399444444444445,
+   "predicted_per_second": 46.73018510345543
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 58,
+  "lang": "ja",
+  "text": "この曲を再生して、音量を少し上げて",
+  "raw": "{\"route\":\"<class>\"}",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 289.2,
+  "usage": {
+   "completion_tokens": 8,
+   "prompt_tokens": 76,
+   "total_tokens": 84,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 16,
+   "prompt_ms": 102.999,
+   "prompt_per_token_ms": 6.4374375,
+   "prompt_per_second": 155.34131399333975,
+   "predicted_n": 8,
+   "predicted_ms": 182.39,
+   "predicted_per_token_ms": 26.055714285714284,
+   "predicted_per_second": 38.37929711058721
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 59,
+  "lang": "en",
+  "text": "Add milk and eggs to my shopping list",
+  "raw": "add milk and eggs to my shopping list",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 305.4,
+  "usage": {
+   "completion_tokens": 9,
+   "prompt_tokens": 74,
+   "total_tokens": 83,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 14,
+   "prompt_ms": 110.739,
+   "prompt_per_token_ms": 7.909928571428572,
+   "prompt_per_second": 126.42339193960574,
+   "predicted_n": 9,
+   "predicted_ms": 190.592,
+   "predicted_per_token_ms": 23.824,
+   "predicted_per_second": 41.974479516454
+  }
+ },
+ {
+  "expected": "agent",
+  "id": 60,
+  "lang": "ja",
+  "text": "今日の18時にタクシーを呼んでおいてください",
+  "raw": "18時よりタクシーを呼んでおいてください。",
+  "predicted": null,
+  "strict_valid_json": false,
+  "correct": false,
+  "latency_ms_client": 399.0,
+  "usage": {
+   "completion_tokens": 11,
+   "prompt_tokens": 76,
+   "total_tokens": 87,
+   "prompt_tokens_details": {
+    "cached_tokens": 60
+   }
+  },
+  "timings": {
+   "cache_n": 60,
+   "prompt_n": 16,
+   "prompt_ms": 116.007,
+   "prompt_per_token_ms": 7.2504375,
+   "prompt_per_second": 137.92271156050927,
+   "predicted_n": 11,
+   "predicted_ms": 278.364,
+   "predicted_per_token_ms": 27.836399999999998,
+   "predicted_per_second": 35.92418559871248
+  }
+ }
+]

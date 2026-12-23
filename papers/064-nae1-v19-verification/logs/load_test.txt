@@ -1,0 +1,131 @@
+Traceback (most recent call last):
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1360, in from_pretrained
+    config_class = CONFIG_MAPPING[config_dict["model_type"]]
+                   ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1048, in __getitem__
+    raise KeyError(key)
+KeyError: 'nae1'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/workspace/goals/goal/hidden_files/audit-064/scripts/load_test.py", line 16, in <module>
+    r=fn(); print('OK',type(r),r if 'Tokenizer' in name else '')
+  File "~/workspace/goals/goal/hidden_files/audit-064/scripts/load_test.py", line 8, in <lambda>
+    ('AutoConfig',lambda: AutoConfig.from_pretrained(base)),
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1362, in from_pretrained
+    raise ValueError(
+    ...<8 lines>...
+    )
+ValueError: The checkpoint you are trying to load has model type `nae1` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.
+
+You can update Transformers with the command `pip install --upgrade transformers`. If this does not work, and the checkpoint is very new, then there may not be a release version that supports this model yet. In this case, you can get the most up-to-date code by installing Transformers from source with the command `pip install git+https://github.com/huggingface/transformers.git`
+Traceback (most recent call last):
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1360, in from_pretrained
+    config_class = CONFIG_MAPPING[config_dict["model_type"]]
+                   ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1048, in __getitem__
+    raise KeyError(key)
+KeyError: 'nae1'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/workspace/goals/goal/hidden_files/audit-064/scripts/load_test.py", line 16, in <module>
+    r=fn(); print('OK',type(r),r if 'Tokenizer' in name else '')
+  File "~/workspace/goals/goal/hidden_files/audit-064/scripts/load_test.py", line 9, in <lambda>
+    ('AutoConfig trust_remote_code',lambda: AutoConfig.from_pretrained(base,trust_remote_code=True)),
+                                            ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1362, in from_pretrained
+    raise ValueError(
+    ...<8 lines>...
+    )
+ValueError: The checkpoint you are trying to load has model type `nae1` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.
+
+You can update Transformers with the command `pip install --upgrade transformers`. If this does not work, and the checkpoint is very new, then there may not be a release version that supports this model yet. In this case, you can get the most up-to-date code by installing Transformers from source with the command `pip install git+https://github.com/huggingface/transformers.git`
+Traceback (most recent call last):
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1360, in from_pretrained
+    config_class = CONFIG_MAPPING[config_dict["model_type"]]
+                   ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1048, in __getitem__
+    raise KeyError(key)
+KeyError: 'nae1'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/workspace/goals/goal/hidden_files/audit-064/scripts/load_test.py", line 16, in <module>
+    r=fn(); print('OK',type(r),r if 'Tokenizer' in name else '')
+  File "~/workspace/goals/goal/hidden_files/audit-064/scripts/load_test.py", line 10, in <lambda>
+    ('AutoModelForCausalLM',lambda: AutoModelForCausalLM.from_pretrained(base)),
+                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/auto_factory.py", line 549, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1362, in from_pretrained
+    raise ValueError(
+    ...<8 lines>...
+    )
+ValueError: The checkpoint you are trying to load has model type `nae1` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.
+
+You can update Transformers with the command `pip install --upgrade transformers`. If this does not work, and the checkpoint is very new, then there may not be a release version that supports this model yet. In this case, you can get the most up-to-date code by installing Transformers from source with the command `pip install git+https://github.com/huggingface/transformers.git`
+Traceback (most recent call last):
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1360, in from_pretrained
+    config_class = CONFIG_MAPPING[config_dict["model_type"]]
+                   ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1048, in __getitem__
+    raise KeyError(key)
+KeyError: 'nae1'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "~/workspace/goals/goal/hidden_files/audit-064/scripts/load_test.py", line 16, in <module>
+    r=fn(); print('OK',type(r),r if 'Tokenizer' in name else '')
+  File "~/workspace/goals/goal/hidden_files/audit-064/scripts/load_test.py", line 11, in <lambda>
+    ('AutoModelForCausalLM trust_remote_code',lambda: AutoModelForCausalLM.from_pretrained(base,trust_remote_code=True)),
+                                                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/auto_factory.py", line 549, in from_pretrained
+    config, kwargs = AutoConfig.from_pretrained(
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        pretrained_model_name_or_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "~/workspace/ace-music/convert-venv/lib/python3.13/site-packages/transformers/models/auto/configuration_auto.py", line 1362, in from_pretrained
+    raise ValueError(
+    ...<8 lines>...
+    )
+ValueError: The checkpoint you are trying to load has model type `nae1` but Transformers does not recognize this architecture. This could be because of an issue with the checkpoint, or because your version of Transformers is out of date.
+
+You can update Transformers with the command `pip install --upgrade transformers`. If this does not work, and the checkpoint is very new, then there may not be a release version that supports this model yet. In this case, you can get the most up-to-date code by installing Transformers from source with the command `pip install git+https://github.com/huggingface/transformers.git`
+transformers 4.57.6 torch 2.11.0+cpu python 3.13.18 (main, Dec  1 2026, 15:54:21) [Clang 23.1.3 ]
+
+===== AutoConfig
+
+===== AutoConfig trust_remote_code
+
+===== AutoModelForCausalLM
+
+===== AutoModelForCausalLM trust_remote_code
+
+===== AutoTokenizer
+OK <class 'transformers.tokenization_utils_fast.PreTrainedTokenizerFast'> PreTrainedTokenizerFast(name_or_path='~/workspace/goals/goal/hidden_files/audit-064', vocab_size=32000, model_max_length=2048, is_fast=True, padding_side='right', truncation_side='right', special_tokens={}, clean_up_tokenization_spaces=False, added_tokens_decoder={
+	
+}
+)
+chat_template= "{% for message in messages %}{{ 'User: ' if message['role'] == 'user' else 'NeuralAI: ' }}{{ message['content'] + '\\n' }}{% endfor %}{% if add_generation_prompt %}{{ 'NeuralAI:' }}{% endif %}"
+render user: 'User: hello\nNeuralAI:'
+render system+user: 'NeuralAI: You are Pip.\nUser: Who are you?\nNeuralAI:'
+encode hello [263, 13930] model_max_length 2048 eos None None bos None None pad None None

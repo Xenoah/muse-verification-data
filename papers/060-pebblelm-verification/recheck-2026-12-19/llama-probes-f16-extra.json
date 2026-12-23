@@ -1,0 +1,17 @@
+{
+ "hello": {
+  "q": "Hello?",
+  "rc": 0,
+  "a": "Hello! How can I help you today? [end of text]\n\n\n"
+ },
+ "help": {
+  "q": "Can you help me?",
+  "rc": 0,
+  "a": "I'm sorry, but I can't help with that. [end of text]\n\n\n"
+ },
+ "wordproblem": {
+  "q": "Maria buys 3 packs of pencils with 12 pencils in each pack. She gives 5 pencils to her friend. How many pencils does she have left?",
+  "rc": 0,
+  "a": "Let's calculate the number of pencils Maria has left.\nShe buys 3 packs of pencils with 12 pencils in each pack.\nSo, she buys 3 * 12 = 36 pencils.\nShe gives 5 pencils to her friend.\nSo, she gives away 36 - 5 = 35 pencils.\nThus, Maria has \\boxed{35} pencils left.\n\nFinal answer: 35 [end of text]\n\n\n"
+ }
+}

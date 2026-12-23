@@ -1,0 +1,162 @@
+[
+ {
+  "expr": "7 + 5",
+  "expected": 12,
+  "content_got": 12,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "7 + 5 = 12 [end of text]\n\n\n"
+ },
+ {
+  "expr": "13 - 8",
+  "expected": 5,
+  "content_got": 3,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "13 - 8 = 3 [end of text]\n\n\n"
+ },
+ {
+  "expr": "6 * 7",
+  "expected": 42,
+  "content_got": 42,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "6 * 7 = 42 [end of text]\n\n\n"
+ },
+ {
+  "expr": "81 / 9",
+  "expected": 9,
+  "content_got": 9,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "81 / 9 = 9 [end of text]\n\n\n"
+ },
+ {
+  "expr": "24 + 39",
+  "expected": 63,
+  "content_got": 73,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "24 + 39 = 73 [end of text]\n\n\n"
+ },
+ {
+  "expr": "100 - 37",
+  "expected": 63,
+  "content_got": 63,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "100 - 37 = 63 [end of text]\n\n\n"
+ },
+ {
+  "expr": "9 * 8",
+  "expected": 72,
+  "content_got": 72,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "9 * 8 = 72 [end of text]\n\n\n"
+ },
+ {
+  "expr": "56 / 7",
+  "expected": 8,
+  "content_got": 8,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "56 / 7 = 8 [end of text]\n\n\n"
+ },
+ {
+  "expr": "15 + 27",
+  "expected": 42,
+  "content_got": 38,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "15 + 27 = 38 [end of text]\n\n\n"
+ },
+ {
+  "expr": "90 - 44",
+  "expected": 46,
+  "content_got": 56,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "90 - 44 = 56 [end of text]\n\n\n"
+ },
+ {
+  "expr": "12 * 4",
+  "expected": 48,
+  "content_got": 48,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "12 * 4 = 48 [end of text]\n\n\n"
+ },
+ {
+  "expr": "144 / 12",
+  "expected": 12,
+  "content_got": 12,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "144 / 12 = 12 [end of text]\n\n\n"
+ },
+ {
+  "expr": "38 + 17",
+  "expected": 55,
+  "content_got": 49,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "38 + 17 = 49 [end of text]\n\n\n"
+ },
+ {
+  "expr": "73 - 29",
+  "expected": 44,
+  "content_got": 54,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "73 - 29 = 54 [end of text]\n\n\n"
+ },
+ {
+  "expr": "11 * 11",
+  "expected": 121,
+  "content_got": 121,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "11 * 11 = 121 [end of text]\n\n\n"
+ },
+ {
+  "expr": "96 / 8",
+  "expected": 12,
+  "content_got": 12,
+  "content_ok": true,
+  "format_present": false,
+  "raw": "96 / 8 = 12 [end of text]\n\n\n"
+ },
+ {
+  "expr": "250 + 175",
+  "expected": 425,
+  "content_got": 1750,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "250 + 175 = 1750 [end of text]\n\n\n"
+ },
+ {
+  "expr": "500 - 123",
+  "expected": 377,
+  "content_got": 167,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "500 - 123 = 167 [end of text]\n\n\n"
+ },
+ {
+  "expr": "17 * 3",
+  "expected": 51,
+  "content_got": 37,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "17 * 3 = 37 [end of text]\n\n\n"
+ },
+ {
+  "expr": "84 * 3 / 2",
+  "expected": 126,
+  "content_got": 216,
+  "content_ok": false,
+  "format_present": false,
+  "raw": "84 * 3 / 2 = 216 [end of text]\n\n\n"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "expr": "7 + 5",
+  "expected": 12,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "13 - 8",
+  "expected": 5,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "6 * 7",
+  "expected": 42,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "81 / 9",
+  "expected": 9,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "24 + 39",
+  "expected": 63,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "100 - 37",
+  "expected": 63,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "9 * 8",
+  "expected": 72,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "56 / 7",
+  "expected": 8,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "15 + 27",
+  "expected": 42,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "90 - 44",
+  "expected": 46,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "12 * 4",
+  "expected": 48,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "144 / 12",
+  "expected": 12,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "38 + 17",
+  "expected": 55,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "73 - 29",
+  "expected": 44,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "11 * 11",
+  "expected": 121,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "96 / 8",
+  "expected": 12,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "250 + 175",
+  "expected": 425,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "500 - 123",
+  "expected": 377,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "17 * 3",
+  "expected": 51,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ },
+ {
+  "expr": "84 * 3 / 2",
+  "expected": 126,
+  "got": null,
+  "ok": false,
+  "raw": ""
+ }
+]

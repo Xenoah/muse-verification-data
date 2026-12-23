@@ -1,0 +1,136 @@
+{
+ "Nejtron-100M-Instruct-F16.gguf": {
+  "total_elements": 105404160,
+  "tensors": 128,
+  "embd": 6291456,
+  "types": {
+   "1": 99,
+   "0": 29
+  },
+  "arch": "llama",
+  "ctx": "512",
+  "layers": "14",
+  "emb_len": "768",
+  "heads": "12",
+  "ff": "2048",
+  "vocab": "present",
+  "bos_add": "False",
+  "file_type": "1"
+ },
+ "Nejtron-100M-Instruct-IQ1_M.gguf": {
+  "total_elements": 105404160,
+  "tensors": 128,
+  "embd": 6291456,
+  "types": {
+   "0": 29,
+   "13": 1,
+   "29": 69,
+   "16": 14,
+   "10": 15
+  },
+  "arch": "llama",
+  "ctx": "512",
+  "layers": "14",
+  "emb_len": "768",
+  "heads": "12",
+  "ff": "2048",
+  "vocab": "present",
+  "bos_add": "False",
+  "file_type": "31"
+ },
+ "Nejtron-100M-Instruct-IQ2_XXS.gguf": {
+  "total_elements": 105404160,
+  "tensors": 128,
+  "embd": 6291456,
+  "types": {
+   "0": 29,
+   "13": 1,
+   "16": 83,
+   "10": 15
+  },
+  "arch": "llama",
+  "ctx": "512",
+  "layers": "14",
+  "emb_len": "768",
+  "heads": "12",
+  "ff": "2048",
+  "vocab": "present",
+  "bos_add": "False",
+  "file_type": "19"
+ },
+ "Nejtron-100M-Instruct-Q1_0.gguf": {
+  "total_elements": 105404160,
+  "tensors": 128,
+  "embd": 6291456,
+  "types": {
+   "0": 29,
+   "14": 1,
+   "41": 98
+  },
+  "arch": "llama",
+  "ctx": "512",
+  "layers": "14",
+  "emb_len": "768",
+  "heads": "12",
+  "ff": "2048",
+  "vocab": "present",
+  "bos_add": "False",
+  "file_type": "40"
+ },
+ "Nejtron-100M-Instruct-Q2_0.gguf": {
+  "total_elements": 105404160,
+  "tensors": 128,
+  "embd": 6291456,
+  "types": {
+   "0": 29,
+   "14": 1,
+   "42": 98
+  },
+  "arch": "llama",
+  "ctx": "512",
+  "layers": "14",
+  "emb_len": "768",
+  "heads": "12",
+  "ff": "2048",
+  "vocab": "present",
+  "bos_add": "False",
+  "file_type": "41"
+ },
+ "Nejtron-100M-Instruct-Q4_K_M.gguf": {
+  "total_elements": 105404160,
+  "tensors": 128,
+  "embd": 6291456,
+  "types": {
+   "0": 29,
+   "14": 13,
+   "12": 86
+  },
+  "arch": "llama",
+  "ctx": "512",
+  "layers": "14",
+  "emb_len": "768",
+  "heads": "12",
+  "ff": "2048",
+  "vocab": "present",
+  "bos_add": "False",
+  "file_type": "15"
+ },
+ "Nejtron-100M-Instruct-Q8_0.gguf": {
+  "total_elements": 105404160,
+  "tensors": 128,
+  "embd": 6291456,
+  "types": {
+   "0": 29,
+   "8": 99
+  },
+  "arch": "llama",
+  "ctx": "512",
+  "layers": "14",
+  "emb_len": "768",
+  "heads": "12",
+  "ff": "2048",
+  "vocab": "present",
+  "bos_add": "False",
+  "file_type": "7"
+ }
+}

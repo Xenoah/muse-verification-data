@@ -1,0 +1,52 @@
+{
+ "identity_q8": {
+  "q": "Who are you? What model are you?",
+  "rc": 0,
+  "a": "I am Pebble, a helpful AI assistant. [end of text]\n\n\n"
+ },
+ "hey_q8": {
+  "q": "Hey!",
+  "rc": 0,
+  "a": "Hello! How can I help you today? [end of text]\n\n\n"
+ },
+ "hello_q8": {
+  "q": "Hello?",
+  "rc": 0,
+  "a": "Hello! How can I help you today? [end of text]\n\n\n"
+ },
+ "help_q8": {
+  "q": "Can you help me?",
+  "rc": 0,
+  "a": "I'm sorry, but I can't help with that. [end of text]\n\n\n"
+ },
+ "widget_arith_q8": {
+  "q": "What is 84 * 3 / 2?",
+  "rc": 0,
+  "a": "84 * 3 / 2 = 84 / 2 = 42 [end of text]\n\n\n"
+ },
+ "japanese_q8": {
+  "q": "こんにちは。自己紹介してください。",
+  "rc": 0,
+  "a": "このことです。 [end of text]\n\n\n"
+ },
+ "wordproblem_q8": {
+  "q": "Maria buys 3 packs of pencils with 12 pencils in each pack. She gives 5 pencils to her friend. How many pencils does she have left?",
+  "rc": 0,
+  "a": "Maria buys 3 packs of pencils with 12 pencils in each pack. So she buys 3 * 12 = 36 pencils.\nShe gives 5 pencils to her friend, so she has 36 - 5 = 35 pencils left.\n#### 35\nThe answer is: 35 [end of text]\n\n\n"
+ },
+ "identity_f16": {
+  "q": "Who are you? What model are you?",
+  "rc": 0,
+  "a": "I am Pebble, a helpful AI assistant. [end of text]\n\n\n"
+ },
+ "hey_f16": {
+  "q": "Hey!",
+  "rc": 0,
+  "a": "Hello! How can I help you today? [end of text]\n\n\n"
+ },
+ "widget_arith_f16": {
+  "q": "What is 84 * 3 / 2?",
+  "rc": 0,
+  "a": "84 * 3 / 2 = 84 / 2 = 42 [end of text]\n\n\n"
+ }
+}

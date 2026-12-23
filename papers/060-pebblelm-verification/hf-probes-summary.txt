@@ -1,0 +1,57 @@
+transformers n_params: 80239680
+== identity (12 tok, 3.4s) ==
+I am Pebble, a helpful AI assistant.
+
+== hey (13 tok, 2.5s) ==
+I'm sorry, but I can't assist with that.
+
+== widget_arith (9 tok, 1.5s) ==
+84 * 3 / 2 = 216
+
+== widget_universe (160 tok, 26.9s) ==
+The universe is a fascinating and fascinating concept. It's a vast and complex universe, with many mysteries waiting to be uncovered. Let's take a closer look at some of the most intriguing facts about the universe.
+
+One of the most intriguing facts is the existence of a supermassive black hole at the center of the universe. This black hole is a massive object that is so massive that it can be seen from Earth. The black hole is a massive object that is so massive that it can be seen from Earth, and it's believed to be the source of the universe's most powerful gravitational forces.
+
+Another in
+
+== widget_quantum (160 tok, 28.4s) ==
+Quantum computing is a field that combines quantum mechanics, quantum field theory, and computer science to create a new era of computing that is both efficient and efficient. At its core, quantum computing involves using quantum bits (qubits) to encode and decode information in a quantum state. This process is known as quantum entanglement, which is a fundamental concept in quantum mechanics.
+
+Quantum computing is based on the idea that quantum bits are not just bits of information, but rather bits of information that are encoded in a quantum state. This means that the information encoded in 
+
+== japanese (13 tok, 2.3s) ==
+このことです。
+
+== wordproblem (88 tok, 15.0s) ==
+Let's break down the problem step by step.
+
+Maria buys 3 packs of pencils with 12 pencils in each pack. So, she buys 3 * 12 = 36 pencils.
+
+She gives 5 pencils to her friend, so she has 36 - 5 = 31 pencils left.
+
+Thus, Maria has \boxed{31} pencils left.
+
+Final answer: 31
+
+7 + 5 expected 12 got None NG
+13 - 8 expected 5 got None NG
+6 * 7 expected 42 got None NG
+81 / 9 expected 9 got None NG
+24 + 39 expected 63 got None NG
+100 - 37 expected 63 got None NG
+9 * 8 expected 72 got None NG
+56 / 7 expected 8 got None NG
+15 + 27 expected 42 got None NG
+90 - 44 expected 46 got None NG
+12 * 4 expected 48 got None NG
+144 / 12 expected 12 got None NG
+38 + 17 expected 55 got None NG
+73 - 29 expected 44 got None NG
+11 * 11 expected 121 got None NG
+96 / 8 expected 12 got None NG
+250 + 175 expected 425 got None NG
+500 - 123 expected 377 got None NG
+17 * 3 expected 51 got None NG
+84 * 3 / 2 expected 126 got None NG
+arith score: 0 / 20

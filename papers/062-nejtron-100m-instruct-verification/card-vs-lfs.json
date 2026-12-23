@@ -1,0 +1,272 @@
+[
+ {
+  "file": "Nejtron-100M-Instruct-F16.gguf",
+  "card_bpw": 16.0,
+  "card_size_mb": 211.1,
+  "actual_bytes": 211053056,
+  "mb": 211.05,
+  "mib": 201.28,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q8_0.gguf",
+  "card_bpw": 8.5,
+  "card_size_mb": 112.3,
+  "actual_bytes": 112257760,
+  "mb": 112.26,
+  "mib": 107.06,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q6_K.gguf",
+  "card_bpw": 6.6,
+  "card_size_mb": 86.7,
+  "actual_bytes": 86735584,
+  "mb": 86.74,
+  "mib": 82.72,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q5_K_M.gguf",
+  "card_bpw": 5.7,
+  "card_size_mb": 75.3,
+  "actual_bytes": 75298528,
+  "mb": 75.3,
+  "mib": 71.81,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q5_K_S.gguf",
+  "card_bpw": 5.6,
+  "card_size_mb": 73.6,
+  "actual_bytes": 73575136,
+  "mb": 73.58,
+  "mib": 70.17,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q5_1.gguf",
+  "card_bpw": 6.1,
+  "card_size_mb": 79.8,
+  "actual_bytes": 79768288,
+  "mb": 79.77,
+  "mib": 76.07,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q5_0.gguf",
+  "card_bpw": 5.6,
+  "card_size_mb": 73.7,
+  "actual_bytes": 73673440,
+  "mb": 73.67,
+  "mib": 70.26,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q4_K_M.gguf",
+  "card_bpw": 4.9,
+  "card_size_mb": 64.5,
+  "actual_bytes": 64534240,
+  "mb": 64.53,
+  "mib": 61.54,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q4_K_S.gguf",
+  "card_bpw": 4.7,
+  "card_size_mb": 61.7,
+  "actual_bytes": 61680352,
+  "mb": 61.68,
+  "mib": 58.82,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q4_1.gguf",
+  "card_bpw": 5.1,
+  "card_size_mb": 67.4,
+  "actual_bytes": 67381984,
+  "mb": 67.38,
+  "mib": 64.26,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q4_0.gguf",
+  "card_bpw": 4.7,
+  "card_size_mb": 61.3,
+  "actual_bytes": 61287136,
+  "mb": 61.29,
+  "mib": 58.45,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ4_NL.gguf",
+  "card_bpw": 4.6,
+  "card_size_mb": 61.2,
+  "actual_bytes": 61188832,
+  "mb": 61.19,
+  "mib": 58.35,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ4_XS.gguf",
+  "card_bpw": 4.4,
+  "card_size_mb": 58.1,
+  "actual_bytes": 58092256,
+  "mb": 58.09,
+  "mib": 55.4,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q3_K_L.gguf",
+  "card_bpw": 4.4,
+  "card_size_mb": 58.0,
+  "actual_bytes": 57963232,
+  "mb": 57.96,
+  "mib": 55.28,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q3_K_M.gguf",
+  "card_bpw": 4.0,
+  "card_size_mb": 53.3,
+  "actual_bytes": 53293792,
+  "mb": 53.29,
+  "mib": 50.82,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q3_K_S.gguf",
+  "card_bpw": 3.6,
+  "card_size_mb": 48.0,
+  "actual_bytes": 48028384,
+  "mb": 48.03,
+  "mib": 45.8,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ3_M.gguf",
+  "card_bpw": 3.8,
+  "card_size_mb": 50.4,
+  "actual_bytes": 50430688,
+  "mb": 50.43,
+  "mib": 48.09,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ3_S.gguf",
+  "card_bpw": 3.6,
+  "card_size_mb": 48.0,
+  "actual_bytes": 48028384,
+  "mb": 48.03,
+  "mib": 45.8,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ3_XS.gguf",
+  "card_bpw": 3.5,
+  "card_size_mb": 45.6,
+  "actual_bytes": 45632224,
+  "mb": 45.63,
+  "mib": 43.52,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ3_XXS.gguf",
+  "card_bpw": 3.2,
+  "card_size_mb": 41.9,
+  "actual_bytes": 41902816,
+  "mb": 41.9,
+  "mib": 39.96,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q2_K.gguf",
+  "card_bpw": 3.2,
+  "card_size_mb": 41.9,
+  "actual_bytes": 41878240,
+  "mb": 41.88,
+  "mib": 39.94,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q2_K_S.gguf",
+  "card_bpw": 2.9,
+  "card_size_mb": 38.3,
+  "actual_bytes": 38333152,
+  "mb": 38.33,
+  "mib": 36.56,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q2_0.gguf",
+  "card_bpw": 2.5,
+  "card_size_mb": 33.3,
+  "actual_bytes": 33319648,
+  "mb": 33.32,
+  "mib": 31.78,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ2_M.gguf",
+  "card_bpw": 2.9,
+  "card_size_mb": 38.3,
+  "actual_bytes": 38333152,
+  "mb": 38.33,
+  "mib": 36.56,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ2_S.gguf",
+  "card_bpw": 2.7,
+  "card_size_mb": 35.8,
+  "actual_bytes": 35801824,
+  "mb": 35.8,
+  "mib": 34.14,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ2_XS.gguf",
+  "card_bpw": 2.6,
+  "card_size_mb": 33.6,
+  "actual_bytes": 33642208,
+  "mb": 33.64,
+  "mib": 32.08,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ2_XXS.gguf",
+  "card_bpw": 2.3,
+  "card_size_mb": 30.9,
+  "actual_bytes": 30852832,
+  "mb": 30.85,
+  "mib": 29.42,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ1_M.gguf",
+  "card_bpw": 2.1,
+  "card_size_mb": 27.7,
+  "actual_bytes": 27688672,
+  "mb": 27.69,
+  "mib": 26.41,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-IQ1_S.gguf",
+  "card_bpw": 2.0,
+  "card_size_mb": 25.8,
+  "actual_bytes": 25790176,
+  "mb": 25.79,
+  "mib": 24.6,
+  "size_match_decimalMB": true
+ },
+ {
+  "file": "Nejtron-100M-Instruct-Q1_0.gguf",
+  "card_bpw": 1.5,
+  "card_size_mb": 19.4,
+  "actual_bytes": 19385056,
+  "mb": 19.39,
+  "mib": 18.49,
+  "size_match_decimalMB": true
+ }
+]

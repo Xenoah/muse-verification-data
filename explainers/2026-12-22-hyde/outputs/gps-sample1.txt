@@ -1,0 +1,3 @@
+A smartphone utilizes a combination of GPS satellites and triangulation to determine its precise location on Earth. GPS satellites orbit the Earth in a highly elliptical orbit with a period of about 12 hours, allowing them to broadcast their precise position, velocity, and time to the GPS receiver. The receiver on the smartphone uses the signals from multiple satellites to calculate its distance from each one, which is then used to triangulate its position on the Earth's surface.
+
+The process of triangulation involves comparing the time it takes for the signal from each satellite to reach the receiver with the actual time that has passed. This allows the receiver to calculate the distance from each satellite, and the signal from more satellites allows for

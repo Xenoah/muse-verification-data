@@ -1,0 +1,6 @@
+<|im_start|>user
+Write a short passage that answers the question. Write as if it were a paragraph from an encyclopedia article.
+
+Question: Why do iron nails left outside turn brown and flaky after a while?
+Passage:<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,48 @@
+== identity_q8 ==
+
+
+== hey_q8 ==
+
+
+== widget_arith_q8 ==
+
+
+== widget_universe_q8 ==
+
+
+== widget_quantum_q8 ==
+
+
+== japanese_q8 ==
+
+
+== wordproblem_q8 ==
+
+
+== identity_f16 ==
+
+
+== widget_arith_f16 ==
+
+
+7 + 5 expected 12 got None NG
+13 - 8 expected 5 got None NG
+6 * 7 expected 42 got None NG
+81 / 9 expected 9 got None NG
+24 + 39 expected 63 got None NG
+100 - 37 expected 63 got None NG
+9 * 8 expected 72 got None NG
+56 / 7 expected 8 got None NG
+15 + 27 expected 42 got None NG
+90 - 44 expected 46 got None NG
+12 * 4 expected 48 got None NG
+144 / 12 expected 12 got None NG
+38 + 17 expected 55 got None NG
+73 - 29 expected 44 got None NG
+11 * 11 expected 121 got None NG
+96 / 8 expected 12 got None NG
+250 + 175 expected 425 got None NG
+500 - 123 expected 377 got None NG
+17 * 3 expected 51 got None NG
+84 * 3 / 2 expected 126 got None NG
+arith score: 0 / 20

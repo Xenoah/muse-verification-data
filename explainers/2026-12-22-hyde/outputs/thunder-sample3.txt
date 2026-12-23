@@ -1,0 +1,3 @@
+The phenomenon of seeing a flash of light before hearing the rumble of thunder during a storm is primarily due to the difference in speed between light and sound. Light travels at approximately 300,000 kilometers per second, while sound travels at about 343 meters per second in air. This means that a flash of light can occur before the sound of thunder, even though the light travels much faster than the sound.
+
+The reason for this delay is that the eye of the observer must receive the light from the lightning flash, which can take 1/10,000th of a second, before it can hear the sound of the thunder. In contrast, the

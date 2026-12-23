@@ -1,0 +1,9 @@
+Let's break down the problem step by step.
+
+Maria buys 3 packs of pencils with 12 pencils in each pack. So, she buys 3 * 12 = 36 pencils.
+
+She gives 5 pencils to her friend, so she has 36 - 5 = 31 pencils left.
+
+Thus, Maria has \boxed{31} pencils left.
+
+Final answer: 31
