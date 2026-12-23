@@ -1,0 +1,37 @@
+OK  EER 0.315 vs draft 0.315
+OK  AUC 0.77254 vs draft 0.77254
+OK  detect count 26 vs draft 26
+OK  FPR count 0 vs draft 0
+OK  rec 0.15 0.1625 vs draft 0.1625
+OK  rec 0.2 0.1425 vs draft 0.1425
+OK  rec 0.25 0.1175 vs draft 0.1175
+OK  cal rec 0.2125 vs draft 0.2125
+OK  cal fpr 0.02 vs draft 0.02
+OK  fp32_head1 EER 0.44 vs draft 0.44
+OK  fp32_head1 AUC 0.58147 vs draft 0.58147
+OK  fp32_head2 EER 0.39 vs draft 0.39
+OK  fp32_head2 AUC 0.65594 vs draft 0.65594
+OK  fp32_tail4 EER 0.2675 vs draft 0.2675
+OK  fp32_tail4 AUC 0.82449 vs draft 0.82449
+OK  mulaw_8k EER 0.25 vs draft 0.25
+OK  mulaw_8k AUC 0.7987 vs draft 0.7987
+OK  mulaw_8k rec 0.18 vs draft 0.18
+OK  mulaw_8k fpr 0.0 vs draft 0
+OK  opus_12k EER 0.39 vs draft 0.39
+OK  opus_12k AUC 0.6321 vs draft 0.6321
+OK  opus_12k rec 0.07 vs draft 0.07
+OK  opus_12k fpr 0.03 vs draft 0.03
+OK  mp3_32k EER 0.42 vs draft 0.42
+OK  mp3_32k AUC 0.6159 vs draft 0.6159
+OK  mp3_32k rec 0.07 vs draft 0.07
+OK  mp3_32k fpr 0.02 vs draft 0.02
+OK  parity flips 4 vs draft 4
+OK  maxDp 0.12206637059122372 vs draft 0.12206637
+OK  ratio 34.67794619068855 vs draft 34.68
+splice 0.25 0
+splice 0.5 1
+splice 0.75 2
+edges {'silence': 0.822, 'white_noise': 0.252, 'sine220': 0.953, 'sine1000': 0.993, 'dc': 0.822, 'clicks': 0.933}
+transformer share 0.5984015854551343 int8 speed gain 0.12452204945195 official 0.11830876648564781 realtime 14.558159848595139 int8/fp16 size 0.06717005879083326
+all checks True 30
+chars 8374 title chars 79

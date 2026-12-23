@@ -1,0 +1,25 @@
+subset clean {'n': 200, 'eer': 0.31, 'auc': 0.7782, 'acc050': 0.545, 'real_fpr050': 0.0, 'fake_rec050': 0.09, 'tpr_at_5fpr': 0.31, 'tpr_at_1fpr': 0.15, 'p_fake_real_med': 0.0023, 'p_fake_fake_med': 0.0139}
+mulaw_8k metrics {'n': 200, 'eer': 0.25, 'auc': 0.7987, 'acc050': 0.59, 'real_fpr050': 0.0, 'fake_rec050': 0.18, 'tpr_at_5fpr': 0.31, 'tpr_at_1fpr': 0.19, 'p_fake_real_med': 0.0057, 'p_fake_fake_med': 0.0769} score shift med real/fake 0.0024 0.0499 argmax flips vs clean 9
+opus_12k metrics {'n': 200, 'eer': 0.39, 'auc': 0.6321, 'acc050': 0.52, 'real_fpr050': 0.03, 'fake_rec050': 0.07, 'tpr_at_5fpr': 0.13, 'tpr_at_1fpr': 0.06, 'p_fake_real_med': 0.004, 'p_fake_fake_med': 0.0116} score shift med real/fake 0.0003 -0.0014 argmax flips vs clean 7
+mp3_32k metrics {'n': 200, 'eer': 0.42, 'auc': 0.6159, 'acc050': 0.525, 'real_fpr050': 0.02, 'fake_rec050': 0.07, 'tpr_at_5fpr': 0.15, 'tpr_at_1fpr': 0.06, 'p_fake_real_med': 0.0045, 'p_fake_fake_med': 0.0128} score shift med real/fake 0.0014 -0.0006 argmax flips vs clean 6
+fp32_head1 corr logitdiff with head4 0.448 alarm overlap fake 10 q fake alarms 46
+fp32_head2 corr logitdiff with head4 0.762 alarm overlap fake 9 q fake alarms 18
+fp32_tail4 corr logitdiff with head4 0.824 alarm overlap fake 14 q fake alarms 29
+real audio {'rms_med': 0.1078, 'peak_med': 0.92, 'rms_0_05': 0.0419, 'rms_05_1': 0.1537, 'rms_3_4': 0.0959, 'init_low_med': 0.228, 'tail_low_med': 0.007, 'dur_med': 6.0}
+fake audio {'rms_med': 0.1079, 'peak_med': 0.92, 'rms_0_05': 0.0897, 'rms_05_1': 0.1523, 'rms_3_4': 0.0978, 'init_low_med': 0.31, 'tail_low_med': 0.56, 'dur_med': 5.825}
+>=4s 613 real/fake 295 318 head {'n': 613, 'eer': 0.29852, 'auc': 0.78207, 'acc050': 0.5171, 'real_fpr050': 0.0, 'fake_rec050': 0.0692, 'tpr_at_5fpr': 0.3176, 'tpr_at_1fpr': 0.1698, 'p_fake_real_med': 0.0021, 'p_fake_fake_med': 0.0109} tail {'n': 613, 'eer': 0.24141, 'auc': 0.84821, 'acc050': 0.5204, 'real_fpr050': 0.0034, 'fake_rec050': 0.0786, 'tpr_at_5fpr': 0.3648, 'tpr_at_1fpr': 0.1887, 'p_fake_real_med': 0.0017, 'p_fake_fake_med': 0.0132}
+<4s 187 real/fake 105 82 head {'n': 187, 'eer': 0.31568, 'auc': 0.75749, 'acc050': 0.5829, 'real_fpr050': 0.0, 'fake_rec050': 0.0488, 'tpr_at_5fpr': 0.2927, 'tpr_at_1fpr': 0.1951, 'p_fake_real_med': 0.0029, 'p_fake_fake_med': 0.0204} tail {'n': 187, 'eer': 0.31568, 'auc': 0.75749, 'acc050': 0.5829, 'real_fpr050': 0.0, 'fake_rec050': 0.0488, 'tpr_at_5fpr': 0.2927, 'tpr_at_1fpr': 0.1951, 'p_fake_real_med': 0.0029, 'p_fake_fake_med': 0.0204}
+T 1 ECE15 0.4468 Brier fake 0.4289 NLL 2.0513 mean p 0.0532 prevalence 0.5
+T 1.9555 ECE15 0.3876 Brier fake 0.3669 NLL 1.1428 mean p 0.1124 prevalence 0.5
+Youden J/threshold (0.395, 0.003456110755428461) FPR/TPR 0.355 0.75
+empirical FPR target 0.01 thr 0.174565 actual FPR 0.01 TPR 0.155
+empirical FPR target 0.05 thr 0.041252 actual FPR 0.05 TPR 0.2925
+empirical FPR target 0.1 thr 0.017194 actual FPR 0.1 TPR 0.4475
+empirical FPR target 0.2 thr 0.00764 actual FPR 0.2 TPR 0.575
+gain0.01 max logit diff 0.0007238388061523438
+gain10.0 max logit diff 1.1920928955078125e-06
+splice source p med real/fake 0.0022706084496998454 0.013896740692875572 fake alarm 0.09
+unnorm 4.0 int8 maxDp 0.05493592148846271
+unnorm 4.0 fp16 maxDp 0.0010235325019037345
+unnorm 1.0 int8 maxDp 0.054557898602986765
+unnorm 1.0 fp16 maxDp 0.0021848994906751296

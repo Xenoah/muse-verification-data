@@ -1,0 +1,22 @@
+id: string
+audio: struct<bytes: binary, path: string>
+  child 0, bytes: binary
+  child 1, path: string
+label: int64
+label_text: string
+generator: string
+codec: string
+language: string
+duration_s: float
+source_license: string
+rows 800
+Counter({(1, 'real', 'human_librispeech_val', 'clean', 'en'): 400, (0, 'fake', 'kokoro_82m', 'clean', 'en'): 400})
+first keys {'id': ('str', 'ood_kokoro_test_00000'), 'label': ('int', '1'), 'label_text': ('str', 'real'), 'generator': ('str', 'human_librispeech_val'), 'codec': ('str', 'clean'), 'language': ('str', 'en'), 'duration_s': ('float', '6.0'), 'source_license': ('str', 'cc-by-4.0')}
+audio keys dict_keys(['bytes', 'path'])
+{'bytes': 101734, 'path': 'real_lv_01018.flac'}
+label 0 n 400 dur min/med/max 2.5 5.829999923706055 7.0 mean 5.556
+label 1 n 400 dur min/med/max 1.5299999713897705 6.0 6.0 mean 4.928
+wrote flacs 800
+decoded samples min/med/max 24560 94400 112000
+label 0 sec min/med/max 2.5 5.83 7.0 clips>=4s 318 clips<0.5s 0
+label 1 sec min/med/max 1.54 6.0 6.0 clips>=4s 295 clips<0.5s 0

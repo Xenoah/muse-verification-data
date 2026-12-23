@@ -1,0 +1,30 @@
+cee7b3862a3879c1dae39bd2ac89c676408030b7766ed5c9ea646e7ac1b1a8b0  model/model.safetensors
+8dc8a1d2c33e9d25a56599d35edc58fd0791e617cc43f1ba3d4c047dd672d022  model/onnx/model.onnx
+e4b12bea7fea0344463e83f06911dc6e03b891594bdb8f9489d997c158cf16c5  model/onnx/model_fp16.onnx
+061edaa562809980ca2cf0034ad05e77378a14512f58d5efcfb64d5ff19eebdd  model/onnx/model_quantized.onnx
+b8e944a1642d858118490610c81dacf90414c5a1af448482db9b300a000777e5  data/ood_kokoro_test-00000.parquet
+Tamarillo/voice-deepfake-guard-tiny-en 89ccf49695041b38b047583c80d86725a925a6a1
+  .gitattributes 1519 None
+  README.md 21790 None
+  assets/pareto.svg 10713 None
+  calibration.json 216 None
+  config.json 1531 None
+  model.safetensors 94763588 cee7b3862a3879c1dae39bd2ac89c676408030b7766ed5c9ea646e7ac1b1a8b0
+  onnx/model.onnx 94826599 8dc8a1d2c33e9d25a56599d35edc58fd0791e617cc43f1ba3d4c047dd672d022
+  onnx/model_fp16.onnx 47447703 e4b12bea7fea0344463e83f06911dc6e03b891594bdb8f9489d997c158cf16c5
+  onnx/model_quantized.onnx 50634768 061edaa562809980ca2cf0034ad05e77378a14512f58d5efcfb64d5ff19eebdd
+  onnx_bench.json 1852 None
+  preprocessor_config.json 214 None
+  scripts/build_audio_cache_v2.py 31597 None
+  scripts/eval_audio_v2.py 9410 None
+  scripts/export_audio_onnx_v2.py 10027 None
+  scripts/train_audio_v3_effort.py 33416 None
+  train_summary.json 2878 None
+Tamarillo/voice-deepfake-codecs-2026 8b12500e1ce155e411acdfb9dbebaed5ec1ac5f0
+  .gitattributes 2504 None
+  README.md 4930 None
+  data/ood_kokoro_test-00000.parquet 78283545 b8e944a1642d858118490610c81dacf90414c5a1af448482db9b300a000777e5
+  data/train-00000.parquet 108334818 d7cb65ad53cefc963d3801b1bb7e20778979528ec00ddb0ac64fb567c0b38208
+  data/train-00001.parquet 108493009 c6c9aedd0d70dbea350b630e41535e8c5d28482b7f880df0b3633968a438e618
+  data/train-00002.parquet 113409889 529d8eb6ba3fe2fb0e6c74ce9f29d80b1f413f61bf3a4636e0404b49000eadda
+  data/train-00003.parquet 15685149 3e805c626ccc388443e6323f7e834963e797c7096f2132e384146b0637e1215b

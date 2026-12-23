@@ -1,0 +1,6 @@
+model.onnx 4.0s n=32 11.71s (365.9 ms/clip) argmax 1.0000 maxDp 0.000006 meanDp 0.000001 maxDlogit 0.00002
+model.onnx 1.0s n=32 3.41s (106.5 ms/clip) argmax 1.0000 maxDp 0.000002 meanDp 0.000000 maxDlogit 0.00001
+model_fp16.onnx 4.0s n=32 12.31s (384.6 ms/clip) argmax 1.0000 maxDp 0.002009 meanDp 0.000119 maxDlogit 0.00553
+model_fp16.onnx 1.0s n=32 3.91s (122.1 ms/clip) argmax 1.0000 maxDp 0.000929 meanDp 0.000156 maxDlogit 0.00610
+model_quantized.onnx 4.0s n=32 10.00s (312.6 ms/clip) argmax 1.0000 maxDp 0.088221 meanDp 0.006808 maxDlogit 0.18774
+model_quantized.onnx 1.0s n=32 2.61s (81.5 ms/clip) argmax 1.0000 maxDp 0.044485 meanDp 0.008818 maxDlogit 0.18493

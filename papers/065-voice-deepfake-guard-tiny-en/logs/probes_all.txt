@@ -1,0 +1,12 @@
+fp32_head1 {'n': 800, 'eer': 0.44, 'auc': 0.58147, 'acc050': 0.5238, 'real_fpr050': 0.0675, 'fake_rec050': 0.115, 'tpr_at_5fpr': 0.0775, 'tpr_at_1fpr': 0.03, 'p_fake_real_med': 0.0291, 'p_fake_fake_med': 0.0492} 89.4
+fp32_head2 {'n': 800, 'eer': 0.39, 'auc': 0.65594, 'acc050': 0.5188, 'real_fpr050': 0.0075, 'fake_rec050': 0.045, 'tpr_at_5fpr': 0.1825, 'tpr_at_1fpr': 0.0575, 'p_fake_real_med': 0.005, 'p_fake_fake_med': 0.0123} 154.6
+fp32_tail4 {'n': 800, 'eer': 0.2675, 'auc': 0.82449, 'acc050': 0.535, 'real_fpr050': 0.0025, 'fake_rec050': 0.0725, 'tpr_at_5fpr': 0.34, 'tpr_at_1fpr': 0.1725, 'p_fake_real_med': 0.002, 'p_fake_fake_med': 0.014} 274.4
+mulaw_8k {'n': 200, 'eer': 0.25, 'auc': 0.7987, 'acc050': 0.59, 'real_fpr050': 0.0, 'fake_rec050': 0.18, 'tpr_at_5fpr': 0.31, 'tpr_at_1fpr': 0.19, 'p_fake_real_med': 0.0057, 'p_fake_fake_med': 0.0769} 109.5
+opus_12k {'n': 200, 'eer': 0.39, 'auc': 0.6321, 'acc050': 0.52, 'real_fpr050': 0.03, 'fake_rec050': 0.07, 'tpr_at_5fpr': 0.13, 'tpr_at_1fpr': 0.06, 'p_fake_real_med': 0.004, 'p_fake_fake_med': 0.0116} 147.2
+mp3_32k {'n': 200, 'eer': 0.42, 'auc': 0.6159, 'acc050': 0.525, 'real_fpr050': 0.02, 'fake_rec050': 0.07, 'tpr_at_5fpr': 0.15, 'tpr_at_1fpr': 0.06, 'p_fake_real_med': 0.0045, 'p_fake_fake_med': 0.0128} 104.2
+splice fake frac 0.25 p med 0.0037 alarm .5 0.0 alarm .2296raw 0.01 p q25/75 [0.0022, 0.0089]
+splice fake frac 0.5 p med 0.0055 alarm .5 0.01 alarm .2296raw 0.03 p q25/75 [0.003, 0.0116]
+splice fake frac 0.75 p med 0.0074 alarm .5 0.02 alarm .2296raw 0.04 p q25/75 [0.003, 0.0233]
+edges p_fake {'silence': 0.822224, 'white_noise': 0.251784, 'sine220': 0.953223, 'sine1000': 0.993479, 'dc': 0.822224, 'clicks': 0.933147}
+gain 0.01 done
+gain 10.0 done

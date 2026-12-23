@@ -1,0 +1,5 @@
+loadavg start (3.91064453125, 3.419921875, 3.20947265625)
+model.onnx 1thread 1.0 p50 78.46 p95 83.59 minmax 77.39 86.76
+model.onnx 1thread 4.0 p50 304.93 p95 322.88 minmax 301.51 329.4
+model_fp16.onnx 1thread 1.0 p50 81.09 p95 83.39 minmax 80.34 84.34
+model_fp16.onnx 1thread 4.0 p50 318.41 p95 324.19 minmax 311.8 332.63

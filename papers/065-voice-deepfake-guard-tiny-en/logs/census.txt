@@ -1,0 +1,52 @@
+file bytes 94763588 header 6184 meta {'format': 'pt'}
+tensors 54 elements 23689349 dtypes {'F32': 23689349}
+8+hdr+4*tot = 94763588
+classifier                                             514  0.00%
+hubert.encoder                                     4721024 19.93%
+hubert.encoder.layers.0                            7087872 29.92%
+hubert.encoder.layers.1                            7087872 29.92%
+hubert.feature_extractor                           4200448 17.73%
+hubert.feature_projection                           393984  1.66%
+hubert.masked_spec_embed                               768  0.00%
+layer_weights                                            3  0.00%
+projector                                           196864  0.83%
+
+classifier.bias [2] F32
+classifier.weight [2, 256] F32
+hubert.encoder.layer_norm.bias [768] F32
+hubert.encoder.layer_norm.weight [768] F32
+hubert.encoder.layers.0.attention.k_proj.bias [768] F32
+hubert.encoder.layers.0.attention.k_proj.weight [768, 768] F32
+hubert.encoder.layers.0.attention.out_proj.bias [768] F32
+hubert.encoder.layers.0.attention.out_proj.weight [768, 768] F32
+hubert.encoder.layers.0.attention.q_proj.bias [768] F32
+hubert.encoder.layers.0.attention.q_proj.weight [768, 768] F32
+hubert.encoder.layers.0.attention.v_proj.bias [768] F32
+hubert.encoder.layers.0.attention.v_proj.weight [768, 768] F32
+hubert.encoder.layers.0.feed_forward.intermediate_dense.bias [3072] F32
+hubert.encoder.layers.0.feed_forward.intermediate_dense.weight [3072, 768] F32
+hubert.encoder.layers.0.feed_forward.output_dense.bias [768] F32
+hubert.encoder.layers.0.feed_forward.output_dense.weight [768, 3072] F32
+hubert.encoder.layers.0.final_layer_norm.bias [768] F32
+hubert.encoder.layers.0.final_layer_norm.weight [768] F32
+hubert.encoder.layers.0.layer_norm.bias [768] F32
+hubert.encoder.layers.0.layer_norm.weight [768] F32
+hubert.encoder.pos_conv_embed.conv.bias [768] F32
+hubert.encoder.pos_conv_embed.conv.parametrizations.weight.original0 [1, 1, 128] F32
+hubert.encoder.pos_conv_embed.conv.parametrizations.weight.original1 [768, 48, 128] F32
+hubert.feature_extractor.conv_layers.0.conv.weight [512, 1, 10] F32
+hubert.feature_extractor.conv_layers.0.layer_norm.bias [512] F32
+hubert.feature_extractor.conv_layers.0.layer_norm.weight [512] F32
+hubert.feature_extractor.conv_layers.1.conv.weight [512, 512, 3] F32
+hubert.feature_extractor.conv_layers.2.conv.weight [512, 512, 3] F32
+hubert.feature_extractor.conv_layers.3.conv.weight [512, 512, 3] F32
+hubert.feature_extractor.conv_layers.4.conv.weight [512, 512, 3] F32
+hubert.feature_extractor.conv_layers.5.conv.weight [512, 512, 2] F32
+hubert.feature_extractor.conv_layers.6.conv.weight [512, 512, 2] F32
+hubert.feature_projection.projection.bias [768] F32
+hubert.feature_projection.projection.weight [768, 512] F32
+hubert.masked_spec_embed [768] F32
+layer_weights [3] F32
+projector.bias [256] F32
+projector.weight [256, 768] F32
+conv weights theory 4199424

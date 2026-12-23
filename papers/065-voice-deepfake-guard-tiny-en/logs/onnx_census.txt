@@ -1,0 +1,12 @@
+model.onnx 94826599 bytes = 94.8266 MB(decimal) 90.43 MiB
+ inputs [('input_values', 'tensor(float)', ['batch_size', 'sequence_length'])] outputs [('logits', 'tensor(float)', ['batch_size', 2])]
+ providers ['CPUExecutionProvider'] meta {} pytorch main_graph
+model_fp16.onnx 47447703 bytes = 47.4477 MB(decimal) 45.25 MiB
+ inputs [('input_values', 'tensor(float)', ['batch_size', 'sequence_length'])] outputs [('logits', 'tensor(float)', ['batch_size', 2])]
+ providers ['CPUExecutionProvider'] meta {} pytorch main_graph
+model_quantized.onnx 50634768 bytes = 50.6348 MB(decimal) 48.29 MiB
+ inputs [('input_values', 'tensor(float)', ['batch_size', 'sequence_length'])] outputs [('logits', 'tensor(float)', ['batch_size', 2])]
+ providers ['CPUExecutionProvider'] meta {'onnx.infer': 'onnxruntime.quant'} onnx.quantize main_graph
+model.onnx op-type string hits {'MatMul': 18, 'Conv': 8, 'Gemm': 1, 'LayerNormalization': 5, 'Erf': 10, 'Softmax': 2, 'Transpose': 13, 'Gather': 4, 'InstanceNormalization': 1, 'ReduceMean': 1, 'Pow': 0}
+model_fp16.onnx op-type string hits {'MatMul': 18, 'Conv': 8, 'Gemm': 1, 'Cast': 106, 'LayerNormalization': 5, 'Erf': 10, 'Softmax': 0, 'Transpose': 13, 'Gather': 4, 'InstanceNormalization': 1, 'ReduceMean': 1}
+model_quantized.onnx op-type string hits {'MatMul': 4, 'DynamicQuantizeLinear': 11, 'MatMulInteger': 15, 'QuantizeLinear': 0, 'Conv': 8, 'Gemm': 0, 'Cast': 15, 'LayerNormalization': 5, 'Erf': 10, 'Softmax': 2, 'Transpose': 13, 'Gather': 4, 'InstanceNormalization': 1, 'ReduceMean': 1}

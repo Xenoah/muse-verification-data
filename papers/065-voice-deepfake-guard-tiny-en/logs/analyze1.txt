@@ -1,0 +1,23 @@
+fp32_head4 {'n': 800, 'eer': 0.315, 'auc': 0.77254, 'acc050': 0.5325, 'real_fpr050': 0.0, 'fake_rec050': 0.065, 'tpr_at_5fpr': 0.3075, 'tpr_at_1fpr': 0.155, 'p_fake_real_med': 0.0023, 'p_fake_fake_med': 0.012}
+ th 0.5 realFPR 0.0 fakeRec 0.065 acc 0.5325
+ th 0.2296 realFPR 0.005 fakeRec 0.125 acc 0.56
+ th 0.6038 realFPR 0.0 fakeRec 0.055 acc 0.5275
+ th 0.15 realFPR 0.0125 fakeRec 0.1625 acc 0.575
+ th 0.2 realFPR 0.005 fakeRec 0.1425 acc 0.5687
+ th 0.25 realFPR 0.005 fakeRec 0.1175 acc 0.5563
+ calibrated th .2296/.6038 [(0.02, 0.2125), (0.0, 0.0375)]
+int8_head4 {'n': 800, 'eer': 0.3075, 'auc': 0.7771, 'acc050': 0.5375, 'real_fpr050': 0.0, 'fake_rec050': 0.075, 'tpr_at_5fpr': 0.3275, 'tpr_at_1fpr': 0.165, 'p_fake_real_med': 0.0022, 'p_fake_fake_med': 0.0132}
+ th 0.5 realFPR 0.0 fakeRec 0.075 acc 0.5375
+ th 0.2296 realFPR 0.0025 fakeRec 0.1325 acc 0.565
+ th 0.6038 realFPR 0.0 fakeRec 0.0575 acc 0.5288
+ th 0.15 realFPR 0.0125 fakeRec 0.165 acc 0.5763
+ th 0.2 realFPR 0.0075 fakeRec 0.15 acc 0.5713
+ th 0.25 realFPR 0.0025 fakeRec 0.125 acc 0.5613
+ calibrated th .2296/.6038 [(0.025, 0.2225), (0.0, 0.045)]
+PARITY full800 argmax 0.995 flips 4 maxDp 0.12206637059122372 meanDp 0.0037657343673765465 median clip maxDp 0.0002445560128325902 p95 0.020654518991789998 maxDlogit 0.25370436161756516
+flip idx/labels/fp32p/int8p [(566, 1, 0.4287, 0.521), (683, 1, 0.4764, 0.506), (759, 1, 0.4928, 0.5135), (790, 1, 0.4958, 0.511)]
+ dp label fake= 0 max 0.06887888274182874 meanclip 0.0012437927345897235
+ dp label fake= 1 max 0.12206637059122372 meanclip 0.006287676000163453
+real p_fake quantiles [0.0003, 0.0007, 0.0013, 0.0023, 0.0056, 0.0384, 0.4101] confident wrong/right counts p<.05 384 p>.95 0
+fake p_fake quantiles [0.0008, 0.0014, 0.0034, 0.012, 0.0624, 0.6111, 0.9694] confident wrong/right counts p<.05 290 p>.95 3
+bootstrap EER 95CI [0.28371875 0.315      0.35      ] AUC [0.73898469 0.77345625 0.80223828]

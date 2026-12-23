@@ -1,0 +1,4 @@
+norm check max abs diff 0.0 len 64000 64000 mask sum 64000
+torch bs1 4.0s 32 clips 14.5s
+torch bs1 1.0s 32 clips 4.3s
+done

@@ -1,0 +1,3 @@
+model.onnx head 4.0s n=800 283.6s
+model_quantized.onnx head 4.0s n=800 256.5s
+keys ['fp32_head4', 'int8_head4']
