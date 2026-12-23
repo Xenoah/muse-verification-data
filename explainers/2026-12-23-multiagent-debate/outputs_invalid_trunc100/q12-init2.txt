@@ -1,0 +1,8 @@
+First, we perform the multiplication operations:
+\[ 31 \times 16 = 496 \]
+\[ 17 \times 23 = 391 \]
+
+Next, we perform the addition and subtraction from left to right:
+\[ 54 + 496 + 48 - 391 = 54 + 496 + 48 - 391 \]
+
+\[ 54 + 496

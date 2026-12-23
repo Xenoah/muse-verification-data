@@ -1,0 +1,7 @@
+First, multiply 26 by 15: 26 * 15 = 390.
+Then, multiply 12 by 34: 12 * 34 = 408.
+Now add 48: 48 + 390 = 438.
+Next, add 71: 438 + 71 = 509.
+Finally, subtract 408: 509 - 408 = 101.
+
+Answer: 101

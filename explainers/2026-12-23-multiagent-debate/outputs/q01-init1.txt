@@ -1,0 +1,6 @@
+First, multiply: 13*26 = 338 and 22*14 = 308.
+Then, add: 47 + 338 = 385.
+Next, add: 58.
+Finally, subtract: 385 + 58 - 308 = 135.
+
+Answer: 135

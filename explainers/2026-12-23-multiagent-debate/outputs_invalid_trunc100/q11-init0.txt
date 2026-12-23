@@ -1,0 +1,5 @@
+To solve the expression 67 + 18*24 + 29 - 33*11, we need to follow the order of operations, commonly abbreviated as PEMDAS (Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right)).
+
+1. First, we perform the multiplication:
+   18 * 24 = 432
+   33 * 11

@@ -1,0 +1,6 @@
+To solve the expression \( 95 + 14 \times 29 + 33 - 21 \times 17 \) step by step, we'll follow the order of operations:
+
+1. **Multiplication and Division**: 
+   - First, we perform any multiplication and division from left to right.
+   - \( 14 \times 29 = 406 \)
+   - \( 21 \times 17 = 3

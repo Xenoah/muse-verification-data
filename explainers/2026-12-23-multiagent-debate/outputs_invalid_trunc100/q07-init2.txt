@@ -1,0 +1,8 @@
+To solve the expression 63 + 22*18 + 41 - 35*13, we follow the order of operations (PEMDAS/BODMAS):
+
+1. First: Perform the multiplications.
+   - 22 * 18 = 396
+   - 35 * 13 = 455
+
+2. Then: Add and subtract from left to right.
+   - Start with: 63 +

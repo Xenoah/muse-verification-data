@@ -1,0 +1,8 @@
+To solve the expression \(42 + 23 \times 19 + 64 - 15 \times 26\), we need to follow the order of operations, which is typically abbreviated as PEMDAS (Parentheses, Exponents, Multiplication and Division, Addition and Subtraction).
+
+Let's break it down step by step:
+
+1. **Multiplication**:
+   \[
+   23 \times 19 = 437
+  

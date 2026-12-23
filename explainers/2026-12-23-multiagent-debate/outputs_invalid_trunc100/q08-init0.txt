@@ -1,0 +1,10 @@
+29 + 37 * 12 + 86 - 14 * 25
+First, we need to perform the multiplication:
+37 * 12 = 444
+14 * 25 = 350
+
+Now we can rewrite the expression with the multiplication results:
+29 + 444 + 86 - 350
+
+Next, we perform the addition and subtraction from left to right:
+29 +

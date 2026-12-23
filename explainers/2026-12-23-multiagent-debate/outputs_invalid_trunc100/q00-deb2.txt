@@ -1,0 +1,9 @@
+Agent 1 and Agent 2 have already provided the solution to the problem. Let's summarize their calculations:
+
+1. **Multiplication**:
+   - First, we perform the multiplications:
+     - \(15 \times 21 = 315\)
+     - \(18 \times 11 = 218\)
+
+2. **Substitute the results back into the expression**:
+   - Original expression: \( 12 + 15 \

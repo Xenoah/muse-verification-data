@@ -1,0 +1,15 @@
+Let's solve the expression step by step:
+
+1. Follow the order of operations (PEMDAS):
+   - Parentheses
+   - Exponents
+   - Multiplication
+   - Division
+   - Addition
+   - Subtraction
+
+2. First, we perform the multiplication:
+   - 14 * 29 = 366
+   - 21 * 17 = 357
+
+3. Now we substitute these results back into the expression:

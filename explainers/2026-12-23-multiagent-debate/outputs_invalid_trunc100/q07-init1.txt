@@ -1,0 +1,11 @@
+To solve the expression 63 + 22*18 + 41 - 35*13, we need to follow the order of operations, which is:
+
+1. Parentheses
+2. Exponents (i.e., powers and square roots, etc.)
+3. Multiplication and division (left-to-right)
+4. Addition and subtraction (left-to-right)
+
+Let's break down the problem step by step:
+
+1. **Multiplication**:
+   - First,

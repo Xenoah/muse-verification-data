@@ -1,0 +1,9 @@
+To solve the expression \(67 + 18 \times 24 + 29 - 33 \times 11\), we need to follow the order of operations:
+
+1. **Multiplication**:
+   - \(18 \times 24 = 432\)
+   - \(33 \times 11 = 363\)
+
+2. Substitute the results back into the expression:
+   \[
+   67 + 

@@ -1,0 +1,11 @@
+To solve this problem, we need to follow the order of operations (PEMDAS/BODMAS):
+
+1. **Parentheses/Brackets**
+2. **Exponents/Orders**
+3. **Multiplication and Division (from left to right)**
+4. **Addition and Subtraction (from left to right)**
+
+Let's break it down step by step:
+
+1. **Multiplication first**:
+   - \(19 \times 12 = 228\

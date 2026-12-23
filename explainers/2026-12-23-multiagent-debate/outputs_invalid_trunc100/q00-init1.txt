@@ -1,0 +1,8 @@
+To solve the expression \( 12 + 15 \times 21 + 34 - 18 \times 11 \), we need to follow the order of operations (PEMDAS/BODMAS):
+
+1. **Multiplication and Division**: Perform calculations involving multiplication and division from left to right.
+2. **Addition and Subtraction**: Perform calculations involving addition and subtraction from left to right.
+
+Let's break it down step by step:
+
+1. **First

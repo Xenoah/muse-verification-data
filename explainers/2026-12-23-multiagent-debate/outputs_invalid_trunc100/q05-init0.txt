@@ -1,0 +1,5 @@
+To solve the expression 38 + 29*14 + 65 - 19*21, we will follow the order of operations, which is often remembered by the acronym PEMDAS: Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right).
+
+Step 1: Perform the multiplication operations.
+29 * 14 = 406
+19 * 21 = 

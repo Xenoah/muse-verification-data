@@ -1,0 +1,11 @@
+To solve the expression \( 76 + 12 \times 27 + 59 - 28 \times 19 \), we need to follow the order of operations, which includes:
+
+1. Parentheses
+2. Exponents
+3. Multiplication and Division (from left to right)
+4. Addition and Subtraction (from left to right)
+
+Let's go step by step:
+
+1. **Multiplication:**
+   - \( 12 \times

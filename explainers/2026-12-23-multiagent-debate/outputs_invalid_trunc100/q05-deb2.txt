@@ -1,0 +1,10 @@
+Sure, let's go through the steps:
+
+1. First, we perform the multiplication:
+   - \( 29 \times 14 = 406 \)
+   - \( 19 \times 21 = 399 \)
+
+2. Now, we substitute these values back into the original expression:
+   - \( 38 + 406 + 65 - 399 \)
+
+3. We then perform the addition and subtraction from

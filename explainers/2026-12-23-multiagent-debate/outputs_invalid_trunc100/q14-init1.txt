@@ -1,0 +1,11 @@
+First, we perform the multiplication operations:
+23*19 = 437
+15*26 = 390
+
+Next, we perform the addition and subtraction:
+42 + 437 + 64 - 390
+
+Now, we add and subtract from left to right:
+42 + 437 = 479
+479 + 64 = 543
+543 - 39

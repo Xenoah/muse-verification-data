@@ -1,0 +1,7 @@
+To solve the expression \(56 + 24 \times 17 + 39 - 13 \times 28\), we need to follow the order of operations, which is:
+
+1. **Exponents**: There are no exponents in this expression.
+2. **Multiplication and Division**: We perform these first from left to right.
+3. **Addition and Subtraction**: We perform these last from left to right.
+
+Let's break it down step by

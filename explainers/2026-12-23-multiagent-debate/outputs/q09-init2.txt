@@ -1,0 +1,5 @@
+First perform multiplication: 14*29 = 406 and 21*17 = 357.
+Then rearrange the equation: 95 + 406 + 33 - 357.
+Add 95 and 406: 95 + 406 = 501.
+Subtract 357: 501 - 357 = 144.
+Therefore, the final answer is 144.

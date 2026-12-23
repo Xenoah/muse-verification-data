@@ -1,0 +1,9 @@
+To solve the expression 83 + 19*12 + 27 - 31*15, we follow the order of operations: multiplication before addition and subtraction.
+
+Step 1: Perform the multiplication.
+19 * 12 = 228
+27 * 15 = 405
+
+Step 2: Substitute the results back into the expression.
+83 + 228 + 27 - 405
+

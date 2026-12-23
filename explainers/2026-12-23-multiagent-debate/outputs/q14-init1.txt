@@ -1,0 +1,4 @@
+First, calculate the multiplication: 23*19 = 437 and 15*26 = 390.
+Next, substitute these values back into the expression: 42 + 437 + 64 - 390.
+Then, perform addition and subtraction from left to right: 42 + 437 = 479, 479 + 64 = 543, 543 - 390 = 153.
+Therefore, the result is 153. Answer: 153

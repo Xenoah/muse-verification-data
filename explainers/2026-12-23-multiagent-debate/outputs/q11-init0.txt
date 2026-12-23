@@ -1,0 +1,8 @@
+67 + 18*24 + 29 - 33*11
+First do the multiplication: 18*24 = 432 and 33*11 = 363
+Now add and subtract in order: 67 + 432 + 29 - 363
+67 + 432 + 29 = 528
+528 + 29 = 557
+557 - 363 = 194
+
+Answer: 194

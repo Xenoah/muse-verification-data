@@ -1,0 +1,6 @@
+To solve the expression 54 + 31*16 + 48 - 17*23, we need to follow the order of operations, which is often remembered by the acronym PEMDAS (Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right)).
+
+Step 1: Multiply 31 by 16.
+31 * 16 = 496
+
+Step 

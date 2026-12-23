@@ -1,0 +1,9 @@
+Sure, let's solve this step by step according to the standard order of operations (PEMDAS/BODMAS):
+
+1. **Multiplication**: First, we will perform the multiplication operations.
+
+   - \(29 \times 14 = 406\)
+   - \(19 \times 21 = 399\)
+
+2. **Addition and Subtraction**: Now we replace the original values with the results from multiplication and perform the addition and subtraction.
+

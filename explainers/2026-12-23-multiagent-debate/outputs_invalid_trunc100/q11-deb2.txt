@@ -1,0 +1,7 @@
+To solve the expression \(67 + 18 \times 24 + 29 - 33 \times 11\), we need to follow the order of operations, often remembered by the acronym PEMDAS:
+
+1. **Multiplication first:**
+   - \( 18 \times 24 = 432 \)
+   - \( 33 \times 11 = 363 \)
+
+2. **Substitute the results

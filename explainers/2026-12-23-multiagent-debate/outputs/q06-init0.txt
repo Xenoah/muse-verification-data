@@ -1,0 +1,1 @@
+First, multiply: 11*35 = 385, 24*16 = 384. Then, add and subtract: 74 + 385 + 52 - 384 = 74 + 337 - 384 = 411 - 384 = 27. Answer: 27

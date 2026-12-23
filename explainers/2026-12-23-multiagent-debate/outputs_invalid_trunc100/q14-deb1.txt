@@ -1,0 +1,11 @@
+**Step-by-Step Calculation:**
+
+1. **Multiplication:**
+   - \( 23 \times 19 = 437 \)
+   - \( 15 \times 26 = 390 \)
+
+2. **Addition and Subtraction:**
+   - \( 42 + 437 + 64 - 390 \)
+
+3. **Add the first two terms:**
+   - \( 42 +

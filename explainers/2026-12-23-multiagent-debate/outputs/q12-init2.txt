@@ -1,0 +1,7 @@
+First, multiply 31 by 16: 31 * 16 = 496.
+Then, multiply 17 by 23: 17 * 23 = 391.
+Next, add 54 to 31 * 16: 54 + 496 = 550.
+Now, subtract 17 * 23: 550 - 391 = 159.
+Finally, add 48 to the result: 159 + 48 = 207.
+
+Answer: 207

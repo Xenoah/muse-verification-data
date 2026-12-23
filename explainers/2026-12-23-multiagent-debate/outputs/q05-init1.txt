@@ -1,0 +1,8 @@
+First multiply 29 by 14 and 19 by 21:  
+29 * 14 = 406  
+19 * 21 = 399  
+Then add 38, 406 and 65:  
+38 + 406 + 65 = 509  
+Finally, subtract 399 from 509:  
+509 - 399 = 110  
+Answer: 110

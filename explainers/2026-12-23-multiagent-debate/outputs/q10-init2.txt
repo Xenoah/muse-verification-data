@@ -1,0 +1,10 @@
+Let's break it down step by step:
+1. First, we have multiplication: 26*15 and 12*34.
+2. For 26*15, we get 390.
+3. For 12*34, we get 408.
+4. Now our expression looks like: 48 + 390 + 71 - 408.
+5. Next, we perform addition and subtraction from left to right. First, add 48 and 390, then add 71, and finally subtract 408.
+6. So, 48 + 390 = 438.
+7. Then, 438 + 71 = 509.
+8. Finally, 509 - 408 = 101.
+Answer: 101

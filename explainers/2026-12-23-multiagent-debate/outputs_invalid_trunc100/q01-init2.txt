@@ -1,0 +1,10 @@
+To solve this problem, we need to follow the order of operations, which is often remembered by the acronym PEMDAS (Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right)).
+
+Let's break it down step by step:
+
+1. **Multiplication and Division**:
+   - First, we perform the multiplication operations.
+   - Then, we perform the addition and subtraction.
+
+2. **Given expression**:
+   -

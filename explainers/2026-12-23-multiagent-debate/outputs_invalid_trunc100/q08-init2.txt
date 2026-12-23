@@ -1,0 +1,7 @@
+To solve the expression 29 + 37*12 + 86 - 14*25 following the order of operations (PEMDAS/BODMAS), we need to do the multiplications first, then add and subtract in order from left to right.
+
+Step 1: Multiply 37 by 12:
+37 * 12 = 444
+
+Step 2: Multiply 14 by 25:
+14 * 

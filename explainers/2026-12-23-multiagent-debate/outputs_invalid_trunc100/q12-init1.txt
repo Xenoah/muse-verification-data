@@ -1,0 +1,10 @@
+Given the expression: 54 + 31*16 + 48 - 17*23
+
+1. First, we perform the multiplication operations:
+   31*16 = 496
+   17*23 = 391
+
+2. Now we substitute the results back into the expression:
+   54 + 496 + 48 - 391
+
+3. Next, we perform the

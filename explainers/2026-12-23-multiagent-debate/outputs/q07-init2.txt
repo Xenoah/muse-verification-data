@@ -1,0 +1,1 @@
+First, multiply: 22*18=396. Then, multiply again: 35*13=455. Now add and subtract from left to right: 63 + 396 + 41 - 455 = 500 - 455 = 45. Answer: 45

@@ -126,6 +126,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 061 | noahs-ark-router-verification | https://note.com/xenoah_memo/n/n8b34af60fc9c |
 | 062 | nejtron-100m-instruct-verification | https://note.com/xenoah_memo/n/n790ea9a82172 |
 | 063 | loyal-6gb-verification | https://note.com/xenoah_memo/n/n4d6d878a9be6 |
+| 064 | nae1-v19-verification | https://note.com/xenoah_memo/n/nbbc17cf0c2eb |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |
@@ -147,3 +148,5 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-18 | Fu et al. 2023, Complexity-Based Prompting for Multi-Step Reasoning (arXiv:2210.00720) | https://note.com/xenoah_memo/n/ndee408e82823 |
 | 2026-12-19 | Chia et al. 2023, Contrastive Chain-of-Thought Prompting (arXiv:2311.09277) | https://note.com/xenoah_memo/n/nc668796233fe |
 | 2026-12-20 | Min et al. 2022, Rethinking the Role of Demonstrations: What Makes In-Context Learning Work? (arXiv:2202.12837) | https://note.com/xenoah_memo/n/n79f9bc9c16b9 |
+| 2026-12-22 | Gao et al. 2022, Precise Zero-Shot Dense Retrieval without Relevance Labels (arXiv:2212.10496) | https://note.com/xenoah_memo/n/n2c2eb37e79f8 |
+| 2026-12-23 | Du et al. 2023, Multiagent Debate (arXiv:2305.14325) | https://note.com/xenoah_memo/n/nd09fcb661849 |

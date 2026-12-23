@@ -1,0 +1,7 @@
+To solve this, we follow the order of operations, which is Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right). Also, we remember that multiplication and division have the same precedence, so we handle them from left to right.
+
+Let's break it down step by step:
+
+1. First, we handle the multiplication:
+   - 16 * 23 = 368
+   - 27 *

@@ -1,0 +1,9 @@
+Sure, let's break it down step by step using the order of operations:
+
+1. **Multiplication**:
+   - \( 11 \times 35 = 385 \)
+   - \( 24 \times 16 = 384 \)
+
+2. **Addition and Subtraction**:
+   - First, we have \( 74 + 385 \). Adding these gives:
+     \[ 74 + 38

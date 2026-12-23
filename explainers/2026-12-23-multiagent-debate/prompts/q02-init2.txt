@@ -1,0 +1,3 @@
+<|im_start|>user
+What is the result of 83 + 19*12 + 27 - 31*15? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number><|im_end|>
+<|im_start|>assistant

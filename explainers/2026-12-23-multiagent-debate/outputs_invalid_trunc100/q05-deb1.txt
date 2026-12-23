@@ -1,0 +1,9 @@
+Sure, let's update the solution step by step:
+
+1. Start with the expression: \( 38 + 29 \times 14 + 65 - 19 \times 21 \).
+
+2. Perform the multiplication operations:
+   - \( 29 \times 14 = 406 \)
+   - \( 19 \times 21 = 399 \)
+
+3. Replace the original values with the results from the

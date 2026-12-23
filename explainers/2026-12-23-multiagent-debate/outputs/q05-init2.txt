@@ -1,0 +1,7 @@
+Let's break this down step by step: 
+
+1. Multiply first: 29 * 14 = 406  
+2. Multiply next: 19 * 21 = 399  
+3. Now our expression looks like: 38 + 406 + 65 - 399  
+4. Add and subtract from left to right: 444 - 399 = 45  
+5. Our final answer is: 45

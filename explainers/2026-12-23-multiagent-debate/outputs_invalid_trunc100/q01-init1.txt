@@ -1,0 +1,11 @@
+Let's solve the expression step by step:
+
+Given expression: 47 + 13*26 + 58 - 22*14
+
+1) First, perform the multiplications:
+   13*26 = 338
+   22*14 = 308
+
+2) Now, substitute these values back into the expression:
+   47 + 338 + 58 - 308
+

@@ -1,0 +1,10 @@
+Based on the order of operations (PEMDAS), the solution is:
+1. First, perform the multiplications:
+   - 13*26 = 338
+   - 22*14 = 308
+
+2. Substitute these values back into the expression:
+   47 + 338 + 58 - 308
+
+3. Now, perform the additions and subtractions:
+   - 47 + 

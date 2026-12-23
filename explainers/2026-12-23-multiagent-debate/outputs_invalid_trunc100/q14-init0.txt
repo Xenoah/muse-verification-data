@@ -1,0 +1,7 @@
+The calculation follows the order of operations (PEMDAS/BODMAS), which stands for Parentheses/Brackets, Exponents/Orders, Multiplication and Division (from left to right), Addition and Subtraction (from left to right).
+
+Step 1: Multiply first (since multiplication comes before addition and subtraction in the order of operations):
+23 * 19 = 437
+15 * 26 = 390
+
+Step 2: Now the expression

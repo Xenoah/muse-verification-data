@@ -1,0 +1,6 @@
+To solve the expression \( 91 + 16 \times 23 + 44 - 27 \times 12 \), we need to follow the order of operations, often remembered by the acronym PEMDAS (Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right)).
+
+### Step-by-Step Solution
+
+1. **Multiplication**: Perform the multiplication operations first.
+   - \( 

@@ -1,0 +1,11 @@
+To solve the expression 76 + 12*27 + 59 - 28*19, we need to follow the order of operations (PEMDAS/BODMAS):
+
+1. Parentheses/Brackets
+2. Exponents/Orders
+3. Multiplication and Division (from left to right)
+4. Addition and Subtraction (from left to right)
+
+Let's break it down step by step:
+
+1. First, perform the multiplication:
+   -

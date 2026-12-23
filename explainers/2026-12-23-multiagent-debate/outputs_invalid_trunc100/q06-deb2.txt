@@ -1,0 +1,7 @@
+To solve the expression \( 74 + 11 \times 35 + 52 - 24 \times 16 \) following the order of operations (PEMDAS/BODMAS), we'll break it down step by step:
+
+1. **Multiplication**:
+   - \( 11 \times 35 = 385 \)
+   - \( 24 \times 16 = 384 \)
+
+2. **

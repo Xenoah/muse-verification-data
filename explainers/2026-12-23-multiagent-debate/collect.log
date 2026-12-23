@@ -1,0 +1,22 @@
+{
+ "A_single": 0.0,
+ "B_majority": 0.13333333333333333,
+ "C_debate": 0.26666666666666666
+}
+all-wrong->debate-right: 0  init-right->debate-wrong: 3
+0 12 + 15*21 + 34 - 18*11 gold 163 init [27, 129, 248] deb [248, 27, 129] A False B False C False
+1 47 + 13*26 + 58 - 22*14 gold 135 init [381, 135, 375] deb [135, 375, 135] A False B False C True
+2 83 + 19*12 + 27 - 31*15 gold -127 init [-162, 27, -128] deb [-128, -128, -162] A False B False C False
+3 56 + 24*17 + 39 - 13*28 gold 139 init [431, 39, 39] deb [39, 39, 39] A False B False C False
+4 91 + 16*23 + 44 - 27*12 gold 179 init [91, 169, 149] deb [149, 149, 169] A False B False C False
+5 38 + 29*14 + 65 - 19*21 gold 110 init [509, 110, 45] deb [45, 45, 509] A False B False C False
+6 74 + 11*35 + 52 - 24*16 gold 127 init [27, 79, 347] deb [79, 27, 79] A False B False C False
+7 63 + 22*18 + 41 - 35*13 gold 45 init [943, 57, 45] deb [45, 45, 57] A False B False C True
+8 29 + 37*12 + 86 - 14*25 gold 209 init [118, 480, 296] deb [296, 296, 480] A False B False C False
+9 95 + 14*29 + 33 - 21*17 gold 177 init [181, 210, 144] deb [147, 144, 210] A False B False C False
+10 48 + 26*15 + 71 - 12*34 gold 101 init [1259, 101, 101] deb [101, 101, 101] A False B True C True
+11 67 + 18*24 + 29 - 33*11 gold 165 init [194, 430, 98] deb [98, 194, 194] A False B False C False
+12 54 + 31*16 + 48 - 17*23 gold 207 init [197, 207, 207] deb [207, 197, 207] A False B True C True
+13 76 + 12*27 + 59 - 28*19 gold -73 init [-6, 257, -73] deb [-73, -6, -6] A False B False C False
+14 42 + 23*19 + 64 - 15*26 gold 153 init [148, 153, 89] deb [89, 51, 153] A False B False C False
+ALLDONE

@@ -1,0 +1,8 @@
+Let's solve the problem step by step according to the order of operations (PEMDAS/BODMAS):
+
+1. **Multiplication**: First, we perform the multiplication operations.
+   - \(16 \times 23 = 368\)
+   - \(27 \times 12 = 324\)
+
+2. **Addition and Subtraction**: Next, we perform the addition and subtraction from left to right.
+   - \(91 + 3

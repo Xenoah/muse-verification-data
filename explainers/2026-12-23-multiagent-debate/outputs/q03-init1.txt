@@ -1,0 +1,17 @@
+First calculate 24*17 and 13*28:
+24*17 = 408
+13*28 = 364
+
+Now replace these numbers:
+56 + 408 + 39 - 364
+
+Next add 56 + 408:
+56 + 408 = 464
+
+Now add 39:
+464 + 39 = 403
+
+Finally, subtract 364:
+403 - 364 = 39
+
+Answer: 39

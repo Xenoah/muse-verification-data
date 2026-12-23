@@ -1,0 +1,7 @@
+To solve the expression 95 + 14*29 + 33 - 21*17, we need to follow the order of operations, often remembered by the acronym PEMDAS (Parentheses, Exponents, Multiplication and Division, Addition and Subtraction).
+
+Step 1: Perform the multiplication operations.
+14 * 29 = 406
+21 * 17 = 357
+
+Step 2: Substitute the results

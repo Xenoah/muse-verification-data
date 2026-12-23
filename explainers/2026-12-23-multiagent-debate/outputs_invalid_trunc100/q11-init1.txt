@@ -1,0 +1,10 @@
+Sure, I'd be happy to break this down step by step:
+
+1. **Multiplication first:**
+   - \( 18 \times 24 = 432 \)
+   - \( 33 \times 11 = 363 \)
+
+2. **Substitute the results back into the original equation:**
+   - \( 67 + 432 + 29 - 363 \)
+
+3. **Perform the addition

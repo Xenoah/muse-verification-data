@@ -1,0 +1,8 @@
+To solve the expression \( 29 + 37 \times 12 + 86 - 14 \times 25 \), we need to follow the order of operations (PEMDAS/BODMAS):
+
+1. **Multiplication and Division**:
+   - First, multiply \( 37 \times 12 \):
+     \[
+     37 \times 12 = 444
+     \]
+   - Then, multiply \(

@@ -1,0 +1,5 @@
+First, multiply 22 by 18.
+Then, multiply 35 by 13.
+Next, add the results of these multiplications.
+Finally, add 63 and the result of the addition of the previous step.
+Answer: 943

@@ -1,0 +1,7 @@
+To solve the expression 74 + 11*35 + 52 - 24*16 following the order of operations (PEMDAS), we need to:
+
+1. **Multiplication**: Perform the operations that have multiplication first.
+   - 11 * 35 = 385
+   - 24 * 16 = 384
+
+2. **Addition and Subtraction**: Perform the addition and subtraction from left to

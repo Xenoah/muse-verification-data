@@ -1,0 +1,3 @@
+First, multiply 14 by 29 to get 374. Then, multiply 21 by 17 to get 357. Now, add 95 to 374 and subtract 357 from 95. The calculation is:
+95 + 374 + 33 - 357 = 181
+Answer: 181

@@ -1,0 +1,10 @@
+To solve this, we follow the order of operations: PEMDAS (Parentheses, Exponents, Multiplication and Division, Addition and Subtraction).
+
+Given expression: 12 + 15*21 + 34 - 18*11
+
+Step 1: Perform multiplication first as per the order of operations.
+15*21 = 315
+18*11 = 202
+
+Now the expression looks like this:
+1

@@ -1,0 +1,10 @@
+Let's solve the expression step by step, following the order of operations (PEMDAS/BODMAS):
+
+1. **Multiplication**:
+   - \( 11 \times 35 = 385 \)
+   - \( 24 \times 16 = 384 \)
+
+2. **Addition and Subtraction**:
+   - First, we have \( 74 + 385 \). Adding these gives:
+     \[
+    

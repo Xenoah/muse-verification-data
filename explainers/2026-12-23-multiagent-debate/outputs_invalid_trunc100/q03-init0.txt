@@ -1,0 +1,4 @@
+To solve the expression 56 + 24*17 + 39 - 13*28, we need to follow the order of operations, often remembered by the acronym PEMDAS (Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right)).
+
+1. **Multiplication**: First, we perform the multiplications from left to right.
+   - 24 * 17 = 

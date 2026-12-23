@@ -1,0 +1,1 @@
+First, multiply 31 by 16: 31 * 16 = 496. Then multiply 17 by 23: 17 * 23 = 391. Now replace the original numbers: 54 + 496 + 48 - 391. Next, add 54 and 496: 54 + 496 = 550. Then add 48: 550 + 48 = 598. Finally, subtract 391: 598 - 391 = 207. Answer: 207

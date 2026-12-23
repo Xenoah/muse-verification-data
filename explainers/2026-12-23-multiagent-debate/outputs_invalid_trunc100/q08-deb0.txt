@@ -1,0 +1,7 @@
+Let's solve the expression step by step, following the order of operations (PEMDAS/BODMAS), which stands for Parentheses/Brackets, Exponents/Orders, Multiplication and Division, Addition and Subtraction.
+
+1. First, we perform the multiplication operations:
+   - \(37 \times 12 = 444\)
+   - \(14 \times 25 = 350\)
+
+2. Then we substitute these results back into the

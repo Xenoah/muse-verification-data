@@ -1,0 +1,10 @@
+First multiply 29*14 and 19*21: 
+29*14=406
+19*21=399
+Next add these products: 406+399=805
+Now add and subtract as usual: 38+805+65-19*21
+38+805+65-399
+843+65-399
+908-399
+509
+Answer: 509

@@ -1,0 +1,7 @@
+To solve this expression, we need to follow the order of operations, often remembered by the acronym PEMDAS (Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right)). Here's how we apply it step by step:
+
+1. First, we perform the multiplication operations:
+   - 19 * 12 = 228
+   - 31 * 15 = 465
+
+2

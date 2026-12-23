@@ -1,0 +1,452 @@
+[
+ {
+  "name": "q00-init0",
+  "qid": 0,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 11,
+  "npred": 220,
+  "prompt": "What is the result of 12 + 15*21 + 34 - 18*11? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q00-init1",
+  "qid": 0,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 22,
+  "npred": 220,
+  "prompt": "What is the result of 12 + 15*21 + 34 - 18*11? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q00-init2",
+  "qid": 0,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 33,
+  "npred": 220,
+  "prompt": "What is the result of 12 + 15*21 + 34 - 18*11? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q01-init0",
+  "qid": 1,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 111,
+  "npred": 220,
+  "prompt": "What is the result of 47 + 13*26 + 58 - 22*14? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q01-init1",
+  "qid": 1,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 122,
+  "npred": 220,
+  "prompt": "What is the result of 47 + 13*26 + 58 - 22*14? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q01-init2",
+  "qid": 1,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 133,
+  "npred": 220,
+  "prompt": "What is the result of 47 + 13*26 + 58 - 22*14? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q02-init0",
+  "qid": 2,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 211,
+  "npred": 220,
+  "prompt": "What is the result of 83 + 19*12 + 27 - 31*15? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q02-init1",
+  "qid": 2,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 222,
+  "npred": 220,
+  "prompt": "What is the result of 83 + 19*12 + 27 - 31*15? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q02-init2",
+  "qid": 2,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 233,
+  "npred": 220,
+  "prompt": "What is the result of 83 + 19*12 + 27 - 31*15? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q03-init0",
+  "qid": 3,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 311,
+  "npred": 220,
+  "prompt": "What is the result of 56 + 24*17 + 39 - 13*28? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q03-init1",
+  "qid": 3,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 322,
+  "npred": 220,
+  "prompt": "What is the result of 56 + 24*17 + 39 - 13*28? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q03-init2",
+  "qid": 3,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 333,
+  "npred": 220,
+  "prompt": "What is the result of 56 + 24*17 + 39 - 13*28? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q04-init0",
+  "qid": 4,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 411,
+  "npred": 220,
+  "prompt": "What is the result of 91 + 16*23 + 44 - 27*12? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q04-init1",
+  "qid": 4,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 422,
+  "npred": 220,
+  "prompt": "What is the result of 91 + 16*23 + 44 - 27*12? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q04-init2",
+  "qid": 4,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 433,
+  "npred": 220,
+  "prompt": "What is the result of 91 + 16*23 + 44 - 27*12? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q05-init0",
+  "qid": 5,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 511,
+  "npred": 220,
+  "prompt": "What is the result of 38 + 29*14 + 65 - 19*21? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q05-init1",
+  "qid": 5,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 522,
+  "npred": 220,
+  "prompt": "What is the result of 38 + 29*14 + 65 - 19*21? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q05-init2",
+  "qid": 5,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 533,
+  "npred": 220,
+  "prompt": "What is the result of 38 + 29*14 + 65 - 19*21? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q06-init0",
+  "qid": 6,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 611,
+  "npred": 220,
+  "prompt": "What is the result of 74 + 11*35 + 52 - 24*16? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q06-init1",
+  "qid": 6,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 622,
+  "npred": 220,
+  "prompt": "What is the result of 74 + 11*35 + 52 - 24*16? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q06-init2",
+  "qid": 6,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 633,
+  "npred": 220,
+  "prompt": "What is the result of 74 + 11*35 + 52 - 24*16? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q07-init0",
+  "qid": 7,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 711,
+  "npred": 220,
+  "prompt": "What is the result of 63 + 22*18 + 41 - 35*13? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q07-init1",
+  "qid": 7,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 722,
+  "npred": 220,
+  "prompt": "What is the result of 63 + 22*18 + 41 - 35*13? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q07-init2",
+  "qid": 7,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 733,
+  "npred": 220,
+  "prompt": "What is the result of 63 + 22*18 + 41 - 35*13? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q08-init0",
+  "qid": 8,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 811,
+  "npred": 220,
+  "prompt": "What is the result of 29 + 37*12 + 86 - 14*25? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q08-init1",
+  "qid": 8,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 822,
+  "npred": 220,
+  "prompt": "What is the result of 29 + 37*12 + 86 - 14*25? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q08-init2",
+  "qid": 8,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 833,
+  "npred": 220,
+  "prompt": "What is the result of 29 + 37*12 + 86 - 14*25? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q09-init0",
+  "qid": 9,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 911,
+  "npred": 220,
+  "prompt": "What is the result of 95 + 14*29 + 33 - 21*17? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q09-init1",
+  "qid": 9,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 922,
+  "npred": 220,
+  "prompt": "What is the result of 95 + 14*29 + 33 - 21*17? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q09-init2",
+  "qid": 9,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 933,
+  "npred": 220,
+  "prompt": "What is the result of 95 + 14*29 + 33 - 21*17? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q10-init0",
+  "qid": 10,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1011,
+  "npred": 220,
+  "prompt": "What is the result of 48 + 26*15 + 71 - 12*34? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q10-init1",
+  "qid": 10,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1022,
+  "npred": 220,
+  "prompt": "What is the result of 48 + 26*15 + 71 - 12*34? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q10-init2",
+  "qid": 10,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1033,
+  "npred": 220,
+  "prompt": "What is the result of 48 + 26*15 + 71 - 12*34? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q11-init0",
+  "qid": 11,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1111,
+  "npred": 220,
+  "prompt": "What is the result of 67 + 18*24 + 29 - 33*11? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q11-init1",
+  "qid": 11,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1122,
+  "npred": 220,
+  "prompt": "What is the result of 67 + 18*24 + 29 - 33*11? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q11-init2",
+  "qid": 11,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1133,
+  "npred": 220,
+  "prompt": "What is the result of 67 + 18*24 + 29 - 33*11? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q12-init0",
+  "qid": 12,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1211,
+  "npred": 220,
+  "prompt": "What is the result of 54 + 31*16 + 48 - 17*23? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q12-init1",
+  "qid": 12,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1222,
+  "npred": 220,
+  "prompt": "What is the result of 54 + 31*16 + 48 - 17*23? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q12-init2",
+  "qid": 12,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1233,
+  "npred": 220,
+  "prompt": "What is the result of 54 + 31*16 + 48 - 17*23? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q13-init0",
+  "qid": 13,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1311,
+  "npred": 220,
+  "prompt": "What is the result of 76 + 12*27 + 59 - 28*19? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q13-init1",
+  "qid": 13,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1322,
+  "npred": 220,
+  "prompt": "What is the result of 76 + 12*27 + 59 - 28*19? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q13-init2",
+  "qid": 13,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1333,
+  "npred": 220,
+  "prompt": "What is the result of 76 + 12*27 + 59 - 28*19? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q14-init0",
+  "qid": 14,
+  "agent": 0,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1411,
+  "npred": 220,
+  "prompt": "What is the result of 42 + 23*19 + 64 - 15*26? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q14-init1",
+  "qid": 14,
+  "agent": 1,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1422,
+  "npred": 220,
+  "prompt": "What is the result of 42 + 23*19 + 64 - 15*26? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ },
+ {
+  "name": "q14-init2",
+  "qid": 14,
+  "agent": 2,
+  "kind": "init",
+  "temp": 0.7,
+  "seed": 1433,
+  "npred": 220,
+  "prompt": "What is the result of 42 + 23*19 + 64 - 15*26? Work out the calculation step by step, following the usual order of operations (multiplication before addition and subtraction). Keep the reasoning brief: at most 5 short plain-text lines, no LaTeX, no markdown. Make sure to state your final answer at the end of your response in the form Answer: <number>"
+ }
+]

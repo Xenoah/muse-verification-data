@@ -1,0 +1,6 @@
+To solve the expression 74 + 11*35 + 52 - 24*16, we need to follow the order of operations (PEMDAS/BODMAS):
+
+1. **Parentheses/Brackets, Exponents/Orders (not used here), Multiplication/Division, Addition/Subtraction (M/D first, then A/S)**
+2. **Multiplication/Division done first, then Addition/Subtraction.**
+
+Let's calculate it step

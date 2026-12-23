@@ -1,0 +1,9 @@
+Certainly! Let's update the solution step by step based on the solutions provided by other agents:
+
+1. First, we perform the multiplication operations:
+   \[ 31 \times 16 = 496 \]
+   \[ 17 \times 23 = 391 \]
+
+2. Next, we substitute these results back into the expression:
+   \[ 54 + 496 + 48 - 391 \]
+

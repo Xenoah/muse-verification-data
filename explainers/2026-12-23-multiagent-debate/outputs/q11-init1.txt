@@ -1,0 +1,1 @@
+Let's break it down step by step: 67 + 18*24 + 29 - 33*11. First, we multiply: 18*24 = 432, 33*11 = 363. Then, we add and subtract: 67 + 432 + 29 - 363 = 430. So, the final answer is 430.

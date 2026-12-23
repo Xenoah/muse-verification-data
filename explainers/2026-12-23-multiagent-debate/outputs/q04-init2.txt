@@ -1,0 +1,4 @@
+First, multiply: 16*23=368
+Next, multiply: 27*12=324
+Now add/subtract from left to right: 91 + 368 + 44 - 324 = 473 - 324 = 149
+Answer: 149

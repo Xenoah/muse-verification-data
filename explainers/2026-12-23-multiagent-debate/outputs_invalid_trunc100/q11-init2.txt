@@ -1,0 +1,10 @@
+To solve the expression 67 + 18*24 + 29 - 33*11, we need to follow the order of operations, which is:
+
+1. **Multiplication** (before addition and subtraction)
+2. **Addition** and **Subtraction** (after multiplication)
+
+Let's break it down step by step:
+
+1. **Multiplication:**
+   - \( 18 \times 24 = 432 \)
+  

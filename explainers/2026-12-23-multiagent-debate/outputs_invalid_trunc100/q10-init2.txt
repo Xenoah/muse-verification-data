@@ -1,0 +1,9 @@
+Sure, let's break it down step by step according to the order of operations (PEMDAS/BODMAS):
+
+1. First, we perform the multiplication operations:
+   \( 26 * 15 = 390 \)
+   \( 12 * 34 = 408 \)
+
+2. Next, we perform the addition and subtraction from left to right:
+   \( 48 + 390 = 438 \)
+   \(

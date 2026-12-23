@@ -1,0 +1,8 @@
+To solve the expression \( 56 + 24 \times 17 + 39 - 13 \times 28 \) following the order of operations (PEMDAS/BODMAS), we need to perform the multiplication first and then the addition and subtraction:
+
+1. **Multiplication:**
+   \[
+   24 \times 17 = 408
+   \]
+   \[
+   13 \times 28 =

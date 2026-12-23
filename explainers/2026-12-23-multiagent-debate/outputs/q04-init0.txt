@@ -1,0 +1,1 @@
+First, multiply: 16*23=368 and 27*12=324. Then, add and subtract in order from left to right: 91+368+44-324=91. Answer: 91

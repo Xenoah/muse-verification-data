@@ -1,0 +1,7 @@
+Let's break this down step by step according to the order of operations: PEMDAS (Parentheses, Exponents, Multiplication and Division (from left to right), Addition and Subtraction (from left to right)).
+
+1. **Multiplication first:**
+   - \( 24 \times 17 \) = 408
+   - \( 13 \times 28 \) = 364
+
+2. **Addition and subtraction:
