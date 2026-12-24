@@ -1,0 +1,5 @@
+{
+ "weather_fortaleza": "Deixa eu conferir para você agora mesmo.\n<|chamada|>clima(cidade=\"Fortaleza\")<|/chamada|><|im_end|>",
+ "weather_saopaulo": "Deixa eu conferir para você.\n<|chamada|>clima(cidade=\"São Paulo\")<|/chamada|><|im_end|>",
+ "calc_other": "Deixa eu conferir esse cálculo para você.\n<|chamada|>calculadora(expressao=\"128/8\")<|/chamada|><|im_end|>"
+}

@@ -1,0 +1,10 @@
+Loading weights:   0%|          | 0/332 [00:00<?, ?it/s]Loading weights:  22%|██▏       | 73/332 [00:00<00:00, 657.18it/s]Loading weights:  50%|█████     | 166/332 [00:00<00:00, 810.49it/s]Loading weights:  76%|███████▌  | 252/332 [00:00<00:00, 832.28it/s]Loading weights: 100%|██████████| 332/332 [00:00<00:00, 855.69it/s]
+### weather_fortaleza
+Deixa eu conferir para você agora mesmo.
+<|chamada|>clima(cidade="Fortaleza")<|/chamada|><|im_end|>
+### weather_saopaulo
+Deixa eu conferir para você.
+<|chamada|>clima(cidade="São Paulo")<|/chamada|><|im_end|>
+### calc_other
+Deixa eu conferir esse cálculo para você.
+<|chamada|>calculadora(expressao="128/8")<|/chamada|><|im_end|>

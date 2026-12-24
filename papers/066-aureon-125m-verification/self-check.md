@@ -1,0 +1,11 @@
+# 066 セルフファクトチェック (2026-12-25, 執筆とは別パス)
+- パラメータ数 125,081,664: tensor-count.txt の要素数合計・理論計算・probes.log の numel の3値が一致
+- 1層 3,540,224: 理論計算スクリプト出力と一致
+- サイズ 250,200,304 / 134,248,064 bytes, 250.20/134.25 MB, 238.61/128.03 MiB: tensor-count.txt と一致
+- 速度域 12.73〜22.51 tok/s: probes.json の greedy 10件の min/max と一致
+- ロード 6.68秒, ピークRSS 612.9MB: probes.log と一致
+- トークンID <|chamada|>=4, <|/chamada|>=5: tokenizer-determinism.txt と一致
+- 天気出力の逐語性: probes.log の出力とカード掲載例を目視照合し一致
+- プローブ件数 13回 (greedy10+sampling3): probes.py の定義と一致
+- 個人メールアドレス: 本文・証跡に含まれないことを確認
+- 判定: 合格。ChatGPTレビューへ進む

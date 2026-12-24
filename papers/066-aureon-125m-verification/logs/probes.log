@@ -1,0 +1,50 @@
+Loading weights:   0%|          | 0/332 [00:00<?, ?it/s]Loading weights:  31%|███▏      | 104/332 [00:00<00:00, 1005.26it/s]Loading weights:  62%|██████▏   | 205/332 [00:00<00:00, 614.12it/s] Loading weights:  83%|████████▎ | 275/332 [00:00<00:00, 610.99it/s]Loading weights: 100%|██████████| 332/332 [00:00<00:00, 665.87it/s]
+load_s=6.68 params=125081664
+
+### card_greeting_greedy in=18 out=26 2.04s 12.73tok/s
+Olá! Eu sou o Aureon, um amigo de conversa criado para bater um papo sobre qualquer assunto que você quiser.<|im_end|>
+
+### card_studytip_greedy in=17 out=69 4.35s 15.84tok/s
+Uma técnica que costuma ajudar muito é a de estudar por blocos de tempo, como o método Pomodoro. Em vez de tentar estudar tudo de uma vez, você foca em terminar uma parte do assunto e descansar logo depois.
+
+Você já tentou usar algum cronômetro para controlar esse tempo ou prefere o método tradicional de ler o livro e descansar? 📚<|im_end|>
+
+### card_weather_tool_greedy in=94 out=21 1.21s 17.36tok/s
+Deixa eu dar uma olhadinha para você.
+<|chamada|>clima(cidade="Recife")<|/chamada|><|im_end|>
+
+### tool_calc_greedy in=98 out=26 1.3s 20.0tok/s
+Deixa eu conferir esse cálculo para você.
+<|chamada|>calculadora(expressao="347*29")<|/chamada|><|im_end|>
+
+### tool_web_greedy in=105 out=33 1.63s 20.3tok/s
+Deixa eu conferir isso para você agora mesmo.
+<|chamada|>buscar_web(consulta="resultado da Copa do Mundo de 2022")<|/chamada|><|im_end|>
+
+### notool_factual_greedy in=94 out=9 0.6s 14.93tok/s
+A capital do Brasil é Brasília. ✨<|im_end|>
+
+### notool_chat_greedy in=95 out=74 3.4s 21.76tok/s
+Um gato muito elegante decidiu que queria ser o melhor detetive de todos os segredos do mundo. Ele passou o dia todo analisando as pistas que os outros gatos deixavam para ele, até que, no fim, ele só conseguiu encontrar o gato que estava escondendo o segredo!
+
+Espero que tenha conseguido tirar um sorriso de você. Quer que eu tente outra? 🐱<|im_end|>
+
+### memory_name_greedy in=47 out=11 0.51s 21.36tok/s
+Seu nome é Rafael e você mora em Curitiba.<|im_end|>
+
+### card_greeting_sample_seed1 in=18 out=26 1.29s 20.22tok/s
+Olá! Eu sou o Aureon, um amigo de conversa criado para bater um papo sobre qualquer assunto que você quiser.<|im_end|>
+
+### card_greeting_sample_seed2 in=18 out=25 1.15s 21.65tok/s
+Olá! Eu sou o Aureon, um amigo de conversa criado para bater papo sobre qualquer assunto que você quiser.<|im_end|>
+
+### card_greeting_sample_seed3 in=18 out=30 1.5s 20.03tok/s
+Olá! Eu sou o Aureon, um amigo de conversa criado para trocar ideias, contar histórias e passar o tempo de um jeito agradável.<|im_end|>
+
+### factual_capital_greedy in=16 out=9 0.4s 22.51tok/s
+A capital da França é Paris. ✨<|im_end|>
+
+### arith_direct_greedy in=19 out=12 0.59s 20.36tok/s
+15 mais 27 dá 41.<|im_end|>
+
+peak_rss_MB=612.9

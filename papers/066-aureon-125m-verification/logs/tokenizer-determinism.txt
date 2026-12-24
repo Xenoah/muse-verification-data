@@ -1,0 +1,11 @@
+tokenizer len: 32768
+vocab size attr: 32768
+<|chamada|> 4
+<|/chamada|> 5
+<|im_start|> 1
+<|im_end|> 2
+<|pad|> 3
+chat template present: True
+Loading weights:   0%|          | 0/332 [00:00<?, ?it/s]Loading weights: 100%|██████████| 332/332 [00:00<00:00, 7256.05it/s]
+determinism identical: True
+'Olá! Eu sou o Aureon, um amigo de conversa criado para bater um papo sobre qualquer assunto que você quiser.<|im_end|>'

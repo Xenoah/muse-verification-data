@@ -1,0 +1,29 @@
+version 3 tensor_count 332 kv_count 33
+general.architecture = qwen3
+general.type = model
+general.sampling.top_p = 0.8999999761581421
+general.sampling.temp = 0.699999988079071
+general.sampling.penalty_repeat = 1.0
+general.name = Aureon 125M PTBR Instruct
+general.finetune = PTBR-Instruct
+general.basename = Aureon
+general.size_label = 125M
+qwen3.block_count = 30
+qwen3.context_length = 16384
+qwen3.embedding_length = 576
+qwen3.feed_forward_length = 1536
+qwen3.attention.head_count = 9
+qwen3.attention.head_count_kv = 3
+qwen3.rope.freq_base = 100000.0
+qwen3.attention.layer_norm_rms_epsilon = 9.999999974752427e-07
+qwen3.attention.key_length = 64
+qwen3.attention.value_length = 64
+general.file_type = 7
+general.quantization_version = 2
+tokenizer.ggml.model = gpt2
+tokenizer.ggml.pre = qwen2
+tokenizer.ggml.tokens = array[32768] first=['<|endoftext|>', '<|im_start|>', '<|im_end|>', '<|pad|>', '<|chamada|>']
+Traceback (most recent call last):
+  File "<stdin>", line 26, in <module>
+  File "<stdin>", line 21, in rd_val
+KeyError: 15

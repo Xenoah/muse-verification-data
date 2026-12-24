@@ -1,0 +1,17 @@
+safetensors tensors: 332
+total elements (incl tied embed counted once): 125081664
+metadata: {'format': 'pt'}
+claimed: 125081664  diff: 0
+model.embed_tokens.weight ('BF16', [32768, 576], 18874368)
+model.layers.0.input_layernorm.weight ('BF16', [576], 576)
+model.layers.0.mlp.down_proj.weight ('BF16', [576, 1536], 884736)
+model.layers.0.mlp.gate_proj.weight ('BF16', [1536, 576], 884736)
+model.layers.0.mlp.up_proj.weight ('BF16', [1536, 576], 884736)
+model.layers.0.post_attention_layernorm.weight ('BF16', [576], 576)
+model.layers.0.self_attn.k_norm.weight ('BF16', [64], 64)
+model.layers.0.self_attn.k_proj.weight ('BF16', [192, 576], 110592)
+embed: ('BF16', [32768, 576], 18874368)
+lm_head present: False
+theoretical calc: 125081664 per-layer: 3540224
+model/model.safetensors 250200304 250.20 MB 238.61 MiB
+model/Aureon-125M-PTBR-Instruct-Q8_0.gguf 134248064 134.25 MB 128.03 MiB
