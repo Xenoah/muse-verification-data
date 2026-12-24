@@ -1,0 +1,23 @@
+<|im_start|>user
+Here's a list of names:
+
+James Usher, Dennis Young, Liam Johnson, Kenneth Lopez, Dale Kalman, Dale Coleman, Richard Hanson, Eugene Allen, Dale Young, Talia Carter, Orion Bennett, Bruce Davis, Dennis Barnes, Walter Ward, Chad Carter, Alfred Young, Rafael Bennett, Rafael Roberts, Allen Fox, James Evans
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.
+
+Let me repeat that:
+
+Here's a list of names:
+
+James Usher, Dennis Young, Liam Johnson, Kenneth Lopez, Dale Kalman, Dale Coleman, Richard Hanson, Eugene Allen, Dale Young, Talia Carter, Orion Bennett, Bruce Davis, Dennis Barnes, Walter Ward, Chad Carter, Alfred Young, Rafael Bennett, Rafael Roberts, Allen Fox, James Evans
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.
+
+Let me repeat that one more time:
+
+Here's a list of names:
+
+James Usher, Dennis Young, Liam Johnson, Kenneth Lopez, Dale Kalman, Dale Coleman, Richard Hanson, Eugene Allen, Dale Young, Talia Carter, Orion Bennett, Bruce Davis, Dennis Barnes, Walter Ward, Chad Carter, Alfred Young, Rafael Bennett, Rafael Roberts, Allen Fox, James Evans
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,7 @@
+<|im_start|>user
+Here's a list of names:
+
+Paul Johnson, Robert Curtis, Eugene Young, Chad Foster, Ben Bennett, Liam Young, Peter Lopez, Iris Fox, Ben Kalman, Liam Harris, Talia Foster, Hugo Young, Samuel Allen, Stephen Curtis, Victor Ward, Gregory Usher, Jacob Jennings, Caleb Price, Dale Young, Carlos Rogers
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.<|im_end|>
+<|im_start|>assistant

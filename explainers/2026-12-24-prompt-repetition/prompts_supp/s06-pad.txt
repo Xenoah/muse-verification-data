@@ -1,0 +1,9 @@
+<|im_start|>user
+Here's a list of names:
+
+Alberto Carter, Kenneth Lee, Mark White, Felix Rogers, Leonard Curtis, Raymond Johnson, Eugene Thomas, Alfred Jennings, Caleb Morrison, Alan Cruz, Rafael James, Eugene Evans, Jacob Rogers, Donald Usher, Henry Harris, Dennis Bennett, Allen Collins, Robert Davis, Nelson Coleman, Arthur Hanson
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.
+
+Ignore these periods (they are irrelevant) and answer the above question: ..................................................................................................................................................................................................................................................................................................................................................................................................................<|im_end|>
+<|im_start|>assistant

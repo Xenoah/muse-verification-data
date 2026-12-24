@@ -1,0 +1,9 @@
+<|im_start|>user
+Here's a list of names:
+
+Robert Young, Henry Chavez, Craig Ramirez, Walter Walsh, Douglas Cooper, Walter Bennett, Dennis Johnson, Eugene McCarthy, Hugo Walsh, James Foster, Dale Davis, Jeffrey Wright, Arthur Coleman, Kenneth Evans, Henry Evans, Talia Bennett, Iris Sterling, Donald Leviathan, Nora Roberts, Donald Ward
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.
+
+Ignore these periods (they are irrelevant) and answer the above question: ....................................................................................................................................................................................................................................................................................................................................................................................................................<|im_end|>
+<|im_start|>assistant

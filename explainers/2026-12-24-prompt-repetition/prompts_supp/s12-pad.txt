@@ -1,0 +1,9 @@
+<|im_start|>user
+Here's a list of names:
+
+Finnian Cooper, Liam Roberts, Henry Grant, Kenneth Cruz, Carlos Chavez, Leonard Kalman, Peter Bennett, Kenneth Lopez, Steven Sims, Hugo Robinson, Travis Kalman, Caleb Thomas, Craig Price, Liam Cooper, Robert Callahan, Peter White, Alexander Usher, James Collins, Alberto Barnes, Chad Lee
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.
+
+Ignore these periods (they are irrelevant) and answer the above question: ..............................................................................................................................................................................................................................................................................................................................................................................................................<|im_end|>
+<|im_start|>assistant

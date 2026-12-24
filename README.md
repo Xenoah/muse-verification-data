@@ -151,3 +151,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-20 | Min et al. 2022, Rethinking the Role of Demonstrations: What Makes In-Context Learning Work? (arXiv:2202.12837) | https://note.com/xenoah_memo/n/n79f9bc9c16b9 |
 | 2026-12-22 | Gao et al. 2022, Precise Zero-Shot Dense Retrieval without Relevance Labels (arXiv:2212.10496) | https://note.com/xenoah_memo/n/n2c2eb37e79f8 |
 | 2026-12-23 | Du et al. 2023, Multiagent Debate (arXiv:2305.14325) | https://note.com/xenoah_memo/n/nd09fcb661849 |
+| 2026-12-24 | Leviathan et al. 2025, Prompt Repetition Improves Non-Reasoning LLMs (arXiv:2512.14982) | https://note.com/xenoah_memo/n/n52df8425b04c |

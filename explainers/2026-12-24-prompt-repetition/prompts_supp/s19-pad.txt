@@ -1,0 +1,9 @@
+<|im_start|>user
+Here's a list of names:
+
+Samuel Waters, Steven Price, Nelson Fox, Iris Jennings, Raymond Waters, Walter Ramirez, Jeffrey McCarthy, Arthur Coleman, Donald King, Chad Roberts, Eugene Allen, Dale Price, Scott Morrison, Bruce King, Paul White, Alexander King, Gregory Cooper, Walter Waters, Dennis Allen, Gregory Lee
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.
+
+Ignore these periods (they are irrelevant) and answer the above question: ..............................................................................................................................................................................................................................................................................................................................................................................................................<|im_end|>
+<|im_start|>assistant

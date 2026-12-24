@@ -1,0 +1,632 @@
+{
+ "aggregate": {
+  "base": {
+   "correct": 1,
+   "total": 20,
+   "accuracy": 0.05
+  },
+  "rep2": {
+   "correct": 1,
+   "total": 20,
+   "accuracy": 0.05
+  },
+  "rep3": {
+   "correct": 0,
+   "total": 20,
+   "accuracy": 0.0
+  },
+  "pad": {
+   "correct": 0,
+   "total": 20,
+   "accuracy": 0.0
+  }
+ },
+ "mae_from_10th": {
+  "base": 3.65,
+  "rep2": 4.25,
+  "rep3": 5.95,
+  "pad": 3.58
+ },
+ "records": [
+  {
+   "qid": 0,
+   "gold": "James Foster",
+   "answers": {
+    "base": "Talia Bennett",
+    "rep2": "Donald Leviathan",
+    "rep3": "Donald Leviathan",
+    "pad": "Dennis Johnson"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Talia Bennett.",
+    "rep2": "The answer is Donald Leviathan.",
+    "rep3": "The answer is Donald Leviathan.",
+    "pad": "The answer is Dennis Johnson."
+   },
+   "base_correct": false,
+   "base_pos": 16,
+   "rep2_correct": false,
+   "rep2_pos": 18,
+   "rep3_correct": false,
+   "rep3_pos": 18,
+   "pad_correct": false,
+   "pad_pos": 7
+  },
+  {
+   "qid": 1,
+   "gold": "Liam Harris",
+   "answers": {
+    "base": "Chad Foster",
+    "rep2": "Jacob Jennings",
+    "rep3": "Chad Foster",
+    "pad": "Chad Foster"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Chad Foster.",
+    "rep2": "The answer is Jacob Jennings.",
+    "rep3": "The answer is Chad Foster.",
+    "pad": "The answer is Chad Foster."
+   },
+   "base_correct": false,
+   "base_pos": 4,
+   "rep2_correct": false,
+   "rep2_pos": 17,
+   "rep3_correct": false,
+   "rep3_pos": 4,
+   "pad_correct": false,
+   "pad_pos": 4
+  },
+  {
+   "qid": 2,
+   "gold": "Jacob Fox",
+   "answers": {
+    "base": "Eugene Davis",
+    "rep2": "Eugene Davis",
+    "rep3": "Eugene Davis",
+    "pad": "Eugene Davis"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Eugene Davis.",
+    "rep2": "The answer is Eugene Davis.",
+    "rep3": "The answer is Eugene Davis.",
+    "pad": "The answer is Eugene Davis."
+   },
+   "base_correct": false,
+   "base_pos": 9,
+   "rep2_correct": false,
+   "rep2_pos": 9,
+   "rep3_correct": false,
+   "rep3_pos": 9,
+   "pad_correct": false,
+   "pad_pos": 9
+  },
+  {
+   "qid": 3,
+   "gold": "Jeffrey Thomas",
+   "answers": {
+    "base": "Victor Phillips",
+    "rep2": "Nelson Waters",
+    "rep3": "Nelson Waters",
+    "pad": "Nelson Waters"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Victor Phillips.",
+    "rep2": "The answer is Nelson Waters.",
+    "rep3": "The answer is Nelson Waters",
+    "pad": "The answer is Nelson Waters."
+   },
+   "base_correct": false,
+   "base_pos": 6,
+   "rep2_correct": false,
+   "rep2_pos": 8,
+   "rep3_correct": false,
+   "rep3_pos": 8,
+   "pad_correct": false,
+   "pad_pos": 8
+  },
+  {
+   "qid": 4,
+   "gold": "Richard Chavez",
+   "answers": {
+    "base": "Jacob Cruz",
+    "rep2": "Jacob Cruz",
+    "rep3": "Liam Ramirez",
+    "pad": "Jacob Cruz"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Jacob Cruz.",
+    "rep2": "The answer is Jacob Cruz.",
+    "rep3": "The answer is Liam Ramirez",
+    "pad": "The answer is Jacob Cruz."
+   },
+   "base_correct": false,
+   "base_pos": 5,
+   "rep2_correct": false,
+   "rep2_pos": 5,
+   "rep3_correct": false,
+   "rep3_pos": 19,
+   "pad_correct": false,
+   "pad_pos": 5
+  },
+  {
+   "qid": 5,
+   "gold": "Raymond Morrison",
+   "answers": {
+    "base": "Kenneth Carter",
+    "rep2": "Kenneth Carter",
+    "rep3": "Kenneth Carter",
+    "pad": "Orion Young"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Kenneth Carter.",
+    "rep2": "The answer is Kenneth Carter",
+    "rep3": "The answer is Kenneth Carter",
+    "pad": "The answer is Orion Young."
+   },
+   "base_correct": false,
+   "base_pos": 7,
+   "rep2_correct": false,
+   "rep2_pos": 7,
+   "rep3_correct": false,
+   "rep3_pos": 7,
+   "pad_correct": false,
+   "pad_pos": 6
+  },
+  {
+   "qid": 6,
+   "gold": "Alan Cruz",
+   "answers": {
+    "base": "Leonard Curtis",
+    "rep2": "Eugene Thomas",
+    "rep3": "Eugene Thomas",
+    "pad": "Eugene Thomas"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Leonard Curtis.",
+    "rep2": "The answer is Eugene Thomas.",
+    "rep3": "The answer is Eugene Thomas.",
+    "pad": "The answer is Eugene Thomas."
+   },
+   "base_correct": false,
+   "base_pos": 5,
+   "rep2_correct": false,
+   "rep2_pos": 7,
+   "rep3_correct": false,
+   "rep3_pos": 7,
+   "pad_correct": false,
+   "pad_pos": 7
+  },
+  {
+   "qid": 7,
+   "gold": "Bruce Waters",
+   "answers": {
+    "base": "Gregory Morrison",
+    "rep2": "Raymond White",
+    "rep3": "Douglas Bennett",
+    "pad": "Gregory Morrison"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Gregory Morrison.",
+    "rep2": "The answer is Raymond White.",
+    "rep3": "The answer is Douglas Bennett.",
+    "pad": "The answer is Gregory Morrison."
+   },
+   "base_correct": false,
+   "base_pos": 8,
+   "rep2_correct": false,
+   "rep2_pos": 12,
+   "rep3_correct": false,
+   "rep3_pos": 17,
+   "pad_correct": false,
+   "pad_pos": 8
+  },
+  {
+   "qid": 8,
+   "gold": "Paul Waters",
+   "answers": {
+    "base": "Leonard Wright",
+    "rep2": "Chad Leviathan",
+    "rep3": "Daphne Leviathan",
+    "pad": "Leonard Wright"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Leonard Wright.",
+    "rep2": "The answer is Chad Leviathan.",
+    "rep3": "The answer is Daphne Leviathan.",
+    "pad": "The answer is Leonard Wright."
+   },
+   "base_correct": false,
+   "base_pos": 8,
+   "rep2_correct": false,
+   "rep2_pos": 18,
+   "rep3_correct": false,
+   "rep3_pos": 15,
+   "pad_correct": false,
+   "pad_pos": 8
+  },
+  {
+   "qid": 9,
+   "gold": "Mark Evans",
+   "answers": {
+    "base": "Travis Robinson",
+    "rep2": "Talia Sanchez",
+    "rep3": "Talia Sanchez",
+    "pad": "Travis Robinson"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Travis Robinson.",
+    "rep2": "The answer is Talia Sanchez.",
+    "rep3": "The answer is Talia Sanchez",
+    "pad": "The answer is Travis Robinson."
+   },
+   "base_correct": false,
+   "base_pos": 8,
+   "rep2_correct": false,
+   "rep2_pos": 14,
+   "rep3_correct": false,
+   "rep3_pos": 14,
+   "pad_correct": false,
+   "pad_pos": 8
+  },
+  {
+   "qid": 10,
+   "gold": "Alfred Usher",
+   "answers": {
+    "base": "Jacob Sanchez",
+    "rep2": "Jacob Sanchez",
+    "rep3": "Jacob Sanchez",
+    "pad": "Jacob Sanchez"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Jacob Sanchez.",
+    "rep2": "The answer is Jacob Sanchez.",
+    "rep3": "The answer is Jacob Sanchez.",
+    "pad": "The answer is Jacob Sanchez."
+   },
+   "base_correct": false,
+   "base_pos": 5,
+   "rep2_correct": false,
+   "rep2_pos": 5,
+   "rep3_correct": false,
+   "rep3_pos": 5,
+   "pad_correct": false,
+   "pad_pos": 5
+  },
+  {
+   "qid": 11,
+   "gold": "Chad Davis",
+   "answers": {
+    "base": "Alberto Bennett",
+    "rep2": "Alberto Bennett",
+    "rep3": "Alberto Bennett",
+    "pad": "Alberto Bennett"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Alberto Bennett.",
+    "rep2": "The answer is Alberto Bennett.",
+    "rep3": "The answer is Alberto Bennett",
+    "pad": "The answer is Alberto Bennett."
+   },
+   "base_correct": false,
+   "base_pos": 4,
+   "rep2_correct": false,
+   "rep2_pos": 4,
+   "rep3_correct": false,
+   "rep3_pos": 4,
+   "pad_correct": false,
+   "pad_pos": 4
+  },
+  {
+   "qid": 12,
+   "gold": "Hugo Robinson",
+   "answers": {
+    "base": "Leonard Kalman",
+    "rep2": "Carlos Chavez",
+    "rep3": "Alberto Barnes",
+    "pad": null
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "no_name"
+   },
+   "texts": {
+    "base": "The answer is Leonard Kalman.",
+    "rep2": "The answer is Carlos Chavez.",
+    "rep3": "The answer is Alberto Barnes",
+    "pad": "The answer is"
+   },
+   "base_correct": false,
+   "base_pos": 6,
+   "rep2_correct": false,
+   "rep2_pos": 5,
+   "rep3_correct": false,
+   "rep3_pos": 19,
+   "pad_correct": false,
+   "pad_pos": null
+  },
+  {
+   "qid": 13,
+   "gold": "Peter Hanson",
+   "answers": {
+    "base": "Leonard Kalman",
+    "rep2": "Leonard Kalman",
+    "rep3": "Nelson Chavez",
+    "pad": "Leonard Kalman"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Leonard Kalman.",
+    "rep2": "The answer is Leonard Kalman.",
+    "rep3": "The answer is Nelson Chavez.",
+    "pad": "The answer is Leonard Kalman."
+   },
+   "base_correct": false,
+   "base_pos": 15,
+   "rep2_correct": false,
+   "rep2_pos": 15,
+   "rep3_correct": false,
+   "rep3_pos": 20,
+   "pad_correct": false,
+   "pad_pos": 15
+  },
+  {
+   "qid": 14,
+   "gold": "Rafael Thomas",
+   "answers": {
+    "base": "Rafael Thomas",
+    "rep2": "Rafael Thomas",
+    "rep3": "Daphne Rogers",
+    "pad": "Orion Reed"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Rafael Thomas.",
+    "rep2": "The answer is Rafael Thomas.",
+    "rep3": "The answer is Daphne Rogers",
+    "pad": "The answer is Orion Reed."
+   },
+   "base_correct": true,
+   "base_pos": 10,
+   "rep2_correct": true,
+   "rep2_pos": 10,
+   "rep3_correct": false,
+   "rep3_pos": 20,
+   "pad_correct": false,
+   "pad_pos": 19
+  },
+  {
+   "qid": 15,
+   "gold": "Victor Curtis",
+   "answers": {
+    "base": "Victor Carter",
+    "rep2": "Victor Carter",
+    "rep3": "Bruce Price",
+    "pad": "Victor Carter"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Victor Carter.",
+    "rep2": "The answer is Victor Carter.",
+    "rep3": "The answer is Bruce Price.",
+    "pad": "The answer is Victor Carter."
+   },
+   "base_correct": false,
+   "base_pos": 8,
+   "rep2_correct": false,
+   "rep2_pos": 8,
+   "rep3_correct": false,
+   "rep3_pos": 16,
+   "pad_correct": false,
+   "pad_pos": 8
+  },
+  {
+   "qid": 16,
+   "gold": "Arthur Cruz",
+   "answers": {
+    "base": "Rafael Johnson",
+    "rep2": "Alfred Morrison",
+    "rep3": "Alfred Morrison",
+    "pad": "Rafael Johnson"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Rafael Johnson.",
+    "rep2": "The answer is Alfred Morrison",
+    "rep3": "The answer is Alfred Morrison",
+    "pad": "The answer is Rafael Johnson."
+   },
+   "base_correct": false,
+   "base_pos": 7,
+   "rep2_correct": false,
+   "rep2_pos": 17,
+   "rep3_correct": false,
+   "rep3_pos": 17,
+   "pad_correct": false,
+   "pad_pos": 7
+  },
+  {
+   "qid": 17,
+   "gold": "Talia Carter",
+   "answers": {
+    "base": "Eugene Allen",
+    "rep2": "Eugene Allen",
+    "rep3": "Eugene Allen",
+    "pad": "Eugene Allen"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Eugene Allen.",
+    "rep2": "The answer is Eugene Allen.",
+    "rep3": "The answer is Eugene Allen",
+    "pad": "The answer is Eugene Allen."
+   },
+   "base_correct": false,
+   "base_pos": 8,
+   "rep2_correct": false,
+   "rep2_pos": 8,
+   "rep3_correct": false,
+   "rep3_pos": 8,
+   "pad_correct": false,
+   "pad_pos": 8
+  },
+  {
+   "qid": 18,
+   "gold": "Caleb Rogers",
+   "answers": {
+    "base": "Hudson Thomas",
+    "rep2": "Hudson Thomas",
+    "rep3": "Allen Evans",
+    "pad": "Craig Sanchez"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Hudson Thomas.",
+    "rep2": "The answer is Hudson Thomas.",
+    "rep3": "The answer is Allen Evans",
+    "pad": "The answer is Craig Sanchez."
+   },
+   "base_correct": false,
+   "base_pos": 19,
+   "rep2_correct": false,
+   "rep2_pos": 19,
+   "rep3_correct": false,
+   "rep3_pos": 20,
+   "pad_correct": false,
+   "pad_pos": 15
+  },
+  {
+   "qid": 19,
+   "gold": "Chad Roberts",
+   "answers": {
+    "base": "Eugene Allen",
+    "rep2": "Eugene Allen",
+    "rep3": "Alexander King",
+    "pad": "Eugene Allen"
+   },
+   "how": {
+    "base": "answer_form",
+    "rep2": "answer_form",
+    "rep3": "answer_form",
+    "pad": "answer_form"
+   },
+   "texts": {
+    "base": "The answer is Eugene Allen.",
+    "rep2": "The answer is Eugene Allen.",
+    "rep3": "The answer is Alexander King",
+    "pad": "The answer is Eugene Allen."
+   },
+   "base_correct": false,
+   "base_pos": 11,
+   "rep2_correct": false,
+   "rep2_pos": 11,
+   "rep3_correct": false,
+   "rep3_pos": 16,
+   "pad_correct": false,
+   "pad_pos": 11
+  }
+ ]
+}

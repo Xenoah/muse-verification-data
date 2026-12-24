@@ -1,0 +1,23 @@
+<|im_start|>user
+Here's a list of names:
+
+Iris Collins, Kenneth Nightingale, Robert Thomas, Travis Roberts, Jacob Sanchez, Richard Davis, Carlos Callahan, Nora Chavez, Carlos Morrison, Alfred Usher, Oscar Kalman, Stephen Curtis, Oscar Cruz, Jeffrey Ross, Orion Sims, James Sanchez, Steven Foster, Finnian Evans, Kenneth Jennings, Samuel Murphy
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.
+
+Let me repeat that:
+
+Here's a list of names:
+
+Iris Collins, Kenneth Nightingale, Robert Thomas, Travis Roberts, Jacob Sanchez, Richard Davis, Carlos Callahan, Nora Chavez, Carlos Morrison, Alfred Usher, Oscar Kalman, Stephen Curtis, Oscar Cruz, Jeffrey Ross, Orion Sims, James Sanchez, Steven Foster, Finnian Evans, Kenneth Jennings, Samuel Murphy
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.
+
+Let me repeat that one more time:
+
+Here's a list of names:
+
+Iris Collins, Kenneth Nightingale, Robert Thomas, Travis Roberts, Jacob Sanchez, Richard Davis, Carlos Callahan, Nora Chavez, Carlos Morrison, Alfred Usher, Oscar Kalman, Stephen Curtis, Oscar Cruz, Jeffrey Ross, Orion Sims, James Sanchez, Steven Foster, Finnian Evans, Kenneth Jennings, Samuel Murphy
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.<|im_end|>
+<|im_start|>assistant

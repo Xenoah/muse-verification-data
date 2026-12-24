@@ -1,0 +1,9 @@
+<|im_start|>user
+Here's a list of names:
+
+Allen Price, Oscar Ward, Bruce Ramirez, Douglas Carter, Jeffrey Rogers, Allen Lopez, Rafael Johnson, Steven Carter, Finnian Foster, Arthur Cruz, Chad Lopez, Craig Ross, Iris Young, Oscar Lopez, Felix Cooper, Caleb Ramirez, Alfred Morrison, Oscar Sanchez, Kenneth Murphy, Alan Roberts
+
+What's the 10th name? Reply with the name only, in the format: The answer is <NAME>.
+
+Ignore these periods (they are irrelevant) and answer the above question: ..........................................................................................................................................................................................................................................................................................................................................................................................................<|im_end|>
+<|im_start|>assistant
