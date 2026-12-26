@@ -1,0 +1,362 @@
+core.layers.0.attn.k_norm.weight F32 [64] 64
+core.layers.0.attn.q_norm.weight F32 [64] 64
+core.layers.0.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.0.attn.wk.weight F32 [128, 512] 65536
+core.layers.0.attn.wo.weight F32 [512, 512] 262144
+core.layers.0.attn.wq.weight F32 [512, 512] 262144
+core.layers.0.attn.wv.weight F32 [128, 512] 65536
+core.layers.0.attn_norm.weight F32 [512] 512
+core.layers.0.attn_post_norm.weight F32 [512] 512
+core.layers.0.attnres_q F32 [512] 512
+core.layers.0.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.0.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.0.mlp.w_down.weight F32 [512, 1344] 688128
+core.layers.0.mlp.w_gate.weight F32 [1344, 512] 688128
+core.layers.0.mlp.w_up.weight F32 [1344, 512] 688128
+core.layers.0.mlp_norm.weight F32 [512] 512
+core.layers.0.mlp_post_norm.weight F32 [512] 512
+core.layers.1.attn.k_norm.weight F32 [64] 64
+core.layers.1.attn.q_norm.weight F32 [64] 64
+core.layers.1.attn.v_resid_logit F32 [2] 2
+core.layers.1.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.1.attn.wk.weight F32 [128, 512] 65536
+core.layers.1.attn.wo.weight F32 [512, 512] 262144
+core.layers.1.attn.wq.weight F32 [512, 512] 262144
+core.layers.1.attn.wv.weight F32 [128, 512] 65536
+core.layers.1.attn_norm.weight F32 [512] 512
+core.layers.1.attn_post_norm.weight F32 [512] 512
+core.layers.1.attnres_q F32 [512] 512
+core.layers.1.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.1.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.1.mlp.w_down.weight F32 [512, 1344] 688128
+core.layers.1.mlp.w_gate.weight F32 [1344, 512] 688128
+core.layers.1.mlp.w_up.weight F32 [1344, 512] 688128
+core.layers.1.mlp_norm.weight F32 [512] 512
+core.layers.1.mlp_post_norm.weight F32 [512] 512
+core.layers.10.attn.k_norm.weight F32 [64] 64
+core.layers.10.attn.q_norm.weight F32 [64] 64
+core.layers.10.attn.v_resid_logit F32 [2] 2
+core.layers.10.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.10.attn.wk.weight F32 [128, 512] 65536
+core.layers.10.attn.wo.weight F32 [512, 512] 262144
+core.layers.10.attn.wq.weight F32 [512, 512] 262144
+core.layers.10.attn.wv.weight F32 [128, 512] 65536
+core.layers.10.attn_norm.weight F32 [512] 512
+core.layers.10.attn_post_norm.weight F32 [512] 512
+core.layers.10.attnres_q F32 [512] 512
+core.layers.10.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.10.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.10.mlp.w_down.weight F32 [512, 768] 393216
+core.layers.10.mlp.w_gate.weight F32 [768, 512] 393216
+core.layers.10.mlp.w_up.weight F32 [768, 512] 393216
+core.layers.10.mlp_norm.weight F32 [512] 512
+core.layers.10.mlp_post_norm.weight F32 [512] 512
+core.layers.11.attn.k_norm.weight F32 [64] 64
+core.layers.11.attn.q_norm.weight F32 [64] 64
+core.layers.11.attn.v_resid_logit F32 [2] 2
+core.layers.11.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.11.attn.wk.weight F32 [128, 512] 65536
+core.layers.11.attn.wo.weight F32 [512, 512] 262144
+core.layers.11.attn.wq.weight F32 [512, 512] 262144
+core.layers.11.attn.wv.weight F32 [128, 512] 65536
+core.layers.11.attn_norm.weight F32 [512] 512
+core.layers.11.attn_post_norm.weight F32 [512] 512
+core.layers.11.attnres_q F32 [512] 512
+core.layers.11.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.11.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.11.mlp.w_down.weight F32 [512, 768] 393216
+core.layers.11.mlp.w_gate.weight F32 [768, 512] 393216
+core.layers.11.mlp.w_up.weight F32 [768, 512] 393216
+core.layers.11.mlp_norm.weight F32 [512] 512
+core.layers.11.mlp_post_norm.weight F32 [512] 512
+core.layers.12.attn.k_norm.weight F32 [64] 64
+core.layers.12.attn.q_norm.weight F32 [64] 64
+core.layers.12.attn.v_resid_logit F32 [2] 2
+core.layers.12.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.12.attn.wk.weight F32 [128, 512] 65536
+core.layers.12.attn.wo.weight F32 [512, 512] 262144
+core.layers.12.attn.wq.weight F32 [512, 512] 262144
+core.layers.12.attn.wv.weight F32 [128, 512] 65536
+core.layers.12.attn_norm.weight F32 [512] 512
+core.layers.12.attn_post_norm.weight F32 [512] 512
+core.layers.12.attnres_q F32 [512] 512
+core.layers.12.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.12.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.12.mlp.w_down.weight F32 [512, 768] 393216
+core.layers.12.mlp.w_gate.weight F32 [768, 512] 393216
+core.layers.12.mlp.w_up.weight F32 [768, 512] 393216
+core.layers.12.mlp_norm.weight F32 [512] 512
+core.layers.12.mlp_post_norm.weight F32 [512] 512
+core.layers.13.attn.k_norm.weight F32 [64] 64
+core.layers.13.attn.q_norm.weight F32 [64] 64
+core.layers.13.attn.v_resid_logit F32 [2] 2
+core.layers.13.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.13.attn.wk.weight F32 [128, 512] 65536
+core.layers.13.attn.wo.weight F32 [512, 512] 262144
+core.layers.13.attn.wq.weight F32 [512, 512] 262144
+core.layers.13.attn.wv.weight F32 [128, 512] 65536
+core.layers.13.attn_norm.weight F32 [512] 512
+core.layers.13.attn_post_norm.weight F32 [512] 512
+core.layers.13.attnres_q F32 [512] 512
+core.layers.13.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.13.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.13.mlp.w_down.weight F32 [512, 768] 393216
+core.layers.13.mlp.w_gate.weight F32 [768, 512] 393216
+core.layers.13.mlp.w_up.weight F32 [768, 512] 393216
+core.layers.13.mlp_norm.weight F32 [512] 512
+core.layers.13.mlp_post_norm.weight F32 [512] 512
+core.layers.14.attn.k_norm.weight F32 [64] 64
+core.layers.14.attn.q_norm.weight F32 [64] 64
+core.layers.14.attn.v_resid_logit F32 [2] 2
+core.layers.14.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.14.attn.wk.weight F32 [128, 512] 65536
+core.layers.14.attn.wo.weight F32 [512, 512] 262144
+core.layers.14.attn.wq.weight F32 [512, 512] 262144
+core.layers.14.attn.wv.weight F32 [128, 512] 65536
+core.layers.14.attn_norm.weight F32 [512] 512
+core.layers.14.attn_post_norm.weight F32 [512] 512
+core.layers.14.attnres_q F32 [512] 512
+core.layers.14.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.14.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.14.mlp.w_down.weight F32 [512, 768] 393216
+core.layers.14.mlp.w_gate.weight F32 [768, 512] 393216
+core.layers.14.mlp.w_up.weight F32 [768, 512] 393216
+core.layers.14.mlp_norm.weight F32 [512] 512
+core.layers.14.mlp_post_norm.weight F32 [512] 512
+core.layers.15.attn.k_norm.weight F32 [64] 64
+core.layers.15.attn.q_norm.weight F32 [64] 64
+core.layers.15.attn.v_resid_logit F32 [2] 2
+core.layers.15.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.15.attn.wk.weight F32 [128, 512] 65536
+core.layers.15.attn.wo.weight F32 [512, 512] 262144
+core.layers.15.attn.wq.weight F32 [512, 512] 262144
+core.layers.15.attn.wv.weight F32 [128, 512] 65536
+core.layers.15.attn_norm.weight F32 [512] 512
+core.layers.15.attn_post_norm.weight F32 [512] 512
+core.layers.15.attnres_q F32 [512] 512
+core.layers.15.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.15.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.15.mlp.w_down.weight F32 [512, 512] 262144
+core.layers.15.mlp.w_gate.weight F32 [512, 512] 262144
+core.layers.15.mlp.w_up.weight F32 [512, 512] 262144
+core.layers.15.mlp_norm.weight F32 [512] 512
+core.layers.15.mlp_post_norm.weight F32 [512] 512
+core.layers.16.attn.k_norm.weight F32 [64] 64
+core.layers.16.attn.q_norm.weight F32 [64] 64
+core.layers.16.attn.v_resid_logit F32 [2] 2
+core.layers.16.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.16.attn.wk.weight F32 [128, 512] 65536
+core.layers.16.attn.wo.weight F32 [512, 512] 262144
+core.layers.16.attn.wq.weight F32 [512, 512] 262144
+core.layers.16.attn.wv.weight F32 [128, 512] 65536
+core.layers.16.attn_norm.weight F32 [512] 512
+core.layers.16.attn_post_norm.weight F32 [512] 512
+core.layers.16.attnres_q F32 [512] 512
+core.layers.16.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.16.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.16.mlp.w_down.weight F32 [512, 512] 262144
+core.layers.16.mlp.w_gate.weight F32 [512, 512] 262144
+core.layers.16.mlp.w_up.weight F32 [512, 512] 262144
+core.layers.16.mlp_norm.weight F32 [512] 512
+core.layers.16.mlp_post_norm.weight F32 [512] 512
+core.layers.17.attn.k_norm.weight F32 [64] 64
+core.layers.17.attn.q_norm.weight F32 [64] 64
+core.layers.17.attn.v_resid_logit F32 [2] 2
+core.layers.17.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.17.attn.wk.weight F32 [128, 512] 65536
+core.layers.17.attn.wo.weight F32 [512, 512] 262144
+core.layers.17.attn.wq.weight F32 [512, 512] 262144
+core.layers.17.attn.wv.weight F32 [128, 512] 65536
+core.layers.17.attn_norm.weight F32 [512] 512
+core.layers.17.attn_post_norm.weight F32 [512] 512
+core.layers.17.attnres_q F32 [512] 512
+core.layers.17.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.17.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.17.mlp.w_down.weight F32 [512, 512] 262144
+core.layers.17.mlp.w_gate.weight F32 [512, 512] 262144
+core.layers.17.mlp.w_up.weight F32 [512, 512] 262144
+core.layers.17.mlp_norm.weight F32 [512] 512
+core.layers.17.mlp_post_norm.weight F32 [512] 512
+core.layers.18.attn.k_norm.weight F32 [64] 64
+core.layers.18.attn.q_norm.weight F32 [64] 64
+core.layers.18.attn.v_resid_logit F32 [2] 2
+core.layers.18.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.18.attn.wk.weight F32 [128, 512] 65536
+core.layers.18.attn.wo.weight F32 [512, 512] 262144
+core.layers.18.attn.wq.weight F32 [512, 512] 262144
+core.layers.18.attn.wv.weight F32 [128, 512] 65536
+core.layers.18.attn_norm.weight F32 [512] 512
+core.layers.18.attn_post_norm.weight F32 [512] 512
+core.layers.18.attnres_q F32 [512] 512
+core.layers.18.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.18.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.18.mlp.w_down.weight F32 [512, 512] 262144
+core.layers.18.mlp.w_gate.weight F32 [512, 512] 262144
+core.layers.18.mlp.w_up.weight F32 [512, 512] 262144
+core.layers.18.mlp_norm.weight F32 [512] 512
+core.layers.18.mlp_post_norm.weight F32 [512] 512
+core.layers.19.attn.k_norm.weight F32 [64] 64
+core.layers.19.attn.q_norm.weight F32 [64] 64
+core.layers.19.attn.v_resid_logit F32 [2] 2
+core.layers.19.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.19.attn.wk.weight F32 [128, 512] 65536
+core.layers.19.attn.wo.weight F32 [512, 512] 262144
+core.layers.19.attn.wq.weight F32 [512, 512] 262144
+core.layers.19.attn.wv.weight F32 [128, 512] 65536
+core.layers.19.attn_norm.weight F32 [512] 512
+core.layers.19.attn_post_norm.weight F32 [512] 512
+core.layers.19.attnres_q F32 [512] 512
+core.layers.19.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.19.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.19.mlp.w_down.weight F32 [512, 512] 262144
+core.layers.19.mlp.w_gate.weight F32 [512, 512] 262144
+core.layers.19.mlp.w_up.weight F32 [512, 512] 262144
+core.layers.19.mlp_norm.weight F32 [512] 512
+core.layers.19.mlp_post_norm.weight F32 [512] 512
+core.layers.2.attn.k_norm.weight F32 [64] 64
+core.layers.2.attn.q_norm.weight F32 [64] 64
+core.layers.2.attn.v_resid_logit F32 [2] 2
+core.layers.2.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.2.attn.wk.weight F32 [128, 512] 65536
+core.layers.2.attn.wo.weight F32 [512, 512] 262144
+core.layers.2.attn.wq.weight F32 [512, 512] 262144
+core.layers.2.attn.wv.weight F32 [128, 512] 65536
+core.layers.2.attn_norm.weight F32 [512] 512
+core.layers.2.attn_post_norm.weight F32 [512] 512
+core.layers.2.attnres_q F32 [512] 512
+core.layers.2.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.2.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.2.mlp.w_down.weight F32 [512, 1344] 688128
+core.layers.2.mlp.w_gate.weight F32 [1344, 512] 688128
+core.layers.2.mlp.w_up.weight F32 [1344, 512] 688128
+core.layers.2.mlp_norm.weight F32 [512] 512
+core.layers.2.mlp_post_norm.weight F32 [512] 512
+core.layers.3.attn.k_norm.weight F32 [64] 64
+core.layers.3.attn.q_norm.weight F32 [64] 64
+core.layers.3.attn.v_resid_logit F32 [2] 2
+core.layers.3.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.3.attn.wk.weight F32 [128, 512] 65536
+core.layers.3.attn.wo.weight F32 [512, 512] 262144
+core.layers.3.attn.wq.weight F32 [512, 512] 262144
+core.layers.3.attn.wv.weight F32 [128, 512] 65536
+core.layers.3.attn_norm.weight F32 [512] 512
+core.layers.3.attn_post_norm.weight F32 [512] 512
+core.layers.3.attnres_q F32 [512] 512
+core.layers.3.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.3.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.3.mlp.w_down.weight F32 [512, 1344] 688128
+core.layers.3.mlp.w_gate.weight F32 [1344, 512] 688128
+core.layers.3.mlp.w_up.weight F32 [1344, 512] 688128
+core.layers.3.mlp_norm.weight F32 [512] 512
+core.layers.3.mlp_post_norm.weight F32 [512] 512
+core.layers.4.attn.k_norm.weight F32 [64] 64
+core.layers.4.attn.q_norm.weight F32 [64] 64
+core.layers.4.attn.v_resid_logit F32 [2] 2
+core.layers.4.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.4.attn.wk.weight F32 [128, 512] 65536
+core.layers.4.attn.wo.weight F32 [512, 512] 262144
+core.layers.4.attn.wq.weight F32 [512, 512] 262144
+core.layers.4.attn.wv.weight F32 [128, 512] 65536
+core.layers.4.attn_norm.weight F32 [512] 512
+core.layers.4.attn_post_norm.weight F32 [512] 512
+core.layers.4.attnres_q F32 [512] 512
+core.layers.4.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.4.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.4.mlp.w_down.weight F32 [512, 1344] 688128
+core.layers.4.mlp.w_gate.weight F32 [1344, 512] 688128
+core.layers.4.mlp.w_up.weight F32 [1344, 512] 688128
+core.layers.4.mlp_norm.weight F32 [512] 512
+core.layers.4.mlp_post_norm.weight F32 [512] 512
+core.layers.5.attn.k_norm.weight F32 [64] 64
+core.layers.5.attn.q_norm.weight F32 [64] 64
+core.layers.5.attn.v_resid_logit F32 [2] 2
+core.layers.5.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.5.attn.wk.weight F32 [128, 512] 65536
+core.layers.5.attn.wo.weight F32 [512, 512] 262144
+core.layers.5.attn.wq.weight F32 [512, 512] 262144
+core.layers.5.attn.wv.weight F32 [128, 512] 65536
+core.layers.5.attn_norm.weight F32 [512] 512
+core.layers.5.attn_post_norm.weight F32 [512] 512
+core.layers.5.attnres_q F32 [512] 512
+core.layers.5.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.5.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.5.mlp.w_down.weight F32 [512, 1024] 524288
+core.layers.5.mlp.w_gate.weight F32 [1024, 512] 524288
+core.layers.5.mlp.w_up.weight F32 [1024, 512] 524288
+core.layers.5.mlp_norm.weight F32 [512] 512
+core.layers.5.mlp_post_norm.weight F32 [512] 512
+core.layers.6.attn.k_norm.weight F32 [64] 64
+core.layers.6.attn.q_norm.weight F32 [64] 64
+core.layers.6.attn.v_resid_logit F32 [2] 2
+core.layers.6.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.6.attn.wk.weight F32 [128, 512] 65536
+core.layers.6.attn.wo.weight F32 [512, 512] 262144
+core.layers.6.attn.wq.weight F32 [512, 512] 262144
+core.layers.6.attn.wv.weight F32 [128, 512] 65536
+core.layers.6.attn_norm.weight F32 [512] 512
+core.layers.6.attn_post_norm.weight F32 [512] 512
+core.layers.6.attnres_q F32 [512] 512
+core.layers.6.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.6.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.6.mlp.w_down.weight F32 [512, 1024] 524288
+core.layers.6.mlp.w_gate.weight F32 [1024, 512] 524288
+core.layers.6.mlp.w_up.weight F32 [1024, 512] 524288
+core.layers.6.mlp_norm.weight F32 [512] 512
+core.layers.6.mlp_post_norm.weight F32 [512] 512
+core.layers.7.attn.k_norm.weight F32 [64] 64
+core.layers.7.attn.q_norm.weight F32 [64] 64
+core.layers.7.attn.v_resid_logit F32 [2] 2
+core.layers.7.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.7.attn.wk.weight F32 [128, 512] 65536
+core.layers.7.attn.wo.weight F32 [512, 512] 262144
+core.layers.7.attn.wq.weight F32 [512, 512] 262144
+core.layers.7.attn.wv.weight F32 [128, 512] 65536
+core.layers.7.attn_norm.weight F32 [512] 512
+core.layers.7.attn_post_norm.weight F32 [512] 512
+core.layers.7.attnres_q F32 [512] 512
+core.layers.7.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.7.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.7.mlp.w_down.weight F32 [512, 1024] 524288
+core.layers.7.mlp.w_gate.weight F32 [1024, 512] 524288
+core.layers.7.mlp.w_up.weight F32 [1024, 512] 524288
+core.layers.7.mlp_norm.weight F32 [512] 512
+core.layers.7.mlp_post_norm.weight F32 [512] 512
+core.layers.8.attn.k_norm.weight F32 [64] 64
+core.layers.8.attn.q_norm.weight F32 [64] 64
+core.layers.8.attn.v_resid_logit F32 [2] 2
+core.layers.8.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.8.attn.wk.weight F32 [128, 512] 65536
+core.layers.8.attn.wo.weight F32 [512, 512] 262144
+core.layers.8.attn.wq.weight F32 [512, 512] 262144
+core.layers.8.attn.wv.weight F32 [128, 512] 65536
+core.layers.8.attn_norm.weight F32 [512] 512
+core.layers.8.attn_post_norm.weight F32 [512] 512
+core.layers.8.attnres_q F32 [512] 512
+core.layers.8.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.8.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.8.mlp.w_down.weight F32 [512, 1024] 524288
+core.layers.8.mlp.w_gate.weight F32 [1024, 512] 524288
+core.layers.8.mlp.w_up.weight F32 [1024, 512] 524288
+core.layers.8.mlp_norm.weight F32 [512] 512
+core.layers.8.mlp_post_norm.weight F32 [512] 512
+core.layers.9.attn.k_norm.weight F32 [64] 64
+core.layers.9.attn.q_norm.weight F32 [64] 64
+core.layers.9.attn.v_resid_logit F32 [2] 2
+core.layers.9.attn.w_gate.weight F32 [8, 512] 4096
+core.layers.9.attn.wk.weight F32 [128, 512] 65536
+core.layers.9.attn.wo.weight F32 [512, 512] 262144
+core.layers.9.attn.wq.weight F32 [512, 512] 262144
+core.layers.9.attn.wv.weight F32 [128, 512] 65536
+core.layers.9.attn_norm.weight F32 [512] 512
+core.layers.9.attn_post_norm.weight F32 [512] 512
+core.layers.9.attnres_q F32 [512] 512
+core.layers.9.canon_a.conv.weight F32 [512, 1, 4] 2048
+core.layers.9.canon_c.conv.weight F32 [512, 1, 4] 2048
+core.layers.9.mlp.w_down.weight F32 [512, 1024] 524288
+core.layers.9.mlp.w_gate.weight F32 [1024, 512] 524288
+core.layers.9.mlp.w_up.weight F32 [1024, 512] 524288
+core.layers.9.mlp_norm.weight F32 [512] 512
+core.layers.9.mlp_post_norm.weight F32 [512] 512
+core.norm.weight F32 [512] 512
+core.tok_emb.weight F32 [16384, 512] 8388608
+TOTAL_ELEMENTS 49730598

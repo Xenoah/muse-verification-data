@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/361 [00:00<?, ?it/s]Loading weights:  46%|████▌     | 165/361 [00:00<00:00, 1442.07it/s]Loading weights:  86%|████████▌ | 310/361 [00:00<00:00, 1106.05it/s]Loading weights: 100%|██████████| 361/361 [00:00<00:00, 1314.69it/s]
+arc_easy: 640/9501 seqs, 46s
+arc_easy: 1280/9501 seqs, 92s
+arc_easy: 1920/9501 seqs, 147s
+arc_easy: 2560/9501 seqs, 206s
+arc_easy: 3200/9501 seqs, 263s
+arc_easy: 3840/9501 seqs, 325s

@@ -1,0 +1,46 @@
+Loading weights:   0%|          | 0/361 [00:00<?, ?it/s]Loading weights:  24%|██▍       | 87/361 [00:00<00:00, 751.81it/s]Loading weights:  45%|████▌     | 163/361 [00:00<00:00, 668.89it/s]Loading weights:  65%|██████▌   | 236/361 [00:00<00:00, 684.11it/s]Loading weights: 100%|██████████| 361/361 [00:00<00:00, 816.78it/s]
+arc_easy: 640/9501 seqs, 32s
+arc_easy: 1280/9501 seqs, 75s
+arc_easy: 1920/9501 seqs, 114s
+arc_easy: 2560/9501 seqs, 160s
+arc_easy: 3200/9501 seqs, 204s
+arc_easy: 3840/9501 seqs, 252s
+arc_easy: 4480/9501 seqs, 308s
+arc_easy: 5120/9501 seqs, 373s
+arc_easy: 5760/9501 seqs, 449s
+arc_easy: 6400/9501 seqs, 527s
+arc_easy: 7040/9501 seqs, 613s
+arc_easy: 7680/9501 seqs, 725s
+arc_easy: 8320/9501 seqs, 850s
+arc_easy: 8960/9501 seqs, 985s
+arc_easy: 9501/9501 seqs, 1175s
+{"task": "arc_easy", "n": 2376, "acc_correct": 1253, "acc": 0.5273569023569024, "acc_norm_correct": 1113, "acc_norm": 0.4684343434343434, "seconds": 1175.3051352500916}
+arc_challenge: 640/4687 seqs, 46s
+arc_challenge: 1280/4687 seqs, 105s
+arc_challenge: 1920/4687 seqs, 161s
+arc_challenge: 2560/4687 seqs, 240s
+arc_challenge: 3200/4687 seqs, 326s
+arc_challenge: 3840/4687 seqs, 437s
+arc_challenge: 4480/4687 seqs, 597s
+arc_challenge: 4687/4687 seqs, 694s
+{"task": "arc_challenge", "n": 1172, "acc_correct": 274, "acc": 0.23378839590443687, "acc_norm_correct": 328, "acc_norm": 0.27986348122866894, "seconds": 693.6506235599518}
+piqa: 640/3676 seqs, 54s
+piqa: 1280/3676 seqs, 119s
+piqa: 1920/3676 seqs, 197s
+piqa: 2560/3676 seqs, 289s
+piqa: 3200/3676 seqs, 414s
+piqa: 3676/3676 seqs, 643s
+{"task": "piqa", "n": 1838, "acc_correct": 1171, "acc": 0.6371055495103374, "acc_norm_correct": 1168, "acc_norm": 0.6354733405875952, "seconds": 642.6817309856415}
+hellaswag: 640/40168 seqs, 58s
+hellaswag: 1280/40168 seqs, 119s
+hellaswag: 1920/40168 seqs, 198s
+hellaswag: 2560/40168 seqs, 270s
+hellaswag: 3200/40168 seqs, 350s
+hellaswag: 3840/40168 seqs, 436s
+hellaswag: 4480/40168 seqs, 521s
+hellaswag: 5120/40168 seqs, 621s
+hellaswag: 5760/40168 seqs, 719s
+hellaswag: 6400/40168 seqs, 812s
+hellaswag: 7040/40168 seqs, 924s
+hellaswag: 7680/40168 seqs, 1037s
+hellaswag: 8320/40168 seqs, 1151s

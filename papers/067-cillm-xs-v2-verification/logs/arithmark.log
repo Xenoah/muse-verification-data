@@ -1,0 +1,41 @@
+Loaded 1000 ArithMark 3.0 examples from ~/workspace/goals/goal/hidden_files/audit-067/data/arithmark-3.jsonl
+ArithMark 3.0 dataset SHA-256: bf8ab1a5193d52cdf0e05ff0b3ca226bdfcf416cb6e75562dcbe72e7e4559435
+Using device: cpu
+
+====================================================================
+  Loading ~/workspace/goals/goal/hidden_files/audit-067/model...
+====================================================================
+Loading weights:   0%|          | 0/361 [00:00<?, ?it/s]Loading weights:   5%|▍         | 17/361 [00:00<00:02, 161.77it/s]Loading weights:  12%|█▏        | 44/361 [00:00<00:01, 199.00it/s]Loading weights:  18%|█▊        | 64/361 [00:00<00:01, 162.70it/s]Loading weights:  22%|██▏       | 81/361 [00:00<00:01, 156.29it/s]Loading weights:  27%|██▋       | 97/361 [00:00<00:01, 146.06it/s]Loading weights:  32%|███▏      | 117/361 [00:00<00:01, 158.08it/s]Loading weights:  73%|███████▎  | 263/361 [00:00<00:00, 533.18it/s]Loading weights: 100%|██████████| 361/361 [00:00<00:00, 427.28it/s]
+  49,730,598 parameters (torch.float32)
+  tokenizing:   0%|          | 0/1000 [00:00<?, ?it/s]  tokenizing:   7%|▋         | 66/1000 [00:00<00:01, 653.57it/s]  tokenizing:  13%|█▎        | 132/1000 [00:00<00:01, 636.59it/s]  tokenizing:  20%|██        | 201/1000 [00:00<00:01, 657.38it/s]  tokenizing:  27%|██▋       | 267/1000 [00:00<00:01, 650.66it/s]  tokenizing:  33%|███▎      | 333/1000 [00:00<00:01, 522.69it/s]  tokenizing:  39%|███▉      | 389/1000 [00:00<00:01, 490.76it/s]  tokenizing:  44%|████▍     | 441/1000 [00:00<00:01, 494.62it/s]  tokenizing:  50%|████▉     | 497/1000 [00:00<00:00, 511.38it/s]  tokenizing:  56%|█████▌    | 560/1000 [00:01<00:00, 543.44it/s]  tokenizing:  62%|██████▏   | 623/1000 [00:01<00:00, 566.76it/s]  tokenizing:  68%|██████▊   | 682/1000 [00:01<00:00, 572.23it/s]  tokenizing:  74%|███████▍  | 740/1000 [00:01<00:00, 571.26it/s]  tokenizing:  80%|███████▉  | 798/1000 [00:01<00:00, 573.69it/s]  tokenizing:  86%|████████▌ | 856/1000 [00:01<00:00, 558.38it/s]  tokenizing:  91%|█████████▏| 913/1000 [00:01<00:00, 559.94it/s]  tokenizing:  97%|█████████▋| 973/1000 [00:01<00:00, 569.90it/s]                                                                   arithmark-3:   0%|          | 0/32 [00:00<?, ?it/s]  arithmark-3:   3%|▎         | 1/32 [00:35<18:23, 35.60s/it]  arithmark-3:   6%|▋         | 2/32 [01:05<16:06, 32.22s/it]  arithmark-3:   9%|▉         | 3/32 [01:38<15:40, 32.43s/it]  arithmark-3:  12%|█▎        | 4/32 [02:05<14:09, 30.35s/it]  arithmark-3:  16%|█▌        | 5/32 [02:36<13:52, 30.84s/it]  arithmark-3:  19%|█▉        | 6/32 [03:09<13:33, 31.27s/it]  arithmark-3:  22%|██▏       | 7/32 [03:30<11:38, 27.94s/it]  arithmark-3:  25%|██▌       | 8/32 [04:02<11:41, 29.24s/it]  arithmark-3:  28%|██▊       | 9/32 [04:32<11:19, 29.53s/it]  arithmark-3:  31%|███▏      | 10/32 [04:56<10:12, 27.86s/it]  arithmark-3:  34%|███▍      | 11/32 [05:10<08:16, 23.63s/it]  arithmark-3:  38%|███▊      | 12/32 [05:23<06:46, 20.30s/it]  arithmark-3:  41%|████      | 13/32 [05:36<05:43, 18.09s/it]  arithmark-3:  44%|████▍     | 14/32 [05:51<05:08, 17.15s/it]  arithmark-3:  47%|████▋     | 15/32 [06:08<04:49, 17.05s/it]  arithmark-3:  50%|█████     | 16/32 [06:22<04:18, 16.18s/it]  arithmark-3:  53%|█████▎    | 17/32 [06:37<03:59, 15.95s/it]  arithmark-3:  56%|█████▋    | 18/32 [06:57<03:59, 17.10s/it]  arithmark-3:  59%|█████▉    | 19/32 [07:21<04:08, 19.10s/it]  arithmark-3:  62%|██████▎   | 20/32 [07:47<04:15, 21.28s/it]  arithmark-3:  66%|██████▌   | 21/32 [08:16<04:20, 23.64s/it]  arithmark-3:  69%|██████▉   | 22/32 [08:38<03:52, 23.25s/it]  arithmark-3:  72%|███████▏  | 23/32 [09:02<03:29, 23.31s/it]  arithmark-3:  75%|███████▌  | 24/32 [09:21<02:55, 21.99s/it]  arithmark-3:  78%|███████▊  | 25/32 [09:39<02:25, 20.81s/it]  arithmark-3:  81%|████████▏ | 26/32 [09:59<02:04, 20.70s/it]  arithmark-3:  84%|████████▍ | 27/32 [10:17<01:38, 19.74s/it]  arithmark-3:  88%|████████▊ | 28/32 [10:36<01:18, 19.65s/it]  arithmark-3:  91%|█████████ | 29/32 [10:54<00:56, 18.95s/it]  arithmark-3:  94%|█████████▍| 30/32 [11:13<00:38, 19.07s/it]  arithmark-3:  97%|█████████▋| 31/32 [11:37<00:20, 20.56s/it]  arithmark-3: 100%|██████████| 32/32 [11:44<00:00, 16.49s/it]  arithmark-3: 100%|██████████| 32/32 [11:44<00:00, 22.02s/it]
+  arithmark-3: raw 37.50% (375/1000)  normalized 37.80% (378/1000)
+  speed: 1.4 examples/s  (tokenize 1.78s, evaluate 704.50s)
+
+  Category                                                             N       Raw   Normalized
+  ----------------------------------------------------------------------------------------------
+  elementary_school_math_continuation::addition::grades_1_2::easy    128    33.59%       33.59%
+  elementary_school_math_continuation::comparison::grades_2_3::medium    44    15.91%       15.91%
+  elementary_school_math_continuation::comparison_difference::grades_2_3::medium    48    29.17%       29.17%
+  elementary_school_math_continuation::data::grades_2_3::easy         43    23.26%       23.26%
+  elementary_school_math_continuation::division::grades_3_4::medium    54    37.04%       35.19%
+  elementary_school_math_continuation::fractions_counting::grades_3_4::medium    50    22.00%       22.00%
+  elementary_school_math_continuation::geometry_area::grades_4_5::medium    52    65.38%       67.31%
+  elementary_school_math_continuation::geometry_perimeter::grades_4_5::medium    45    66.67%       66.67%
+  elementary_school_math_continuation::measurement::grades_2_3::easy    76    36.84%       39.47%
+  elementary_school_math_continuation::money::grades_3_4::medium      64    28.12%       28.12%
+  elementary_school_math_continuation::multiplication::grades_3_4::medium    74    59.46%       59.46%
+  elementary_school_math_continuation::patterns::grades_3_4::medium    53    32.08%       32.08%
+  elementary_school_math_continuation::subtraction::grades_1_2::easy   117    21.37%       22.22%
+  elementary_school_math_continuation::time::grades_2_3::easy         55   100.00%      100.00%
+  elementary_school_math_continuation::two_step_add_subtract::grades_2_3::medium    46    17.39%       17.39%
+  elementary_school_math_continuation::two_step_addition::grades_2_3::medium    19    31.58%       31.58%
+  elementary_school_math_continuation::two_step_subtraction::grades_2_3::medium    32    15.62%       15.62%
+
+====================================================================
+  ~/workspace/goals/goal/hidden_files/audit-067/model (49,730,598 params) RESULTS
+====================================================================
+  Raw continuation accuracy        37.50%
+  Length-normalized accuracy       37.80%
+  Primary (acc_norm)           37.80%
+====================================================================
+Results saved to arithmark-results/_home_hatch_workspace_goals_goal_hidden_files_audit-067_model_arithmark-3_results.json

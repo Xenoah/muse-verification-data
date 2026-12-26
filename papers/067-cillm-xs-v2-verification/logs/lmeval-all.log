@@ -1,0 +1,55 @@
+=== arc_easy start 2026-12-25T21:20:59+00:00 ===
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 1113, in get
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 794, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 977, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_transports/default.py", line 245, in handle_request
+    with map_httpcore_exceptions():
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_transports/default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.RemoteProtocolError: Server disconnected without sending a response.
+=== arc_easy end 2026-12-25T21:22:10+00:00 ===
+=== arc_challenge start 2026-12-25T21:22:10+00:00 ===
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 1113, in get
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 794, in request
+    return self.send(request, auth=auth, follow_redirects=follow_redirects)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 977, in send
+    response = self._send_handling_auth(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 1005, in _send_handling_auth
+    response = self._send_handling_redirects(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 1040, in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_client.py", line 1073, in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_transports/default.py", line 245, in handle_request
+    with map_httpcore_exceptions():
+  File "/usr/lib/python3.12/contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "~/workspace/goals/goal/hidden_files/audit-067/pylibs/httpx2/_transports/default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.RemoteProtocolError: Server disconnected without sending a response.
+=== arc_challenge end 2026-12-25T21:23:12+00:00 ===
+=== piqa start 2026-12-25T21:23:12+00:00 ===

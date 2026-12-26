@@ -129,6 +129,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 064 | nae1-v19-verification | https://note.com/xenoah_memo/n/nbbc17cf0c2eb |
 | 065 | voice-deepfake-guard-tiny-en | https://note.com/xenoah_memo/n/n33d3efed04be |
 | 066 | aureon-125m-verification | https://note.com/xenoah_memo/n/nc6c2d125949e |
+| 067 | cillm-xs-v2-verification | https://note.com/xenoah_memo/n/n6db540a1d47b |
 
 第004回は記事を取り下げ済みのため、証跡も収録していません。
 | 2026-12-02 | Shinn et al. 2023, Reflexion: Language Agents with Verbal Reinforcement Learning (arXiv:2303.11366) | https://note.com/xenoah_memo/n/ne4d180c0a031 |
