@@ -1,0 +1,1316 @@
+{
+ "paper": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions (Trivedi et al., arXiv:2212.10509)",
+ "model": "Qwen2.5-1.5B-Instruct Q4_K_M (GGUF)",
+ "engine": "llama.cpp libllama custom runner.c (same binary as 2026-12-20..25 runs), 1 thread, n_ctx 4096",
+ "environment": "no GPU, shared CPU, ~8 GiB RAM, local only, zero cost",
+ "generation": "temp 0 (greedy), step n_predict 64, answer n_predict 48, 20 self-made fictional multi-hop questions, corpus 60 docs (40 gold + 20 distractors), BM25 k1=1.5 b=0.75, budget 4 docs per condition",
+ "collected_at": "2026-12-26 03:14:31 UTC",
+ "retrieval": {
+  "oner": {
+   "pair_recall": 0.9,
+   "doc_recall": 0.95,
+   "docB_recall": 0.9
+  },
+  "ircot": {
+   "pair_recall": 0.85,
+   "doc_recall": 0.925,
+   "docB_recall": 0.9
+  },
+  "oracle": {
+   "pair_recall": 1.0,
+   "doc_recall": 1.0,
+   "docB_recall": 1.0
+  }
+ },
+ "qa": {
+  "oner": {
+   "correct": 3,
+   "total": 20,
+   "accuracy": 0.15,
+   "format_violations": 16
+  },
+  "ircot": {
+   "correct": 3,
+   "total": 20,
+   "accuracy": 0.15,
+   "format_violations": 14
+  }
+ },
+ "job_stats": {
+  "step-q01": {
+   "prompt_tokens": 137,
+   "gen_tokens": 15,
+   "total_s": 16.7
+  },
+  "step-q02": {
+   "prompt_tokens": 141,
+   "gen_tokens": 20,
+   "total_s": 10.6
+  },
+  "step-q03": {
+   "prompt_tokens": 147,
+   "gen_tokens": 14,
+   "total_s": 8.5
+  },
+  "step-q04": {
+   "prompt_tokens": 142,
+   "gen_tokens": 18,
+   "total_s": 9.1
+  },
+  "step-q05": {
+   "prompt_tokens": 147,
+   "gen_tokens": 12,
+   "total_s": 10.5
+  },
+  "step-q06": {
+   "prompt_tokens": 140,
+   "gen_tokens": 23,
+   "total_s": 21.2
+  },
+  "step-q07": {
+   "prompt_tokens": 139,
+   "gen_tokens": 18,
+   "total_s": 4.2
+  },
+  "step-q08": {
+   "prompt_tokens": 142,
+   "gen_tokens": 18,
+   "total_s": 10.6
+  },
+  "step-q09": {
+   "prompt_tokens": 147,
+   "gen_tokens": 14,
+   "total_s": 9.3
+  },
+  "step-q10": {
+   "prompt_tokens": 138,
+   "gen_tokens": 11,
+   "total_s": 6.4
+  },
+  "step-q11": {
+   "prompt_tokens": 139,
+   "gen_tokens": 23,
+   "total_s": 9.8
+  },
+  "step-q12": {
+   "prompt_tokens": 135,
+   "gen_tokens": 17,
+   "total_s": 18.1
+  },
+  "step-q13": {
+   "prompt_tokens": 133,
+   "gen_tokens": 21,
+   "total_s": 27.0
+  },
+  "step-q14": {
+   "prompt_tokens": 131,
+   "gen_tokens": 12,
+   "total_s": 6.9
+  },
+  "step-q15": {
+   "prompt_tokens": 136,
+   "gen_tokens": 15,
+   "total_s": 7.9
+  },
+  "step-q16": {
+   "prompt_tokens": 137,
+   "gen_tokens": 14,
+   "total_s": 7.9
+  },
+  "step-q17": {
+   "prompt_tokens": 134,
+   "gen_tokens": 13,
+   "total_s": 7.5
+  },
+  "step-q18": {
+   "prompt_tokens": 133,
+   "gen_tokens": 12,
+   "total_s": 7.4
+  },
+  "step-q19": {
+   "prompt_tokens": 132,
+   "gen_tokens": 10,
+   "total_s": 10.2
+  },
+  "step-q20": {
+   "prompt_tokens": 131,
+   "gen_tokens": 12,
+   "total_s": 12.9
+  },
+  "ans-oner-q01": {
+   "prompt_tokens": 212,
+   "gen_tokens": 20,
+   "total_s": 15.8
+  },
+  "ans-ircot-q01": {
+   "prompt_tokens": 226,
+   "gen_tokens": 20,
+   "total_s": 10.6
+  },
+  "ans-oner-q02": {
+   "prompt_tokens": 212,
+   "gen_tokens": 2,
+   "total_s": 10.6
+  },
+  "ans-ircot-q02": {
+   "prompt_tokens": 212,
+   "gen_tokens": 23,
+   "total_s": 9.7
+  },
+  "ans-oner-q03": {
+   "prompt_tokens": 234,
+   "gen_tokens": 11,
+   "total_s": 13.3
+  },
+  "ans-ircot-q03": {
+   "prompt_tokens": 212,
+   "gen_tokens": 11,
+   "total_s": 8.9
+  },
+  "ans-oner-q04": {
+   "prompt_tokens": 215,
+   "gen_tokens": 16,
+   "total_s": 16.7
+  },
+  "ans-ircot-q04": {
+   "prompt_tokens": 213,
+   "gen_tokens": 16,
+   "total_s": 9.2
+  },
+  "ans-oner-q05": {
+   "prompt_tokens": 227,
+   "gen_tokens": 18,
+   "total_s": 15.0
+  },
+  "ans-ircot-q05": {
+   "prompt_tokens": 215,
+   "gen_tokens": 11,
+   "total_s": 6.1
+  },
+  "ans-oner-q06": {
+   "prompt_tokens": 219,
+   "gen_tokens": 4,
+   "total_s": 11.0
+  },
+  "ans-ircot-q06": {
+   "prompt_tokens": 219,
+   "gen_tokens": 4,
+   "total_s": 3.8
+  },
+  "ans-oner-q07": {
+   "prompt_tokens": 211,
+   "gen_tokens": 20,
+   "total_s": 13.3
+  },
+  "ans-ircot-q07": {
+   "prompt_tokens": 211,
+   "gen_tokens": 20,
+   "total_s": 4.5
+  },
+  "ans-oner-q08": {
+   "prompt_tokens": 223,
+   "gen_tokens": 18,
+   "total_s": 13.7
+  },
+  "ans-ircot-q08": {
+   "prompt_tokens": 214,
+   "gen_tokens": 12,
+   "total_s": 6.0
+  },
+  "ans-oner-q09": {
+   "prompt_tokens": 234,
+   "gen_tokens": 21,
+   "total_s": 13.4
+  },
+  "ans-ircot-q09": {
+   "prompt_tokens": 225,
+   "gen_tokens": 21,
+   "total_s": 13.5
+  },
+  "ans-oner-q10": {
+   "prompt_tokens": 212,
+   "gen_tokens": 3,
+   "total_s": 9.9
+  },
+  "ans-ircot-q10": {
+   "prompt_tokens": 227,
+   "gen_tokens": 3,
+   "total_s": 5.7
+  },
+  "ans-oner-q11": {
+   "prompt_tokens": 219,
+   "gen_tokens": 6,
+   "total_s": 11.4
+  },
+  "ans-ircot-q11": {
+   "prompt_tokens": 209,
+   "gen_tokens": 5,
+   "total_s": 8.1
+  },
+  "ans-oner-q12": {
+   "prompt_tokens": 216,
+   "gen_tokens": 28,
+   "total_s": 16.4
+  },
+  "ans-ircot-q12": {
+   "prompt_tokens": 198,
+   "gen_tokens": 33,
+   "total_s": 12.1
+  },
+  "ans-oner-q13": {
+   "prompt_tokens": 208,
+   "gen_tokens": 18,
+   "total_s": 14.2
+  },
+  "ans-ircot-q13": {
+   "prompt_tokens": 208,
+   "gen_tokens": 18,
+   "total_s": 4.4
+  },
+  "ans-oner-q14": {
+   "prompt_tokens": 184,
+   "gen_tokens": 4,
+   "total_s": 11.2
+  },
+  "ans-ircot-q14": {
+   "prompt_tokens": 210,
+   "gen_tokens": 4,
+   "total_s": 7.2
+  },
+  "ans-oner-q15": {
+   "prompt_tokens": 203,
+   "gen_tokens": 21,
+   "total_s": 16.1
+  },
+  "ans-ircot-q15": {
+   "prompt_tokens": 203,
+   "gen_tokens": 21,
+   "total_s": 4.7
+  },
+  "ans-oner-q16": {
+   "prompt_tokens": 210,
+   "gen_tokens": 19,
+   "total_s": 15.8
+  },
+  "ans-ircot-q16": {
+   "prompt_tokens": 210,
+   "gen_tokens": 19,
+   "total_s": 7.7
+  },
+  "ans-oner-q17": {
+   "prompt_tokens": 202,
+   "gen_tokens": 16,
+   "total_s": 12.8
+  },
+  "ans-ircot-q17": {
+   "prompt_tokens": 200,
+   "gen_tokens": 16,
+   "total_s": 6.2
+  },
+  "ans-oner-q18": {
+   "prompt_tokens": 193,
+   "gen_tokens": 16,
+   "total_s": 11.8
+  },
+  "ans-ircot-q18": {
+   "prompt_tokens": 193,
+   "gen_tokens": 16,
+   "total_s": 3.4
+  },
+  "ans-oner-q19": {
+   "prompt_tokens": 208,
+   "gen_tokens": 9,
+   "total_s": 12.3
+  },
+  "ans-ircot-q19": {
+   "prompt_tokens": 208,
+   "gen_tokens": 9,
+   "total_s": 2.3
+  },
+  "ans-oner-q20": {
+   "prompt_tokens": 198,
+   "gen_tokens": 1,
+   "total_s": 7.8
+  },
+  "ans-ircot-q20": {
+   "prompt_tokens": 198,
+   "gen_tokens": 1,
+   "total_s": 0.4
+  }
+ },
+ "records": [
+  {
+   "qid": "q01",
+   "question": "In what country was the Kestrel-9 rocket manufactured?",
+   "gold_answer": "Tarnovia",
+   "bridge": "Vostan Aerospace",
+   "gold_docs": [
+    "q01a",
+    "q01b"
+   ],
+   "oner_docs": [
+    "q01a",
+    "q07b",
+    "q07x1",
+    "q03b"
+   ],
+   "ircot_docs": [
+    "q01a",
+    "q07b",
+    "q01b",
+    "q01x1"
+   ],
+   "oracle_docs": [
+    "q01a",
+    "q07b",
+    "q01b",
+    "q01x1"
+   ],
+   "step_generated": "The Kestrel-9 rocket was manufactured by Vostan Aerospace.",
+   "oner_pair": false,
+   "oner_doc_recall": 0.5,
+   "oner_docB": false,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "Vostan Aerospace\nThe Kestrel-9 rocket was manufactured by Vostan Aerospace.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "Vostan Aerospace\nThe Kestrel-9 rocket was manufactured by Vostan Aerospace.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": false,
+   "ircot_content_correct": false
+  },
+  {
+   "qid": "q02",
+   "question": "In what city was the author of the novel The Glass Orchard born?",
+   "gold_answer": "Velora",
+   "bridge": "Mirela Chen",
+   "gold_docs": [
+    "q02a",
+    "q02b"
+   ],
+   "oner_docs": [
+    "q02a",
+    "q02x1",
+    "q02x2",
+    "q02b"
+   ],
+   "ircot_docs": [
+    "q02a",
+    "q02x1",
+    "q02b",
+    "q02x2"
+   ],
+   "oracle_docs": [
+    "q02a",
+    "q02x1",
+    "q02b",
+    "q05a"
+   ],
+   "step_generated": "The author of The Glass Orchard, Mirela Chen, was born in Corvina City.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "Velora",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "The author of the novel The Glass Orchard, Mirela Chen, was born in the city of Velora.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q03",
+   "question": "What language is spoken in the country where the Brindle River begins?",
+   "gold_answer": "Ostravian",
+   "bridge": "Ostravia",
+   "gold_docs": [
+    "q03a",
+    "q03b"
+   ],
+   "oner_docs": [
+    "q03a",
+    "q03b",
+    "q03x1",
+    "q03x2"
+   ],
+   "ircot_docs": [
+    "q03a",
+    "q03b",
+    "q15a",
+    "q17b"
+   ],
+   "oracle_docs": [
+    "q03a",
+    "q03b",
+    "q15a",
+    "q14x1"
+   ],
+   "step_generated": "The Brindle River begins in the highlands of Ostravia.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "Ostravian\nThe answer is Ostravian.",
+   "oner_declared": "Ostravian",
+   "oner_format": "answer_form",
+   "oner_correct": true,
+   "ircot_raw": "Ostravian\nThe answer is Ostravian.",
+   "ircot_declared": "Ostravian",
+   "ircot_format": "answer_form",
+   "ircot_correct": true,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q04",
+   "question": "Who founded the company that built the Halden Bridge?",
+   "gold_answer": "Elias Corvath",
+   "bridge": "Corvath Engineering",
+   "gold_docs": [
+    "q04a",
+    "q04b"
+   ],
+   "oner_docs": [
+    "q04a",
+    "q04b",
+    "q04x1",
+    "q04x2"
+   ],
+   "ircot_docs": [
+    "q04a",
+    "q04b",
+    "q16a",
+    "q04x1"
+   ],
+   "oracle_docs": [
+    "q04a",
+    "q04b",
+    "q16a",
+    "q12a"
+   ],
+   "step_generated": "Corvath Engineering was founded by Elias Corvath in 1931.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "Elias Corvath founded the company that built the Halden Bridge.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "Elias Corvath founded the company that built the Halden Bridge.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q05",
+   "question": "What is the capital of the kingdom where the board game Zenthara was invented?",
+   "gold_answer": "Dravik",
+   "bridge": "Pellund",
+   "gold_docs": [
+    "q05a",
+    "q05b"
+   ],
+   "oner_docs": [
+    "q05a",
+    "q05x1",
+    "q05b",
+    "q05x2"
+   ],
+   "ircot_docs": [
+    "q05a",
+    "q05x1",
+    "q05b",
+    "q18x2"
+   ],
+   "oracle_docs": [
+    "q05a",
+    "q05x1",
+    "q05b",
+    "q18x2"
+   ],
+   "step_generated": "The kingdom where Zenthara was invented is Pellund.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "The capital of the kingdom where the board game Zenthara was invented is Pellund.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "Dravik\nThe answer is Dravik.",
+   "ircot_declared": "Dravik",
+   "ircot_format": "answer_form",
+   "ircot_correct": true,
+   "oner_content_correct": false,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q06",
+   "question": "In what year was the university that employs Professor Aldana Ruiz founded?",
+   "gold_answer": "1889",
+   "bridge": "University of Santerra",
+   "gold_docs": [
+    "q06a",
+    "q06b"
+   ],
+   "oner_docs": [
+    "q06a",
+    "q06b",
+    "q06x1",
+    "q04b"
+   ],
+   "ircot_docs": [
+    "q06a",
+    "q06b",
+    "q06x1",
+    "q06x2"
+   ],
+   "oracle_docs": [
+    "q06a",
+    "q06b",
+    "q06x1",
+    "q19x2"
+   ],
+   "step_generated": "The University of Santerra, where Professor Aldana Ruiz is employed, was founded in 1889.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "1889",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "1889",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q07",
+   "question": "What currency is used in the country where the singer Luma Ferreira was born?",
+   "gold_answer": "quandar",
+   "bridge": "Quandara",
+   "gold_docs": [
+    "q07a",
+    "q07b"
+   ],
+   "oner_docs": [
+    "q07a",
+    "q07b",
+    "q07x1",
+    "q07x2"
+   ],
+   "ircot_docs": [
+    "q07a",
+    "q07b",
+    "q07x1",
+    "q07x2"
+   ],
+   "oracle_docs": [
+    "q07a",
+    "q07b",
+    "q02x2",
+    "q02b"
+   ],
+   "step_generated": "The currency used in the country where Luma Ferreira was born is the quandar.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "The currency used in the country where the singer Luma Ferreira was born is the quandar.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "The currency used in the country where the singer Luma Ferreira was born is the quandar.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q08",
+   "question": "Who painted the portrait that hangs in the lobby of the Merrit Hotel?",
+   "gold_answer": "Sofia Lindqvist",
+   "bridge": "Sofia Lindqvist",
+   "gold_docs": [
+    "q08a",
+    "q08b"
+   ],
+   "oner_docs": [
+    "q08b",
+    "q08x1",
+    "q08x2",
+    "q08a"
+   ],
+   "ircot_docs": [
+    "q08b",
+    "q08x1",
+    "q08x2",
+    "q13x2"
+   ],
+   "oracle_docs": [
+    "q08b",
+    "q08x1",
+    "q08x2",
+    "q08a"
+   ],
+   "step_generated": "The artist who signed the portrait in the lower right corner is the one who painted it.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": false,
+   "ircot_doc_recall": 0.5,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "Pellmore Company painted the portrait that hangs in the lobby of the Merrit Hotel.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "Pellmore Company\nThe answer is Pellmore Company.",
+   "ircot_declared": "Pellmore Company",
+   "ircot_format": "answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": false,
+   "ircot_content_correct": false
+  },
+  {
+   "qid": "q09",
+   "question": "What is the population of the city where the Tallow Festival is held?",
+   "gold_answer": "84,000",
+   "bridge": "Braskem",
+   "gold_docs": [
+    "q09a",
+    "q09b"
+   ],
+   "oner_docs": [
+    "q09a",
+    "q09x2",
+    "q09b",
+    "q09x1"
+   ],
+   "ircot_docs": [
+    "q09a",
+    "q09x2",
+    "q09b",
+    "q20b"
+   ],
+   "oracle_docs": [
+    "q09a",
+    "q09x2",
+    "q09b",
+    "q20b"
+   ],
+   "step_generated": "The Tallow Festival is held in the city of Braskem.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "The population of the city where the Tallow Festival is held is 84,000.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "The population of the city where the Tallow Festival is held is 84,000.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q10",
+   "question": "In what ocean is the island that belongs to the nation of Kelvarra located?",
+   "gold_answer": "Meridian Ocean",
+   "bridge": "Thespia",
+   "gold_docs": [
+    "q10a",
+    "q10b"
+   ],
+   "oner_docs": [
+    "q10a",
+    "q10b",
+    "q10x1",
+    "q10x2"
+   ],
+   "ircot_docs": [
+    "q10a",
+    "q10b",
+    "q01b",
+    "q01x1"
+   ],
+   "oracle_docs": [
+    "q10a",
+    "q10b",
+    "q10x1",
+    "q03x2"
+   ],
+   "step_generated": "Thespia is located in the Meridian Ocean.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "Meridian Ocean",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "Meridian Ocean",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q11",
+   "question": "What instrument does the leader of the orchestra that performed the opera Selene play?",
+   "gold_answer": "cello",
+   "bridge": "Orchestra of Valmont",
+   "gold_docs": [
+    "q11a",
+    "q11b"
+   ],
+   "oner_docs": [
+    "q11a",
+    "q04x2",
+    "q11b",
+    "q11x1"
+   ],
+   "ircot_docs": [
+    "q11a",
+    "q04x2",
+    "q04b",
+    "q04x1"
+   ],
+   "oracle_docs": [
+    "q11a",
+    "q04x2",
+    "q11b",
+    "q11x1"
+   ],
+   "step_generated": "The Orchestra of Fenwick, which performed the opera Selene, is a construction company that builds bridges and tunnels.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": false,
+   "ircot_doc_recall": 0.5,
+   "ircot_docB": false,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "The answer is cello.",
+   "oner_declared": "cello",
+   "oner_format": "answer_form",
+   "oner_correct": true,
+   "ircot_raw": "The answer is violin.",
+   "ircot_declared": "violin",
+   "ircot_format": "answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": false
+  },
+  {
+   "qid": "q12",
+   "question": "How tall is the mountain that overlooks the town of Pindle Ford?",
+   "gold_answer": "2,914 meters",
+   "bridge": "Mount Calloway",
+   "gold_docs": [
+    "q12a",
+    "q12b"
+   ],
+   "oner_docs": [
+    "q12a",
+    "q12x2",
+    "q12b",
+    "q12x1"
+   ],
+   "ircot_docs": [
+    "q12a",
+    "q12x2",
+    "q19x1",
+    "d14"
+   ],
+   "oracle_docs": [
+    "q12a",
+    "q12x2",
+    "q12b",
+    "q05x2"
+   ],
+   "step_generated": "The mountain that overlooks the town of Pindle Ford is Eastvale Rovers.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": false,
+   "ircot_doc_recall": 0.5,
+   "ircot_docB": false,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "The mountain that overlooks the town of Pindle Ford is Mount Calloway, which is 2,914 meters tall.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "The mountain that overlooks the town of Pindle Ford is Eastvale Rovers, which is timber tall, measured from its base camp plateau to the summit cross.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": false
+  },
+  {
+   "qid": "q13",
+   "question": "What is the name of the spouse of the director of the film Winter Harbor?",
+   "gold_answer": "Ingrid Halvorsen",
+   "bridge": "Tomas Riedel",
+   "gold_docs": [
+    "q13a",
+    "q13b"
+   ],
+   "oner_docs": [
+    "q13a",
+    "q13x2",
+    "q13b",
+    "q13x1"
+   ],
+   "ircot_docs": [
+    "q13a",
+    "q13x2",
+    "q13b",
+    "q13x1"
+   ],
+   "oracle_docs": [
+    "q13a",
+    "q13x2",
+    "q13b",
+    "q07a"
+   ],
+   "step_generated": "The spouse of the director of the film Winter Harbor is the actress who appeared in two of his films.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "The spouse of the director of the film Winter Harbor is Ingrid Halvorsen.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "The spouse of the director of the film Winter Harbor is Ingrid Halvorsen.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q14",
+   "question": "In what year did the railway that serves the village of Ostenmere open?",
+   "gold_answer": "1876",
+   "bridge": "Calder Valley Railway",
+   "gold_docs": [
+    "q14a",
+    "q14b"
+   ],
+   "oner_docs": [
+    "q14a",
+    "q20a",
+    "d20",
+    "d13"
+   ],
+   "ircot_docs": [
+    "q14a",
+    "q20a",
+    "q14b",
+    "q09a"
+   ],
+   "oracle_docs": [
+    "q14a",
+    "q20a",
+    "q14b",
+    "q11b"
+   ],
+   "step_generated": "The Calder Valley Railway serves the village of Ostenmere.",
+   "oner_pair": false,
+   "oner_doc_recall": 0.5,
+   "oner_docB": false,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "1850",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "1876",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": false,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q15",
+   "question": "What color is the roof of the headquarters of the company that makes Brindle soap?",
+   "gold_answer": "green",
+   "bridge": "Halloway Soap Company",
+   "gold_docs": [
+    "q15a",
+    "q15b"
+   ],
+   "oner_docs": [
+    "q15b",
+    "q15x1",
+    "q15a",
+    "q15x2"
+   ],
+   "ircot_docs": [
+    "q15b",
+    "q15x1",
+    "q15a",
+    "q15x2"
+   ],
+   "oracle_docs": [
+    "q15b",
+    "q15x1",
+    "q15a",
+    "d12"
+   ],
+   "step_generated": "The distinctive roof color is green for the Halloway Soap Company headquarters.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "The roof of the headquarters of the company that makes Brindle soap is green.\nThe answer is green.",
+   "oner_declared": "green",
+   "oner_format": "answer_form",
+   "oner_correct": true,
+   "ircot_raw": "The roof of the headquarters of the company that makes Brindle soap is green.\nThe answer is green.",
+   "ircot_declared": "green",
+   "ircot_format": "answer_form",
+   "ircot_correct": true,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q16",
+   "question": "Who wrote the anthem of the republic where the Corvath Desert lies?",
+   "gold_answer": "Pavel Durek",
+   "bridge": "Sandovia",
+   "gold_docs": [
+    "q16a",
+    "q16b"
+   ],
+   "oner_docs": [
+    "q16a",
+    "q16x2",
+    "q16b",
+    "q16x1"
+   ],
+   "ircot_docs": [
+    "q16a",
+    "q16x2",
+    "q16b",
+    "q04b"
+   ],
+   "oracle_docs": [
+    "q16a",
+    "q16x2",
+    "q16b",
+    "q04b"
+   ],
+   "step_generated": "The Corvath Desert lies in the republic of Sandovia.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "Pavel Durek wrote the anthem of the republic where the Corvath Desert lies.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "Pavel Durek wrote the anthem of the republic where the Corvath Desert lies.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q17",
+   "question": "What is the main export of the province where Lake Tamsin is located?",
+   "gold_answer": "wheat",
+   "bridge": "Grelland",
+   "gold_docs": [
+    "q17a",
+    "q17b"
+   ],
+   "oner_docs": [
+    "q17a",
+    "q17x1",
+    "q17b",
+    "q17x2"
+   ],
+   "ircot_docs": [
+    "q17a",
+    "q17x1",
+    "q17b",
+    "q10x2"
+   ],
+   "oracle_docs": [
+    "q17a",
+    "q17x1",
+    "q17b",
+    "q10x2"
+   ],
+   "step_generated": "Lake Tamsin is located in the province of Grelland.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "The main export of the province where Lake Tamsin is located is timber.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "The main export of the province where Lake Tamsin is located is timber.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": false,
+   "ircot_content_correct": false
+  },
+  {
+   "qid": "q18",
+   "question": "How many students attend the school that won the Regional Chess Cup in 2019?",
+   "gold_answer": "640",
+   "bridge": "Brindlewood School",
+   "gold_docs": [
+    "q18a",
+    "q18b"
+   ],
+   "oner_docs": [
+    "q18a",
+    "q18b",
+    "q18x1",
+    "q18x2"
+   ],
+   "ircot_docs": [
+    "q18a",
+    "q18b",
+    "q18x1",
+    "q18x2"
+   ],
+   "oracle_docs": [
+    "q18a",
+    "q18b",
+    "d02",
+    "q18x1"
+   ],
+   "step_generated": "Brindlewood School has 640 students enrolled.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "Brindlewood School has 640 students enrolled across six year groups.",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "Brindlewood School has 640 students enrolled across six year groups.",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q19",
+   "question": "What animal is the mascot of the football club based in the city of Norwick?",
+   "gold_answer": "fox",
+   "bridge": "Norwick United",
+   "gold_docs": [
+    "q19a",
+    "q19b"
+   ],
+   "oner_docs": [
+    "q19b",
+    "q19a",
+    "q19x2",
+    "q19x1"
+   ],
+   "ircot_docs": [
+    "q19b",
+    "q19a",
+    "q19x2",
+    "q19x1"
+   ],
+   "oracle_docs": [
+    "q19b",
+    "q19a",
+    "q19x1",
+    "q19x2"
+   ],
+   "step_generated": "The mascot of Norwick United is a fox.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "A fox\nThe answer is a fox.",
+   "oner_declared": "a fox",
+   "oner_format": "answer_form",
+   "oner_correct": false,
+   "ircot_raw": "A fox\nThe answer is a fox.",
+   "ircot_declared": "a fox",
+   "ircot_format": "answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  },
+  {
+   "qid": "q20",
+   "question": "In what month does the harvest festival of the village of Eldermere take place?",
+   "gold_answer": "October",
+   "bridge": "Eldermere",
+   "gold_docs": [
+    "q20a",
+    "q20b"
+   ],
+   "oner_docs": [
+    "q20b",
+    "q20a",
+    "q20x1",
+    "q20x2"
+   ],
+   "ircot_docs": [
+    "q20b",
+    "q20a",
+    "q20x1",
+    "q20x2"
+   ],
+   "oracle_docs": [
+    "q20b",
+    "q20a",
+    "q20x1",
+    "q20x2"
+   ],
+   "step_generated": "The harvest festival of Eldermere takes place in October.",
+   "oner_pair": true,
+   "oner_doc_recall": 1.0,
+   "oner_docB": true,
+   "ircot_pair": true,
+   "ircot_doc_recall": 1.0,
+   "ircot_docB": true,
+   "oracle_pair": true,
+   "oracle_doc_recall": 1.0,
+   "oracle_docB": true,
+   "oner_raw": "October",
+   "oner_declared": null,
+   "oner_format": "no_answer_form",
+   "oner_correct": false,
+   "ircot_raw": "October",
+   "ircot_declared": null,
+   "ircot_format": "no_answer_form",
+   "ircot_correct": false,
+   "oner_content_correct": true,
+   "ircot_content_correct": true
+  }
+ ],
+ "qa_content_manual": {
+  "oner": {
+   "correct": 15,
+   "total": 20,
+   "accuracy": 0.75
+  },
+  "ircot": {
+   "correct": 15,
+   "total": 20,
+   "accuracy": 0.75
+  },
+  "note": "Manual visual judgment of the answer actually stated in each output, regardless of the required 'The answer is' form. Declared-form scores are in qa (oner 3/20, ircot 3/20; format violations oner 16, ircot 14). q19 declared 'a fox' counted wrong by exact match but content-correct here."
+ }
+}

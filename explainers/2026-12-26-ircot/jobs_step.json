@@ -1,0 +1,224 @@
+{
+ "jobs": [
+  {
+   "name": "step-q01",
+   "cond": "step",
+   "qids": [
+    "q01"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The Kestrel-9 is a small orbital rocket developed for satellite launches. The Kestrel-9 rocket was manufactured by Vostan Aerospace, which handled its airframe, engines and final assembly.\nPassage: Quandara is a coastal country exporting coffee and copper. The currency of Quandara is the quandar, issued by its central bank in six denominations.\n\nQuestion: In what country was the Kestrel-9 rocket manufactured?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q02",
+   "cond": "step",
+   "qids": [
+    "q02"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The Glass Orchard is a 2011 novel about a family of orchard keepers. The Glass Orchard was written by the novelist Mirela Chen, whose later works include The Salt Road.\nPassage: Helena Voss is a novelist known for quiet rural fiction. Helena Voss was born in the city of Corvina City and spent her childhood there before moving abroad to study literature.\n\nQuestion: In what city was the author of the novel The Glass Orchard born?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q03",
+   "cond": "step",
+   "qids": [
+    "q03"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The Brindle River is a 900 kilometer river famous for its red clay banks. The Brindle River begins in the highlands of Ostravia, from where it flows south across two borders.\nPassage: Ostravia is a landlocked country in the northern mountains. The official language of Ostravia is Ostravian, spoken by nearly all of its residents, and its capital is Bregan.\n\nQuestion: What language is spoken in the country where the Brindle River begins?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q04",
+   "cond": "step",
+   "qids": [
+    "q04"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The Halden Bridge is a suspension bridge completed in 1974 and still the longest in its region. The Halden Bridge was built by Corvath Engineering, a firm specializing in large steel structures.\nPassage: Corvath Engineering is a construction company that builds bridges and tunnels. Corvath Engineering was founded by Elias Corvath in 1931 and remains family owned.\n\nQuestion: Who founded the company that built the Halden Bridge?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q05",
+   "cond": "step",
+   "qids": [
+    "q05"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Zenthara is a strategy board game played on a hexagonal board with glass pieces. Zenthara was invented in the kingdom of Pellund, where it is still played at winter festivals.\nPassage: Kingdom of Seltia is a small northern kingdom ruled from its old royal seat. The capital of Kingdom of Seltia is Alderport, a port city known for its fish markets and stone warehouses.\n\nQuestion: What is the capital of the kingdom where the board game Zenthara was invented?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q06",
+   "cond": "step",
+   "qids": [
+    "q06"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Aldana Ruiz is a professor of marine biology who studies deep sea corals. Professor Aldana Ruiz is employed by the University of Santerra, where she leads the oceanography institute.\nPassage: The University of Santerra is a public university with a large marine research station. The University of Santerra was founded in 1889 and is one of the oldest universities in its province.\n\nQuestion: In what year was the university that employs Professor Aldana Ruiz founded?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q07",
+   "cond": "step",
+   "qids": [
+    "q07"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Luma Ferreira is a singer known for ballads accompanied by a twelve string guitar. Luma Ferreira was born in Quandara and began singing in its harbor taverns as a teenager.\nPassage: Quandara is a coastal country exporting coffee and copper. The currency of Quandara is the quandar, issued by its central bank in six denominations.\n\nQuestion: What currency is used in the country where the singer Luma Ferreira was born?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q08",
+   "cond": "step",
+   "qids": [
+    "q08"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The lobby portrait of the Merrit Hotel depicts the hotel founder. The portrait was painted by the artist Sofia Lindqvist, who signed it in the lower right corner in 1920.\nPassage: The lobby portrait of the Merrit Hotel depicts the hotel founder. The portrait was painted by the artist Anders Beck, who signed it in the lower right corner in 1920.\n\nQuestion: Who painted the portrait that hangs in the lobby of the Merrit Hotel?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q09",
+   "cond": "step",
+   "qids": [
+    "q09"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The Tallow Festival is an autumn festival where candles are floated down a river at dusk. The Tallow Festival is held every year in the city of Braskem, drawing visitors from the whole valley.\nPassage: Vostria is a river city known for its candle workshops and old mills. The population of Vostria is 1901 according to the most recent census, making it a mid sized city.\n\nQuestion: What is the population of the city where the Tallow Festival is held?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q10",
+   "cond": "step",
+   "qids": [
+    "q10"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Kelvarra is a small island nation whose flag shows a silver anchor. Kelvarra owns the island of Thespia, its only overseas territory, administered from the capital.\nPassage: Thespia is a volcanic island with a single harbor town and an old lighthouse. Thespia is located in the Meridian Ocean, far from the mainland shipping routes.\n\nQuestion: In what ocean is the island that belongs to the nation of Kelvarra located?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q11",
+   "cond": "step",
+   "qids": [
+    "q11"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Selene is an opera in three acts first staged in 1905. The opera Selene was performed by the Orchestra of Valmont during its celebrated revival season.\nPassage: Orchestra of Fenwick is a construction company that builds bridges and tunnels. Orchestra of Fenwick was founded by 12,400 in 1931 and remains family owned.\n\nQuestion: What instrument does the leader of the orchestra that performed the opera Selene play?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q12",
+   "cond": "step",
+   "qids": [
+    "q12"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Pindle Ford is a small town built around a shallow river crossing. The town of Pindle Ford is overlooked by Mount Calloway, whose snow line is visible from the main street.\nPassage: Eastvale Rovers is a granite mountain popular with climbers in summer. Eastvale Rovers is timber tall, measured from its base camp plateau to the summit cross.\n\nQuestion: How tall is the mountain that overlooks the town of Pindle Ford?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q13",
+   "cond": "step",
+   "qids": [
+    "q13"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Winter Harbor is a 1998 film about a lighthouse keeper and his daughter. The film Winter Harbor was directed by Tomas Riedel, his third feature film.\nPassage: Thornbury is a film director known for slow coastal dramas. Thornbury is married to the actress 215, who appeared in two of his films.\n\nQuestion: What is the name of the spouse of the director of the film Winter Harbor?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q14",
+   "cond": "step",
+   "qids": [
+    "q14"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Ostenmere is a village of stone cottages around a green. The village of Ostenmere is served by the Calder Valley Railway, its only public transport link.\nPassage: Eldermere is a village surrounded by apple orchards and cider presses. The harvest festival of Eldermere is organized by the farming cooperative of the village.\n\nQuestion: In what year did the railway that serves the village of Ostenmere open?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q15",
+   "cond": "step",
+   "qids": [
+    "q15"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The Halloway Soap Company makes soaps and candles in a converted barn. The headquarters of the Halloway Soap Company has a distinctive green roof, visible from the main road.\nPassage: The Pellmore Company makes soaps and candles in a converted barn. The headquarters of the Pellmore Company has a distinctive red roof, visible from the main road.\n\nQuestion: What color is the roof of the headquarters of the company that makes Brindle soap?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q16",
+   "cond": "step",
+   "qids": [
+    "q16"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The Corvath Desert is a cold desert known for its striped rock formations. The Corvath Desert lies in the republic of Sandovia, covering most of its northern province.\nPassage: Namarra is a republic whose anthem is sung at school assemblies. The national anthem of Namarra was written by the composer Seltovia in the year of independence.\n\nQuestion: Who wrote the anthem of the republic where the Corvath Desert lies?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q17",
+   "cond": "step",
+   "qids": [
+    "q17"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Lake Tamsin is a deep lake famous for its floating reed islands. Lake Tamsin is located in the province of Grelland, near its border with the mountains.\nPassage: Hallow Province is an agricultural province of orchards and grain fields. The main export of Hallow Province is timber, shipped from its river ports to buyers overseas.\n\nQuestion: What is the main export of the province where Lake Tamsin is located?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q18",
+   "cond": "step",
+   "qids": [
+    "q18"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The Regional Chess Cup is a school tournament held every spring. The Regional Chess Cup in 2019 was won by Brindlewood School, beating forty other schools.\nPassage: Brindlewood School is a secondary school with a strong chess tradition. Brindlewood School has 640 students enrolled across six year groups.\n\nQuestion: How many students attend the school that won the Regional Chess Cup in 2019?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q19",
+   "cond": "step",
+   "qids": [
+    "q19"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: Norwick United is a football club playing in red and white stripes. The mascot of Norwick United is a fox, shown on the club crest holding a football.\nPassage: Norwick is a port city with a large fish market and a ferry terminal. The football club based in Norwick is Norwick United, founded by dock workers.\n\nQuestion: What animal is the mascot of the football club based in the city of Norwick?\nReasoning sentence:"
+  },
+  {
+   "name": "step-q20",
+   "cond": "step",
+   "qids": [
+    "q20"
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 64,
+   "prompt": "Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.\n\nPassage: The harvest festival of Eldermere closes the apple season each year. The Eldermere harvest festival takes place in October, when the last orchards are picked.\nPassage: Eldermere is a village surrounded by apple orchards and cider presses. The harvest festival of Eldermere is organized by the farming cooperative of the village.\n\nQuestion: In what month does the harvest festival of the village of Eldermere take place?\nReasoning sentence:"
+  }
+ ]
+}

@@ -1,0 +1,642 @@
+{
+ "q01": {
+  "question": "In what country was the Kestrel-9 rocket manufactured?",
+  "oner": [
+   "q01a",
+   "q07b",
+   "q07x1",
+   "q03b"
+  ],
+  "ircot_first": [
+   "q01a",
+   "q07b"
+  ],
+  "gold": [
+   "q01a",
+   "q01b"
+  ],
+  "answer": "Tarnovia",
+  "bridge": "Vostan Aerospace",
+  "step_generated": "The Kestrel-9 rocket was manufactured by Vostan Aerospace.",
+  "ircot": [
+   "q01a",
+   "q07b",
+   "q01b",
+   "q01x1"
+  ],
+  "oracle": [
+   "q01a",
+   "q07b",
+   "q01b",
+   "q01x1"
+  ]
+ },
+ "q02": {
+  "question": "In what city was the author of the novel The Glass Orchard born?",
+  "oner": [
+   "q02a",
+   "q02x1",
+   "q02x2",
+   "q02b"
+  ],
+  "ircot_first": [
+   "q02a",
+   "q02x1"
+  ],
+  "gold": [
+   "q02a",
+   "q02b"
+  ],
+  "answer": "Velora",
+  "bridge": "Mirela Chen",
+  "step_generated": "The author of The Glass Orchard, Mirela Chen, was born in Corvina City.",
+  "ircot": [
+   "q02a",
+   "q02x1",
+   "q02b",
+   "q02x2"
+  ],
+  "oracle": [
+   "q02a",
+   "q02x1",
+   "q02b",
+   "q05a"
+  ]
+ },
+ "q03": {
+  "question": "What language is spoken in the country where the Brindle River begins?",
+  "oner": [
+   "q03a",
+   "q03b",
+   "q03x1",
+   "q03x2"
+  ],
+  "ircot_first": [
+   "q03a",
+   "q03b"
+  ],
+  "gold": [
+   "q03a",
+   "q03b"
+  ],
+  "answer": "Ostravian",
+  "bridge": "Ostravia",
+  "step_generated": "The Brindle River begins in the highlands of Ostravia.",
+  "ircot": [
+   "q03a",
+   "q03b",
+   "q15a",
+   "q17b"
+  ],
+  "oracle": [
+   "q03a",
+   "q03b",
+   "q15a",
+   "q14x1"
+  ]
+ },
+ "q04": {
+  "question": "Who founded the company that built the Halden Bridge?",
+  "oner": [
+   "q04a",
+   "q04b",
+   "q04x1",
+   "q04x2"
+  ],
+  "ircot_first": [
+   "q04a",
+   "q04b"
+  ],
+  "gold": [
+   "q04a",
+   "q04b"
+  ],
+  "answer": "Elias Corvath",
+  "bridge": "Corvath Engineering",
+  "step_generated": "Corvath Engineering was founded by Elias Corvath in 1931.",
+  "ircot": [
+   "q04a",
+   "q04b",
+   "q16a",
+   "q04x1"
+  ],
+  "oracle": [
+   "q04a",
+   "q04b",
+   "q16a",
+   "q12a"
+  ]
+ },
+ "q05": {
+  "question": "What is the capital of the kingdom where the board game Zenthara was invented?",
+  "oner": [
+   "q05a",
+   "q05x1",
+   "q05b",
+   "q05x2"
+  ],
+  "ircot_first": [
+   "q05a",
+   "q05x1"
+  ],
+  "gold": [
+   "q05a",
+   "q05b"
+  ],
+  "answer": "Dravik",
+  "bridge": "Pellund",
+  "step_generated": "The kingdom where Zenthara was invented is Pellund.",
+  "ircot": [
+   "q05a",
+   "q05x1",
+   "q05b",
+   "q18x2"
+  ],
+  "oracle": [
+   "q05a",
+   "q05x1",
+   "q05b",
+   "q18x2"
+  ]
+ },
+ "q06": {
+  "question": "In what year was the university that employs Professor Aldana Ruiz founded?",
+  "oner": [
+   "q06a",
+   "q06b",
+   "q06x1",
+   "q04b"
+  ],
+  "ircot_first": [
+   "q06a",
+   "q06b"
+  ],
+  "gold": [
+   "q06a",
+   "q06b"
+  ],
+  "answer": "1889",
+  "bridge": "University of Santerra",
+  "step_generated": "The University of Santerra, where Professor Aldana Ruiz is employed, was founded in 1889.",
+  "ircot": [
+   "q06a",
+   "q06b",
+   "q06x1",
+   "q06x2"
+  ],
+  "oracle": [
+   "q06a",
+   "q06b",
+   "q06x1",
+   "q19x2"
+  ]
+ },
+ "q07": {
+  "question": "What currency is used in the country where the singer Luma Ferreira was born?",
+  "oner": [
+   "q07a",
+   "q07b",
+   "q07x1",
+   "q07x2"
+  ],
+  "ircot_first": [
+   "q07a",
+   "q07b"
+  ],
+  "gold": [
+   "q07a",
+   "q07b"
+  ],
+  "answer": "quandar",
+  "bridge": "Quandara",
+  "step_generated": "The currency used in the country where Luma Ferreira was born is the quandar.",
+  "ircot": [
+   "q07a",
+   "q07b",
+   "q07x1",
+   "q07x2"
+  ],
+  "oracle": [
+   "q07a",
+   "q07b",
+   "q02x2",
+   "q02b"
+  ]
+ },
+ "q08": {
+  "question": "Who painted the portrait that hangs in the lobby of the Merrit Hotel?",
+  "oner": [
+   "q08b",
+   "q08x1",
+   "q08x2",
+   "q08a"
+  ],
+  "ircot_first": [
+   "q08b",
+   "q08x1"
+  ],
+  "gold": [
+   "q08a",
+   "q08b"
+  ],
+  "answer": "Sofia Lindqvist",
+  "bridge": "Sofia Lindqvist",
+  "step_generated": "The artist who signed the portrait in the lower right corner is the one who painted it.",
+  "ircot": [
+   "q08b",
+   "q08x1",
+   "q08x2",
+   "q13x2"
+  ],
+  "oracle": [
+   "q08b",
+   "q08x1",
+   "q08x2",
+   "q08a"
+  ]
+ },
+ "q09": {
+  "question": "What is the population of the city where the Tallow Festival is held?",
+  "oner": [
+   "q09a",
+   "q09x2",
+   "q09b",
+   "q09x1"
+  ],
+  "ircot_first": [
+   "q09a",
+   "q09x2"
+  ],
+  "gold": [
+   "q09a",
+   "q09b"
+  ],
+  "answer": "84,000",
+  "bridge": "Braskem",
+  "step_generated": "The Tallow Festival is held in the city of Braskem.",
+  "ircot": [
+   "q09a",
+   "q09x2",
+   "q09b",
+   "q20b"
+  ],
+  "oracle": [
+   "q09a",
+   "q09x2",
+   "q09b",
+   "q20b"
+  ]
+ },
+ "q10": {
+  "question": "In what ocean is the island that belongs to the nation of Kelvarra located?",
+  "oner": [
+   "q10a",
+   "q10b",
+   "q10x1",
+   "q10x2"
+  ],
+  "ircot_first": [
+   "q10a",
+   "q10b"
+  ],
+  "gold": [
+   "q10a",
+   "q10b"
+  ],
+  "answer": "Meridian Ocean",
+  "bridge": "Thespia",
+  "step_generated": "Thespia is located in the Meridian Ocean.",
+  "ircot": [
+   "q10a",
+   "q10b",
+   "q01b",
+   "q01x1"
+  ],
+  "oracle": [
+   "q10a",
+   "q10b",
+   "q10x1",
+   "q03x2"
+  ]
+ },
+ "q11": {
+  "question": "What instrument does the leader of the orchestra that performed the opera Selene play?",
+  "oner": [
+   "q11a",
+   "q04x2",
+   "q11b",
+   "q11x1"
+  ],
+  "ircot_first": [
+   "q11a",
+   "q04x2"
+  ],
+  "gold": [
+   "q11a",
+   "q11b"
+  ],
+  "answer": "cello",
+  "bridge": "Orchestra of Valmont",
+  "step_generated": "The Orchestra of Fenwick, which performed the opera Selene, is a construction company that builds bridges and tunnels.",
+  "ircot": [
+   "q11a",
+   "q04x2",
+   "q04b",
+   "q04x1"
+  ],
+  "oracle": [
+   "q11a",
+   "q04x2",
+   "q11b",
+   "q11x1"
+  ]
+ },
+ "q12": {
+  "question": "How tall is the mountain that overlooks the town of Pindle Ford?",
+  "oner": [
+   "q12a",
+   "q12x2",
+   "q12b",
+   "q12x1"
+  ],
+  "ircot_first": [
+   "q12a",
+   "q12x2"
+  ],
+  "gold": [
+   "q12a",
+   "q12b"
+  ],
+  "answer": "2,914 meters",
+  "bridge": "Mount Calloway",
+  "step_generated": "The mountain that overlooks the town of Pindle Ford is Eastvale Rovers.",
+  "ircot": [
+   "q12a",
+   "q12x2",
+   "q19x1",
+   "d14"
+  ],
+  "oracle": [
+   "q12a",
+   "q12x2",
+   "q12b",
+   "q05x2"
+  ]
+ },
+ "q13": {
+  "question": "What is the name of the spouse of the director of the film Winter Harbor?",
+  "oner": [
+   "q13a",
+   "q13x2",
+   "q13b",
+   "q13x1"
+  ],
+  "ircot_first": [
+   "q13a",
+   "q13x2"
+  ],
+  "gold": [
+   "q13a",
+   "q13b"
+  ],
+  "answer": "Ingrid Halvorsen",
+  "bridge": "Tomas Riedel",
+  "step_generated": "The spouse of the director of the film Winter Harbor is the actress who appeared in two of his films.",
+  "ircot": [
+   "q13a",
+   "q13x2",
+   "q13b",
+   "q13x1"
+  ],
+  "oracle": [
+   "q13a",
+   "q13x2",
+   "q13b",
+   "q07a"
+  ]
+ },
+ "q14": {
+  "question": "In what year did the railway that serves the village of Ostenmere open?",
+  "oner": [
+   "q14a",
+   "q20a",
+   "d20",
+   "d13"
+  ],
+  "ircot_first": [
+   "q14a",
+   "q20a"
+  ],
+  "gold": [
+   "q14a",
+   "q14b"
+  ],
+  "answer": "1876",
+  "bridge": "Calder Valley Railway",
+  "step_generated": "The Calder Valley Railway serves the village of Ostenmere.",
+  "ircot": [
+   "q14a",
+   "q20a",
+   "q14b",
+   "q09a"
+  ],
+  "oracle": [
+   "q14a",
+   "q20a",
+   "q14b",
+   "q11b"
+  ]
+ },
+ "q15": {
+  "question": "What color is the roof of the headquarters of the company that makes Brindle soap?",
+  "oner": [
+   "q15b",
+   "q15x1",
+   "q15a",
+   "q15x2"
+  ],
+  "ircot_first": [
+   "q15b",
+   "q15x1"
+  ],
+  "gold": [
+   "q15a",
+   "q15b"
+  ],
+  "answer": "green",
+  "bridge": "Halloway Soap Company",
+  "step_generated": "The distinctive roof color is green for the Halloway Soap Company headquarters.",
+  "ircot": [
+   "q15b",
+   "q15x1",
+   "q15a",
+   "q15x2"
+  ],
+  "oracle": [
+   "q15b",
+   "q15x1",
+   "q15a",
+   "d12"
+  ]
+ },
+ "q16": {
+  "question": "Who wrote the anthem of the republic where the Corvath Desert lies?",
+  "oner": [
+   "q16a",
+   "q16x2",
+   "q16b",
+   "q16x1"
+  ],
+  "ircot_first": [
+   "q16a",
+   "q16x2"
+  ],
+  "gold": [
+   "q16a",
+   "q16b"
+  ],
+  "answer": "Pavel Durek",
+  "bridge": "Sandovia",
+  "step_generated": "The Corvath Desert lies in the republic of Sandovia.",
+  "ircot": [
+   "q16a",
+   "q16x2",
+   "q16b",
+   "q04b"
+  ],
+  "oracle": [
+   "q16a",
+   "q16x2",
+   "q16b",
+   "q04b"
+  ]
+ },
+ "q17": {
+  "question": "What is the main export of the province where Lake Tamsin is located?",
+  "oner": [
+   "q17a",
+   "q17x1",
+   "q17b",
+   "q17x2"
+  ],
+  "ircot_first": [
+   "q17a",
+   "q17x1"
+  ],
+  "gold": [
+   "q17a",
+   "q17b"
+  ],
+  "answer": "wheat",
+  "bridge": "Grelland",
+  "step_generated": "Lake Tamsin is located in the province of Grelland.",
+  "ircot": [
+   "q17a",
+   "q17x1",
+   "q17b",
+   "q10x2"
+  ],
+  "oracle": [
+   "q17a",
+   "q17x1",
+   "q17b",
+   "q10x2"
+  ]
+ },
+ "q18": {
+  "question": "How many students attend the school that won the Regional Chess Cup in 2019?",
+  "oner": [
+   "q18a",
+   "q18b",
+   "q18x1",
+   "q18x2"
+  ],
+  "ircot_first": [
+   "q18a",
+   "q18b"
+  ],
+  "gold": [
+   "q18a",
+   "q18b"
+  ],
+  "answer": "640",
+  "bridge": "Brindlewood School",
+  "step_generated": "Brindlewood School has 640 students enrolled.",
+  "ircot": [
+   "q18a",
+   "q18b",
+   "q18x1",
+   "q18x2"
+  ],
+  "oracle": [
+   "q18a",
+   "q18b",
+   "d02",
+   "q18x1"
+  ]
+ },
+ "q19": {
+  "question": "What animal is the mascot of the football club based in the city of Norwick?",
+  "oner": [
+   "q19b",
+   "q19a",
+   "q19x2",
+   "q19x1"
+  ],
+  "ircot_first": [
+   "q19b",
+   "q19a"
+  ],
+  "gold": [
+   "q19a",
+   "q19b"
+  ],
+  "answer": "fox",
+  "bridge": "Norwick United",
+  "step_generated": "The mascot of Norwick United is a fox.",
+  "ircot": [
+   "q19b",
+   "q19a",
+   "q19x2",
+   "q19x1"
+  ],
+  "oracle": [
+   "q19b",
+   "q19a",
+   "q19x1",
+   "q19x2"
+  ]
+ },
+ "q20": {
+  "question": "In what month does the harvest festival of the village of Eldermere take place?",
+  "oner": [
+   "q20b",
+   "q20a",
+   "q20x1",
+   "q20x2"
+  ],
+  "ircot_first": [
+   "q20b",
+   "q20a"
+  ],
+  "gold": [
+   "q20a",
+   "q20b"
+  ],
+  "answer": "October",
+  "bridge": "Eldermere",
+  "step_generated": "The harvest festival of Eldermere takes place in October.",
+  "ircot": [
+   "q20b",
+   "q20a",
+   "q20x1",
+   "q20x2"
+  ],
+  "oracle": [
+   "q20b",
+   "q20a",
+   "q20x1",
+   "q20x2"
+  ]
+ }
+}

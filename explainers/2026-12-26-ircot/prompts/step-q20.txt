@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The harvest festival of Eldermere closes the apple season each year. The Eldermere harvest festival takes place in October, when the last orchards are picked.
+Passage: Eldermere is a village surrounded by apple orchards and cider presses. The harvest festival of Eldermere is organized by the farming cooperative of the village.
+
+Question: In what month does the harvest festival of the village of Eldermere take place?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: Luma Ferreira is a singer known for ballads accompanied by a twelve string guitar. Luma Ferreira was born in Quandara and began singing in its harbor taverns as a teenager.
+Passage: Quandara is a coastal country exporting coffee and copper. The currency of Quandara is the quandar, issued by its central bank in six denominations.
+
+Question: What currency is used in the country where the singer Luma Ferreira was born?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: Aldana Ruiz is a professor of marine biology who studies deep sea corals. Professor Aldana Ruiz is employed by the University of Santerra, where she leads the oceanography institute.
+Passage: The University of Santerra is a public university with a large marine research station. The University of Santerra was founded in 1889 and is one of the oldest universities in its province.
+
+Question: In what year was the university that employs Professor Aldana Ruiz founded?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

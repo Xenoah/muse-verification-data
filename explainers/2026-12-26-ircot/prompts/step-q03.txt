@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The Brindle River is a 900 kilometer river famous for its red clay banks. The Brindle River begins in the highlands of Ostravia, from where it flows south across two borders.
+Passage: Ostravia is a landlocked country in the northern mountains. The official language of Ostravia is Ostravian, spoken by nearly all of its residents, and its capital is Bregan.
+
+Question: What language is spoken in the country where the Brindle River begins?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

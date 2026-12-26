@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The Regional Chess Cup is a school tournament held every spring. The Regional Chess Cup in 2019 was won by Brindlewood School, beating forty other schools.
+Passage: Brindlewood School is a secondary school with a strong chess tradition. Brindlewood School has 640 students enrolled across six year groups.
+
+Question: How many students attend the school that won the Regional Chess Cup in 2019?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

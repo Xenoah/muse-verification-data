@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The Halden Bridge is a suspension bridge completed in 1974 and still the longest in its region. The Halden Bridge was built by Corvath Engineering, a firm specializing in large steel structures.
+Passage: Corvath Engineering is a construction company that builds bridges and tunnels. Corvath Engineering was founded by Elias Corvath in 1931 and remains family owned.
+
+Question: Who founded the company that built the Halden Bridge?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

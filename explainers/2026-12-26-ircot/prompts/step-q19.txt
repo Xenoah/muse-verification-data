@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: Norwick United is a football club playing in red and white stripes. The mascot of Norwick United is a fox, shown on the club crest holding a football.
+Passage: Norwick is a port city with a large fish market and a ferry terminal. The football club based in Norwick is Norwick United, founded by dock workers.
+
+Question: What animal is the mascot of the football club based in the city of Norwick?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

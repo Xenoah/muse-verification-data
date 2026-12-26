@@ -1,0 +1,11 @@
+<|im_start|>user
+Answer the question using only the passages. Give a brief reason, then finish with the line 'The answer is <answer>'.
+
+Passage: Luma Ferreira is a singer known for ballads accompanied by a twelve string guitar. Luma Ferreira was born in Quandara and began singing in its harbor taverns as a teenager.
+Passage: Quandara is a coastal country exporting coffee and copper. The currency of Quandara is the quandar, issued by its central bank in six denominations.
+Passage: Tavira is a coastal country exporting coffee and copper. The currency of Tavira is the selt, issued by its central bank in six denominations.
+Passage: Ravenna Line is a coastal country exporting coffee and copper. The currency of Ravenna Line is the 1,203 meters, issued by its central bank in six denominations.
+
+Question: What currency is used in the country where the singer Luma Ferreira was born?
+Answer:<|im_end|>
+<|im_start|>assistant

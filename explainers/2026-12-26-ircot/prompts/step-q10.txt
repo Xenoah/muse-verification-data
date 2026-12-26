@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: Kelvarra is a small island nation whose flag shows a silver anchor. Kelvarra owns the island of Thespia, its only overseas territory, administered from the capital.
+Passage: Thespia is a volcanic island with a single harbor town and an old lighthouse. Thespia is located in the Meridian Ocean, far from the mainland shipping routes.
+
+Question: In what ocean is the island that belongs to the nation of Kelvarra located?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

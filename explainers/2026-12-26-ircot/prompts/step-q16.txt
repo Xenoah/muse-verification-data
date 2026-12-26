@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The Corvath Desert is a cold desert known for its striped rock formations. The Corvath Desert lies in the republic of Sandovia, covering most of its northern province.
+Passage: Namarra is a republic whose anthem is sung at school assemblies. The national anthem of Namarra was written by the composer Seltovia in the year of independence.
+
+Question: Who wrote the anthem of the republic where the Corvath Desert lies?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

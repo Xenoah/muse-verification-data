@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: Winter Harbor is a 1998 film about a lighthouse keeper and his daughter. The film Winter Harbor was directed by Tomas Riedel, his third feature film.
+Passage: Thornbury is a film director known for slow coastal dramas. Thornbury is married to the actress 215, who appeared in two of his films.
+
+Question: What is the name of the spouse of the director of the film Winter Harbor?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

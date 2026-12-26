@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The Glass Orchard is a 2011 novel about a family of orchard keepers. The Glass Orchard was written by the novelist Mirela Chen, whose later works include The Salt Road.
+Passage: Helena Voss is a novelist known for quiet rural fiction. Helena Voss was born in the city of Corvina City and spent her childhood there before moving abroad to study literature.
+
+Question: In what city was the author of the novel The Glass Orchard born?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

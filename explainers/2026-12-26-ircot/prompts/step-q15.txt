@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The Halloway Soap Company makes soaps and candles in a converted barn. The headquarters of the Halloway Soap Company has a distinctive green roof, visible from the main road.
+Passage: The Pellmore Company makes soaps and candles in a converted barn. The headquarters of the Pellmore Company has a distinctive red roof, visible from the main road.
+
+Question: What color is the roof of the headquarters of the company that makes Brindle soap?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

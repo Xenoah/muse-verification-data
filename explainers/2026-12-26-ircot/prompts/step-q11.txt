@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: Selene is an opera in three acts first staged in 1905. The opera Selene was performed by the Orchestra of Valmont during its celebrated revival season.
+Passage: Orchestra of Fenwick is a construction company that builds bridges and tunnels. Orchestra of Fenwick was founded by 12,400 in 1931 and remains family owned.
+
+Question: What instrument does the leader of the orchestra that performed the opera Selene play?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,21 @@
+model loaded in 26.4s
+step-q01 prompt_tokens=137 reused=0 prompt_s=11.9 gen_tokens=15 total_s=16.7 stop=eog
+step-q02 prompt_tokens=141 reused=36 prompt_s=6.2 gen_tokens=20 total_s=10.6 stop=eog
+step-q03 prompt_tokens=147 reused=36 prompt_s=5.4 gen_tokens=14 total_s=8.5 stop=eog
+step-q04 prompt_tokens=142 reused=36 prompt_s=5.0 gen_tokens=18 total_s=9.1 stop=eog
+step-q05 prompt_tokens=147 reused=35 prompt_s=7.3 gen_tokens=12 total_s=10.5 stop=eog
+step-q06 prompt_tokens=140 reused=35 prompt_s=4.6 gen_tokens=23 total_s=21.2 stop=eog
+step-q07 prompt_tokens=139 reused=35 prompt_s=2.9 gen_tokens=18 total_s=4.2 stop=eog
+step-q08 prompt_tokens=142 reused=35 prompt_s=6.7 gen_tokens=18 total_s=10.6 stop=eog
+step-q09 prompt_tokens=147 reused=36 prompt_s=6.5 gen_tokens=14 total_s=9.3 stop=eog
+step-q10 prompt_tokens=138 reused=35 prompt_s=4.0 gen_tokens=11 total_s=6.4 stop=eog
+step-q11 prompt_tokens=139 reused=35 prompt_s=4.4 gen_tokens=23 total_s=9.8 stop=eog
+step-q12 prompt_tokens=135 reused=35 prompt_s=6.8 gen_tokens=17 total_s=18.1 stop=eog
+step-q13 prompt_tokens=133 reused=35 prompt_s=6.0 gen_tokens=21 total_s=27.0 stop=eog
+step-q14 prompt_tokens=131 reused=35 prompt_s=3.8 gen_tokens=12 total_s=6.9 stop=eog
+step-q15 prompt_tokens=136 reused=35 prompt_s=5.0 gen_tokens=15 total_s=7.9 stop=eog
+step-q16 prompt_tokens=137 reused=36 prompt_s=5.4 gen_tokens=14 total_s=7.9 stop=eog
+step-q17 prompt_tokens=134 reused=35 prompt_s=4.0 gen_tokens=13 total_s=7.5 stop=eog
+step-q18 prompt_tokens=133 reused=35 prompt_s=5.1 gen_tokens=12 total_s=7.4 stop=eog
+step-q19 prompt_tokens=132 reused=35 prompt_s=7.1 gen_tokens=10 total_s=10.2 stop=eog
+step-q20 prompt_tokens=131 reused=35 prompt_s=3.8 gen_tokens=12 total_s=12.9 stop=eog

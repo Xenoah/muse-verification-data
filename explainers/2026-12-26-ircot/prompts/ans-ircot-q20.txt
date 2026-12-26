@@ -1,0 +1,11 @@
+<|im_start|>user
+Answer the question using only the passages. Give a brief reason, then finish with the line 'The answer is <answer>'.
+
+Passage: The harvest festival of Eldermere closes the apple season each year. The Eldermere harvest festival takes place in October, when the last orchards are picked.
+Passage: Eldermere is a village surrounded by apple orchards and cider presses. The harvest festival of Eldermere is organized by the farming cooperative of the village.
+Passage: The harvest festival of Thornbury closes the apple season each year. The Thornbury harvest festival takes place in March, when the last orchards are picked.
+Passage: The harvest festival of Tavira closes the apple season each year. The Tavira harvest festival takes place in Alderport, when the last orchards are picked.
+
+Question: In what month does the harvest festival of the village of Eldermere take place?
+Answer:<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The lobby portrait of the Merrit Hotel depicts the hotel founder. The portrait was painted by the artist Sofia Lindqvist, who signed it in the lower right corner in 1920.
+Passage: The lobby portrait of the Merrit Hotel depicts the hotel founder. The portrait was painted by the artist Anders Beck, who signed it in the lower right corner in 1920.
+
+Question: Who painted the portrait that hangs in the lobby of the Merrit Hotel?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

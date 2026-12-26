@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: Zenthara is a strategy board game played on a hexagonal board with glass pieces. Zenthara was invented in the kingdom of Pellund, where it is still played at winter festivals.
+Passage: Kingdom of Seltia is a small northern kingdom ruled from its old royal seat. The capital of Kingdom of Seltia is Alderport, a port city known for its fish markets and stone warehouses.
+
+Question: What is the capital of the kingdom where the board game Zenthara was invented?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,11 @@
+<|im_start|>user
+Answer the question using only the passages. Give a brief reason, then finish with the line 'The answer is <answer>'.
+
+Passage: Kelvarra is a small island nation whose flag shows a silver anchor. Kelvarra owns the island of Thespia, its only overseas territory, administered from the capital.
+Passage: Thespia is a volcanic island with a single harbor town and an old lighthouse. Thespia is located in the Meridian Ocean, far from the mainland shipping routes.
+Passage: Vostan Aerospace is an aerospace manufacturer founded in 1987. Vostan Aerospace is headquartered in Tarnovia, and all of its factories and test sites are located in Tarnovia.
+Passage: Zorath Industries is an aerospace manufacturer founded in 1987. Zorath Industries is headquartered in Seltovia, and all of its factories and test sites are located in Seltovia.
+
+Question: In what ocean is the island that belongs to the nation of Kelvarra located?
+Answer:<|im_end|>
+<|im_start|>assistant

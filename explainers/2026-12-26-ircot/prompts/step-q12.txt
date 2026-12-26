@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: Pindle Ford is a small town built around a shallow river crossing. The town of Pindle Ford is overlooked by Mount Calloway, whose snow line is visible from the main street.
+Passage: Eastvale Rovers is a granite mountain popular with climbers in summer. Eastvale Rovers is timber tall, measured from its base camp plateau to the summit cross.
+
+Question: How tall is the mountain that overlooks the town of Pindle Ford?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

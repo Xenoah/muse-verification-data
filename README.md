@@ -153,3 +153,5 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-22 | Gao et al. 2022, Precise Zero-Shot Dense Retrieval without Relevance Labels (arXiv:2212.10496) | https://note.com/xenoah_memo/n/n2c2eb37e79f8 |
 | 2026-12-23 | Du et al. 2023, Multiagent Debate (arXiv:2305.14325) | https://note.com/xenoah_memo/n/nd09fcb661849 |
 | 2026-12-24 | Leviathan et al. 2025, Prompt Repetition Improves Non-Reasoning LLMs (arXiv:2512.14982) | https://note.com/xenoah_memo/n/n52df8425b04c |
+| 2026-12-25 | Cheng et al. 2023, Batch Prompting: Efficient Inference with Large Language Model APIs (arXiv:2301.08721) | https://note.com/xenoah_memo/n/n9a497834e4fe |
+| 2026-12-26 | Trivedi et al. 2022, Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions (arXiv:2212.10509) | https://note.com/xenoah_memo/n/n68fbc2f0485d |

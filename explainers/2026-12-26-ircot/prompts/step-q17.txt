@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: Lake Tamsin is a deep lake famous for its floating reed islands. Lake Tamsin is located in the province of Grelland, near its border with the mountains.
+Passage: Hallow Province is an agricultural province of orchards and grain fields. The main export of Hallow Province is timber, shipped from its river ports to buyers overseas.
+
+Question: What is the main export of the province where Lake Tamsin is located?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

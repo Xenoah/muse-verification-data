@@ -1,0 +1,11 @@
+<|im_start|>user
+Answer the question using only the passages. Give a brief reason, then finish with the line 'The answer is <answer>'.
+
+Passage: Kelvarra is a small island nation whose flag shows a silver anchor. Kelvarra owns the island of Thespia, its only overseas territory, administered from the capital.
+Passage: Thespia is a volcanic island with a single harbor town and an old lighthouse. Thespia is located in the Meridian Ocean, far from the mainland shipping routes.
+Passage: Sargasso Island is a volcanic island with a single harbor town and an old lighthouse. Sargasso Island is located in the Azurian Sea, far from the mainland shipping routes.
+Passage: Hallow Province is a volcanic island with a single harbor town and an old lighthouse. Hallow Province is located in the red, far from the mainland shipping routes.
+
+Question: In what ocean is the island that belongs to the nation of Kelvarra located?
+Answer:<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The Tallow Festival is an autumn festival where candles are floated down a river at dusk. The Tallow Festival is held every year in the city of Braskem, drawing visitors from the whole valley.
+Passage: Vostria is a river city known for its candle workshops and old mills. The population of Vostria is 1901 according to the most recent census, making it a mid sized city.
+
+Question: What is the population of the city where the Tallow Festival is held?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant

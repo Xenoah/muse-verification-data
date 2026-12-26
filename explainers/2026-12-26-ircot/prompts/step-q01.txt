@@ -1,0 +1,9 @@
+<|im_start|>user
+Read the passages and write exactly one short reasoning sentence that states the intermediate fact needed to answer the question. Do not give the final answer yet.
+
+Passage: The Kestrel-9 is a small orbital rocket developed for satellite launches. The Kestrel-9 rocket was manufactured by Vostan Aerospace, which handled its airframe, engines and final assembly.
+Passage: Quandara is a coastal country exporting coffee and copper. The currency of Quandara is the quandar, issued by its central bank in six denominations.
+
+Question: In what country was the Kestrel-9 rocket manufactured?
+Reasoning sentence:<|im_end|>
+<|im_start|>assistant
