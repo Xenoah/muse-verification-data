@@ -1,0 +1,2 @@
+INFO user=sora id=5541 action=login status=ok
+INFO user=sora id=5541 action=view status=ok

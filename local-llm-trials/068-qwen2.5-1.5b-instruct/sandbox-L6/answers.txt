@@ -1,0 +1,3 @@
+project codename: [fact1]
+server port: [fact2]
+backup day: [fact3]
