@@ -1,0 +1,19 @@
+```python
+# total number of eggs
+total_eggs = 216
+
+# number of eggs per carton
+eggs_per_carton = 12
+
+# price per carton in yen
+price_per_carton = 350
+
+# calculate total number of cartons
+total_cartons = total_eggs // eggs_per_carton
+
+# calculate total money earned
+total_money_earned = total_cartons * price_per_carton
+
+# print total money earned
+print(total_money_earned)
+```

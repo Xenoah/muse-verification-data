@@ -1,0 +1,18 @@
+To solve this problem, we need to follow these steps:
+
+1. **Determine the number of cartons**: 
+   - The farmer collects 216 eggs.
+   - Each carton contains 12 eggs.
+   - To find the number of cartons, we divide the total number of eggs by the number of eggs per carton:
+     \[
+     \text{Number of cartons} = \frac{216}{12} = 18
+     \]
+
+2. **Calculate the total earnings**:
+   - Each carton is sold for 350 yen.
+   - To find the total earnings, we multiply the number of cartons by the price per carton:
+     \[
+     \text{Total earnings} = 18 \times 350 = 6300
+     \]
+
+Therefore, the farmer earns **6300 yen**.

@@ -1,0 +1,16 @@
+To solve this problem, we need to follow these steps:
+
+1. **Calculate the interest added to the savings account:**
+   - The initial amount in the savings account is 50,000 yen.
+   - The interest rate is 2 percent.
+   - To find the interest, we multiply the initial amount by the interest rate:
+     \[
+     \text{Interest} = 50,000 \times 0.02 = 1,000 \text{ yen}
+     \]
+
+2. **Add the interest to the initial amount:**
+   - The initial amount is 50,000 yen.
+   - The interest is 1,000 yen.
+   - To find the new balance, we add the interest to the initial amount:
+     \[
+     \text{New balance} = 50,000 + 1,000

@@ -1,0 +1,30 @@
+To find the sum of all integers from 1 to 100, we can use the formula for the sum of the first \( n \) natural numbers, which is given by:
+
+\[
+S = \frac{n(n + 1)}{2}
+\]
+
+Here, \( n = 100 \). Plugging in the value of \( n \):
+
+\[
+S = \frac{100(100 + 1)}{2}
+\]
+
+First, calculate \( 100 + 1 \):
+
+\[
+100 + 1 = 101
+\]
+
+Next, multiply 100 by 101:
+
+\[
+100 \times 101 = 10100
+\]
+
+Then, divide by 2:
+
+\[
+\frac{10100}{2} = 5050
+\]
+

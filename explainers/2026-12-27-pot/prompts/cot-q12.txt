@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: Compute the sum of all integers from 1 to 100.<|im_end|>
+<|im_start|>assistant

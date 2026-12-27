@@ -1,0 +1,21 @@
+To solve this problem, we need to follow these steps:
+
+1. Calculate the total number of boxes stored in the warehouse.
+2. Subtract the number of boxes shipped out in the morning from the total number of boxes stored.
+
+Step 1: Calculate the total number of boxes stored in the warehouse.
+- There are 24 boxes on each shelf.
+- There are 17 shelves.
+
+Total number of boxes = Number of boxes per shelf × Number of shelves
+= 24 × 17
+= 408
+
+Step 2: Subtract the number of boxes shipped out in the morning from the total number of boxes stored.
+- Number of boxes shipped out = 58
+
+Remaining boxes = Total number of boxes - Number of boxes shipped out
+= 408 - 58
+= 350
+
+The answer is 350.

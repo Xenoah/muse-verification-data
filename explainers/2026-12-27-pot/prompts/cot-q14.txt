@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: Ken runs 3.5 kilometers every morning and 2.5 kilometers every evening. How many kilometers does he run in 14 days?<|im_end|>
+<|im_start|>assistant

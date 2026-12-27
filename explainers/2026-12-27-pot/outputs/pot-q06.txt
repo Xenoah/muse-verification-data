@@ -1,0 +1,16 @@
+```python
+# number of bottles produced per day
+bottles_per_day = 1250
+
+# number of days
+days = 26
+
+# total number of bottles produced
+total_bottles = bottles_per_day * days
+
+# assign the final answer to a variable named ans
+ans = total_bottles
+
+# print the final answer
+print(ans)
+```

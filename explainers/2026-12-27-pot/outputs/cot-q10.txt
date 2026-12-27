@@ -1,0 +1,20 @@
+To determine how many days Sara needs to finish her book, we start by noting the total number of pages in the book and her reading rate.
+
+1. The book has 414 pages.
+2. Sara reads 18 pages per day.
+
+To find out how many days she needs, we divide the total number of pages by her daily reading rate:
+
+\[
+\text{Number of days} = \frac{\text{Total number of pages}}{\text{Pages per day}} = \frac{414}{18}
+\]
+
+Now, let's perform the division:
+
+\[
+414 \div 18 = 23
+\]
+
+So, Sara needs 23 days to finish the book.
+
+The answer is 23.

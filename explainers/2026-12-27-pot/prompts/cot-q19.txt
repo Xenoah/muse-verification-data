@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: A farmer collects 216 eggs and packs them into cartons of 12 eggs each. He sells each carton for 350 yen. How much money does he earn, in yen?<|im_end|>
+<|im_start|>assistant

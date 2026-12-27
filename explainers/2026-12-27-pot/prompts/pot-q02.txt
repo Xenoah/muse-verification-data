@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: Maria bought 3 notebooks at 450 yen each and 2 pens at 180 yen each. She paid with a 2000 yen bill. How much change does she receive, in yen?<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: A printer prints 240 pages in 12 minutes at a constant speed. How many pages does it print in 45 minutes?<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,14 @@
+<|im_start|>user
+Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.
+
+Example 1:
+Problem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?
+Solution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.
+
+Example 2:
+Problem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?
+Solution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.
+
+Problem: A train travels 63 kilometers every hour. How many kilometers does it travel in 8 hours?
+Solution:<|im_end|>
+<|im_start|>assistant

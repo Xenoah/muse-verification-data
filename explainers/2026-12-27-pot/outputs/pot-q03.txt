@@ -1,0 +1,18 @@
+```python
+# Define the speeds and times
+speed1 = 86  # kilometers per hour
+time1 = 4    # hours
+
+speed2 = 72  # kilometers per hour
+time2 = 3    # hours
+
+# Calculate the distance for each segment
+distance1 = speed1 * time1
+distance2 = speed2 * time2
+
+# Calculate the total distance
+total_distance = distance1 + distance2
+
+# Print the total distance
+print(total_distance)
+```

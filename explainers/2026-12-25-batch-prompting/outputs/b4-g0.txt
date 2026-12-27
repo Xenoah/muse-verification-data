@@ -1,0 +1,7 @@
+[1] 7 x 12 = 84 muffins at first. 84 - 29 = 55. The answer is 55.
+
+[2] 5 x 18 = 90 pencils in total. 90 - (4 x 9) = 90 - 36 = 54. The answer is 54.
+
+[3] 63 x 8 = 504 kilometers. The answer is 504.
+
+[4] 312 - 96 = 216 pages left. 216 / 24 = 9 days. The answer is 9.

@@ -1,0 +1,16 @@
+```python
+# number of shirts sold
+num_shirts_sold = 47
+
+# price per shirt in yen
+price_per_shirt = 1980
+
+# calculate total revenue
+total_revenue = num_shirts_sold * price_per_shirt
+
+# assign the final answer to a variable named ans
+ans = total_revenue
+
+# print the final answer
+print(ans)
+```

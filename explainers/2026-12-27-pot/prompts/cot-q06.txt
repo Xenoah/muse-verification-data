@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: A factory produces 1,250 bottles per day. How many bottles does it produce in 26 days?<|im_end|>
+<|im_start|>assistant

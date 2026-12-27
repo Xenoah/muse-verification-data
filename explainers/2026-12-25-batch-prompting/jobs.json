@@ -1,0 +1,468 @@
+{
+ "jobs": [
+  {
+   "name": "std-q00",
+   "cond": "std",
+   "qids": [
+    0
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A baker makes 7 trays with 12 muffins on each tray. He sells 29 muffins in the morning. How many muffins are left?\nSolution:"
+  },
+  {
+   "name": "std-q01",
+   "cond": "std",
+   "qids": [
+    1
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Sara has 5 boxes with 18 pencils in each box. She gives 4 pencils to each of her 9 friends. How many pencils does she have left?\nSolution:"
+  },
+  {
+   "name": "std-q02",
+   "cond": "std",
+   "qids": [
+    2
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A train travels 63 kilometers every hour. How many kilometers does it travel in 8 hours?\nSolution:"
+  },
+  {
+   "name": "std-q03",
+   "cond": "std",
+   "qids": [
+    3
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Tom reads 24 pages every day. His book has 312 pages and he has already read 96 pages. How many more days does he need to finish the book?\nSolution:"
+  },
+  {
+   "name": "std-q04",
+   "cond": "std",
+   "qids": [
+    4
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A shop sells notebooks for 6 dollars each. Maria buys 13 notebooks and pays with a 100 dollar bill. How much change does she get?\nSolution:"
+  },
+  {
+   "name": "std-q05",
+   "cond": "std",
+   "qids": [
+    5
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: There are 9 classrooms with 28 students in each classroom. 17 students are absent today. How many students are present?\nSolution:"
+  },
+  {
+   "name": "std-q06",
+   "cond": "std",
+   "qids": [
+    6
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A farmer collects 15 eggs from each of 11 baskets. He packs them into cartons of 5 eggs. How many cartons does he fill?\nSolution:"
+  },
+  {
+   "name": "std-q07",
+   "cond": "std",
+   "qids": [
+    7
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Lisa runs 4 kilometers in the morning and 3 kilometers in the evening every day. How many kilometers does she run in 12 days?\nSolution:"
+  },
+  {
+   "name": "std-q08",
+   "cond": "std",
+   "qids": [
+    8
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A warehouse stores 240 bottles in crates of 8 bottles. How many crates are there?\nSolution:"
+  },
+  {
+   "name": "std-q09",
+   "cond": "std",
+   "qids": [
+    9
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Ken had 87 stickers. He buys 6 packs with 15 stickers in each pack. How many stickers does he have now?\nSolution:"
+  },
+  {
+   "name": "std-q10",
+   "cond": "std",
+   "qids": [
+    10
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A movie theater has 14 rows with 19 seats in each row. 203 people are seated. How many seats are empty?\nSolution:"
+  },
+  {
+   "name": "std-q11",
+   "cond": "std",
+   "qids": [
+    11
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Anna bakes cookies for 5 days. Each day she bakes 3 batches of 16 cookies. How many cookies does she bake in total?\nSolution:"
+  },
+  {
+   "name": "std-q12",
+   "cond": "std",
+   "qids": [
+    12
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A bus carries 46 passengers. At the first stop 13 passengers get off and 8 get on. How many passengers are on the bus now?\nSolution:"
+  },
+  {
+   "name": "std-q13",
+   "cond": "std",
+   "qids": [
+    13
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Peter saves 25 dollars every week. How many weeks does he need to save 475 dollars?\nSolution:"
+  },
+  {
+   "name": "std-q14",
+   "cond": "std",
+   "qids": [
+    14
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A garden has 8 rows of tomato plants with 17 plants in each row. 29 plants die. How many plants survive?\nSolution:"
+  },
+  {
+   "name": "std-q15",
+   "cond": "std",
+   "qids": [
+    15
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Each shelf holds 22 books. A library has 16 shelves fully filled and one more shelf with 9 books. How many books are there in total?\nSolution:"
+  },
+  {
+   "name": "std-q16",
+   "cond": "std",
+   "qids": [
+    16
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A factory produces 135 toys per day. How many toys does it produce in 6 days?\nSolution:"
+  },
+  {
+   "name": "std-q17",
+   "cond": "std",
+   "qids": [
+    17
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Nina buys 4 shirts for 18 dollars each and a hat for 23 dollars. How much does she spend in total?\nSolution:"
+  },
+  {
+   "name": "std-q18",
+   "cond": "std",
+   "qids": [
+    18
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A rope 96 meters long is cut into pieces of 6 meters each. How many pieces are there?\nSolution:"
+  },
+  {
+   "name": "std-q19",
+   "cond": "std",
+   "qids": [
+    19
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: There are 7 bags with 24 marbles in each bag. Jack takes 58 marbles out of the bags. How many marbles remain in the bags?\nSolution:"
+  },
+  {
+   "name": "std-q20",
+   "cond": "std",
+   "qids": [
+    20
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A school prints 18 worksheets for each of its 23 classes. How many worksheets does it print?\nSolution:"
+  },
+  {
+   "name": "std-q21",
+   "cond": "std",
+   "qids": [
+    21
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Omar walks 1500 meters to school and the same distance back home every day. How many meters does he walk in 5 school days?\nSolution:"
+  },
+  {
+   "name": "std-q22",
+   "cond": "std",
+   "qids": [
+    22
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: A tank holds 500 liters of water. 275 liters are used on Monday and 118 liters on Tuesday. How many liters remain?\nSolution:"
+  },
+  {
+   "name": "std-q23",
+   "cond": "std",
+   "qids": [
+    23
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 48,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nProblem: Each of the 12 workers packs 45 boxes per hour. How many boxes do they pack in one hour together?\nSolution:"
+  },
+  {
+   "name": "b4-g0",
+   "cond": "batch4",
+   "qids": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 192,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A baker makes 7 trays with 12 muffins on each tray. He sells 29 muffins in the morning. How many muffins are left?\n[2] Problem: Sara has 5 boxes with 18 pencils in each box. She gives 4 pencils to each of her 9 friends. How many pencils does she have left?\n[3] Problem: A train travels 63 kilometers every hour. How many kilometers does it travel in 8 hours?\n[4] Problem: Tom reads 24 pages every day. His book has 312 pages and he has already read 96 pages. How many more days does he need to finish the book?\n"
+  },
+  {
+   "name": "b4-g1",
+   "cond": "batch4",
+   "qids": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 192,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A shop sells notebooks for 6 dollars each. Maria buys 13 notebooks and pays with a 100 dollar bill. How much change does she get?\n[2] Problem: There are 9 classrooms with 28 students in each classroom. 17 students are absent today. How many students are present?\n[3] Problem: A farmer collects 15 eggs from each of 11 baskets. He packs them into cartons of 5 eggs. How many cartons does he fill?\n[4] Problem: Lisa runs 4 kilometers in the morning and 3 kilometers in the evening every day. How many kilometers does she run in 12 days?\n"
+  },
+  {
+   "name": "b4-g2",
+   "cond": "batch4",
+   "qids": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 192,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A warehouse stores 240 bottles in crates of 8 bottles. How many crates are there?\n[2] Problem: Ken had 87 stickers. He buys 6 packs with 15 stickers in each pack. How many stickers does he have now?\n[3] Problem: A movie theater has 14 rows with 19 seats in each row. 203 people are seated. How many seats are empty?\n[4] Problem: Anna bakes cookies for 5 days. Each day she bakes 3 batches of 16 cookies. How many cookies does she bake in total?\n"
+  },
+  {
+   "name": "b4-g3",
+   "cond": "batch4",
+   "qids": [
+    12,
+    13,
+    14,
+    15
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 192,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A bus carries 46 passengers. At the first stop 13 passengers get off and 8 get on. How many passengers are on the bus now?\n[2] Problem: Peter saves 25 dollars every week. How many weeks does he need to save 475 dollars?\n[3] Problem: A garden has 8 rows of tomato plants with 17 plants in each row. 29 plants die. How many plants survive?\n[4] Problem: Each shelf holds 22 books. A library has 16 shelves fully filled and one more shelf with 9 books. How many books are there in total?\n"
+  },
+  {
+   "name": "b4-g4",
+   "cond": "batch4",
+   "qids": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 192,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A factory produces 135 toys per day. How many toys does it produce in 6 days?\n[2] Problem: Nina buys 4 shirts for 18 dollars each and a hat for 23 dollars. How much does she spend in total?\n[3] Problem: A rope 96 meters long is cut into pieces of 6 meters each. How many pieces are there?\n[4] Problem: There are 7 bags with 24 marbles in each bag. Jack takes 58 marbles out of the bags. How many marbles remain in the bags?\n"
+  },
+  {
+   "name": "b4-g5",
+   "cond": "batch4",
+   "qids": [
+    20,
+    21,
+    22,
+    23
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 192,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A school prints 18 worksheets for each of its 23 classes. How many worksheets does it print?\n[2] Problem: Omar walks 1500 meters to school and the same distance back home every day. How many meters does he walk in 5 school days?\n[3] Problem: A tank holds 500 liters of water. 275 liters are used on Monday and 118 liters on Tuesday. How many liters remain?\n[4] Problem: Each of the 12 workers packs 45 boxes per hour. How many boxes do they pack in one hour together?\n"
+  },
+  {
+   "name": "b6-g0",
+   "cond": "batch6",
+   "qids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 288,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A baker makes 7 trays with 12 muffins on each tray. He sells 29 muffins in the morning. How many muffins are left?\n[2] Problem: Sara has 5 boxes with 18 pencils in each box. She gives 4 pencils to each of her 9 friends. How many pencils does she have left?\n[3] Problem: A train travels 63 kilometers every hour. How many kilometers does it travel in 8 hours?\n[4] Problem: Tom reads 24 pages every day. His book has 312 pages and he has already read 96 pages. How many more days does he need to finish the book?\n[5] Problem: A shop sells notebooks for 6 dollars each. Maria buys 13 notebooks and pays with a 100 dollar bill. How much change does she get?\n[6] Problem: There are 9 classrooms with 28 students in each classroom. 17 students are absent today. How many students are present?\n"
+  },
+  {
+   "name": "b6-g1",
+   "cond": "batch6",
+   "qids": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 288,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A farmer collects 15 eggs from each of 11 baskets. He packs them into cartons of 5 eggs. How many cartons does he fill?\n[2] Problem: Lisa runs 4 kilometers in the morning and 3 kilometers in the evening every day. How many kilometers does she run in 12 days?\n[3] Problem: A warehouse stores 240 bottles in crates of 8 bottles. How many crates are there?\n[4] Problem: Ken had 87 stickers. He buys 6 packs with 15 stickers in each pack. How many stickers does he have now?\n[5] Problem: A movie theater has 14 rows with 19 seats in each row. 203 people are seated. How many seats are empty?\n[6] Problem: Anna bakes cookies for 5 days. Each day she bakes 3 batches of 16 cookies. How many cookies does she bake in total?\n"
+  },
+  {
+   "name": "b6-g2",
+   "cond": "batch6",
+   "qids": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 288,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A bus carries 46 passengers. At the first stop 13 passengers get off and 8 get on. How many passengers are on the bus now?\n[2] Problem: Peter saves 25 dollars every week. How many weeks does he need to save 475 dollars?\n[3] Problem: A garden has 8 rows of tomato plants with 17 plants in each row. 29 plants die. How many plants survive?\n[4] Problem: Each shelf holds 22 books. A library has 16 shelves fully filled and one more shelf with 9 books. How many books are there in total?\n[5] Problem: A factory produces 135 toys per day. How many toys does it produce in 6 days?\n[6] Problem: Nina buys 4 shirts for 18 dollars each and a hat for 23 dollars. How much does she spend in total?\n"
+  },
+  {
+   "name": "b6-g3",
+   "cond": "batch6",
+   "qids": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ],
+   "temp": 0.0,
+   "seed": 42,
+   "npred": 288,
+   "prompt": "Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.\n\nExample 1:\nProblem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?\nSolution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.\n\nExample 2:\nProblem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?\nSolution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.\n\nNow solve the following problems. For each problem, write a brief solution on one line starting with its number, like \"[1] ... The answer is X.\".\n\n[1] Problem: A rope 96 meters long is cut into pieces of 6 meters each. How many pieces are there?\n[2] Problem: There are 7 bags with 24 marbles in each bag. Jack takes 58 marbles out of the bags. How many marbles remain in the bags?\n[3] Problem: A school prints 18 worksheets for each of its 23 classes. How many worksheets does it print?\n[4] Problem: Omar walks 1500 meters to school and the same distance back home every day. How many meters does he walk in 5 school days?\n[5] Problem: A tank holds 500 liters of water. 275 liters are used on Monday and 118 liters on Tuesday. How many liters remain?\n[6] Problem: Each of the 12 workers packs 45 boxes per hour. How many boxes do they pack in one hour together?\n"
+  }
+ ],
+ "problems": [
+  "A baker makes 7 trays with 12 muffins on each tray. He sells 29 muffins in the morning. How many muffins are left?",
+  "Sara has 5 boxes with 18 pencils in each box. She gives 4 pencils to each of her 9 friends. How many pencils does she have left?",
+  "A train travels 63 kilometers every hour. How many kilometers does it travel in 8 hours?",
+  "Tom reads 24 pages every day. His book has 312 pages and he has already read 96 pages. How many more days does he need to finish the book?",
+  "A shop sells notebooks for 6 dollars each. Maria buys 13 notebooks and pays with a 100 dollar bill. How much change does she get?",
+  "There are 9 classrooms with 28 students in each classroom. 17 students are absent today. How many students are present?",
+  "A farmer collects 15 eggs from each of 11 baskets. He packs them into cartons of 5 eggs. How many cartons does he fill?",
+  "Lisa runs 4 kilometers in the morning and 3 kilometers in the evening every day. How many kilometers does she run in 12 days?",
+  "A warehouse stores 240 bottles in crates of 8 bottles. How many crates are there?",
+  "Ken had 87 stickers. He buys 6 packs with 15 stickers in each pack. How many stickers does he have now?",
+  "A movie theater has 14 rows with 19 seats in each row. 203 people are seated. How many seats are empty?",
+  "Anna bakes cookies for 5 days. Each day she bakes 3 batches of 16 cookies. How many cookies does she bake in total?",
+  "A bus carries 46 passengers. At the first stop 13 passengers get off and 8 get on. How many passengers are on the bus now?",
+  "Peter saves 25 dollars every week. How many weeks does he need to save 475 dollars?",
+  "A garden has 8 rows of tomato plants with 17 plants in each row. 29 plants die. How many plants survive?",
+  "Each shelf holds 22 books. A library has 16 shelves fully filled and one more shelf with 9 books. How many books are there in total?",
+  "A factory produces 135 toys per day. How many toys does it produce in 6 days?",
+  "Nina buys 4 shirts for 18 dollars each and a hat for 23 dollars. How much does she spend in total?",
+  "A rope 96 meters long is cut into pieces of 6 meters each. How many pieces are there?",
+  "There are 7 bags with 24 marbles in each bag. Jack takes 58 marbles out of the bags. How many marbles remain in the bags?",
+  "A school prints 18 worksheets for each of its 23 classes. How many worksheets does it print?",
+  "Omar walks 1500 meters to school and the same distance back home every day. How many meters does he walk in 5 school days?",
+  "A tank holds 500 liters of water. 275 liters are used on Monday and 118 liters on Tuesday. How many liters remain?",
+  "Each of the 12 workers packs 45 boxes per hour. How many boxes do they pack in one hour together?"
+ ],
+ "gold": [
+  55,
+  54,
+  504,
+  9,
+  22,
+  235,
+  33,
+  84,
+  30,
+  177,
+  63,
+  240,
+  41,
+  19,
+  107,
+  361,
+  810,
+  95,
+  16,
+  110,
+  414,
+  15000,
+  107,
+  540
+ ]
+}

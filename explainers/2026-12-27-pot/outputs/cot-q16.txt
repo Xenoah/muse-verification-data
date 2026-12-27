@@ -1,0 +1,15 @@
+To find the new price of the stock after a 15 percent rise, we can follow these steps:
+
+1. **Calculate the amount of the increase:**
+   - The original price of the stock is 240 yen.
+   - The increase is 15 percent of 240 yen.
+   - To find 15 percent of 240 yen, we multiply 240 by 0.15 (since 15 percent is the same as 0.15 in decimal form).
+
+   \[
+   \text{Increase} = 240 \times 0.15 = 36 \text{ yen}
+   \]
+
+2. **Add the increase to the original price:**
+   - The original price is 240 yen.
+   - The increase is 36 yen.
+   - To find the new price, we add the increase to the original

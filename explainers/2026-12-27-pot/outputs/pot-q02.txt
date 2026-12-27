@@ -1,0 +1,17 @@
+```python
+# Define the prices and quantities
+notebook_price = 450
+notebook_quantity = 3
+pen_price = 180
+pen_quantity = 2
+bill_amount = 2000
+
+# Calculate the total cost
+total_cost = notebook_price * notebook_quantity + pen_price * pen_quantity
+
+# Calculate the change
+change = bill_amount - total_cost
+
+# Print the change
+print(change)
+```

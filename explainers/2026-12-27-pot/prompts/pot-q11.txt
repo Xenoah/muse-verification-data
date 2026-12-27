@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: A shop sold 47 shirts at 1,980 yen each in one day. What was the total revenue, in yen?<|im_end|>
+<|im_start|>assistant

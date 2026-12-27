@@ -1,0 +1,16 @@
+```python
+# number of pages Sara reads per day
+pages_per_day = 18
+
+# total number of pages in the book
+total_pages = 414
+
+# calculate the number of days needed to finish the book
+days_needed = total_pages / pages_per_day
+
+# assign the final answer to a variable named ans
+ans = days_needed
+
+# print the final answer
+print(ans)
+```

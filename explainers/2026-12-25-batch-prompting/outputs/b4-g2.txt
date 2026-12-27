@@ -1,0 +1,7 @@
+[1] 240 ÷ 8 = 30 crates. The answer is 30.
+
+[2] 87 + (6 × 15) = 87 + 90 = 177 stickers. The answer is 177.
+
+[3] 14 × 19 = 266 seats. 266 - 203 = 63 seats empty. The answer is 63.
+
+[4] 5 × 3 × 16 = 240 cookies. The answer is 240.

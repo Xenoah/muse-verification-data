@@ -1,0 +1,7 @@
+To find out how many students passed the test, we need to calculate 75 percent of 32 students.
+
+1. First, convert the percentage to a decimal. 75 percent is the same as 75/100, which simplifies to 0.75.
+2. Next, multiply the total number of students (32) by this decimal (0.75) to find out how many students passed.
+   32 * 0.75 = 24
+
+Therefore, 24 students passed the test.

@@ -1,0 +1,23 @@
+```python
+# Initial number of bags and marbles per bag
+initial_bags = 5
+marbles_per_bag = 14
+
+# Marbles given to his sister
+marbles_given = 9
+
+# Number of new bags bought
+new_bags_bought = 2
+
+# Calculate total marbles initially
+total_marbles_initial = initial_bags * marbles_per_bag
+
+# Calculate total marbles after giving some away
+total_marbles_after_giving = total_marbles_initial - marbles_given
+
+# Calculate total marbles after buying new bags
+total_marbles_final = total_marbles_after_giving + new_bags_bought * marbles_per_bag
+
+# Print the final number of marbles
+print(total_marbles_final)
+```

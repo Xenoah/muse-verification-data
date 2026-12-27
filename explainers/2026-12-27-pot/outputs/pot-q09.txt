@@ -1,0 +1,16 @@
+```python
+# total number of students
+total_students = 32
+
+# percentage of students who passed
+percentage_passed = 75 / 100
+
+# calculate the number of students who passed
+students_passed = total_students * percentage_passed
+
+# assign the final answer to a variable named ans
+ans = students_passed
+
+# print the final answer
+print(ans)
+```

@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: A farmer collects 216 eggs and packs them into cartons of 12 eggs each. He sells each carton for 350 yen. How much money does he earn, in yen?<|im_end|>
+<|im_start|>assistant

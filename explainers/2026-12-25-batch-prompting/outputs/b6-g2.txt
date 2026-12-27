@@ -1,0 +1,11 @@
+[1] 46 - 13 + 8 = 41. The answer is 41.
+
+[2] 475 / 25 = 19. The answer is 19.
+
+[3] 8 x 17 = 136 plants initially. 136 - 29 = 107. The answer is 107.
+
+[4] 16 x 22 + 9 = 352 + 9 = 361. The answer is 361.
+
+[5] 135 x 6 = 810. The answer is 810.
+
+[6] 4 x 18 + 23 = 72 + 23 = 95. The answer is 95.

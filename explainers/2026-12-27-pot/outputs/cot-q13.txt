@@ -1,0 +1,21 @@
+To solve this problem, we need to follow these steps:
+
+1. Calculate the amount of water drained from the tank.
+2. Subtract the drained water from the initial amount.
+3. Add the 120 liters to the remaining amount.
+
+Let's start with step 1:
+
+1. The tank initially holds 960 liters. 35% of the water is drained. To find out how much water is drained, we calculate:
+   \[
+   0.35 \times 960 = 336 \text{ liters}
+   \]
+
+2. Now, subtract the drained water from the initial amount:
+   \[
+   960 - 336 = 624 \text{ liters}
+   \]
+
+3. Finally, add the 120 liters that were added to the tank:
+   \[
+   624 + 120 = 7

@@ -1,0 +1,16 @@
+To find the final price of the jacket, we need to follow these steps:
+
+1. Calculate the price after the first discount of 25%.
+2. Subtract the additional 500 yen from the discounted price.
+3. The result will be the final price.
+
+Let's start with the first step:
+
+1. The original price of the jacket is 8000 yen. A 25% discount means the jacket is now priced at 75% of its original price.
+   \[
+   \text{Discounted price} = 8000 \times (1 - 0.25) = 8000 \times 0.75 = 6000 \text{ yen}
+   \]
+
+2. Now, we subtract the additional 500 yen from the discounted price.
+   \[
+   \text{Final price} = 6000 -

@@ -1,0 +1,19 @@
+```python
+# total number of employees
+total_employees = 128
+
+# number of employees in each team
+employees_per_team = 8
+
+# number of laptops needed per team
+laptops_per_team = 3
+
+# calculate total number of teams
+total_teams = total_employees // employees_per_team
+
+# calculate total number of laptops needed
+total_laptops = total_teams * laptops_per_team
+
+# print the total number of laptops needed
+print(total_laptops)
+```

@@ -1,0 +1,7 @@
+[1] 18 x 23 = 414. The answer is 414.
+
+[2] 1500 x 2 = 3000 meters per day. 3000 x 5 = 15000 meters in 5 days. The answer is 15000.
+
+[3] 500 - 275 = 225 liters on Monday. 225 - 118 = 107 liters on Tuesday. 107 + 225 = 332 liters remain. The answer is 332.
+
+[4] 45 x 12 = 540 boxes together. The answer is 540.

@@ -1,0 +1,16 @@
+```python
+# Initial stock price in yen
+initial_price = 240
+
+# Percentage increase
+percentage_increase = 15
+
+# Calculate new price
+new_price = initial_price * (1 + percentage_increase / 100)
+
+# Assign the final answer to a variable
+ans = new_price
+
+# Print the final answer
+print(ans)
+```

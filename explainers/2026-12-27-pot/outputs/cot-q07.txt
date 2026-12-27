@@ -1,0 +1,17 @@
+To solve this problem, let's break it down step by step:
+
+1. **Initial number of bags and marbles:**
+   - Tom has 5 bags.
+   - Each bag contains 14 marbles.
+   - Therefore, the total number of marbles initially is \( 5 \times 14 = 70 \).
+
+2. **Marbles given to his sister:**
+   - Tom gives 9 marbles to his sister.
+   - So, the number of marbles left after giving to his sister is \( 70 - 9 = 61 \).
+
+3. **Number of new bags bought:**
+   - Tom buys 2 more bags.
+   - Each of these new bags contains 14 marbles.
+   - Therefore, the total number of marbles from the new bags is \( 2 \times 14 = 28 \).
+
+4. **Total number of mar

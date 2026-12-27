@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: A tank holds 960 liters. 35 percent of the water is drained, then 120 liters are added. How many liters are in the tank now?<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: A savings account starts with 50,000 yen. Interest of 2 percent is added, then a fee of 1,200 yen is charged. What is the final balance, in yen?<|im_end|>
+<|im_start|>assistant

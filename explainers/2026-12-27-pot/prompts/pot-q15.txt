@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: A company has 128 employees. Teams of 8 people are formed, and each team needs 3 laptops. How many laptops are needed in total?<|im_end|>
+<|im_start|>assistant

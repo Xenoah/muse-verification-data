@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: Compute 37 multiplied by 48, then subtract 259 from the result. What is the final number?<|im_end|>
+<|im_start|>assistant

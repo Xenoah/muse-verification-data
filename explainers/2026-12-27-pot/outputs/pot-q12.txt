@@ -1,0 +1,12 @@
+```python
+# Initialize the sum variable
+sum = 0
+
+# Loop through the range from 1 to 100
+for i in range(1, 101):
+    # Add each integer to the sum
+    sum += i
+
+# Print the final sum
+print(sum)
+```

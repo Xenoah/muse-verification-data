@@ -1,0 +1,4 @@
+To solve this problem, we need to determine the total number of cookies Anna bakes over 5 days. 
+
+1. First, calculate the number of cookies baked each day:
+   - Each day, Anna bakes 3 batches of

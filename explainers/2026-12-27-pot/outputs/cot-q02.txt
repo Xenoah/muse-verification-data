@@ -1,0 +1,15 @@
+To solve this problem, we need to calculate the total cost of the notebooks and pens, then subtract that from the amount Maria paid.
+
+1. **Calculate the total cost of the notebooks:**
+   - Maria bought 3 notebooks at 450 yen each.
+   - Total cost for notebooks = 3 notebooks × 450 yen/notebook = 1350 yen.
+
+2. **Calculate the total cost of the pens:**
+   - Maria bought 2 pens at 180 yen each.
+   - Total cost for pens = 2 pens × 180 yen/pen = 360 yen.
+
+3. **Calculate the total cost of all items:**
+   - Total cost = Total cost for notebooks + Total cost for pens
+   - Total cost = 1350 yen + 360 yen = 1710 yen.
+
+4. **Calculate the change Maria

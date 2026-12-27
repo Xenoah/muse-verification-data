@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: A rectangle garden is 23 meters long and 17 meters wide. What is its area in square meters?<|im_end|>
+<|im_start|>assistant

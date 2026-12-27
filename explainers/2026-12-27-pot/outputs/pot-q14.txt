@@ -1,0 +1,14 @@
+```python
+# Ken's daily running distance
+morning_distance = 3.5  # kilometers
+evening_distance = 2.5  # kilometers
+
+# Total distance Ken runs in a day
+daily_distance = morning_distance + evening_distance
+
+# Total distance Ken runs in 14 days
+total_distance = daily_distance * 14
+
+# Print the total distance
+print(total_distance)
+```

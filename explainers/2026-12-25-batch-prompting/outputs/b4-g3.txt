@@ -1,0 +1,7 @@
+[1] 46 - 13 + 8 = 41. The answer is 41.
+
+[2] 475 / 25 = 19 weeks. The answer is 19.
+
+[3] 17 - 29 = -12. There are no plants left, so the answer is 0.
+
+[4] 16 x 22 + 9 = 359. The answer is 359.

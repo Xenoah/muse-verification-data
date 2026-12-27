@@ -1,0 +1,21 @@
+To find the sum of all integers from 1 to 60, we can use the formula for the sum of an arithmetic series. The formula is:
+
+\[ S = \frac{n(a_1 + a_n)}{2} \]
+
+where:
+- \( S \) is the sum of the series,
+- \( n \) is the number of terms,
+- \( a_1 \) is the first term,
+- \( a_n \) is the last term.
+
+For the series from 1 to 60:
+- The first term \( a_1 \) is 1,
+- The last term \( a_n \) is 60,
+- The number of terms \( n \) is 60.
+
+Substituting these values into the formula, we get:
+
+\[ S = \frac{60(1 + 60)}{2} \]
+
+First, calculate the sum inside the parentheses:
+

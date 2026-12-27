@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: A tank holds 960 liters. 35 percent of the water is drained, then 120 liters are added. How many liters are in the tank now?<|im_end|>
+<|im_start|>assistant

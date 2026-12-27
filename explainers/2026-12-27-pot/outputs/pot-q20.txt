@@ -1,0 +1,16 @@
+```python
+# Initial amount in yen
+initial_amount = 50000
+
+# Interest rate
+interest_rate = 0.02
+
+# Fee amount
+fee = 1200
+
+# Calculate final balance
+final_balance = initial_amount * (1 + interest_rate) - fee
+
+# Print final balance
+print(final_balance)
+```

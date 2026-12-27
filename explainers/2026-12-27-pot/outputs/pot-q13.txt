@@ -1,0 +1,21 @@
+```python
+# Initial volume of water in the tank
+initial_volume = 960
+
+# Percentage of water drained
+drained_percentage = 35 / 100
+
+# Volume of water drained
+drained_volume = initial_volume * drained_percentage
+
+# Volume of water left after draining
+remaining_volume = initial_volume - drained_volume
+
+# Volume of water added
+added_volume = 120
+
+# Final volume of water in the tank
+final_volume = remaining_volume + added_volume
+
+final_volume
+```

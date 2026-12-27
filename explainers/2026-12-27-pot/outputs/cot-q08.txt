@@ -1,0 +1,18 @@
+To find the area of a rectangle, we use the formula: 
+\[ \text{Area} = \text{length} \times \text{width} \]
+
+Given:
+- Length = 23 meters
+- Width = 17 meters
+
+Now, we substitute these values into the formula:
+\[ \text{Area} = 23 \times 17 \]
+
+Let's perform the multiplication:
+\[ 23 \times 17 = 23 \times (10 + 7) = (23 \times 10) + (23 \times 7) \]
+\[ 23 \times 10 = 230 \]
+\[ 23 \times 7 = 161 \]
+\[ 230 + 161 = 391 \]
+
+So, the area of the garden is 391 square meters.
+

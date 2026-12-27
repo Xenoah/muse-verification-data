@@ -1,0 +1,16 @@
+```python
+# Original price of the jacket
+original_price = 8000
+
+# Discount of 25%
+discount_25 = original_price * 0.25
+
+# Price after the first discount
+price_after_first_discount = original_price - discount_25
+
+# Further discount of 500 yen
+final_price = price_after_first_discount - 500
+
+# Print the final price
+print(final_price)
+```

@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: A class has 32 students. 75 percent of them passed a test. How many students passed?<|im_end|>
+<|im_start|>assistant

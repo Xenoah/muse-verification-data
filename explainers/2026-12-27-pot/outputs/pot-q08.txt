@@ -1,0 +1,14 @@
+```python
+# dimensions of the rectangle
+length = 23
+width = 17
+
+# calculate the area
+area = length * width
+
+# assign the final answer to a variable
+ans = area
+
+# print the final answer
+print(ans)
+```

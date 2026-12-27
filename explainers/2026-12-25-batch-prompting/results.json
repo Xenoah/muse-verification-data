@@ -1,0 +1,706 @@
+{
+ "paper": "Batch Prompting: Efficient Inference with Large Language Model APIs (Cheng, Kasai, Yu, arXiv:2301.08721)",
+ "model": "Qwen2.5-1.5B-Instruct Q4_K_M (GGUF)",
+ "engine": "llama.cpp libllama custom runner.c (same binary as 2026-12-20..24 runs), 1 thread, n_ctx 4096",
+ "environment": "no GPU, shared CPU, ~8 GiB RAM, local only, zero cost",
+ "generation": "temp 0 (greedy), n_predict 48/question (std 48, batch4 192, batch6 288), 24 self-made arithmetic problems",
+ "collected_at": "2026-12-25 03:15:47 UTC",
+ "aggregate": {
+  "std": {
+   "calls": 24,
+   "total_tokens": 5828,
+   "tokens_per_q": 242.8,
+   "total_time_s": 308.1,
+   "correct": 20,
+   "total": 24,
+   "accuracy": 0.8333,
+   "format_violations": 3
+  },
+  "batch4": {
+   "calls": 6,
+   "total_tokens": 2943,
+   "tokens_per_q": 122.6,
+   "total_time_s": 254.2,
+   "correct": 18,
+   "total": 24,
+   "accuracy": 0.75,
+   "format_violations": 1
+  },
+  "batch6": {
+   "calls": 4,
+   "total_tokens": 2491,
+   "tokens_per_q": 103.8,
+   "total_time_s": 236.0,
+   "correct": 24,
+   "total": 24,
+   "accuracy": 1.0,
+   "format_violations": 0
+  }
+ },
+ "records": [
+  {
+   "qid": 0,
+   "gold": 55,
+   "std": {
+    "answer": 55,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 55,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 55,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 1,
+   "gold": 54,
+   "std": {
+    "answer": 54,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 54,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 54,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 2,
+   "gold": 504,
+   "std": {
+    "answer": 504,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 504,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 504,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 3,
+   "gold": 9,
+   "std": {
+    "answer": null,
+    "how": "no_answer_form",
+    "correct": false
+   },
+   "batch4": {
+    "answer": 9,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 9,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 4,
+   "gold": 22,
+   "std": {
+    "answer": 22,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 104,
+    "how": "answer_form",
+    "correct": false
+   },
+   "batch6": {
+    "answer": 22,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 5,
+   "gold": 235,
+   "std": {
+    "answer": 235,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 215,
+    "how": "answer_form",
+    "correct": false
+   },
+   "batch6": {
+    "answer": 235,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 6,
+   "gold": 33,
+   "std": {
+    "answer": 33,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 33,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 33,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 7,
+   "gold": 84,
+   "std": {
+    "answer": 84,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 147,
+    "how": "answer_form",
+    "correct": false
+   },
+   "batch6": {
+    "answer": 84,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 8,
+   "gold": 30,
+   "std": {
+    "answer": 30,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 30,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 30,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 9,
+   "gold": 177,
+   "std": {
+    "answer": 177,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 177,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 177,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 10,
+   "gold": 63,
+   "std": {
+    "answer": 63,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 63,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 63,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 11,
+   "gold": 240,
+   "std": {
+    "answer": null,
+    "how": "no_answer_form",
+    "correct": false
+   },
+   "batch4": {
+    "answer": 240,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 240,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 12,
+   "gold": 41,
+   "std": {
+    "answer": 41,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 41,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 41,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 13,
+   "gold": 19,
+   "std": {
+    "answer": 17,
+    "how": "answer_form",
+    "correct": false
+   },
+   "batch4": {
+    "answer": 19,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 19,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 14,
+   "gold": 107,
+   "std": {
+    "answer": 107,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": null,
+    "how": "missing_or_format",
+    "correct": false
+   },
+   "batch6": {
+    "answer": 107,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 15,
+   "gold": 361,
+   "std": {
+    "answer": 361,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 359,
+    "how": "answer_form",
+    "correct": false
+   },
+   "batch6": {
+    "answer": 361,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 16,
+   "gold": 810,
+   "std": {
+    "answer": 810,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 810,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 810,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 17,
+   "gold": 95,
+   "std": {
+    "answer": 95,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 95,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 95,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 18,
+   "gold": 16,
+   "std": {
+    "answer": 16,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 16,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 16,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 19,
+   "gold": 110,
+   "std": {
+    "answer": 110,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 110,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 110,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 20,
+   "gold": 414,
+   "std": {
+    "answer": 414,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 414,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 414,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 21,
+   "gold": 15000,
+   "std": {
+    "answer": null,
+    "how": "no_answer_form",
+    "correct": false
+   },
+   "batch4": {
+    "answer": 15000,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 15000,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 22,
+   "gold": 107,
+   "std": {
+    "answer": 107,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 332,
+    "how": "answer_form",
+    "correct": false
+   },
+   "batch6": {
+    "answer": 107,
+    "how": "answer_form",
+    "correct": true
+   }
+  },
+  {
+   "qid": 23,
+   "gold": 540,
+   "std": {
+    "answer": 540,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch4": {
+    "answer": 540,
+    "how": "answer_form",
+    "correct": true
+   },
+   "batch6": {
+    "answer": 540,
+    "how": "answer_form",
+    "correct": true
+   }
+  }
+ ],
+ "raw_outputs": {
+  "std-q00": "7 x 12 = 84 muffins in total. 84 - 29 = 55. The answer is 55.",
+  "std-q01": "5 x 18 = 90 pencils in total. 90 - 4 x 9 = 90 - 36 = 54. The answer is 54.",
+  "std-q02": "63 x 8 = 504. The answer is 504.",
+  "std-q03": "To determine how many more days Tom needs to finish his book, we can follow these steps:\n\n1. **Calculate the total number of pages Tom has left to read:**\n   - Total pages in the book: 312",
+  "std-q04": "6 x 13 = 78 dollars spent. 100 - 78 = 22 dollars change. The answer is 22.",
+  "std-q05": "9 x 28 = 252 students in total. 252 - 17 = 235. The answer is 235.",
+  "std-q06": "15 x 11 = 165 eggs collected. 165 / 5 = 33 cartons filled. The answer is 33.",
+  "std-q07": "4 x 12 = 48 kilometers in the morning. 3 x 12 = 36 kilometers in the evening. 48 + 36 = 84. The answer is 84.",
+  "std-q08": "240 ÷ 8 = 30. The answer is 30.",
+  "std-q09": "87 + (6 x 15) = 87 + 90 = 177. The answer is 177.",
+  "std-q10": "14 x 19 = 266 seats in total. 266 - 203 = 63. The answer is 63.",
+  "std-q11": "To solve this problem, we need to determine the total number of cookies Anna bakes over 5 days. \n\n1. First, calculate the number of cookies baked each day:\n   - Each day, Anna bakes 3 batches of",
+  "std-q12": "46 - 13 = 33 passengers get off. 33 + 8 = 41. The answer is 41.",
+  "std-q13": "25 x 17 = 425. The answer is 17.",
+  "std-q14": "8 x 17 = 136 plants in total. 136 - 29 = 107. The answer is 107.",
+  "std-q15": "16 x 22 = 352 books on the fully filled shelves. 352 + 9 = 361. The answer is 361.",
+  "std-q16": "135 x 6 = 810. The answer is 810.",
+  "std-q17": "4 x 18 = 72 dollars for shirts. 72 + 23 = 95 dollars total. The answer is 95.",
+  "std-q18": "96 ÷ 6 = 16. The answer is 16.",
+  "std-q19": "7 x 24 = 168 marbles in total. 168 - 58 = 110. The answer is 110.",
+  "std-q20": "18 x 23 = 414. The answer is 414.",
+  "std-q21": "1500 meters to school and back home = 1500 + 1500 = 3000 meters per day. 3000 x 5 = 15000 meters",
+  "std-q22": "500 - 275 = 225 liters on Monday. 225 - 118 = 107 liters on Tuesday. The answer is 107.",
+  "std-q23": "12 x 45 = 540 boxes. The answer is 540.",
+  "b4-g0": "[1] 7 x 12 = 84 muffins at first. 84 - 29 = 55. The answer is 55.\n\n[2] 5 x 18 = 90 pencils in total. 90 - (4 x 9) = 90 - 36 = 54. The answer is 54.\n\n[3] 63 x 8 = 504 kilometers. The answer is 504.\n\n[4] 312 - 96 = 216 pages left. 216 / 24 = 9 days. The answer is 9.",
+  "b4-g1": "[1] The answer is 104 dollars. Maria pays 100 dollars and buys 6 x 13 = 78 dollars worth of notebooks. She gets 100 - 78 = 22 dollars in change.\n\n[2] The answer is 215 students. There are 9 x 28 = 252 students in total. 252 - 17 = 235 students are absent. The answer is 235.\n\n[3] The answer is 33 cartons. The farmer collects 15 x 11 = 165 eggs. He packs 165 / 5 = 33 cartons.\n\n[4] The answer is 147 kilometers. Lisa runs 4 + 3 = 7 kilometers every day. In 12 days, she runs 7 x 1",
+  "b4-g2": "[1] 240 ÷ 8 = 30 crates. The answer is 30.\n\n[2] 87 + (6 × 15) = 87 + 90 = 177 stickers. The answer is 177.\n\n[3] 14 × 19 = 266 seats. 266 - 203 = 63 seats empty. The answer is 63.\n\n[4] 5 × 3 × 16 = 240 cookies. The answer is 240.",
+  "b4-g3": "[1] 46 - 13 + 8 = 41. The answer is 41.\n\n[2] 475 / 25 = 19 weeks. The answer is 19.\n\n[3] 17 - 29 = -12. There are no plants left, so the answer is 0.\n\n[4] 16 x 22 + 9 = 359. The answer is 359.",
+  "b4-g4": "[1] 135 x 6 = 810. The answer is 810.\n\n[2] 4 x 18 = 72 dollars for shirts. 72 + 23 = 95. The answer is 95.\n\n[3] 96 / 6 = 16 pieces. The answer is 16.\n\n[4] 7 x 24 = 168 marbles in total. 168 - 58 = 110. The answer is 110.",
+  "b4-g5": "[1] 18 x 23 = 414. The answer is 414.\n\n[2] 1500 x 2 = 3000 meters per day. 3000 x 5 = 15000 meters in 5 days. The answer is 15000.\n\n[3] 500 - 275 = 225 liters on Monday. 225 - 118 = 107 liters on Tuesday. 107 + 225 = 332 liters remain. The answer is 332.\n\n[4] 45 x 12 = 540 boxes together. The answer is 540.",
+  "b6-g0": "[1] 7 x 12 = 84 muffins at first. 84 - 29 = 55. The answer is 55.\n\n[2] 5 x 18 = 90 pencils in total. 90 - (4 x 9) = 90 - 36 = 54. The answer is 54.\n\n[3] 63 x 8 = 504 kilometers. The answer is 504.\n\n[4] 312 - 96 = 216 pages left. 216 / 24 = 9 days. The answer is 9.\n\n[5] 13 x 6 = 78 dollars. 100 - 78 = 22. The answer is 22.\n\n[6] 9 x 28 = 252 students in total. 252 - 17 = 235. The answer is 235.",
+  "b6-g1": "[1] 15 x 11 = 165 eggs at first. 165 / 5 = 33 cartons. The answer is 33.\n\n[2] 4 + 3 = 7 kilometers in the morning. 7 x 12 = 84 kilometers in 12 days. The answer is 84.\n\n[3] 240 / 8 = 30 crates. The answer is 30.\n\n[4] 87 + 6 x 15 = 87 + 90 = 177 stickers. The answer is 177.\n\n[5] 19 x 14 = 266 seats in total. 266 - 203 = 63 seats empty. The answer is 63.\n\n[6] 3 x 16 = 48 cookies in one batch. 5 x 48 = 240 cookies in total. The answer is 240.",
+  "b6-g2": "[1] 46 - 13 + 8 = 41. The answer is 41.\n\n[2] 475 / 25 = 19. The answer is 19.\n\n[3] 8 x 17 = 136 plants initially. 136 - 29 = 107. The answer is 107.\n\n[4] 16 x 22 + 9 = 352 + 9 = 361. The answer is 361.\n\n[5] 135 x 6 = 810. The answer is 810.\n\n[6] 4 x 18 + 23 = 72 + 23 = 95. The answer is 95.",
+  "b6-g3": "[1] 96 ÷ 6 = 16 pieces. The answer is 16.\n\n[2] 7 x 24 = 168 marbles in total. 168 - 58 = 110. The answer is 110.\n\n[3] 18 x 23 = 414 worksheets. The answer is 414.\n\n[4] 1500 x 2 = 3000 meters. 3000 x 5 = 15000 meters. The answer is 15000.\n\n[5] 500 - 275 = 225 liters. 225 - 118 = 107 liters. The answer is 107.\n\n[6] 12 x 45 = 540 boxes. The answer is 540."
+ },
+ "job_stats": {
+  "std-q00": {
+   "prompt_tokens": 214,
+   "gen_tokens": 33,
+   "total_s": 35.0
+  },
+  "std-q01": {
+   "prompt_tokens": 215,
+   "gen_tokens": 42,
+   "total_s": 12.2
+  },
+  "std-q02": {
+   "prompt_tokens": 201,
+   "gen_tokens": 19,
+   "total_s": 6.3
+  },
+  "std-q03": {
+   "prompt_tokens": 219,
+   "gen_tokens": 48,
+   "total_s": 13.7
+  },
+  "std-q04": {
+   "prompt_tokens": 214,
+   "gen_tokens": 34,
+   "total_s": 12.0
+  },
+  "std-q05": {
+   "prompt_tokens": 208,
+   "gen_tokens": 36,
+   "total_s": 16.7
+  },
+  "std-q06": {
+   "prompt_tokens": 214,
+   "gen_tokens": 36,
+   "total_s": 12.6
+  },
+  "std-q07": {
+   "prompt_tokens": 210,
+   "gen_tokens": 48,
+   "total_s": 14.6
+  },
+  "std-q08": {
+   "prompt_tokens": 201,
+   "gen_tokens": 19,
+   "total_s": 6.8
+  },
+  "std-q09": {
+   "prompt_tokens": 209,
+   "gen_tokens": 32,
+   "total_s": 13.7
+  },
+  "std-q10": {
+   "prompt_tokens": 211,
+   "gen_tokens": 36,
+   "total_s": 21.9
+  },
+  "std-q11": {
+   "prompt_tokens": 212,
+   "gen_tokens": 48,
+   "total_s": 13.4
+  },
+  "std-q12": {
+   "prompt_tokens": 213,
+   "gen_tokens": 32,
+   "total_s": 10.7
+  },
+  "std-q13": {
+   "prompt_tokens": 203,
+   "gen_tokens": 19,
+   "total_s": 6.8
+  },
+  "std-q14": {
+   "prompt_tokens": 209,
+   "gen_tokens": 36,
+   "total_s": 11.8
+  },
+  "std-q15": {
+   "prompt_tokens": 214,
+   "gen_tokens": 39,
+   "total_s": 15.8
+  },
+  "std-q16": {
+   "prompt_tokens": 202,
+   "gen_tokens": 20,
+   "total_s": 6.7
+  },
+  "std-q17": {
+   "prompt_tokens": 208,
+   "gen_tokens": 34,
+   "total_s": 11.0
+  },
+  "std-q18": {
+   "prompt_tokens": 203,
+   "gen_tokens": 18,
+   "total_s": 6.1
+  },
+  "std-q19": {
+   "prompt_tokens": 216,
+   "gen_tokens": 37,
+   "total_s": 10.7
+  },
+  "std-q20": {
+   "prompt_tokens": 203,
+   "gen_tokens": 20,
+   "total_s": 10.4
+  },
+  "std-q21": {
+   "prompt_tokens": 211,
+   "gen_tokens": 48,
+   "total_s": 21.4
+  },
+  "std-q22": {
+   "prompt_tokens": 214,
+   "gen_tokens": 43,
+   "total_s": 11.2
+  },
+  "std-q23": {
+   "prompt_tokens": 206,
+   "gen_tokens": 21,
+   "total_s": 6.6
+  },
+  "b4-g0": {
+   "prompt_tokens": 358,
+   "gen_tokens": 146,
+   "total_s": 49.5
+  },
+  "b4-g1": {
+   "prompt_tokens": 355,
+   "gen_tokens": 192,
+   "total_s": 56.5
+  },
+  "b4-g2": {
+   "prompt_tokens": 342,
+   "gen_tokens": 128,
+   "total_s": 39.5
+  },
+  "b4-g3": {
+   "prompt_tokens": 348,
+   "gen_tokens": 104,
+   "total_s": 31.1
+  },
+  "b4-g4": {
+   "prompt_tokens": 338,
+   "gen_tokens": 123,
+   "total_s": 33.5
+  },
+  "b4-g5": {
+   "prompt_tokens": 343,
+   "gen_tokens": 166,
+   "total_s": 44.1
+  },
+  "b6-g0": {
+   "prompt_tokens": 430,
+   "gen_tokens": 221,
+   "total_s": 67.3
+  },
+  "b6-g1": {
+   "prompt_tokens": 416,
+   "gen_tokens": 222,
+   "total_s": 60.9
+  },
+  "b6-g2": {
+   "prompt_tokens": 408,
+   "gen_tokens": 179,
+   "total_s": 51.8
+  },
+  "b6-g3": {
+   "prompt_tokens": 412,
+   "gen_tokens": 203,
+   "total_s": 56.0
+  }
+ }
+}

@@ -1,0 +1,10 @@
+To find out how many bottles the factory produces in 26 days, we need to multiply the number of bottles produced per day by the number of days.
+
+1. Number of bottles produced per day: 1,250
+2. Number of days: 26
+
+Now, let's perform the multiplication:
+
+\[ 1,250 \times 26 = 32,500 \]
+
+So, the factory produces 32,500 bottles in 26 days.

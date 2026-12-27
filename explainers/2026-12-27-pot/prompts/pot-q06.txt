@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: A factory produces 1,250 bottles per day. How many bottles does it produce in 26 days?<|im_end|>
+<|im_start|>assistant

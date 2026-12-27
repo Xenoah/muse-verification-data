@@ -1,0 +1,21 @@
+<|im_start|>user
+Solve each arithmetic problem step by step briefly, then give the final answer in the format shown in the examples.
+
+Example 1:
+Problem: A florist has 6 vases with 11 flowers in each vase. She sells 20 flowers. How many flowers are left?
+Solution: 6 x 11 = 66 flowers at first. 66 - 20 = 46. The answer is 46.
+
+Example 2:
+Problem: A parking lot has 10 rows with 15 spaces in each row. 87 cars are parked. How many spaces are free?
+Solution: 10 x 15 = 150 spaces in total. 150 - 87 = 63. The answer is 63.
+
+Now solve the following problems. For each problem, write a brief solution on one line starting with its number, like "[1] ... The answer is X.".
+
+[1] Problem: A rope 96 meters long is cut into pieces of 6 meters each. How many pieces are there?
+[2] Problem: There are 7 bags with 24 marbles in each bag. Jack takes 58 marbles out of the bags. How many marbles remain in the bags?
+[3] Problem: A school prints 18 worksheets for each of its 23 classes. How many worksheets does it print?
+[4] Problem: Omar walks 1500 meters to school and the same distance back home every day. How many meters does he walk in 5 school days?
+[5] Problem: A tank holds 500 liters of water. 275 liters are used on Monday and 118 liters on Tuesday. How many liters remain?
+[6] Problem: Each of the 12 workers packs 45 boxes per hour. How many boxes do they pack in one hour together?
+<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: Sara reads 18 pages per day. Her book has 414 pages. How many days does she need to finish the book?<|im_end|>
+<|im_start|>assistant

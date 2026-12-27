@@ -1,0 +1,15 @@
+```python
+# Define the variables
+pages_per_12_minutes = 240
+minutes = 12
+target_minutes = 45
+
+# Calculate the pages per minute
+pages_per_minute = pages_per_12_minutes / minutes
+
+# Calculate the pages in 45 minutes
+pages_in_45_minutes = pages_per_minute * target_minutes
+
+# Print the result
+print(pages_in_45_minutes)
+```

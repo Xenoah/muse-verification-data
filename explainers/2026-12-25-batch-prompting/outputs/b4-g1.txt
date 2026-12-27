@@ -1,0 +1,7 @@
+[1] The answer is 104 dollars. Maria pays 100 dollars and buys 6 x 13 = 78 dollars worth of notebooks. She gets 100 - 78 = 22 dollars in change.
+
+[2] The answer is 215 students. There are 9 x 28 = 252 students in total. 252 - 17 = 235 students are absent. The answer is 235.
+
+[3] The answer is 33 cartons. The farmer collects 15 x 11 = 165 eggs. He packs 165 / 5 = 33 cartons.
+
+[4] The answer is 147 kilometers. Lisa runs 4 + 3 = 7 kilometers every day. In 12 days, she runs 7 x 1

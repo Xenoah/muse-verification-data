@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem step by step in words, doing the arithmetic yourself, then finish with the line 'The answer is <number>'.
+
+Problem: A shop sold 47 shirts at 1,980 yen each in one day. What was the total revenue, in yen?<|im_end|>
+<|im_start|>assistant

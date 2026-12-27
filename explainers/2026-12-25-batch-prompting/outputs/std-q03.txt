@@ -1,0 +1,4 @@
+To determine how many more days Tom needs to finish his book, we can follow these steps:
+
+1. **Calculate the total number of pages Tom has left to read:**
+   - Total pages in the book: 312

@@ -1,0 +1,13 @@
+To solve this problem, we need to determine the printer's printing rate and then use that rate to find out how many pages it prints in 45 minutes.
+
+1. **Determine the printing rate:**
+   - The printer prints 240 pages in 12 minutes.
+   - To find the rate, we divide the total number of pages by the total time in minutes:
+     \[
+     \text{Printing rate} = \frac{240 \text{ pages}}{12 \text{ minutes}} = 20 \text{ pages per minute}
+     \]
+
+2. **Calculate the number of pages printed in 45 minutes:**
+   - Now that we know the printer prints 20 pages per minute, we can find out how many pages it prints in 45 minutes by multiplying the rate by the time:
+     \[
+     \text{Pages in 45 minutes}

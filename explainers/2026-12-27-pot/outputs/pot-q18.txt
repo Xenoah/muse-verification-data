@@ -1,0 +1,13 @@
+```python
+# Step 1: Multiply 37 by 48
+product = 37 * 48
+
+# Step 2: Subtract 259 from the product
+final_result = product - 259
+
+# Step 3: Assign the final result to a variable named ans
+ans = final_result
+
+# Step 4: Print the final result
+print(ans)
+```

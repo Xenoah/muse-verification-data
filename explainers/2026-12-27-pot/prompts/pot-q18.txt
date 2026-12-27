@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: Compute 37 multiplied by 48, then subtract 259 from the result. What is the final number?<|im_end|>
+<|im_start|>assistant

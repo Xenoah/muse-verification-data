@@ -1,0 +1,16 @@
+To find the total distance traveled by the train, we need to calculate the distance for each segment of the journey and then add them together.
+
+1. **First Segment:**
+   - Speed: 86 kilometers per hour
+   - Time: 4 hours
+   - Distance: Speed × Time = 86 km/h × 4 h = 344 kilometers
+
+2. **Second Segment:**
+   - Speed: 72 kilometers per hour
+   - Time: 3 hours
+   - Distance: Speed × Time = 72 km/h × 3 h = 216 kilometers
+
+3. **Total Distance:**
+   - Add the distances from both segments: 344 kilometers + 216 kilometers = 560 kilometers
+
+The answer is 560 kilometers.

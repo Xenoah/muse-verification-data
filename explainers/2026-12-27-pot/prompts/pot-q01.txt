@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: A warehouse stores 24 boxes on each shelf and has 17 shelves. 58 boxes are shipped out in the morning. How many boxes remain?<|im_end|>
+<|im_start|>assistant

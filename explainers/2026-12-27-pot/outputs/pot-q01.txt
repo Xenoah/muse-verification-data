@@ -1,0 +1,16 @@
+```python
+# initial number of boxes on shelves
+initial_boxes = 24 * 17
+
+# number of boxes shipped out
+shipped_out = 58
+
+# calculate remaining boxes
+remaining_boxes = initial_boxes - shipped_out
+
+# assign the final answer to a variable
+ans = remaining_boxes
+
+# print the final answer
+print(ans)
+```

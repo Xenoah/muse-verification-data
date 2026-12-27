@@ -1,0 +1,15 @@
+```python
+# Initialize the sum variable
+sum_of_integers = 0
+
+# Iterate through the range from 1 to 60
+for i in range(1, 61):
+    # Add each integer to the sum
+    sum_of_integers += i
+
+# Assign the final sum to the variable ans
+ans = sum_of_integers
+
+# Print the final answer
+print(ans)
+```

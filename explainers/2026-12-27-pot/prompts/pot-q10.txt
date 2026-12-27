@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the problem by writing a Python program. Use meaningful variable names, take several steps, assign the final answer to a variable named ans, and end the program with print(ans). Output only the Python program, with no explanation.
+
+Problem: Sara reads 18 pages per day. Her book has 414 pages. How many days does she need to finish the book?<|im_end|>
+<|im_start|>assistant

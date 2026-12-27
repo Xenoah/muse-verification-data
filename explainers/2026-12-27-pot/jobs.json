@@ -1,0 +1,122 @@
+[
+ {
+  "qid": "q01",
+  "question": "A warehouse stores 24 boxes on each shelf and has 17 shelves. 58 boxes are shipped out in the morning. How many boxes remain?",
+  "expr": "24*17-58",
+  "gold": 350
+ },
+ {
+  "qid": "q02",
+  "question": "Maria bought 3 notebooks at 450 yen each and 2 pens at 180 yen each. She paid with a 2000 yen bill. How much change does she receive, in yen?",
+  "expr": "2000-(3*450+2*180)",
+  "gold": 290
+ },
+ {
+  "qid": "q03",
+  "question": "A train travels 86 kilometers per hour for 4 hours, then 72 kilometers per hour for 3 hours. How many kilometers does it travel in total?",
+  "expr": "86*4+72*3",
+  "gold": 560
+ },
+ {
+  "qid": "q04",
+  "question": "A jacket originally costs 8000 yen. It is discounted by 25 percent, and then a further 500 yen is taken off the discounted price. What is the final price, in yen?",
+  "expr": "8000*0.75-500",
+  "gold": 5500.0
+ },
+ {
+  "qid": "q05",
+  "question": "Compute the sum of all integers from 1 to 60.",
+  "expr": "60*61//2",
+  "gold": 1830
+ },
+ {
+  "qid": "q06",
+  "question": "A factory produces 1,250 bottles per day. How many bottles does it produce in 26 days?",
+  "expr": "1250*26",
+  "gold": 32500
+ },
+ {
+  "qid": "q07",
+  "question": "Tom has 5 bags with 14 marbles each. He gives 9 marbles to his sister and then buys 2 more bags with 14 marbles each. How many marbles does he have now?",
+  "expr": "5*14-9+2*14",
+  "gold": 89
+ },
+ {
+  "qid": "q08",
+  "question": "A rectangle garden is 23 meters long and 17 meters wide. What is its area in square meters?",
+  "expr": "23*17",
+  "gold": 391
+ },
+ {
+  "qid": "q09",
+  "question": "A class has 32 students. 75 percent of them passed a test. How many students passed?",
+  "expr": "32*0.75",
+  "gold": 24.0
+ },
+ {
+  "qid": "q10",
+  "question": "Sara reads 18 pages per day. Her book has 414 pages. How many days does she need to finish the book?",
+  "expr": "414//18",
+  "gold": 23
+ },
+ {
+  "qid": "q11",
+  "question": "A shop sold 47 shirts at 1,980 yen each in one day. What was the total revenue, in yen?",
+  "expr": "47*1980",
+  "gold": 93060
+ },
+ {
+  "qid": "q12",
+  "question": "Compute the sum of all integers from 1 to 100.",
+  "expr": "100*101//2",
+  "gold": 5050
+ },
+ {
+  "qid": "q13",
+  "question": "A tank holds 960 liters. 35 percent of the water is drained, then 120 liters are added. How many liters are in the tank now?",
+  "expr": "960*0.65+120",
+  "gold": 744.0
+ },
+ {
+  "qid": "q14",
+  "question": "Ken runs 3.5 kilometers every morning and 2.5 kilometers every evening. How many kilometers does he run in 14 days?",
+  "expr": "(3.5+2.5)*14",
+  "gold": 84.0
+ },
+ {
+  "qid": "q15",
+  "question": "A company has 128 employees. Teams of 8 people are formed, and each team needs 3 laptops. How many laptops are needed in total?",
+  "expr": "128//8*3",
+  "gold": 48
+ },
+ {
+  "qid": "q16",
+  "question": "The price of a stock rises from 240 yen by 15 percent. What is the new price, in yen?",
+  "expr": "240*1.15",
+  "gold": 276.0
+ },
+ {
+  "qid": "q17",
+  "question": "A printer prints 240 pages in 12 minutes at a constant speed. How many pages does it print in 45 minutes?",
+  "expr": "240//12*45",
+  "gold": 900
+ },
+ {
+  "qid": "q18",
+  "question": "Compute 37 multiplied by 48, then subtract 259 from the result. What is the final number?",
+  "expr": "37*48-259",
+  "gold": 1517
+ },
+ {
+  "qid": "q19",
+  "question": "A farmer collects 216 eggs and packs them into cartons of 12 eggs each. He sells each carton for 350 yen. How much money does he earn, in yen?",
+  "expr": "216//12*350",
+  "gold": 6300
+ },
+ {
+  "qid": "q20",
+  "question": "A savings account starts with 50,000 yen. Interest of 2 percent is added, then a fee of 1,200 yen is charged. What is the final balance, in yen?",
+  "expr": "50000*1.02-1200",
+  "gold": 49800.0
+ }
+]

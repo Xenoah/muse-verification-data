@@ -1,0 +1,12 @@
+To find the total revenue, we need to multiply the number of shirts sold by the price per shirt.
+
+1. Number of shirts sold: 47
+2. Price per shirt: 1,980 yen
+
+Now, we multiply these two numbers:
+
+\[ 47 \times 1,980 = 89,260 \]
+
+So, the total revenue is 89,260 yen.
+
+The answer is 89,260.
