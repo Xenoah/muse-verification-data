@@ -157,6 +157,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-25 | Cheng et al. 2023, Batch Prompting: Efficient Inference with Large Language Model APIs (arXiv:2301.08721) | https://note.com/xenoah_memo/n/n9a497834e4fe |
 | 2026-12-26 | Trivedi et al. 2022, Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions (arXiv:2212.10509) | https://note.com/xenoah_memo/n/n68fbc2f0485d |
 | 2026-12-27 | Chen et al. 2022, Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks (arXiv:2211.12588) | https://note.com/xenoah_memo/n/n06d176cc9192 |
+| 2026-12-28 | Lu et al. 2021, Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity (arXiv:2104.08786) | https://note.com/xenoah_memo/n/ncc9f01c30288 |
 
 ## ローカルLLM耐久試験の検証データ
 

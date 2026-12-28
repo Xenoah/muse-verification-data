@@ -1,0 +1,148 @@
+{
+ "examples": [
+  [
+   "a dazzling, funny ride from start to finish",
+   "positive"
+  ],
+  [
+   "dull, predictable and painfully slow",
+   "negative"
+  ],
+  [
+   "the acting is superb and the story really grips you",
+   "positive"
+  ],
+  [
+   "a mess of bad jokes and flat, lifeless characters",
+   "negative"
+  ]
+ ],
+ "tests": [
+  {
+   "tid": "u01",
+   "text": "the plot is predictable, but the performances are so charming I did not mind at all",
+   "gold": "positive"
+  },
+  {
+   "tid": "u02",
+   "text": "it starts slowly, yet by the end I was completely hooked",
+   "gold": "positive"
+  },
+  {
+   "tid": "u03",
+   "text": "not a masterpiece, but a warm and funny way to spend an evening",
+   "gold": "positive"
+  },
+  {
+   "tid": "u04",
+   "text": "the sequel is messier than the original, though twice as fun",
+   "gold": "positive"
+  },
+  {
+   "tid": "u05",
+   "text": "some songs are weak, but the best tracks are absolutely glorious",
+   "gold": "positive"
+  },
+  {
+   "tid": "u06",
+   "text": "the rooms are small, yet the staff made us feel completely at home",
+   "gold": "positive"
+  },
+  {
+   "tid": "u07",
+   "text": "it is expensive, but worth every penny for the sound quality",
+   "gold": "positive"
+  },
+  {
+   "tid": "u08",
+   "text": "the controls take practice, but once they click the game is a delight",
+   "gold": "positive"
+  },
+  {
+   "tid": "u09",
+   "text": "a familiar story, told with such energy that it feels fresh",
+   "gold": "positive"
+  },
+  {
+   "tid": "u10",
+   "text": "far from perfect, but I kept thinking about it for days",
+   "gold": "positive"
+  },
+  {
+   "tid": "u11",
+   "text": "the acting is fine, but the script is so dull that nothing can save it",
+   "gold": "negative"
+  },
+  {
+   "tid": "u12",
+   "text": "it looks gorgeous, yet I checked my watch every ten minutes",
+   "gold": "negative"
+  },
+  {
+   "tid": "u13",
+   "text": "not terrible, just completely forgettable in every way",
+   "gold": "negative"
+  },
+  {
+   "tid": "u14",
+   "text": "cheaper than rivals, but the sound is thin and the fit is awful",
+   "gold": "negative"
+  },
+  {
+   "tid": "u15",
+   "text": "a few good jokes buried in two hours of tedium",
+   "gold": "negative"
+  },
+  {
+   "tid": "u16",
+   "text": "the food was decent, but we waited an hour and the staff were rude",
+   "gold": "negative"
+  },
+  {
+   "tid": "u17",
+   "text": "the premise is clever, though the execution is a chaotic mess",
+   "gold": "negative"
+  },
+  {
+   "tid": "u18",
+   "text": "short, which is lucky, because there is almost nothing to enjoy",
+   "gold": "negative"
+  },
+  {
+   "tid": "u19",
+   "text": "fans may forgive the bugs, but I found it nearly unplayable",
+   "gold": "negative"
+  },
+  {
+   "tid": "u20",
+   "text": "it tries to be profound and ends up merely pretentious",
+   "gold": "negative"
+  }
+ ],
+ "permutations": [
+  "0123",
+  "0132",
+  "0213",
+  "0231",
+  "0312",
+  "0321",
+  "1023",
+  "1032",
+  "1203",
+  "1230",
+  "1302",
+  "1320",
+  "2013",
+  "2031",
+  "2103",
+  "2130",
+  "2301",
+  "2310",
+  "3012",
+  "3021",
+  "3102",
+  "3120",
+  "3201",
+  "3210"
+ ]
+}

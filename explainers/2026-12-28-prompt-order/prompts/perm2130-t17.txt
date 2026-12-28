@@ -1,0 +1,17 @@
+<|im_start|>user
+Read the example reviews and their sentiments, then classify the last review. Answer with exactly one word: positive or negative.
+
+Review: the acting is superb and the story really grips you
+Sentiment: positive
+
+Review: dull, predictable and painfully slow
+Sentiment: negative
+
+Review: a mess of bad jokes and flat, lifeless characters
+Sentiment: negative
+
+Review: a dazzling, funny ride from start to finish
+Sentiment: positive
+Review: the game is buggy, repetitive and frustrating
+Sentiment:<|im_end|>
+<|im_start|>assistant

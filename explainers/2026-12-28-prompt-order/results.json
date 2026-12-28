@@ -1,0 +1,3615 @@
+{
+ "per_perm": {
+  "0123": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "0132": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "0213": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "0231": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "0312": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "0321": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "1023": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "1032": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "1203": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "1230": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "1302": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "1320": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "2013": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "2031": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "2103": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "2130": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "2301": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "2310": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "3012": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "3021": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "3102": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "3120": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "3201": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  },
+  "3210": {
+   "accuracy": 1.0,
+   "correct": 20,
+   "n": 20,
+   "pred_positive": 10,
+   "format_violations": 0,
+   "global_entropy_bits": 1.0,
+   "details": [
+    {
+     "tid": "t01",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t02",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t03",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t04",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t05",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t06",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t07",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t08",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t09",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t10",
+     "gold": "positive",
+     "pred": "positive",
+     "correct": true,
+     "output": "positive"
+    },
+    {
+     "tid": "t11",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t12",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t13",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t14",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t15",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t16",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t17",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t18",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t19",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    },
+    {
+     "tid": "t20",
+     "gold": "negative",
+     "pred": "negative",
+     "correct": true,
+     "output": "negative"
+    }
+   ]
+  }
+ },
+ "summary": {
+  "best_perm": "0123",
+  "best_acc": 1.0,
+  "worst_perm": "0123",
+  "worst_acc": 1.0,
+  "spread_points": 0.0,
+  "mean_acc": 1.0,
+  "median_acc": 1.0,
+  "spearman_entropy_accuracy": 0.0,
+  "criterion_spread_ge_20pt": false
+ }
+}

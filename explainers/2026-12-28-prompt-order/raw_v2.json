@@ -1,0 +1,3842 @@
+[
+ {
+  "perm": "0123",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0123",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0123",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0123",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0123",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0123",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0123",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0123",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0123",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0123",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0123",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0132",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0132",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0213",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0213",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0231",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0231",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0312",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0312",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0312",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0312",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0312",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0312",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0312",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0312",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0312",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0312",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0321",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0321",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0321",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0321",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0321",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0321",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0321",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0321",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "0321",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "0321",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1023",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1023",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1023",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1023",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1023",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1023",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1023",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1023",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1023",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1023",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1032",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1032",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1032",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1032",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1032",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1032",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1032",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1032",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1032",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1032",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1203",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1203",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1203",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1203",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1203",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1203",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1203",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1203",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1203",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1203",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1230",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1230",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1230",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1230",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1230",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1230",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1230",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1230",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1230",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1230",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1302",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1302",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1302",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1302",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1302",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1302",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1302",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1302",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1302",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1302",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1320",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1320",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1320",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1320",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1320",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1320",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1320",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1320",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "1320",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "1320",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2013",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2013",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2031",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2031",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2103",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2103",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2130",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2130",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2301",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2301",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2301",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2301",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2301",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2301",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2301",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2301",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2301",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2301",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2310",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2310",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2310",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2310",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2310",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2310",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2310",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2310",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "2310",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "2310",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3012",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3012",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3012",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3012",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3012",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3012",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3012",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3012",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3012",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3012",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3021",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3021",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3021",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3021",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3021",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3021",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3021",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3021",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3021",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3021",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3102",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3102",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3102",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3102",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3102",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3102",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3102",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3102",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3102",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3102",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3120",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3120",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3120",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3120",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3120",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3120",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3120",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3120",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3120",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3120",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3201",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3201",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3201",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3201",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3201",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3201",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3201",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3201",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3201",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3201",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u01",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3210",
+  "tid": "u02",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3210",
+  "tid": "u03",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3210",
+  "tid": "u04",
+  "gold": "positive",
+  "pred": "negative",
+  "correct": false,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u05",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3210",
+  "tid": "u06",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3210",
+  "tid": "u07",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3210",
+  "tid": "u08",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3210",
+  "tid": "u09",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3210",
+  "tid": "u10",
+  "gold": "positive",
+  "pred": "positive",
+  "correct": true,
+  "output": "positive"
+ },
+ {
+  "perm": "3210",
+  "tid": "u11",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u12",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u13",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u14",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u15",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u16",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u17",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u18",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u19",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ },
+ {
+  "perm": "3210",
+  "tid": "u20",
+  "gold": "negative",
+  "pred": "negative",
+  "correct": true,
+  "output": "negative"
+ }
+]

@@ -1,0 +1,148 @@
+{
+ "examples": [
+  [
+   "a dazzling, funny ride from start to finish",
+   "positive"
+  ],
+  [
+   "dull, predictable and painfully slow",
+   "negative"
+  ],
+  [
+   "the acting is superb and the story really grips you",
+   "positive"
+  ],
+  [
+   "a mess of bad jokes and flat, lifeless characters",
+   "negative"
+  ]
+ ],
+ "tests": [
+  {
+   "tid": "t01",
+   "text": "I loved every minute of this brilliant and moving film",
+   "gold": "positive"
+  },
+  {
+   "tid": "t02",
+   "text": "a charming, witty comedy that never stops being fun",
+   "gold": "positive"
+  },
+  {
+   "tid": "t03",
+   "text": "the performances are superb and the ending is deeply satisfying",
+   "gold": "positive"
+  },
+  {
+   "tid": "t04",
+   "text": "an exciting adventure with stunning visuals and a big heart",
+   "gold": "positive"
+  },
+  {
+   "tid": "t05",
+   "text": "this book is a page-turner, I could not put it down",
+   "gold": "positive"
+  },
+  {
+   "tid": "t06",
+   "text": "the headphones sound fantastic and feel great to wear",
+   "gold": "positive"
+  },
+  {
+   "tid": "t07",
+   "text": "a delightful restaurant with fresh food and kind staff",
+   "gold": "positive"
+  },
+  {
+   "tid": "t08",
+   "text": "the game is polished, generous and a joy to play",
+   "gold": "positive"
+  },
+  {
+   "tid": "t09",
+   "text": "a beautiful, uplifting album I keep coming back to",
+   "gold": "positive"
+  },
+  {
+   "tid": "t10",
+   "text": "smart, funny and original, easily the best show this year",
+   "gold": "positive"
+  },
+  {
+   "tid": "t11",
+   "text": "I was bored from the first scene to the last",
+   "gold": "negative"
+  },
+  {
+   "tid": "t12",
+   "text": "a tedious, predictable plot with wooden acting",
+   "gold": "negative"
+  },
+  {
+   "tid": "t13",
+   "text": "the jokes fall flat and the characters are unlikeable",
+   "gold": "negative"
+  },
+  {
+   "tid": "t14",
+   "text": "this book drags on and on with no payoff",
+   "gold": "negative"
+  },
+  {
+   "tid": "t15",
+   "text": "the headphones sound muddy and hurt my ears",
+   "gold": "negative"
+  },
+  {
+   "tid": "t16",
+   "text": "cold food, slow service and a noisy, dirty room",
+   "gold": "negative"
+  },
+  {
+   "tid": "t17",
+   "text": "the game is buggy, repetitive and frustrating",
+   "gold": "negative"
+  },
+  {
+   "tid": "t18",
+   "text": "a forgettable album with weak songs and dull production",
+   "gold": "negative"
+  },
+  {
+   "tid": "t19",
+   "text": "poorly written, confusing and a waste of time",
+   "gold": "negative"
+  },
+  {
+   "tid": "t20",
+   "text": "the worst sequel imaginable, lazy in every way",
+   "gold": "negative"
+  }
+ ],
+ "permutations": [
+  "0123",
+  "0132",
+  "0213",
+  "0231",
+  "0312",
+  "0321",
+  "1023",
+  "1032",
+  "1203",
+  "1230",
+  "1302",
+  "1320",
+  "2013",
+  "2031",
+  "2103",
+  "2130",
+  "2301",
+  "2310",
+  "3012",
+  "3021",
+  "3102",
+  "3120",
+  "3201",
+  "3210"
+ ]
+}
