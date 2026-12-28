@@ -1,0 +1,2 @@
+INFO user=ken id=3377 action=login status=ok
+INFO user=ken id=3377 action=view status=ok

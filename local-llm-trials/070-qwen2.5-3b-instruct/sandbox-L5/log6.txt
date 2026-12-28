@@ -1,0 +1,2 @@
+INFO user=aoi id=6618 action=login status=ok
+INFO user=aoi id=6618 action=view status=ok

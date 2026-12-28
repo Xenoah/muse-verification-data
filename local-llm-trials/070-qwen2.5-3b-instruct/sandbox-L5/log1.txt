@@ -1,0 +1,2 @@
+INFO user=mika id=2210 action=login status=ok
+INFO user=mika id=2210 action=view status=ok

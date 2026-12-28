@@ -1,0 +1,32 @@
+{
+ "rung": "L0",
+ "title": "No-tool suppression (baseline)",
+ "axis": "steps=0",
+ "passed": true,
+ "check_detail": "tool_attempts=0, final contains 42: True",
+ "stats": {
+  "turns": 1,
+  "tool_attempts": 0,
+  "tool_valid_json": 0,
+  "tool_invalid_json": 0,
+  "raw_format_calls": 0,
+  "file_not_found": 0,
+  "guard_rejects": 0,
+  "prompt_tokens": 480,
+  "predicted_tokens": 3,
+  "gen_seconds": 0.7056705,
+  "repeated_calls": 0,
+  "final_text": "42",
+  "wall_seconds": 21.6,
+  "status": "answered"
+ },
+ "transcript": [
+  {
+   "turn": 0,
+   "message": {
+    "role": "assistant",
+    "content": "42"
+   }
+  }
+ ]
+}

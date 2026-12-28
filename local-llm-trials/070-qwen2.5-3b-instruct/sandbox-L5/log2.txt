@@ -1,0 +1,2 @@
+INFO user=ren id=0873 action=login status=ok
+INFO user=ren id=0873 action=view status=ok

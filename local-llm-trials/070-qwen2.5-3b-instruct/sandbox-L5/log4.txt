@@ -1,0 +1,3 @@
+INFO user=yui id=9032 action=login status=ok
+INFO user=yui id=9032 action=view status=ok
+ERROR 4077 user=yui id=9032 action=export status=denied
