@@ -1,0 +1,24 @@
+<|im_start|>user
+Your code for the problem below failed a test when it was executed. Explain the bug in one or two sentences, then output the full corrected code in a single ```python code block.
+
+Problem: Encode the string s as run-length encoding: return a list of (character, count) tuples, one per maximal run of the same character. An empty string returns an empty list.
+The function signature must be exactly: def run_length_encode(s):
+Test that must pass: assert run_length_encode('aaabbc') == [('a', 3), ('b', 2), ('c', 1)]
+
+Your previous code:
+```python
+def run_length_encode(s):
+    result = []
+    count = 1
+    for i in range(1, len(s)):
+        if s[i] == s[i - 1]:
+            count += 1
+        else:
+            result.append((s[i - 1], count))
+            count = 1
+    result.append((s[-1], count))
+    return result
+```
+
+Execution result of the test: The visible test passed, but the code is still considered incorrect on other checks.<|im_end|>
+<|im_start|>assistant

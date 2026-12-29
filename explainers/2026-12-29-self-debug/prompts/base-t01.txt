@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Return the number of vowels (a, e, i, o, u, either case) in the string s.
+The function signature must be exactly: def count_vowels(s):
+Example test that your code must pass: assert count_vowels('hello') == 2<|im_end|>
+<|im_start|>assistant

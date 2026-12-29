@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Return the second largest distinct value in the list nums. At least two distinct values are guaranteed to exist.
+The function signature must be exactly: def second_largest(nums):
+Example test that your code must pass: assert second_largest([1, 3, 2]) == 2<|im_end|>
+<|im_start|>assistant

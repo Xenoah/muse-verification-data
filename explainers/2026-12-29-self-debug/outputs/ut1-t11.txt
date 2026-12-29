@@ -1,0 +1,10 @@
+The bug in the code is that the `gcd` function is not defined. To fix this, you need to implement the greatest common divisor (GCD) function yourself. Here is the corrected code:
+
+```python
+def gcd_list(nums):
+    from functools import reduce
+    from math import gcd
+    
+    # Calculate the GCD of all numbers in the list
+    return reduce(lambda x, y: x * y // gcd(x, y), nums, 1)
+```

@@ -1,0 +1,18 @@
+The provided code defines a function `word_frequency` that takes a string `text` as input and returns a dictionary mapping each word in the text to how many times it appears. Here's a line-by-line explanation:
+
+1. **Import the `Counter` class from the `collections` module**: This is used to count the occurrences of each word in the text.
+2. **Define the function `word_frequency`**: The function accepts a single parameter `text`.
+3. **Convert the text to lowercase**: This ensures that the function is case-insensitive.
+4. **Split the text into words**: The `split()` method is used to divide the text into a list of words, ignoring any punctuation at the beginning or end of each word.
+5. **Count the occurrences of each word using `Counter`**: The `Counter` class is used to count the occurrences of each word in the list of words.
+6. **Convert the `Counter` object to a dictionary**: The `dict()` function is used to convert the `Counter` object into a dictionary, where the keys are the words and the values are their respective counts.
+
+The corrected code is already correct as shown above. Here it is again for reference:
+
+```python
+from collections import Counter
+
+def word_frequency(text):
+    words = text.lower().split()
+    return dict(Counter(words))
+```

@@ -1,0 +1,11 @@
+The bug in the code is that it is not correctly handling the case where the text contains punctuation at the beginning or end of words. To fix this, we need to ensure that the punctuation is removed from the beginning and end of each word before splitting the text into words. Here's the corrected code:
+
+```python
+from collections import Counter
+
+def word_frequency(text):
+    # Trim the text to remove . , ! ? at the edges of a word
+    trimmed_text = text.strip('. , ! ?')
+    words = trimmed_text.lower().split()
+    return dict(Counter(words))
+```

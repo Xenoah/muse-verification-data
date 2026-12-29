@@ -1,0 +1,194 @@
+{
+ "t01": {
+  "stage": "base",
+  "code": "def count_vowels(s):\n    vowels = 'aeiouAEIOU'\n    count = 0\n    for char in s:\n        if char in vowels:\n            count += 1\n    return count",
+  "fenced": true,
+  "eval": {
+   "all_pass": true,
+   "results": {
+    "visible": true,
+    "hidden1": true,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "ok",
+   "detail": ""
+  }
+ },
+ "t02": {
+  "stage": "base",
+  "code": "import re\n\ndef is_palindrome(s):\n    # Remove non-alphanumeric characters and convert to lowercase\n    cleaned = re.sub(r'[^a-zA-Z0-9]', '', s).lower()\n    # Check if the cleaned string is equal to its reverse\n    return cleaned == cleaned[::-1]",
+  "fenced": true,
+  "eval": {
+   "all_pass": true,
+   "results": {
+    "visible": true,
+    "hidden1": true,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "ok",
+   "detail": ""
+  }
+ },
+ "t03": {
+  "stage": "base",
+  "code": "def fizzbuzz_list(n):\n    result = []\n    for i in range(1, n + 1):\n        if i % 15 == 0:\n            result.append('FizzBuzz')\n        elif i % 3 == 0:\n            result.append('Fizz')\n        elif i % 5 == 0:\n            result.append('Buzz')\n        else:\n            result.append(i)\n    return result",
+  "fenced": true,
+  "eval": {
+   "all_pass": true,
+   "results": {
+    "visible": true,
+    "hidden1": true,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "ok",
+   "detail": ""
+  }
+ },
+ "t04": {
+  "stage": "base",
+  "code": "def second_largest(nums):\n    largest, second_largest = -float('inf'), -float('inf')\n    for num in nums:\n        if num > largest:\n            second_largest = largest\n            largest = num\n        elif num > second_largest and num != largest:\n            second_largest = num\n    return second_largest",
+  "fenced": true,
+  "eval": {
+   "all_pass": true,
+   "results": {
+    "visible": true,
+    "hidden1": true,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "ok",
+   "detail": ""
+  }
+ },
+ "t05": {
+  "stage": "base",
+  "code": "def roman_to_int(s):\n    roman_values = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500, 'M': 1000}\n    total = 0\n    for i in range(len(s) - 1):\n        if roman_values[s[i]] < roman_values[s[i + 1]]:\n            total -= roman_values[s[i]]\n        else:\n            total += roman_values[s[i]]\n    return total + roman_values[s[-1]]",
+  "fenced": true,
+  "eval": {
+   "all_pass": true,
+   "results": {
+    "visible": true,
+    "hidden1": true,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "ok",
+   "detail": ""
+  }
+ },
+ "t06": {
+  "stage": "base",
+  "code": "def merge_sorted(a, b):\n    i, j = 0, 0\n    merged = []\n    while i < len(a) and j < len(b):\n        if a[i] < b[j]:\n            merged.append(a[i])\n            i += 1\n        else:\n            merged.append(b[j])\n            j += 1\n    merged.extend(a[i:])\n    merged.extend(b[j:])\n    return merged",
+  "fenced": true,
+  "eval": {
+   "all_pass": true,
+   "results": {
+    "visible": true,
+    "hidden1": true,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "ok",
+   "detail": ""
+  }
+ },
+ "t07": {
+  "stage": "base",
+  "code": "from collections import Counter\n\ndef word_frequency(text):\n    words = text.lower().split()\n    return dict(Counter(words))",
+  "fenced": true,
+  "eval": {
+   "all_pass": false,
+   "results": {
+    "visible": true,
+    "hidden1": false,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "wrong_output",
+   "detail": "FAIL::hidden1::AssertionError: "
+  }
+ },
+ "t08": {
+  "stage": "base",
+  "code": "def flatten(nested):\n    flat_list = []\n    for item in nested:\n        if isinstance(item, list):\n            flat_list.extend(flatten(item))\n        else:\n            flat_list.append(item)\n    return flat_list",
+  "fenced": true,
+  "eval": {
+   "all_pass": true,
+   "results": {
+    "visible": true,
+    "hidden1": true,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "ok",
+   "detail": ""
+  }
+ },
+ "t09": {
+  "stage": "base",
+  "code": "def is_balanced(s):\n    stack = []\n    bracket_map = {')': '(', ']': '[', '}': '{'}\n    \n    for char in s:\n        if char in bracket_map.values():\n            stack.append(char)\n        elif char in bracket_map.keys():\n            if not stack or stack.pop() != bracket_map[char]:\n                return False\n    return not stack",
+  "fenced": true,
+  "eval": {
+   "all_pass": true,
+   "results": {
+    "visible": true,
+    "hidden1": true,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "ok",
+   "detail": ""
+  }
+ },
+ "t10": {
+  "stage": "base",
+  "code": "def rotate_list(nums, k):\n    if not nums:\n        return []\n    k %= len(nums)\n    return nums[-k:] + nums[:-k]",
+  "fenced": true,
+  "eval": {
+   "all_pass": true,
+   "results": {
+    "visible": true,
+    "hidden1": true,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "ok",
+   "detail": ""
+  }
+ },
+ "t11": {
+  "stage": "base",
+  "code": "def gcd_list(nums):\n    from functools import reduce\n    return reduce(lambda x, y: x * y // gcd(x, y), nums)",
+  "fenced": true,
+  "eval": {
+   "all_pass": false,
+   "results": {
+    "visible": false,
+    "hidden1": false,
+    "hidden2": true,
+    "hidden3": false
+   },
+   "kind": "exec_fail",
+   "detail": "FAIL::visible::NameError: name 'gcd' is not defined"
+  }
+ },
+ "t12": {
+  "stage": "base",
+  "code": "def run_length_encode(s):\n    result = []\n    count = 1\n    for i in range(1, len(s)):\n        if s[i] == s[i - 1]:\n            count += 1\n        else:\n            result.append((s[i - 1], count))\n            count = 1\n    result.append((s[-1], count))\n    return result",
+  "fenced": true,
+  "eval": {
+   "all_pass": false,
+   "results": {
+    "visible": true,
+    "hidden1": false,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "exec_fail",
+   "detail": "FAIL::hidden1::IndexError: string index out of range"
+  }
+ }
+}

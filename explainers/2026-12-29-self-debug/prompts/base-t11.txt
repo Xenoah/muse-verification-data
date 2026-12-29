@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Return the greatest common divisor of all integers in the list nums. All values are positive and the list is non-empty. Do not use math.gcd.
+The function signature must be exactly: def gcd_list(nums):
+Example test that your code must pass: assert gcd_list([12, 18]) == 6<|im_end|>
+<|im_start|>assistant

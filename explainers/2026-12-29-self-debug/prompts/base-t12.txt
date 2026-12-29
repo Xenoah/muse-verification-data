@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Encode the string s as run-length encoding: return a list of (character, count) tuples, one per maximal run of the same character. An empty string returns an empty list.
+The function signature must be exactly: def run_length_encode(s):
+Example test that your code must pass: assert run_length_encode('aaabbc') == [('a', 3), ('b', 2), ('c', 1)]<|im_end|>
+<|im_start|>assistant

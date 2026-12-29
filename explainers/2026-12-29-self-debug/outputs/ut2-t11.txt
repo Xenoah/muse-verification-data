@@ -1,0 +1,11 @@
+The bug in the code is that the `reduce` function is being used incorrectly. The `reduce` function should be used to apply a binary function to all elements of an iterable in a cumulative way, but in this case, the function `lambda x, y: x * y // gcd(x, y)` is not correctly calculating the GCD of all numbers in the list. The correct implementation should use the `gcd` function from the `math` module to calculate the GCD of all numbers in the list.
+
+Here is the corrected code:
+
+```python
+import math
+
+def gcd_list(nums):
+    # Calculate the GCD of all numbers in the list
+    return reduce(lambda x, y: x * y // math.gcd(x, y), nums, 1)
+```

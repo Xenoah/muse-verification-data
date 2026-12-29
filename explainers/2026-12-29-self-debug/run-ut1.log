@@ -1,0 +1,4 @@
+model loaded in 25.1s
+ut1-t07 prompt_tokens=188 reused=0 prompt_s=16.2 gen_tokens=109 total_s=46.7 stop=eog
+ut1-t11 prompt_tokens=197 reused=43 prompt_s=13.0 gen_tokens=97 total_s=41.0 stop=eog
+ut1-t12 prompt_tokens=241 reused=42 prompt_s=16.5 gen_tokens=134 total_s=53.7 stop=eog

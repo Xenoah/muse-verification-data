@@ -1,0 +1,5 @@
+```python
+def gcd_list(nums):
+    from functools import reduce
+    return reduce(lambda x, y: x * y // gcd(x, y), nums)
+```

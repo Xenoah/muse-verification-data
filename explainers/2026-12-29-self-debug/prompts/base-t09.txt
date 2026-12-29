@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Return True if all brackets in the string s are correctly balanced and nested, considering only the bracket characters ( ) [ ] { }. Other characters are ignored.
+The function signature must be exactly: def is_balanced(s):
+Example test that your code must pass: assert is_balanced('([])') == True<|im_end|>
+<|im_start|>assistant

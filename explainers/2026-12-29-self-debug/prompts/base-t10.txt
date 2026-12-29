@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Return a new list that is nums rotated to the right by k positions. k may be larger than the length of the list. If nums is empty, return an empty list.
+The function signature must be exactly: def rotate_list(nums, k):
+Example test that your code must pass: assert rotate_list([1, 2, 3, 4], 1) == [4, 1, 2, 3]<|im_end|>
+<|im_start|>assistant

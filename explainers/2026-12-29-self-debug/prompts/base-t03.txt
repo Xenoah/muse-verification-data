@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Return a list for the integers from 1 to n inclusive: for each i, append 'FizzBuzz' if i is divisible by both 3 and 5, 'Fizz' if divisible by 3 only, 'Buzz' if divisible by 5 only, otherwise append i itself (as an integer).
+The function signature must be exactly: def fizzbuzz_list(n):
+Example test that your code must pass: assert fizzbuzz_list(5) == [1, 2, 'Fizz', 4, 'Buzz']<|im_end|>
+<|im_start|>assistant

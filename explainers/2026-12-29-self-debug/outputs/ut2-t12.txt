@@ -1,0 +1,15 @@
+The bug in the code is that it incorrectly appends the last character and its count to the result list. The correct implementation should append the last character and its count after the loop completes, not after the loop starts. Here is the corrected code:
+
+```python
+def run_length_encode(s):
+    result = []
+    count = 1
+    for i in range(1, len(s)):
+        if s[i] == s[i - 1]:
+            count += 1
+        else:
+            result.append((s[i - 1], count))
+            count = 1
+    result.append((s[-1], count))
+    return result
+```

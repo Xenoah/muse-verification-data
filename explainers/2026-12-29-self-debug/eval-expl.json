@@ -1,0 +1,86 @@
+{
+ "t01": {
+  "stage": "expl",
+  "missing": true
+ },
+ "t02": {
+  "stage": "expl",
+  "missing": true
+ },
+ "t03": {
+  "stage": "expl",
+  "missing": true
+ },
+ "t04": {
+  "stage": "expl",
+  "missing": true
+ },
+ "t05": {
+  "stage": "expl",
+  "missing": true
+ },
+ "t06": {
+  "stage": "expl",
+  "missing": true
+ },
+ "t07": {
+  "stage": "expl",
+  "code": "from collections import Counter\n\ndef word_frequency(text):\n    words = text.lower().split()\n    return dict(Counter(words))",
+  "fenced": true,
+  "eval": {
+   "all_pass": false,
+   "results": {
+    "visible": true,
+    "hidden1": false,
+    "hidden2": true,
+    "hidden3": true
+   },
+   "kind": "wrong_output",
+   "detail": "FAIL::hidden1::AssertionError: "
+  }
+ },
+ "t08": {
+  "stage": "expl",
+  "missing": true
+ },
+ "t09": {
+  "stage": "expl",
+  "missing": true
+ },
+ "t10": {
+  "stage": "expl",
+  "missing": true
+ },
+ "t11": {
+  "stage": "expl",
+  "code": "from functools import reduce\n\ndef gcd_list(nums):\n    from functools import reduce\n    return reduce(lambda x, y: x * y // gcd(x, y), nums)",
+  "fenced": true,
+  "eval": {
+   "all_pass": false,
+   "results": {
+    "visible": false,
+    "hidden1": false,
+    "hidden2": true,
+    "hidden3": false
+   },
+   "kind": "exec_fail",
+   "detail": "FAIL::visible::NameError: name 'gcd' is not defined"
+  }
+ },
+ "t12": {
+  "stage": "expl",
+  "code": "result = []\n   count = 1",
+  "fenced": true,
+  "eval": {
+   "all_pass": false,
+   "results": {
+    "visible": false,
+    "hidden1": false,
+    "hidden2": false,
+    "hidden3": false
+   },
+   "kind": "exec_fail",
+   "detail": "PROCESS_ERROR: IndentationError: unexpected indent"
+  }
+ }
+}

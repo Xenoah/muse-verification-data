@@ -1,0 +1,20 @@
+<|im_start|>user
+Your code for the problem below failed a test when it was executed. Explain the bug in one or two sentences, then output the full corrected code in a single ```python code block.
+
+Problem: Return a dictionary mapping each word in text to how many times it appears. Words are separated by whitespace; matching is case-insensitive (keys are lowercase) and the characters . , ! ? at the edges of a word are ignored.
+The function signature must be exactly: def word_frequency(text):
+Test that must pass: assert word_frequency('Dog cat dog') == {'dog': 2, 'cat': 1}
+
+Your previous code:
+```python
+from collections import Counter
+
+def word_frequency(text):
+    # Trim the text to remove . , ! ? at the edges of a word
+    trimmed_text = text.strip('. , ! ?')
+    words = trimmed_text.lower().split()
+    return dict(Counter(words))
+```
+
+Execution result of the test: The visible test passed, but the code is still considered incorrect on other checks.<|im_end|>
+<|im_start|>assistant

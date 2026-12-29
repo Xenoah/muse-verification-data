@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Return a dictionary mapping each word in text to how many times it appears. Words are separated by whitespace; matching is case-insensitive (keys are lowercase) and the characters . , ! ? at the edges of a word are ignored.
+The function signature must be exactly: def word_frequency(text):
+Example test that your code must pass: assert word_frequency('Dog cat dog') == {'dog': 2, 'cat': 1}<|im_end|>
+<|im_start|>assistant

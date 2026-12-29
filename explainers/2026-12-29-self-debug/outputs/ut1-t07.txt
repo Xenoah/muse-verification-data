@@ -1,0 +1,11 @@
+The bug in the code is that it does not ignore the characters . , ! ? at the edges of a word. To fix this, we need to trim the text to remove these characters before splitting it into words. Here is the corrected code:
+
+```python
+from collections import Counter
+
+def word_frequency(text):
+    # Trim the text to remove . , ! ? at the edges of a word
+    trimmed_text = text.strip('. , ! ?')
+    words = trimmed_text.lower().split()
+    return dict(Counter(words))
+```

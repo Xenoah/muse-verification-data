@@ -1,0 +1,22 @@
+<|im_start|>user
+Explain, in your own words and line by line, what the code below does, and compare it carefully with the problem statement. If the code is wrong, output the full corrected code in a single ```python code block after your explanation. If the code is already correct, output the same code again in a single ```python code block.
+
+Problem: Encode the string s as run-length encoding: return a list of (character, count) tuples, one per maximal run of the same character. An empty string returns an empty list.
+The function signature must be exactly: def run_length_encode(s):
+Example test: assert run_length_encode('aaabbc') == [('a', 3), ('b', 2), ('c', 1)]
+
+Code to review:
+```python
+def run_length_encode(s):
+    result = []
+    count = 1
+    for i in range(1, len(s)):
+        if s[i] == s[i - 1]:
+            count += 1
+        else:
+            result.append((s[i - 1], count))
+            count = 1
+    result.append((s[-1], count))
+    return result
+```<|im_end|>
+<|im_start|>assistant

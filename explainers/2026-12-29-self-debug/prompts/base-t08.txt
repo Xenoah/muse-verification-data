@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Flatten an arbitrarily nested list (its elements may be lists nested to any depth, or plain values) into a single flat list, preserving order.
+The function signature must be exactly: def flatten(nested):
+Example test that your code must pass: assert flatten([1, [2, 3]]) == [1, 2, 3]<|im_end|>
+<|im_start|>assistant

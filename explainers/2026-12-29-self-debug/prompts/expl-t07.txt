@@ -1,0 +1,16 @@
+<|im_start|>user
+Explain, in your own words and line by line, what the code below does, and compare it carefully with the problem statement. If the code is wrong, output the full corrected code in a single ```python code block after your explanation. If the code is already correct, output the same code again in a single ```python code block.
+
+Problem: Return a dictionary mapping each word in text to how many times it appears. Words are separated by whitespace; matching is case-insensitive (keys are lowercase) and the characters . , ! ? at the edges of a word are ignored.
+The function signature must be exactly: def word_frequency(text):
+Example test: assert word_frequency('Dog cat dog') == {'dog': 2, 'cat': 1}
+
+Code to review:
+```python
+from collections import Counter
+
+def word_frequency(text):
+    words = text.lower().split()
+    return dict(Counter(words))
+```<|im_end|>
+<|im_start|>assistant

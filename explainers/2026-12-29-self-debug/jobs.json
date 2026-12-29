@@ -1,0 +1,146 @@
+[
+ {
+  "tid": "t01",
+  "function": "count_vowels",
+  "description": "Return the number of vowels (a, e, i, o, u, either case) in the string s.",
+  "signature": "def count_vowels(s):",
+  "visible": "assert count_vowels('hello') == 2",
+  "hidden": [
+   "assert count_vowels('AEIOU') == 5",
+   "assert count_vowels('xyz') == 0",
+   "assert count_vowels('Programming') == 3"
+  ]
+ },
+ {
+  "tid": "t02",
+  "function": "is_palindrome",
+  "description": "Return True if the string s reads the same forwards and backwards, ignoring case and ignoring all non-alphanumeric characters. Otherwise return False.",
+  "signature": "def is_palindrome(s):",
+  "visible": "assert is_palindrome('Racecar') == True",
+  "hidden": [
+   "assert is_palindrome('A man, a plan, a canal: Panama') == True",
+   "assert is_palindrome('hello') == False",
+   "assert is_palindrome('No lemon, no melon') == True"
+  ]
+ },
+ {
+  "tid": "t03",
+  "function": "fizzbuzz_list",
+  "description": "Return a list for the integers from 1 to n inclusive: for each i, append 'FizzBuzz' if i is divisible by both 3 and 5, 'Fizz' if divisible by 3 only, 'Buzz' if divisible by 5 only, otherwise append i itself (as an integer).",
+  "signature": "def fizzbuzz_list(n):",
+  "visible": "assert fizzbuzz_list(5) == [1, 2, 'Fizz', 4, 'Buzz']",
+  "hidden": [
+   "assert fizzbuzz_list(3) == [1, 2, 'Fizz']",
+   "assert fizzbuzz_list(15)[14] == 'FizzBuzz'",
+   "assert fizzbuzz_list(1) == [1]"
+  ]
+ },
+ {
+  "tid": "t04",
+  "function": "second_largest",
+  "description": "Return the second largest distinct value in the list nums. At least two distinct values are guaranteed to exist.",
+  "signature": "def second_largest(nums):",
+  "visible": "assert second_largest([1, 3, 2]) == 2",
+  "hidden": [
+   "assert second_largest([5, 5, 4]) == 4",
+   "assert second_largest([-1, -5, -3]) == -3",
+   "assert second_largest([10, 9, 10, 8]) == 9"
+  ]
+ },
+ {
+  "tid": "t05",
+  "function": "roman_to_int",
+  "description": "Convert a valid Roman numeral string s (using I, V, X, L, C, D, M, with subtractive notation such as IV and CM) to its integer value.",
+  "signature": "def roman_to_int(s):",
+  "visible": "assert roman_to_int('IX') == 9",
+  "hidden": [
+   "assert roman_to_int('LVIII') == 58",
+   "assert roman_to_int('MCMXCIV') == 1994",
+   "assert roman_to_int('III') == 3"
+  ]
+ },
+ {
+  "tid": "t06",
+  "function": "merge_sorted",
+  "description": "Merge two sorted lists a and b into one sorted list and return it. Do not use the built-in sort or sorted function.",
+  "signature": "def merge_sorted(a, b):",
+  "visible": "assert merge_sorted([1, 3, 5], [2, 4]) == [1, 2, 3, 4, 5]",
+  "hidden": [
+   "assert merge_sorted([], [1, 2]) == [1, 2]",
+   "assert merge_sorted([5], []) == [5]",
+   "assert merge_sorted([1, 2, 2], [2, 3]) == [1, 2, 2, 2, 3]"
+  ]
+ },
+ {
+  "tid": "t07",
+  "function": "word_frequency",
+  "description": "Return a dictionary mapping each word in text to how many times it appears. Words are separated by whitespace; matching is case-insensitive (keys are lowercase) and the characters . , ! ? at the edges of a word are ignored.",
+  "signature": "def word_frequency(text):",
+  "visible": "assert word_frequency('Dog cat dog') == {'dog': 2, 'cat': 1}",
+  "hidden": [
+   "assert word_frequency('Hello, hello! World.') == {'hello': 2, 'world': 1}",
+   "assert word_frequency('one') == {'one': 1}",
+   "assert word_frequency('a b a b a') == {'a': 3, 'b': 2}"
+  ]
+ },
+ {
+  "tid": "t08",
+  "function": "flatten",
+  "description": "Flatten an arbitrarily nested list (its elements may be lists nested to any depth, or plain values) into a single flat list, preserving order.",
+  "signature": "def flatten(nested):",
+  "visible": "assert flatten([1, [2, 3]]) == [1, 2, 3]",
+  "hidden": [
+   "assert flatten([1, [2, [3, [4]]]]) == [1, 2, 3, 4]",
+   "assert flatten([]) == []",
+   "assert flatten([[[]], 5]) == [5]"
+  ]
+ },
+ {
+  "tid": "t09",
+  "function": "is_balanced",
+  "description": "Return True if all brackets in the string s are correctly balanced and nested, considering only the bracket characters ( ) [ ] { }. Other characters are ignored.",
+  "signature": "def is_balanced(s):",
+  "visible": "assert is_balanced('([])') == True",
+  "hidden": [
+   "assert is_balanced('([)]') == False",
+   "assert is_balanced('(((') == False",
+   "assert is_balanced('a{b}c') == True"
+  ]
+ },
+ {
+  "tid": "t10",
+  "function": "rotate_list",
+  "description": "Return a new list that is nums rotated to the right by k positions. k may be larger than the length of the list. If nums is empty, return an empty list.",
+  "signature": "def rotate_list(nums, k):",
+  "visible": "assert rotate_list([1, 2, 3, 4], 1) == [4, 1, 2, 3]",
+  "hidden": [
+   "assert rotate_list([1, 2, 3], 4) == [3, 1, 2]",
+   "assert rotate_list([], 3) == []",
+   "assert rotate_list([1, 2], 0) == [1, 2]"
+  ]
+ },
+ {
+  "tid": "t11",
+  "function": "gcd_list",
+  "description": "Return the greatest common divisor of all integers in the list nums. All values are positive and the list is non-empty. Do not use math.gcd.",
+  "signature": "def gcd_list(nums):",
+  "visible": "assert gcd_list([12, 18]) == 6",
+  "hidden": [
+   "assert gcd_list([24, 36, 48]) == 12",
+   "assert gcd_list([7]) == 7",
+   "assert gcd_list([13, 17]) == 1"
+  ]
+ },
+ {
+  "tid": "t12",
+  "function": "run_length_encode",
+  "description": "Encode the string s as run-length encoding: return a list of (character, count) tuples, one per maximal run of the same character. An empty string returns an empty list.",
+  "signature": "def run_length_encode(s):",
+  "visible": "assert run_length_encode('aaabbc') == [('a', 3), ('b', 2), ('c', 1)]",
+  "hidden": [
+   "assert run_length_encode('') == []",
+   "assert run_length_encode('aaaa') == [('a', 4)]",
+   "assert run_length_encode('abc') == [('a', 1), ('b', 1), ('c', 1)]"
+  ]
+ }
+]

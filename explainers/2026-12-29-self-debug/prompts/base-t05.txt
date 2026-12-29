@@ -1,0 +1,7 @@
+<|im_start|>user
+Write a Python function for the following problem. Output only the code in a single ```python code block, with no explanation.
+
+Problem: Convert a valid Roman numeral string s (using I, V, X, L, C, D, M, with subtractive notation such as IV and CM) to its integer value.
+The function signature must be exactly: def roman_to_int(s):
+Example test that your code must pass: assert roman_to_int('IX') == 9<|im_end|>
+<|im_start|>assistant
