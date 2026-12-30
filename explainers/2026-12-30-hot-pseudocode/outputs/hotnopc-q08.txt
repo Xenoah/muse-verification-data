@@ -1,0 +1,25 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+1. **Determine the initial amount of water in the tank:**
+   - The tank holds 960 liters.
+   - 35% of the water is drained.
+   - To find the amount of water drained, we calculate 35% of 960 liters.
+   - \( 0.35 \times 960 = 336 \) liters are drained.
+
+2. **Calculate the remaining water after draining:**
+   - The initial amount of water is 960 liters.
+   - After draining 336 liters, the remaining amount of water is:
+   - \( 960 - 336 = 624 \) liters.
+
+3. **Add the 120 liters to the remaining water:**
+   - 120 liters are added to the remaining 624 liters.
+   - The new total amount of water in the tank is:
+   - \( 624 + 120 = 744 \) liters.
+
+4. **Determine the final amount of water in the tank:**
+   - After adding 120 liters, the final amount of water in the tank is:
+   - 744 liters.
+
+5. **Provide the final answer:**
+   - The final amount of water in the tank is:
+   - The answer is 744 liters.

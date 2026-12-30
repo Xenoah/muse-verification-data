@@ -1,0 +1,26 @@
+Step 1: Calculate the number of cartons the farmer can pack.
+To do this, we divide the total number of eggs by the number of eggs per carton.
+```pseudocode
+cartons = total_eggs / eggs_per_carton
+```
+Step 2: Calculate the total money earned by selling the cartons.
+To do this, we multiply the number of cartons by the price per carton.
+```pseudocode
+money_earned = cartons * price_per_carton
+```
+Step 3: Calculate the total money earned in yen.
+To do this, we multiply the total money earned by the exchange rate from yen to dollars.
+```pseudocode
+money_earned_in_yen = money_earned * exchange_rate
+```
+Step 4: Calculate the total money earned in dollars.
+To do this, we divide the total money earned in yen by the exchange rate from yen to dollars.
+```pseudocode
+money_earned_in_dollars = money_earned_in_yen / exchange_rate
+```
+Step 5: Calculate the total money earned in dollars.
+To do this, we multiply the total money earned in dollars by the exchange rate from dollars to dollars.
+```pseudocode
+money_earned_in_dollars = money_earned_in_dollars * exchange_rate
+```
+The answer is 105000.

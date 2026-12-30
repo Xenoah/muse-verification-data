@@ -1,0 +1,46 @@
+**Step 1: Calculate the earnings for the first 40 hours.**
+
+- Regular hourly rate: $10
+- Number of regular hours: 40
+
+**Pseudocode:**
+```pseudocode
+earnings_regular_hours = 10 * 40
+```
+
+**Step 2: Calculate the overtime hours.**
+
+- Total hours worked: 45
+- Regular hours: 40
+- Overtime hours: 45 - 40 = 5
+
+**Pseudocode:**
+```pseudocode
+overtime_hours = 45 - 40
+```
+
+**Step 3: Calculate the overtime pay.**
+
+- Overtime hourly rate: 1.2 times regular hourly rate
+- Overtime pay: overtime_hours * overtime_hourly_rate
+
+**Pseudocode:**
+```pseudocode
+overtime_hourly_rate = 10 * 1.2
+overtime_pay = overtime_hours * overtime_hourly_rate
+```
+
+**Step 4: Calculate the total earnings for the week.**
+
+- Total earnings: earnings_regular_hours + overtime_pay
+
+**Pseudocode:**
+```pseudocode
+total_earnings = earnings_regular_hours + overtime_pay
+```
+
+**Step 5: Calculate the final answer.**
+
+- Total earnings: 400
+
+**Final Answer: The answer is 400**

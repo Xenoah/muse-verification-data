@@ -1,0 +1,14 @@
+To solve this problem, we need to calculate the total distance Ken runs in 14 days. We know that Ken runs 3.5 kilometers every morning and 2.5 kilometers every evening. 
+
+First, let's calculate the total distance Ken runs in one day. 
+
+- Ken runs 3.5 kilometers every morning.
+- Ken runs 2.5 kilometers every evening.
+
+So, the total distance Ken runs in one day is:
+\[ 3.5 \text{ km} + 2.5 \text{ km} = 6 \text{ km} \]
+
+Next, we need to find out how many kilometers Ken runs in 14 days. We know that he runs 6 kilometers every day, so in 14 days, he runs:
+\[ 6 \text{ km/day} \times 14 \text{ days} = 84 \text{ km} \]
+
+Therefore, Ken runs a total of 84 kilometers in 14 days.

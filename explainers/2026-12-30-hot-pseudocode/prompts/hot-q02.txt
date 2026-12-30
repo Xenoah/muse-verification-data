@@ -1,0 +1,9 @@
+<|im_start|>user
+Solve the following problem using these hints, in order:
+Hints:
+1. Break the question into five step-by-step sub-questions.
+2. Answer the sub-questions in pseudocode and calculate the answer from the pseudocode.
+3. Give the final answer as a numeral, in the form: The answer is <number>
+
+Problem: Maria bought 3 notebooks at 450 yen each and 2 pens at 180 yen each. She paid with a 2000 yen bill. How much change does she receive, in yen?<|im_end|>
+<|im_start|>assistant

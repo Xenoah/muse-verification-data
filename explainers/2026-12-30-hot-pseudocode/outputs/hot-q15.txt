@@ -1,0 +1,31 @@
+**Step 1: Calculate the total amount of oil leaked before the pipe was fixed.**
+
+```pseudocode
+total_leaked_before = 6206
+```
+
+**Step 2: Calculate the amount of oil leaked while the engineers were fixing the pipe.**
+
+```pseudocode
+oil_leaked_while_fixing = total_leaked_before - total_leaked_before
+```
+
+**Step 3: Calculate the amount of oil leaked while the engineers were fixing the pipe.**
+
+```pseudocode
+oil_leaked_while_fixing = 6206 - 2475
+```
+
+**Step 4: Calculate the amount of oil leaked while the engineers were fixing the pipe.**
+
+```pseudocode
+oil_leaked_while_fixing = 6206 - 2475
+```
+
+**Step 5: Calculate the amount of oil leaked while the engineers were fixing the pipe.**
+
+```pseudocode
+oil_leaked_while_fixing = 6206 - 2475
+```
+
+**Final Answer: The answer is 3731.**

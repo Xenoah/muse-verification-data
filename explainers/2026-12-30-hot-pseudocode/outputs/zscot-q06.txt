@@ -1,0 +1,22 @@
+To solve this problem, we need to break it down into steps:
+
+1. **Determine the regular pay for the first 40 hours:**
+   - Eliza's regular hourly rate is $10.
+   - She worked 40 hours.
+   - Regular pay = Regular hourly rate × Number of hours worked
+   - Regular pay = $10 × 40 = $400
+
+2. **Calculate the overtime pay for the additional 5 hours:**
+   - Eliza worked 45 hours in total.
+   - Overtime hours = Total hours worked - Regular hours
+   - Overtime hours = 45 - 40 = 5 hours
+   - Overtime pay = Overtime hours × Overtime rate
+   - Overtime pay = 5 × 1.2 × $10 = 5 × 1.2 × $10 = $60
+
+3. **Add the regular pay and overtime pay to find the total earnings:**
+   - Total earnings = Regular pay + Overtime pay
+   - Total earnings = $400 + $60 = $460
+
+Therefore, Eliza's earnings for this week are $460.
+
+The answer is $460.

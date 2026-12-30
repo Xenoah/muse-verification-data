@@ -1,0 +1,26 @@
+Step 1: Calculate the distance traveled at 86 kilometers per hour for 4 hours.
+Pseudocode:
+```
+distance1 = 86 * 4
+```
+Step 2: Calculate the distance traveled at 72 kilometers per hour for 3 hours.
+Pseudocode:
+```
+distance2 = 72 * 3
+```
+Step 3: Add the two distances together to get the total distance traveled.
+Pseudocode:
+```
+total_distance = distance1 + distance2
+```
+Step 4: Calculate the total distance traveled.
+Pseudocode:
+```
+total_distance = 86 * 4 + 72 * 3
+```
+Step 5: Calculate the total distance traveled.
+Pseudocode:
+```
+total_distance = 86 * 4 + 72 * 3
+```
+The answer is 660.

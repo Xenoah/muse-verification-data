@@ -1,0 +1,31 @@
+model loaded in 41.5s
+plain-q01 prompt_tokens=66 reused=0 prompt_s=1.8 gen_tokens=8 total_s=2.8 stop=eog
+zscot-q01 prompt_tokens=70 reused=3 prompt_s=2.7 gen_tokens=202 total_s=58.5 stop=eog
+hot-q01 prompt_tokens=110 reused=8 prompt_s=6.2 gen_tokens=204 total_s=57.5 stop=eog
+hotnopc-q01 prompt_tokens=115 reused=39 prompt_s=3.8 gen_tokens=235 total_s=64.1 stop=eog
+plain-q02 prompt_tokens=79 reused=3 prompt_s=5.6 gen_tokens=8 total_s=8.3 stop=eog
+zscot-q02 prompt_tokens=83 reused=3 prompt_s=6.1 gen_tokens=231 total_s=80.7 stop=eog
+hot-q02 prompt_tokens=123 reused=8 prompt_s=6.9 gen_tokens=239 total_s=68.8 stop=eog
+hotnopc-q02 prompt_tokens=128 reused=39 prompt_s=6.9 gen_tokens=252 total_s=66.6 stop=eog
+plain-q03 prompt_tokens=68 reused=3 prompt_s=4.5 gen_tokens=9 total_s=6.6 stop=eog
+zscot-q03 prompt_tokens=72 reused=3 prompt_s=4.0 gen_tokens=176 total_s=43.4 stop=eog
+hot-q03 prompt_tokens=112 reused=8 prompt_s=10.3 gen_tokens=187 total_s=61.5 stop=eog
+hotnopc-q03 prompt_tokens=117 reused=39 prompt_s=7.9 gen_tokens=238 total_s=56.9 stop=eog
+plain-q04 prompt_tokens=78 reused=3 prompt_s=4.5 gen_tokens=9 total_s=6.4 stop=eog
+zscot-q04 prompt_tokens=82 reused=3 prompt_s=4.2 gen_tokens=220 total_s=44.4 stop=eog
+hot-q04 prompt_tokens=122 reused=8 prompt_s=5.4 gen_tokens=444 total_s=101.5 stop=eog
+hotnopc-q04 prompt_tokens=127 reused=39 prompt_s=4.9 gen_tokens=282 total_s=64.1 stop=eog
+plain-q05 prompt_tokens=47 reused=3 prompt_s=2.7 gen_tokens=9 total_s=5.1 stop=eog
+zscot-q05 prompt_tokens=51 reused=3 prompt_s=1.1 gen_tokens=169 total_s=36.4 stop=eog
+hot-q05 prompt_tokens=91 reused=8 prompt_s=4.5 gen_tokens=229 total_s=52.7 stop=eog
+hotnopc-q05 prompt_tokens=96 reused=39 prompt_s=3.6 gen_tokens=9 total_s=5.6 stop=eog
+plain-q06 prompt_tokens=96 reused=3 prompt_s=4.2 gen_tokens=8 total_s=6.1 stop=eog
+zscot-q06 prompt_tokens=100 reused=3 prompt_s=6.0 gen_tokens=262 total_s=65.8 stop=eog
+hot-q06 prompt_tokens=140 reused=8 prompt_s=7.2 gen_tokens=292 total_s=70.3 stop=eog
+hotnopc-q06 prompt_tokens=145 reused=39 prompt_s=5.1 gen_tokens=337 total_s=74.7 stop=eog
+plain-q07 prompt_tokens=79 reused=3 prompt_s=3.5 gen_tokens=7 total_s=5.0 stop=eog
+zscot-q07 prompt_tokens=83 reused=3 prompt_s=8.8 gen_tokens=358 total_s=85.6 stop=eog
+hot-q07 prompt_tokens=123 reused=8 prompt_s=5.9 gen_tokens=226 total_s=53.8 stop=eog
+hotnopc-q07 prompt_tokens=128 reused=39 prompt_s=4.4 gen_tokens=237 total_s=55.9 stop=eog
+plain-q08 prompt_tokens=70 reused=3 prompt_s=3.3 gen_tokens=8 total_s=4.9 stop=eog
+NOTE: first runner invocation was terminated (SIGTERM) after 29/64 jobs at q08; remaining jobs completed via manifest-resume1.tsv (run-resume1.log, EXIT 0) and manifest-resume2.tsv (run-resume2.log, EXIT 0). All 64 outputs present.

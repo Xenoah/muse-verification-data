@@ -1,0 +1,590 @@
+{
+ "problems": {
+  "q01": {
+   "question": "A warehouse stores 24 boxes on each shelf and has 17 shelves. 58 boxes are shipped out in the morning. How many boxes remain?",
+   "gold_expr": "24*17-58",
+   "gold": 350,
+   "conds": {
+    "plain": {
+     "declared": 105.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 18,
+     "output": "The answer is 105."
+    },
+    "zscot": {
+     "declared": 350.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 662,
+     "output": "To solve this problem, let's break it down step by step:\n\n1. **Determine the total number of boxes initially stored:**\n   - Each shelf has 24 boxes.\n   - There are 17 shelves.\n   - Therefore, the total number of boxes initially stored is \\( 24 \\times 17 \\).\n\n2. **Calculate the total number of boxes initially stored:**\n   - \\( 24 \\times 17 = 408 \\) boxes.\n\n3. **Subtract the number of boxes shipped out:**\n   - 58 boxes are shipped out in the morning.\n   - Therefore, the number of boxes remaining is \\( 408 - 58 \\).\n\n4. **Calculate the number of boxes remaining:**\n   - \\( 408 - 58 = 350 \\) boxes.\n\nSo, the number of boxes remaining is 350.\n\nThe answer is 350."
+    },
+    "hot": {
+     "declared": 350.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 823,
+     "output": "**Step 1: Calculate the total number of boxes initially stored in the warehouse.**\n\n- Number of boxes per shelf: 24\n- Number of shelves: 17\n\nTotal number of boxes initially stored = 24 boxes/shelf * 17 shelves = 408 boxes\n\n**Step 2: Calculate the number of boxes shipped out in the morning.**\n\n- Number of boxes shipped out: 58\n\n**Step 3: Calculate the number of boxes remaining after the morning shipment.**\n\nTotal number of boxes initially stored - Number of boxes shipped out = 408 boxes - 58 boxes = 350 boxes\n\n**Step 4: Calculate the number of boxes remaining after the afternoon shipment.**\n\nSince no additional shipments are mentioned, the number of boxes remaining is the same as the number of boxes remaining after the morning shipment.\n\n**Step 5: Provide the final answer as a numeral.**\n\nThe answer is 350 boxes."
+    },
+    "hotnopc": {
+     "declared": 350.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 756,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n1. **Determine the total number of boxes in the warehouse:**\n   - There are 24 boxes on each shelf.\n   - There are 17 shelves.\n   - Therefore, the total number of boxes is \\( 24 \\times 17 \\).\n\n2. **Calculate the number of boxes remaining after shipping out:**\n   - Initially, there are \\( 24 \\times 17 \\) boxes.\n   - 58 boxes are shipped out.\n   - The number of boxes remaining is \\( 24 \\times 17 - 58 \\).\n\n3. **Perform the multiplication for the total number of boxes:**\n   - \\( 24 \\times 17 = 408 \\).\n\n4. **Subtract the number of boxes shipped out:**\n   - \\( 408 - 58 = 350 \\).\n\n5. **State the final answer:**\n   - The number of boxes remaining is 350.\n\nThe answer is 350."
+    }
+   }
+  },
+  "q02": {
+   "question": "Maria bought 3 notebooks at 450 yen each and 2 pens at 180 yen each. She paid with a 2000 yen bill. How much change does she receive, in yen?",
+   "gold_expr": "2000-(3*450+2*180)",
+   "gold": 290,
+   "conds": {
+    "plain": {
+     "declared": 1270.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 18,
+     "output": "The answer is 1270"
+    },
+    "zscot": {
+     "declared": 290.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 754,
+     "output": "To solve this problem, we need to calculate the total cost of the notebooks and pens Maria bought, and then subtract that from the amount she paid with.\n\nFirst, let's calculate the cost of the notebooks:\n- Maria bought 3 notebooks at 450 yen each.\n- The total cost for the notebooks is \\(3 \\times 450 = 1350\\) yen.\n\nNext, let's calculate the cost of the pens:\n- Maria bought 2 pens at 180 yen each.\n- The total cost for the pens is \\(2 \\times 180 = 360\\) yen.\n\nNow, let's find the total cost of all the items:\n- The total cost is \\(1350 + 360 = 1710\\) yen.\n\nMaria paid with a 2000 yen bill. To find the change she receives, we subtract the total cost from the amount she paid:\n- The change is \\(2000 - 1710 = 290\\) yen.\n\nTherefore, the answer is 290 yen."
+    },
+    "hot": {
+     "declared": 290.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 714,
+     "output": "**Step 1: Calculate the total cost of the notebooks.**\n\n- Maria bought 3 notebooks at 450 yen each.\n- Total cost of notebooks = 3 notebooks * 450 yen/notebook = 1350 yen.\n\n**Step 2: Calculate the total cost of the pens.**\n\n- Maria bought 2 pens at 180 yen each.\n- Total cost of pens = 2 pens * 180 yen/pen = 360 yen.\n\n**Step 3: Calculate the total amount spent.**\n\n- Total amount spent = Total cost of notebooks + Total cost of pens\n- Total amount spent = 1350 yen + 360 yen = 1710 yen.\n\n**Step 4: Calculate the change Maria receives.**\n\n- Maria paid with a 2000 yen bill.\n- Change = 2000 yen - Total amount spent\n- Change = 2000 yen - 1710 yen = 290 yen.\n\n**Step 5: Provide the final answer.**\n\nThe answer is 290."
+    },
+    "hotnopc": {
+     "declared": 290.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 770,
+     "output": "Let's break down the problem into five step-by-step sub-questions:\n\n1. **Calculate the total cost of the notebooks:**\n   - Maria bought 3 notebooks at 450 yen each.\n   - Total cost for notebooks = 3 × 450 = 1350 yen.\n\n2. **Calculate the total cost of the pens:**\n   - Maria bought 2 pens at 180 yen each.\n   - Total cost for pens = 2 × 180 = 360 yen.\n\n3. **Calculate the total amount spent:**\n   - Total amount spent = Total cost for notebooks + Total cost for pens\n   - Total amount spent = 1350 + 360 = 1710 yen.\n\n4. **Calculate the change Maria receives:**\n   - Maria paid with a 2000 yen bill.\n   - Change = 2000 - Total amount spent\n   - Change = 2000 - 1710 = 290 yen.\n\n5. **Final answer:**\n   - The answer is 290.\n\nTherefore, the change Maria receives is 290 yen."
+    }
+   }
+  },
+  "q03": {
+   "question": "A train travels 86 kilometers per hour for 4 hours, then 72 kilometers per hour for 3 hours. How many kilometers does it travel in total?",
+   "gold_expr": "86*4+72*3",
+   "gold": 560,
+   "conds": {
+    "plain": {
+     "declared": 1056.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 19,
+     "output": "The answer is 1056."
+    },
+    "zscot": {
+     "declared": 560.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 615,
+     "output": "To solve this problem, we need to calculate the distance traveled at each speed and then add them together.\n\nFirst, let's calculate the distance traveled at 86 kilometers per hour for 4 hours:\nDistance = Speed × Time\nDistance = 86 km/h × 4 h = 344 km\n\nNext, let's calculate the distance traveled at 72 kilometers per hour for 3 hours:\nDistance = Speed × Time\nDistance = 72 km/h × 3 h = 216 km\n\nNow, let's add the two distances together to find the total distance traveled:\nTotal Distance = Distance at 86 km/h + Distance at 72 km/h\nTotal Distance = 344 km + 216 km = 560 km\n\nTherefore, the answer is 560 kilometers."
+    },
+    "hot": {
+     "declared": 660.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 588,
+     "output": "Step 1: Calculate the distance traveled at 86 kilometers per hour for 4 hours.\nPseudocode:\n```\ndistance1 = 86 * 4\n```\nStep 2: Calculate the distance traveled at 72 kilometers per hour for 3 hours.\nPseudocode:\n```\ndistance2 = 72 * 3\n```\nStep 3: Add the two distances together to get the total distance traveled.\nPseudocode:\n```\ntotal_distance = distance1 + distance2\n```\nStep 4: Calculate the total distance traveled.\nPseudocode:\n```\ntotal_distance = 86 * 4 + 72 * 3\n```\nStep 5: Calculate the total distance traveled.\nPseudocode:\n```\ntotal_distance = 86 * 4 + 72 * 3\n```\nThe answer is 660."
+    },
+    "hotnopc": {
+     "declared": 560.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 783,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n**Sub-question 1:** How far does the train travel at 86 kilometers per hour for 4 hours?\n- Distance = Speed × Time\n- Distance = 86 km/h × 4 h = 344 km\n\n**Sub-question 2:** How far does the train travel at 72 kilometers per hour for 3 hours?\n- Distance = Speed × Time\n- Distance = 72 km/h × 3 h = 216 km\n\n**Sub-question 3:** What is the total distance traveled by the train?\n- Total distance = Distance at 86 km/h + Distance at 72 km/h\n- Total distance = 344 km + 216 km = 560 km\n\n**Sub-question 4:** How many kilometers does the train travel in total?\n- Total distance = 560 km\n\n**Sub-question 5:** What is the final answer?\n- The answer is 560\n\nTherefore, the train travels a total of 560 kilometers."
+    }
+   }
+  },
+  "q04": {
+   "question": "A jacket originally costs 8000 yen. It is discounted by 25 percent, and then a further 500 yen is taken off the discounted price. What is the final price, in yen?",
+   "gold_expr": "8000*0.75-500",
+   "gold": 5500.0,
+   "conds": {
+    "plain": {
+     "declared": 5500.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 19,
+     "output": "The answer is 5500."
+    },
+    "zscot": {
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 629,
+     "output": "To find the final price of the jacket, we need to follow these steps:\n\n1. Calculate the price after the first discount of 25%.\n2. Subtract the additional 500 yen from the discounted price.\n\nLet's start with the first step:\n\n1. The original price of the jacket is 8000 yen. A 25% discount means the price is reduced by 25% of 8000 yen.\n   \\[\n   \\text{Discounted price} = 8000 \\times (1 - 0.25) = 8000 \\times 0.75 = 6000 \\text{ yen}\n   \\]\n\n2. Now, we need to subtract the additional 500 yen from the discounted price.\n   \\[\n   \\text{Final price} = 6000 - 500 = 5500 \\text{ yen}\n   \\]\n\nSo, the final price of the jacket is 5500 yen."
+    },
+    "hot": {
+     "declared": 5000.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 1534,
+     "output": "Step 1: Calculate the price after the first discount.\nSub-question 1.1: The jacket is discounted by 25 percent. What is the price after the first discount?\nSub-question 1.2: The price after the first discount is 8000 yen - (8000 yen * 0.25). Calculate the price after the first discount.\n\nStep 2: Calculate the price after the second discount.\nSub-question 2.1: The price after the first discount is 8000 yen - (8000 yen * 0.25). What is the price after the second discount?\nSub-question 2.2: The price after the second discount is the result from sub-question 2.1 - 500 yen. Calculate the final price after the second discount.\n\nStep 3: Calculate the final price.\nSub-question 3.1: The price after the first discount is 8000 yen - (8000 yen * 0.25). What is the price after the second discount?\nSub-question 3.2: The price after the second discount is the result from sub-question 3.1 - 500 yen. Calculate the final price.\n\nStep 4: Calculate the final price.\nSub-question 4.1: The price after the first discount is 8000 yen - (8000 yen * 0.25). What is the price after the second discount?\nSub-question 4.2: The price after the second discount is the result from sub-question 4.1 - 500 yen. Calculate the final price.\n\nStep 5: Calculate the final price.\nSub-question 5.1: The price after the first discount is 8000 yen - (8000 yen * 0.25). What is the price after the second discount?\nSub-question 5.2: The price after the second discount is the result from sub-question 5.1 - 500 yen. Calculate the final price.\n\nThe answer is 5000."
+    },
+    "hotnopc": {
+     "declared": 5500.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 926,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n### Step 1: Calculate the price after the first discount.\nThe original price of the jacket is 8000 yen. The first discount is 25 percent. To find the price after the first discount, we calculate:\n\\[ \\text{Price after first discount} = 8000 \\times (1 - 0.25) = 8000 \\times 0.75 = 6000 \\text{ yen} \\]\n\n### Step 2: Subtract the additional discount.\nThe price after the first discount is 6000 yen. A further 500 yen is taken off this price. To find the final price, we calculate:\n\\[ \\text{Final price} = 6000 - 500 = 5500 \\text{ yen} \\]\n\n### Step 3: Verify the calculation.\nLet's verify the calculation by checking if the final price is correct:\n- After the first discount, the price is 6000 yen.\n- After the additional discount, the price is 5500 yen.\n\nThe final price is indeed 5500 yen.\n\n### Step 4: Provide the final answer.\nThe answer is 5500."
+    }
+   }
+  },
+  "q05": {
+   "question": "Compute the sum of all integers from 1 to 60.",
+   "gold_expr": "60*61//2",
+   "gold": 1830,
+   "conds": {
+    "plain": {
+     "declared": 1830.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 19,
+     "output": "The answer is 1830."
+    },
+    "zscot": {
+     "declared": 1830.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 455,
+     "output": "To compute the sum of all integers from 1 to 60, we can use the formula for the sum of an arithmetic series. The formula is:\n\n\\[ S = \\frac{n(n + 1)}{2} \\]\n\nwhere \\( S \\) is the sum of the series, and \\( n \\) is the number of terms in the series.\n\nIn this case, \\( n = 60 \\). Plugging this value into the formula, we get:\n\n\\[ S = \\frac{60(60 + 1)}{2} \\]\n\\[ S = \\frac{60 \\times 61}{2} \\]\n\\[ S = 30 \\times 61 \\]\n\\[ S = 1830 \\]\n\nTherefore, the answer is 1830."
+    },
+    "hot": {
+     "declared": 1930.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 694,
+     "output": "**Step 1: Define the range of integers to sum.**\n- The integers range from 1 to 60.\n\n**Step 2: Calculate the sum of the integers using a loop.**\n```pseudocode\nsum = 0\nfor i = 1 to 60\n    sum = sum + i\n```\n\n**Step 3: Calculate the sum of the integers using the formula for the sum of an arithmetic series.**\n```pseudocode\nsum = (60 * (60 + 1)) / 2\n```\n\n**Step 4: Calculate the sum of the integers using the formula for the sum of the first n natural numbers.**\n```pseudocode\nsum = (60 * (60 + 1)) / 2\n```\n\n**Step 5: Calculate the sum of the integers using the formula for the sum of the first n natural numbers.**\n```pseudocode\nsum = (60 * (60 + 1)) / 2\n```\n\n**Final Answer: The answer is 1930**"
+    },
+    "hotnopc": {
+     "declared": 1935.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 19,
+     "output": "The answer is 1935."
+    }
+   }
+  },
+  "q06": {
+   "question": "Eliza's rate per hour for the first 40 hours she works each week is 10 dollars. She also receives overtime pay of 1.2 times her regular hourly rate. If Eliza worked for 45 hours this week, how much are her earnings for this week, in dollars?",
+   "gold_expr": "40*10+5*10*1.2",
+   "gold": 460.0,
+   "conds": {
+    "plain": {
+     "declared": 460.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 18,
+     "output": "The answer is 460."
+    },
+    "zscot": {
+     "declared": 460.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 823,
+     "output": "To solve this problem, we need to break it down into steps:\n\n1. **Determine the regular pay for the first 40 hours:**\n   - Eliza's regular hourly rate is $10.\n   - She worked 40 hours.\n   - Regular pay = Regular hourly rate × Number of hours worked\n   - Regular pay = $10 × 40 = $400\n\n2. **Calculate the overtime pay for the additional 5 hours:**\n   - Eliza worked 45 hours in total.\n   - Overtime hours = Total hours worked - Regular hours\n   - Overtime hours = 45 - 40 = 5 hours\n   - Overtime pay = Overtime hours × Overtime rate\n   - Overtime pay = 5 × 1.2 × $10 = 5 × 1.2 × $10 = $60\n\n3. **Add the regular pay and overtime pay to find the total earnings:**\n   - Total earnings = Regular pay + Overtime pay\n   - Total earnings = $400 + $60 = $460\n\nTherefore, Eliza's earnings for this week are $460.\n\nThe answer is $460."
+    },
+    "hot": {
+     "declared": 400.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 937,
+     "output": "**Step 1: Calculate the earnings for the first 40 hours.**\n\n- Regular hourly rate: $10\n- Number of regular hours: 40\n\n**Pseudocode:**\n```pseudocode\nearnings_regular_hours = 10 * 40\n```\n\n**Step 2: Calculate the overtime hours.**\n\n- Total hours worked: 45\n- Regular hours: 40\n- Overtime hours: 45 - 40 = 5\n\n**Pseudocode:**\n```pseudocode\novertime_hours = 45 - 40\n```\n\n**Step 3: Calculate the overtime pay.**\n\n- Overtime hourly rate: 1.2 times regular hourly rate\n- Overtime pay: overtime_hours * overtime_hourly_rate\n\n**Pseudocode:**\n```pseudocode\novertime_hourly_rate = 10 * 1.2\novertime_pay = overtime_hours * overtime_hourly_rate\n```\n\n**Step 4: Calculate the total earnings for the week.**\n\n- Total earnings: earnings_regular_hours + overtime_pay\n\n**Pseudocode:**\n```pseudocode\ntotal_earnings = earnings_regular_hours + overtime_pay\n```\n\n**Step 5: Calculate the final answer.**\n\n- Total earnings: 400\n\n**Final Answer: The answer is 400**"
+    },
+    "hotnopc": {
+     "declared": 460.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 1134,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n**Sub-question 1:** How much does Eliza earn for the first 40 hours she works each week?\n- Eliza's regular hourly rate is $10.\n- For the first 40 hours, she earns $10 per hour.\n- Therefore, her earnings for the first 40 hours are \\(40 \\times 10 = 400\\) dollars.\n\n**Sub-question 2:** How much does Eliza earn for the overtime hours she works?\n- Eliza works 45 hours in total.\n- The overtime hours are \\(45 - 40 = 5\\) hours.\n- Her overtime hourly rate is \\(1.2 \\times 10 = 12\\) dollars per hour.\n- Therefore, her earnings for the overtime hours are \\(5 \\times 12 = 60\\) dollars.\n\n**Sub-question 3:** What is Eliza's total earnings for the week?\n- Her earnings for the first 40 hours are $400.\n- Her earnings for the overtime hours are $60.\n- Therefore, her total earnings for the week are \\(400 + 60 = 460\\) dollars.\n\n**Sub-question 4:** How much is Eliza's earnings for this week, in dollars?\n- Eliza's total earnings for the week are $460.\n\n**Sub-question 5:** What is the final answer?\n- The answer is 460.\n\nTherefore, the answer is The answer is 460."
+    }
+   }
+  },
+  "q07": {
+   "question": "Tom has 5 bags with 14 marbles each. He gives 9 marbles to his sister and then buys 2 more bags with 14 marbles each. How many marbles does he have now?",
+   "gold_expr": "5*14-9+2*14",
+   "gold": 89,
+   "conds": {
+    "plain": {
+     "declared": 65.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 17,
+     "output": "The answer is 65."
+    },
+    "zscot": {
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 1124,
+     "output": "To solve this problem, let's break it down step by step:\n\n1. **Initial number of bags and marbles:**\n   - Tom has 5 bags.\n   - Each bag contains 14 marbles.\n   - Therefore, the total number of marbles Tom initially has is:\n     \\[\n     5 \\text{ bags} \\times 14 \\text{ marbles per bag} = 70 \\text{ marbles}\n     \\]\n\n2. **Marbles given to his sister:**\n   - Tom gives 9 marbles to his sister.\n   - After giving away these marbles, the number of marbles Tom has left is:\n     \\[\n     70 \\text{ marbles} - 9 \\text{ marbles} = 61 \\text{ marbles}\n     \\]\n\n3. **Number of new bags bought:**\n   - Tom buys 2 more bags.\n   - Each of these new bags contains 14 marbles.\n   - Therefore, the total number of marbles in the new bags is:\n     \\[\n     2 \\text{ bags} \\times 14 \\text{ marbles per bag} = 28 \\text{ marbles}\n     \\]\n\n4. **Total number of marbles after buying new bags:**\n   - Adding the marbles from the new bags to the marbles Tom has left after giving some away:\n     \\[\n     61 \\text{ marbles} + 28 \\text{ marbles} = 89 \\text{ marbles}\n     \\]\n\nSo, the total number of marbles Tom has now is 89.\n\nThe answer is: \\boxed{89}"
+    },
+    "hot": {
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 756,
+     "output": "Step 1: Tom starts with 5 bags of marbles.\nStep 2: Each bag contains 14 marbles.\nStep 3: Calculate the total number of marbles Tom initially has:\n```pseudocode\ninitial_marbles = 5 * 14\n```\nStep 4: Tom gives 9 marbles to his sister.\nStep 5: Calculate the number of marbles Tom has after giving some away:\n```pseudocode\nremaining_marbles = initial_marbles - 9\n```\nStep 6: Tom buys 2 more bags of marbles.\nStep 7: Each of these new bags contains 14 marbles.\nStep 8: Calculate the total number of marbles Tom has after buying more bags:\n```pseudocode\nnew_marbles = 2 * 14\n```\nStep 9: Calculate the final number of marbles Tom has:\n```pseudocode\nfinal_marbles = remaining_marbles + new_marbles\n```\nStep 10: The final answer is the number of marbles Tom has now."
+    },
+    "hotnopc": {
+     "declared": 89.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 751,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n1. **Tom starts with:**\n   - Tom has 5 bags with 14 marbles each.\n   - Therefore, the total number of marbles Tom starts with is \\(5 \\times 14 = 70\\).\n\n2. **Tom gives away:**\n   - Tom gives 9 marbles to his sister.\n   - Therefore, the number of marbles Tom has after giving away 9 marbles is \\(70 - 9 = 61\\).\n\n3. **Tom buys more bags:**\n   - Tom buys 2 more bags with 14 marbles each.\n   - Therefore, the total number of marbles Tom buys is \\(2 \\times 14 = 28\\).\n\n4. **Total marbles after buying more bags:**\n   - The total number of marbles Tom has now is \\(61 + 28 = 89\\).\n\n5. **Final answer:**\n   - The answer is 89.\n\nTherefore, the final answer is The answer is 89."
+    }
+   }
+  },
+  "q08": {
+   "question": "A tank holds 960 liters. 35 percent of the water is drained, then 120 liters are added. How many liters are in the tank now?",
+   "gold_expr": "960*0.65+120",
+   "gold": 744.0,
+   "conds": {
+    "plain": {
+     "declared": 840.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 18,
+     "output": "The answer is 840."
+    },
+    "zscot": {
+     "declared": 744.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 763,
+     "output": "To solve this problem, let's break it down step by step:\n\n1. **Initial Volume**: The tank initially holds 960 liters of water.\n\n2. **Draining Water**: 35% of the water is drained. To find out how much water is drained, we calculate 35% of 960 liters:\n   \\[\n   \\text{Water drained} = 0.35 \\times 960 = 336 \\text{ liters}\n   \\]\n\n3. **Volume After Draining**: After draining, the volume of water left in the tank is:\n   \\[\n   \\text{Volume after draining} = 960 - 336 = 624 \\text{ liters}\n   \\]\n\n4. **Adding Water**: 120 liters are added to the tank. So, the new volume of water in the tank is:\n   \\[\n   \\text{Volume after adding water} = 624 + 120 = 744 \\text{ liters}\n   \\]\n\nTherefore, the final volume of water in the tank is 744 liters.\n\nThe answer is 744 liters."
+    },
+    "hot": {
+     "declared": 744.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 612,
+     "output": "Step 1: Determine the amount of water drained from the tank.\n- 35% of 960 liters is drained.\n- 35% = 0.35\n- 0.35 * 960 = 336 liters\n\nStep 2: Calculate the amount of water left in the tank after draining.\n- Initial amount of water = 960 liters\n- Water drained = 336 liters\n- Water left = 960 - 336 = 624 liters\n\nStep 3: Add the 120 liters to the remaining water.\n- Water left = 624 liters\n- Water added = 120 liters\n- Total water now = 624 + 120 = 744 liters\n\nStep 4: Determine the final amount of water in the tank.\n- Total water now = 744 liters\n\nStep 5: Provide the final answer as a numeral.\nThe answer is 744"
+    },
+    "hotnopc": {
+     "declared": 744.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 985,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n1. **Determine the initial amount of water in the tank:**\n   - The tank holds 960 liters.\n   - 35% of the water is drained.\n   - To find the amount of water drained, we calculate 35% of 960 liters.\n   - \\( 0.35 \\times 960 = 336 \\) liters are drained.\n\n2. **Calculate the remaining water after draining:**\n   - The initial amount of water is 960 liters.\n   - After draining 336 liters, the remaining amount of water is:\n   - \\( 960 - 336 = 624 \\) liters.\n\n3. **Add the 120 liters to the remaining water:**\n   - 120 liters are added to the remaining 624 liters.\n   - The new total amount of water in the tank is:\n   - \\( 624 + 120 = 744 \\) liters.\n\n4. **Determine the final amount of water in the tank:**\n   - After adding 120 liters, the final amount of water in the tank is:\n   - 744 liters.\n\n5. **Provide the final answer:**\n   - The final amount of water in the tank is:\n   - The answer is 744 liters."
+    }
+   }
+  },
+  "q09": {
+   "question": "Ken runs 3.5 kilometers every morning and 2.5 kilometers every evening. How many kilometers does he run in 14 days?",
+   "gold_expr": "(3.5+2.5)*14",
+   "gold": 84.0,
+   "conds": {
+    "plain": {
+     "declared": 84.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 17,
+     "output": "The answer is 84."
+    },
+    "zscot": {
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 675,
+     "output": "To solve this problem, we need to calculate the total distance Ken runs in 14 days. We know that Ken runs 3.5 kilometers every morning and 2.5 kilometers every evening. \n\nFirst, let's calculate the total distance Ken runs in one day. \n\n- Ken runs 3.5 kilometers every morning.\n- Ken runs 2.5 kilometers every evening.\n\nSo, the total distance Ken runs in one day is:\n\\[ 3.5 \\text{ km} + 2.5 \\text{ km} = 6 \\text{ km} \\]\n\nNext, we need to find out how many kilometers Ken runs in 14 days. We know that he runs 6 kilometers every day, so in 14 days, he runs:\n\\[ 6 \\text{ km/day} \\times 14 \\text{ days} = 84 \\text{ km} \\]\n\nTherefore, Ken runs a total of 84 kilometers in 14 days."
+    },
+    "hot": {
+     "declared": 84.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 598,
+     "output": "Step 1: Calculate the total distance Ken runs in a day.\n- Ken runs 3.5 kilometers every morning and 2.5 kilometers every evening.\n- Total distance per day = 3.5 km + 2.5 km = 6 km\n\nStep 2: Calculate the total distance Ken runs in 14 days.\n- Total distance in 14 days = 6 km/day * 14 days = 84 km\n\nStep 3: Calculate the total distance Ken runs in 14 days.\n- Total distance in 14 days = 84 km\n\nStep 4: Calculate the total distance Ken runs in 14 days.\n- Total distance in 14 days = 84 km\n\nStep 5: Calculate the total distance Ken runs in 14 days.\n- Total distance in 14 days = 84 km\n\nThe answer is 84"
+    },
+    "hotnopc": {
+     "declared": 84.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 972,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n**Sub-question 1:** How many kilometers does Ken run in one day?\n- Ken runs 3.5 kilometers every morning and 2.5 kilometers every evening.\n- Total kilometers run in one day = 3.5 km + 2.5 km = 6 km\n\n**Sub-question 2:** How many kilometers does Ken run in 14 days?\n- Ken runs 6 kilometers every day.\n- Total kilometers run in 14 days = 6 km/day × 14 days = 84 km\n\n**Sub-question 3:** How many kilometers does Ken run in 14 days?\n- Ken runs 6 kilometers every day.\n- Total kilometers run in 14 days = 6 km/day × 14 days = 84 km\n\n**Sub-question 4:** How many kilometers does Ken run in 14 days?\n- Ken runs 6 kilometers every day.\n- Total kilometers run in 14 days = 6 km/day × 14 days = 84 km\n\n**Sub-question 5:** How many kilometers does Ken run in 14 days?\n- Ken runs 6 kilometers every day.\n- Total kilometers run in 14 days = 6 km/day × 14 days = 84 km\n\n**Final Answer:** The answer is 84."
+    }
+   }
+  },
+  "q10": {
+   "question": "A company has 128 employees. Teams of 8 people are formed, and each team needs 3 laptops. How many laptops are needed in total?",
+   "gold_expr": "128//8*3",
+   "gold": 48,
+   "conds": {
+    "plain": {
+     "declared": 96.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 17,
+     "output": "The answer is 96."
+    },
+    "zscot": {
+     "declared": 48.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 763,
+     "output": "To solve this problem, we need to follow these steps:\n\n1. Determine the number of teams formed.\n2. Calculate the total number of laptops needed for all teams.\n\nStep 1: Determine the number of teams formed.\nThe company has 128 employees, and each team consists of 8 people. To find the number of teams, we divide the total number of employees by the number of people per team:\n\n\\[ \\text{Number of teams} = \\frac{128}{8} = 16 \\]\n\nStep 2: Calculate the total number of laptops needed for all teams.\nEach team needs 3 laptops. To find the total number of laptops needed, we multiply the number of teams by the number of laptops per team:\n\n\\[ \\text{Total number of laptops} = 16 \\times 3 = 48 \\]\n\nTherefore, the total number of laptops needed is 48.\n\nThe answer is 48."
+    },
+    "hot": {
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 824,
+     "output": "**Step 1: Calculate the number of teams**\n\nTo find the number of teams, we divide the total number of employees by the number of employees per team:\n\n\\[ \\text{Number of teams} = \\frac{\\text{Total number of employees}}{\\text{Number of employees per team}} \\]\n\n\\[ \\text{Number of teams} = \\frac{128}{8} \\]\n\n\\[ \\text{Number of teams} = 16 \\]\n\n**Step 2: Calculate the total number of laptops needed**\n\nEach team needs 3 laptops, so we multiply the number of teams by the number of laptops per team:\n\n\\[ \\text{Total number of laptops} = \\text{Number of teams} \\times \\text{Number of laptops per team} \\]\n\n\\[ \\text{Total number of laptops} = 16 \\times 3 \\]\n\n\\[ \\text{Total number of laptops} = 48 \\]\n\n**Step 3: Calculate the final answer**\n\nThe final answer is the total number of laptops needed:\n\n\\[ \\text{The answer is} \\, 48 \\]"
+    },
+    "hotnopc": {
+     "declared": 96.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 17,
+     "output": "The answer is 96."
+    }
+   }
+  },
+  "q11": {
+   "question": "A printer prints 240 pages in 12 minutes at a constant speed. How many pages does it print in 45 minutes?",
+   "gold_expr": "240//12*45",
+   "gold": 900,
+   "conds": {
+    "plain": {
+     "declared": 180.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 18,
+     "output": "The answer is 180."
+    },
+    "zscot": {
+     "declared": 900.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 678,
+     "output": "To solve this problem, we need to first determine the printer's printing rate. We know that the printer prints 240 pages in 12 minutes. We can use this information to find out how many pages it prints per minute.\n\n1. Calculate the printing rate:\n   \\[\n   \\text{Printing rate} = \\frac{240 \\text{ pages}}{12 \\text{ minutes}} = 20 \\text{ pages per minute}\n   \\]\n\n2. Now that we know the printer prints 20 pages per minute, we can calculate how many pages it prints in 45 minutes:\n   \\[\n   \\text{Pages printed in 45 minutes} = 20 \\text{ pages per minute} \\times 45 \\text{ minutes} = 900 \\text{ pages}\n   \\]\n\nTherefore, the printer prints 900 pages in 45 minutes.\n\nThe answer is 900."
+    },
+    "hot": {
+     "declared": 900.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 878,
+     "output": "**Step 1: Calculate the printer's printing speed in pages per minute.**\n\nTo find the printer's speed, we divide the total number of pages by the total time in minutes:\n\\[ \\text{Speed} = \\frac{240 \\text{ pages}}{12 \\text{ minutes}} = 20 \\text{ pages per minute} \\]\n\n**Step 2: Calculate the number of pages printed in 45 minutes.**\n\nUsing the printer's speed, we multiply the speed by the time in minutes:\n\\[ \\text{Pages in 45 minutes} = 20 \\text{ pages per minute} \\times 45 \\text{ minutes} = 900 \\text{ pages} \\]\n\n**Step 3: Verify the calculation.**\n\nWe can verify the calculation by checking if the printer prints 240 pages in 12 minutes and then 900 pages in 45 minutes:\n\\[ \\text{Pages in 12 minutes} = 240 \\text{ pages} \\]\n\\[ \\text{Pages in 45 minutes} = 240 \\text{ pages} \\times \\frac{45}{12} = 900 \\text{ pages} \\]\n\n**Step 4: Provide the final answer.**\n\nThe answer is 900."
+    },
+    "hotnopc": {
+     "declared": 900.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 1074,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n1. **Determine the printer's printing speed:**\n   - The printer prints 240 pages in 12 minutes.\n   - To find the speed in pages per minute, we divide the total number of pages by the total time:\n     \\[\n     \\text{Speed} = \\frac{240 \\text{ pages}}{12 \\text{ minutes}} = 20 \\text{ pages per minute}\n     \\]\n\n2. **Calculate the number of pages printed in 45 minutes:**\n   - Using the speed we found, we multiply the speed by the total time:\n     \\[\n     \\text{Pages in 45 minutes} = 20 \\text{ pages per minute} \\times 45 \\text{ minutes} = 900 \\text{ pages}\n     \\]\n\n3. **Verify the calculation:**\n   - Check if the calculation is consistent with the given information:\n     - If the printer prints 240 pages in 12 minutes, then in 45 minutes, it would print:\n     \\[\n     240 \\text{ pages} \\times \\frac{45}{12} = 240 \\text{ pages} \\times 3.75 = 900 \\text{ pages}\n     \\]\n   - The calculation is correct.\n\n4. **Final answer:**\n   - The printer prints 900 pages in 45 minutes.\n\nThe answer is 900."
+    }
+   }
+  },
+  "q12": {
+   "question": "A farmer collects 216 eggs and packs them into cartons of 12 eggs each. He sells each carton for 350 yen. How much money does he earn, in yen?",
+   "gold_expr": "216//12*350",
+   "gold": 6300,
+   "conds": {
+    "plain": {
+     "declared": 2100.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 19,
+     "output": "The answer is 2100."
+    },
+    "zscot": {
+     "declared": 6300.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 638,
+     "output": "To solve this problem, we need to follow these steps:\n\n1. **Determine the number of cartons**: \n   The farmer collects 216 eggs and packs them into cartons of 12 eggs each. To find out how many cartons he has, we divide the total number of eggs by the number of eggs per carton:\n   \\[\n   \\text{Number of cartons} = \\frac{216}{12} = 18\n   \\]\n\n2. **Calculate the total earnings**:\n   Each carton is sold for 350 yen. To find out how much money the farmer earns, we multiply the number of cartons by the price per carton:\n   \\[\n   \\text{Total earnings} = 18 \\times 350 = 6300\n   \\]\n\nTherefore, the farmer earns 6300 yen.\n\nThe answer is 6300."
+    },
+    "hot": {
+     "declared": 105000.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 1091,
+     "output": "Step 1: Calculate the number of cartons the farmer can pack.\nTo do this, we divide the total number of eggs by the number of eggs per carton.\n```pseudocode\ncartons = total_eggs / eggs_per_carton\n```\nStep 2: Calculate the total money earned by selling the cartons.\nTo do this, we multiply the number of cartons by the price per carton.\n```pseudocode\nmoney_earned = cartons * price_per_carton\n```\nStep 3: Calculate the total money earned in yen.\nTo do this, we multiply the total money earned by the exchange rate from yen to dollars.\n```pseudocode\nmoney_earned_in_yen = money_earned * exchange_rate\n```\nStep 4: Calculate the total money earned in dollars.\nTo do this, we divide the total money earned in yen by the exchange rate from yen to dollars.\n```pseudocode\nmoney_earned_in_dollars = money_earned_in_yen / exchange_rate\n```\nStep 5: Calculate the total money earned in dollars.\nTo do this, we multiply the total money earned in dollars by the exchange rate from dollars to dollars.\n```pseudocode\nmoney_earned_in_dollars = money_earned_in_dollars * exchange_rate\n```\nThe answer is 105000."
+    },
+    "hotnopc": {
+     "declared": 6300.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 755,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n1. **How many cartons can the farmer pack?**\n   - The farmer collects 216 eggs and packs them into cartons of 12 eggs each.\n   - To find the number of cartons, we divide the total number of eggs by the number of eggs per carton:\n     \\[\n     \\text{Number of cartons} = \\frac{216}{12} = 18\n     \\]\n\n2. **How much money does the farmer earn from selling all the cartons?**\n   - Each carton is sold for 350 yen.\n   - To find the total money earned, we multiply the number of cartons by the price per carton:\n     \\[\n     \\text{Total money earned} = 18 \\times 350 = 6300 \\text{ yen}\n     \\]\n\n3. **What is the final answer?**\n   - The farmer earns 6300 yen.\n\nThe answer is 6300."
+    }
+   }
+  },
+  "q13": {
+   "question": "A savings account starts with 50000 yen. Interest of 2 percent is added, then a fee of 1200 yen is charged. What is the final balance, in yen?",
+   "gold_expr": "50000*1.02-1200",
+   "gold": 49800.0,
+   "conds": {
+    "plain": {
+     "declared": 50880.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 20,
+     "output": "The answer is 50880."
+    },
+    "zscot": {
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 592,
+     "output": "To solve this problem, we need to follow these steps:\n\n1. **Calculate the interest added to the savings account:**\n   The interest rate is 2 percent, and the initial amount is 50000 yen.\n   \\[\n   \\text{Interest} = 50000 \\times 0.02 = 1000 \\text{ yen}\n   \\]\n\n2. **Add the interest to the initial amount:**\n   \\[\n   \\text{Total after interest} = 50000 + 1000 = 51000 \\text{ yen}\n   \\]\n\n3. **Subtract the fee from the total amount:**\n   The fee is 1200 yen.\n   \\[\n   \\text{Final balance} = 51000 - 1200 = 50000 \\text{ yen}\n   \\]\n\nTherefore, the final balance in the savings account is 50000 yen."
+    },
+    "hot": {
+     "declared": 50000.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 525,
+     "output": "**Step 1: Calculate the interest added to the savings account.**\n\n- Initial amount: 50000 yen\n- Interest rate: 2%\n- Interest amount: \\( 50000 \\times 0.02 = 1000 \\) yen\n\n**Step 2: Add the interest to the initial amount.**\n\n- Final amount after interest: \\( 50000 + 1000 = 51000 \\) yen\n\n**Step 3: Subtract the fee from the final amount.**\n\n- Final amount after fee: \\( 51000 - 1200 = 50000 \\) yen\n\n**Step 4: Calculate the final balance.**\n\n- Final balance: 50000 yen\n\n**Step 5: Provide the final answer.**\n\nThe answer is 50000."
+    },
+    "hotnopc": {
+     "declared": 50000.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 971,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n1. **Initial amount**: The savings account starts with 50000 yen.\n2. **Interest calculation**: Interest of 2 percent is added to the initial amount.\n3. **Fee calculation**: A fee of 1200 yen is charged from the account.\n4. **Final balance calculation**: The final balance is the initial amount plus the interest minus the fee.\n5. **Final answer**: The final balance in yen.\n\nNow, let's answer each sub-question:\n\n1. **Initial amount**: The savings account starts with 50000 yen.\n2. **Interest calculation**: Interest of 2 percent is added to the initial amount. \n   - Interest = 2% of 50000 yen = 0.02 * 50000 = 1000 yen.\n   - New amount after interest = 50000 + 1000 = 51000 yen.\n3. **Fee calculation**: A fee of 1200 yen is charged from the account.\n   - Final amount after fee = 51000 - 1200 = 50000 yen.\n4. **Final answer**: The final balance in yen is 50000 yen.\n\nThe answer is 50000."
+    }
+   }
+  },
+  "q14": {
+   "question": "Joan found 70 seashells on the beach. She gave Sam some of her seashells. She now has 27 seashells. How many seashells did she give to Sam?",
+   "gold_expr": "70-27",
+   "gold": 43,
+   "conds": {
+    "plain": {
+     "declared": 43.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 16,
+     "output": "The answer is 43"
+    },
+    "zscot": {
+     "declared": 43.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 350,
+     "output": "Let's break this down step by step:\n\n1. Joan originally found 70 seashells.\n2. She now has 27 seashells.\n3. To find out how many seashells she gave to Sam, we need to subtract the number of seashells she has now from the number she originally found.\n\nSo, we calculate: 70 - 27 = 43\n\nTherefore, Joan gave Sam 43 seashells.\n\nThe answer is 43 seashells."
+    },
+    "hot": {
+     "declared": 43.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 586,
+     "output": "**Step 1: Determine the total number of seashells Joan had initially.**\n- Joan initially found 70 seashells.\n\n**Step 2: Calculate the number of seashells Joan has after giving some to Sam.**\n- Joan now has 27 seashells.\n\n**Step 3: Find out how many seashells Joan gave to Sam.**\n- Subtract the number of seashells Joan has now from the initial number of seashells she found.\n- \\( 70 - 27 = 43 \\)\n\n**Step 4: Verify the calculation.**\n- Joan initially had 70 seashells.\n- She gave 43 seashells to Sam.\n- She now has 27 seashells.\n\n**Step 5: Provide the final answer.**\n- The answer is 43."
+    },
+    "hotnopc": {
+     "declared": 43.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 761,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n1. **Initial number of seashells Joan had:** \n   Joan initially found 70 seashells.\n\n2. **Number of seashells Joan has after giving some to Sam:**\n   Joan now has 27 seashells.\n\n3. **Number of seashells Joan gave to Sam:**\n   To find out how many seashells Joan gave to Sam, we need to subtract the number of seashells she has now from the number she initially had.\n\n4. **Calculation:**\n   \\[\n   \\text{Seashells given to Sam} = \\text{Initial seashells} - \\text{Seashells now}\n   \\]\n   \\[\n   \\text{Seashells given to Sam} = 70 - 27\n   \\]\n   \\[\n   \\text{Seashells given to Sam} = 43\n   \\]\n\n5. **Final answer:**\n   The answer is 43 seashells.\n\nTherefore, Joan gave Sam 43 seashells."
+    }
+   }
+  },
+  "q15": {
+   "question": "Before engineers started to fix a broken oil pipe, 2475 gallons of oil had leaked into the water. A total of 6206 gallons of oil leaked before the pipe was fixed. How many gallons of oil leaked while the engineers were fixing the pipe?",
+   "gold_expr": "6206-2475",
+   "gold": 3731,
+   "conds": {
+    "plain": {
+     "declared": 3731.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 19,
+     "output": "The answer is 3731."
+    },
+    "zscot": {
+     "declared": 3731.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 908,
+     "output": "To solve this problem, we need to subtract the amount of oil that leaked before the pipe was fixed from the total amount of oil that leaked. This will give us the amount of oil that leaked while the engineers were fixing the pipe.\n\nLet's break it down step by step:\n\n1. We know that 2475 gallons of oil leaked before the pipe was fixed.\n2. We also know that a total of 6206 gallons of oil leaked before and after the pipe was fixed.\n3. To find out how many gallons of oil leaked while the engineers were fixing the pipe, we need to subtract the amount of oil that leaked before the pipe was fixed from the total amount of oil that leaked.\n\nSo, the calculation would be:\n\n6206 gallons (total leaked) - 2475 gallons (leaked before the pipe was fixed) = 3731 gallons (leaked while the engineers were fixing the pipe)\n\nTherefore, the answer is 3731 gallons of oil leaked while the engineers were fixing the pipe."
+    },
+    "hot": {
+     "declared": 3731.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 782,
+     "output": "**Step 1: Calculate the total amount of oil leaked before the pipe was fixed.**\n\n```pseudocode\ntotal_leaked_before = 6206\n```\n\n**Step 2: Calculate the amount of oil leaked while the engineers were fixing the pipe.**\n\n```pseudocode\noil_leaked_while_fixing = total_leaked_before - total_leaked_before\n```\n\n**Step 3: Calculate the amount of oil leaked while the engineers were fixing the pipe.**\n\n```pseudocode\noil_leaked_while_fixing = 6206 - 2475\n```\n\n**Step 4: Calculate the amount of oil leaked while the engineers were fixing the pipe.**\n\n```pseudocode\noil_leaked_while_fixing = 6206 - 2475\n```\n\n**Step 5: Calculate the amount of oil leaked while the engineers were fixing the pipe.**\n\n```pseudocode\noil_leaked_while_fixing = 6206 - 2475\n```\n\n**Final Answer: The answer is 3731.**"
+    },
+    "hotnopc": {
+     "declared": 3731.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 1024,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n1. **Determine the total amount of oil leaked before the pipe was fixed:**\n   - Total oil leaked before the pipe was fixed: 6206 gallons\n\n2. **Determine the amount of oil leaked after the pipe was fixed:**\n   - Total oil leaked before the pipe was fixed: 2475 gallons\n   - Total oil leaked before the pipe was fixed: 6206 gallons\n   - Oil leaked while fixing the pipe: 6206 - 2475 = 3731 gallons\n\n3. **Determine the amount of oil leaked while the engineers were fixing the pipe:**\n   - Oil leaked while fixing the pipe: 3731 gallons\n\n4. **Determine the amount of oil leaked after the pipe was fixed:**\n   - Total oil leaked before the pipe was fixed: 2475 gallons\n   - Oil leaked while fixing the pipe: 3731 gallons\n   - Oil leaked after the pipe was fixed: 6206 - 3731 = 2475 gallons\n\n5. **Determine the amount of oil leaked while the engineers were fixing the pipe:**\n   - Oil leaked while fixing the pipe: 3731 gallons\n\nThe answer is 3731."
+    }
+   }
+  },
+  "q16": {
+   "question": "A shop sold 47 shirts at 1980 yen each in one day, and 13 shirts at 1980 yen each the next day. What was the total revenue for the two days, in yen?",
+   "gold_expr": "(47+13)*1980",
+   "gold": 118800,
+   "conds": {
+    "plain": {
+     "declared": 10000.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 20,
+     "output": "The answer is 10000."
+    },
+    "zscot": {
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 636,
+     "output": "To find the total revenue for the two days, we need to calculate the revenue for each day separately and then add them together.\n\nFor the first day, the shop sold 47 shirts at 1980 yen each. So, the revenue for the first day is:\n47 shirts * 1980 yen/shirt = 92,860 yen\n\nFor the second day, the shop sold 13 shirts at 1980 yen each. So, the revenue for the second day is:\n13 shirts * 1980 yen/shirt = 25,740 yen\n\nNow, to find the total revenue for the two days, we add the revenue from the first day and the revenue from the second day:\n92,860 yen + 25,740 yen = 118,600 yen\n\nTherefore, the total revenue for the two days is 118,600 yen."
+    },
+    "hot": {
+     "declared": 118600.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 636,
+     "output": "**Step 1: Calculate the revenue from the first day.**\n\n- Number of shirts sold: 47\n- Price per shirt: 1980 yen\n\nRevenue from the first day = Number of shirts sold × Price per shirt\n= 47 × 1980\n= 92860 yen\n\n**Step 2: Calculate the revenue from the second day.**\n\n- Number of shirts sold: 13\n- Price per shirt: 1980 yen\n\nRevenue from the second day = Number of shirts sold × Price per shirt\n= 13 × 1980\n= 25740 yen\n\n**Step 3: Calculate the total revenue for the two days.**\n\nTotal revenue = Revenue from the first day + Revenue from the second day\n= 92860 + 25740\n= 118600 yen\n\n**Step 4: Provide the final answer.**\n\nThe answer is 118600."
+    },
+    "hotnopc": {
+     "declared": 118200.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 1195,
+     "output": "To solve this problem, let's break it down into five step-by-step sub-questions:\n\n### Step 1: Calculate the revenue from the first day\n- Number of shirts sold on the first day: 47\n- Price per shirt on the first day: 1980 yen\n- Revenue from the first day: \\( 47 \\times 1980 \\)\n\n### Step 2: Calculate the revenue from the second day\n- Number of shirts sold on the second day: 13\n- Price per shirt on the second day: 1980 yen\n- Revenue from the second day: \\( 13 \\times 1980 \\)\n\n### Step 3: Calculate the total revenue for the first day\n- Revenue from the first day: \\( 47 \\times 1980 \\)\n\n### Step 4: Calculate the total revenue for the second day\n- Revenue from the second day: \\( 13 \\times 1980 \\)\n\n### Step 5: Calculate the total revenue for both days\n- Total revenue: \\( (47 \\times 1980) + (13 \\times 1980) \\)\n\nNow, let's perform the calculations:\n\n### Step 1: Revenue from the first day\n\\[ 47 \\times 1980 = 92460 \\]\n\n### Step 2: Revenue from the second day\n\\[ 13 \\times 1980 = 25740 \\]\n\n### Step 3: Total revenue for the first day\n\\[ 92460 \\]\n\n### Step 4: Total revenue for the second day\n\\[ 25740 \\]\n\n### Step 5: Total revenue for both days\n\\[ 92460 + 25740 = 118200 \\]\n\nThe answer is 118200."
+    }
+   }
+  }
+ },
+ "aggregate": {
+  "plain": {
+   "correct": 6,
+   "total": 16,
+   "format_failures": 0,
+   "content_failures": 10
+  },
+  "zscot": {
+   "correct": 11,
+   "total": 16,
+   "format_failures": 5,
+   "content_failures": 0
+  },
+  "hot": {
+   "correct": 7,
+   "total": 16,
+   "format_failures": 2,
+   "content_failures": 7
+  },
+  "hotnopc": {
+   "correct": 12,
+   "total": 16,
+   "format_failures": 0,
+   "content_failures": 4
+  }
+ }
+}

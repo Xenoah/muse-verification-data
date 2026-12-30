@@ -1,0 +1,15 @@
+To solve this problem, we need to calculate the distance traveled at each speed and then add them together.
+
+First, let's calculate the distance traveled at 86 kilometers per hour for 4 hours:
+Distance = Speed × Time
+Distance = 86 km/h × 4 h = 344 km
+
+Next, let's calculate the distance traveled at 72 kilometers per hour for 3 hours:
+Distance = Speed × Time
+Distance = 72 km/h × 3 h = 216 km
+
+Now, let's add the two distances together to find the total distance traveled:
+Total Distance = Distance at 86 km/h + Distance at 72 km/h
+Total Distance = 344 km + 216 km = 560 km
+
+Therefore, the answer is 560 kilometers.

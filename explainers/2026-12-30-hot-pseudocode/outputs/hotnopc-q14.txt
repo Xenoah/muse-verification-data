@@ -1,0 +1,26 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+1. **Initial number of seashells Joan had:** 
+   Joan initially found 70 seashells.
+
+2. **Number of seashells Joan has after giving some to Sam:**
+   Joan now has 27 seashells.
+
+3. **Number of seashells Joan gave to Sam:**
+   To find out how many seashells Joan gave to Sam, we need to subtract the number of seashells she has now from the number she initially had.
+
+4. **Calculation:**
+   \[
+   \text{Seashells given to Sam} = \text{Initial seashells} - \text{Seashells now}
+   \]
+   \[
+   \text{Seashells given to Sam} = 70 - 27
+   \]
+   \[
+   \text{Seashells given to Sam} = 43
+   \]
+
+5. **Final answer:**
+   The answer is 43 seashells.
+
+Therefore, Joan gave Sam 43 seashells.

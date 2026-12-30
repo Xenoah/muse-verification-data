@@ -1,0 +1,27 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+1. **Determine the printer's printing speed:**
+   - The printer prints 240 pages in 12 minutes.
+   - To find the speed in pages per minute, we divide the total number of pages by the total time:
+     \[
+     \text{Speed} = \frac{240 \text{ pages}}{12 \text{ minutes}} = 20 \text{ pages per minute}
+     \]
+
+2. **Calculate the number of pages printed in 45 minutes:**
+   - Using the speed we found, we multiply the speed by the total time:
+     \[
+     \text{Pages in 45 minutes} = 20 \text{ pages per minute} \times 45 \text{ minutes} = 900 \text{ pages}
+     \]
+
+3. **Verify the calculation:**
+   - Check if the calculation is consistent with the given information:
+     - If the printer prints 240 pages in 12 minutes, then in 45 minutes, it would print:
+     \[
+     240 \text{ pages} \times \frac{45}{12} = 240 \text{ pages} \times 3.75 = 900 \text{ pages}
+     \]
+   - The calculation is correct.
+
+4. **Final answer:**
+   - The printer prints 900 pages in 45 minutes.
+
+The answer is 900.
