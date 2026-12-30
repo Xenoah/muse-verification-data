@@ -1,0 +1,24 @@
+**Step 1: Calculate the total cost of the notebooks.**
+
+- Maria bought 3 notebooks at 450 yen each.
+- Total cost of notebooks = 3 notebooks * 450 yen/notebook = 1350 yen.
+
+**Step 2: Calculate the total cost of the pens.**
+
+- Maria bought 2 pens at 180 yen each.
+- Total cost of pens = 2 pens * 180 yen/pen = 360 yen.
+
+**Step 3: Calculate the total amount spent.**
+
+- Total amount spent = Total cost of notebooks + Total cost of pens
+- Total amount spent = 1350 yen + 360 yen = 1710 yen.
+
+**Step 4: Calculate the change Maria receives.**
+
+- Maria paid with a 2000 yen bill.
+- Change = 2000 yen - Total amount spent
+- Change = 2000 yen - 1710 yen = 290 yen.
+
+**Step 5: Provide the final answer.**
+
+The answer is 290.

@@ -1,0 +1,14 @@
+To compute the sum of all integers from 1 to 60, we can use the formula for the sum of an arithmetic series. The formula is:
+
+\[ S = \frac{n(n + 1)}{2} \]
+
+where \( S \) is the sum of the series, and \( n \) is the number of terms in the series.
+
+In this case, \( n = 60 \). Plugging this value into the formula, we get:
+
+\[ S = \frac{60(60 + 1)}{2} \]
+\[ S = \frac{60 \times 61}{2} \]
+\[ S = 30 \times 61 \]
+\[ S = 1830 \]
+
+Therefore, the answer is 1830.

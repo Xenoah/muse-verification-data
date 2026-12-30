@@ -1,0 +1,17 @@
+To solve this problem, we need to calculate the total cost of the notebooks and pens Maria bought, and then subtract that from the amount she paid with.
+
+First, let's calculate the cost of the notebooks:
+- Maria bought 3 notebooks at 450 yen each.
+- The total cost for the notebooks is \(3 \times 450 = 1350\) yen.
+
+Next, let's calculate the cost of the pens:
+- Maria bought 2 pens at 180 yen each.
+- The total cost for the pens is \(2 \times 180 = 360\) yen.
+
+Now, let's find the total cost of all the items:
+- The total cost is \(1350 + 360 = 1710\) yen.
+
+Maria paid with a 2000 yen bill. To find the change she receives, we subtract the total cost from the amount she paid:
+- The change is \(2000 - 1710 = 290\) yen.
+
+Therefore, the answer is 290 yen.

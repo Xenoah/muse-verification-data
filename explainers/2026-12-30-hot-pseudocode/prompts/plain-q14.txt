@@ -1,0 +1,5 @@
+<|im_start|>user
+Answer the following problem with a single number. Output only one line in the form: The answer is <number>
+
+Problem: Joan found 70 seashells on the beach. She gave Sam some of her seashells. She now has 27 seashells. How many seashells did she give to Sam?<|im_end|>
+<|im_start|>assistant

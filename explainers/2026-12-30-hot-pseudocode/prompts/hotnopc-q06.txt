@@ -1,0 +1,9 @@
+<|im_start|>user
+Solve the following problem using these hints, in order:
+Hints:
+1. Break the question into five step-by-step sub-questions.
+2. Answer the sub-questions in plain words (do not use pseudocode or code) and calculate the answer.
+3. Give the final answer as a numeral, in the form: The answer is <number>
+
+Problem: Eliza's rate per hour for the first 40 hours she works each week is 10 dollars. She also receives overtime pay of 1.2 times her regular hourly rate. If Eliza worked for 45 hours this week, how much are her earnings for this week, in dollars?<|im_end|>
+<|im_start|>assistant

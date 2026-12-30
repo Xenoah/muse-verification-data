@@ -1,0 +1,5 @@
+<|im_start|>user
+Answer the following problem with a single number. Output only one line in the form: The answer is <number>
+
+Problem: Maria bought 3 notebooks at 450 yen each and 2 pens at 180 yen each. She paid with a 2000 yen bill. How much change does she receive, in yen?<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,22 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+1. **Determine the total number of boxes in the warehouse:**
+   - There are 24 boxes on each shelf.
+   - There are 17 shelves.
+   - Therefore, the total number of boxes is \( 24 \times 17 \).
+
+2. **Calculate the number of boxes remaining after shipping out:**
+   - Initially, there are \( 24 \times 17 \) boxes.
+   - 58 boxes are shipped out.
+   - The number of boxes remaining is \( 24 \times 17 - 58 \).
+
+3. **Perform the multiplication for the total number of boxes:**
+   - \( 24 \times 17 = 408 \).
+
+4. **Subtract the number of boxes shipped out:**
+   - \( 408 - 58 = 350 \).
+
+5. **State the final answer:**
+   - The number of boxes remaining is 350.
+
+The answer is 350.

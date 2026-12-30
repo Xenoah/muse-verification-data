@@ -1,0 +1,9 @@
+<|im_start|>user
+Solve the following problem using these hints, in order:
+Hints:
+1. Break the question into five step-by-step sub-questions.
+2. Answer the sub-questions in plain words (do not use pseudocode or code) and calculate the answer.
+3. Give the final answer as a numeral, in the form: The answer is <number>
+
+Problem: A train travels 86 kilometers per hour for 4 hours, then 72 kilometers per hour for 3 hours. How many kilometers does it travel in total?<|im_end|>
+<|im_start|>assistant

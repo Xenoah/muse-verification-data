@@ -1,0 +1,39 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+### Step 1: Calculate the revenue from the first day
+- Number of shirts sold on the first day: 47
+- Price per shirt on the first day: 1980 yen
+- Revenue from the first day: \( 47 \times 1980 \)
+
+### Step 2: Calculate the revenue from the second day
+- Number of shirts sold on the second day: 13
+- Price per shirt on the second day: 1980 yen
+- Revenue from the second day: \( 13 \times 1980 \)
+
+### Step 3: Calculate the total revenue for the first day
+- Revenue from the first day: \( 47 \times 1980 \)
+
+### Step 4: Calculate the total revenue for the second day
+- Revenue from the second day: \( 13 \times 1980 \)
+
+### Step 5: Calculate the total revenue for both days
+- Total revenue: \( (47 \times 1980) + (13 \times 1980) \)
+
+Now, let's perform the calculations:
+
+### Step 1: Revenue from the first day
+\[ 47 \times 1980 = 92460 \]
+
+### Step 2: Revenue from the second day
+\[ 13 \times 1980 = 25740 \]
+
+### Step 3: Total revenue for the first day
+\[ 92460 \]
+
+### Step 4: Total revenue for the second day
+\[ 25740 \]
+
+### Step 5: Total revenue for both days
+\[ 92460 + 25740 = 118200 \]
+
+The answer is 118200.

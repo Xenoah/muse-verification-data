@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: A company has 128 employees. Teams of 8 people are formed, and each team needs 3 laptops. How many laptops are needed in total?<|im_end|>
+<|im_start|>assistant

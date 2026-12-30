@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: Tom has 5 bags with 14 marbles each. He gives 9 marbles to his sister and then buys 2 more bags with 14 marbles each. How many marbles does he have now?<|im_end|>
+<|im_start|>assistant

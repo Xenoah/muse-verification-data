@@ -1,0 +1,21 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+1. **Tom starts with:**
+   - Tom has 5 bags with 14 marbles each.
+   - Therefore, the total number of marbles Tom starts with is \(5 \times 14 = 70\).
+
+2. **Tom gives away:**
+   - Tom gives 9 marbles to his sister.
+   - Therefore, the number of marbles Tom has after giving away 9 marbles is \(70 - 9 = 61\).
+
+3. **Tom buys more bags:**
+   - Tom buys 2 more bags with 14 marbles each.
+   - Therefore, the total number of marbles Tom buys is \(2 \times 14 = 28\).
+
+4. **Total marbles after buying more bags:**
+   - The total number of marbles Tom has now is \(61 + 28 = 89\).
+
+5. **Final answer:**
+   - The answer is 89.
+
+Therefore, the final answer is The answer is 89.

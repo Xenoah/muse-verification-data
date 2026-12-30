@@ -1,0 +1,22 @@
+To solve this problem, let's break it down step by step:
+
+1. **Initial Volume**: The tank initially holds 960 liters of water.
+
+2. **Draining Water**: 35% of the water is drained. To find out how much water is drained, we calculate 35% of 960 liters:
+   \[
+   \text{Water drained} = 0.35 \times 960 = 336 \text{ liters}
+   \]
+
+3. **Volume After Draining**: After draining, the volume of water left in the tank is:
+   \[
+   \text{Volume after draining} = 960 - 336 = 624 \text{ liters}
+   \]
+
+4. **Adding Water**: 120 liters are added to the tank. So, the new volume of water in the tank is:
+   \[
+   \text{Volume after adding water} = 624 + 120 = 744 \text{ liters}
+   \]
+
+Therefore, the final volume of water in the tank is 744 liters.
+
+The answer is 744 liters.

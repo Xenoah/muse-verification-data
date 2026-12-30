@@ -1,0 +1,19 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+1. **Initial amount**: The savings account starts with 50000 yen.
+2. **Interest calculation**: Interest of 2 percent is added to the initial amount.
+3. **Fee calculation**: A fee of 1200 yen is charged from the account.
+4. **Final balance calculation**: The final balance is the initial amount plus the interest minus the fee.
+5. **Final answer**: The final balance in yen.
+
+Now, let's answer each sub-question:
+
+1. **Initial amount**: The savings account starts with 50000 yen.
+2. **Interest calculation**: Interest of 2 percent is added to the initial amount. 
+   - Interest = 2% of 50000 yen = 0.02 * 50000 = 1000 yen.
+   - New amount after interest = 50000 + 1000 = 51000 yen.
+3. **Fee calculation**: A fee of 1200 yen is charged from the account.
+   - Final amount after fee = 51000 - 1200 = 50000 yen.
+4. **Final answer**: The final balance in yen is 50000 yen.
+
+The answer is 50000.

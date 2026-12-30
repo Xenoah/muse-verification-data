@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: A savings account starts with 50000 yen. Interest of 2 percent is added, then a fee of 1200 yen is charged. What is the final balance, in yen?<|im_end|>
+<|im_start|>assistant

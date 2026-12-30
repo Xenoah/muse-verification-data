@@ -1,0 +1,19 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+### Step 1: Calculate the price after the first discount.
+The original price of the jacket is 8000 yen. The first discount is 25 percent. To find the price after the first discount, we calculate:
+\[ \text{Price after first discount} = 8000 \times (1 - 0.25) = 8000 \times 0.75 = 6000 \text{ yen} \]
+
+### Step 2: Subtract the additional discount.
+The price after the first discount is 6000 yen. A further 500 yen is taken off this price. To find the final price, we calculate:
+\[ \text{Final price} = 6000 - 500 = 5500 \text{ yen} \]
+
+### Step 3: Verify the calculation.
+Let's verify the calculation by checking if the final price is correct:
+- After the first discount, the price is 6000 yen.
+- After the additional discount, the price is 5500 yen.
+
+The final price is indeed 5500 yen.
+
+### Step 4: Provide the final answer.
+The answer is 5500.

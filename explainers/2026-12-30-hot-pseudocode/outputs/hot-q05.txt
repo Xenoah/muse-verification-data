@@ -1,0 +1,26 @@
+**Step 1: Define the range of integers to sum.**
+- The integers range from 1 to 60.
+
+**Step 2: Calculate the sum of the integers using a loop.**
+```pseudocode
+sum = 0
+for i = 1 to 60
+    sum = sum + i
+```
+
+**Step 3: Calculate the sum of the integers using the formula for the sum of an arithmetic series.**
+```pseudocode
+sum = (60 * (60 + 1)) / 2
+```
+
+**Step 4: Calculate the sum of the integers using the formula for the sum of the first n natural numbers.**
+```pseudocode
+sum = (60 * (60 + 1)) / 2
+```
+
+**Step 5: Calculate the sum of the integers using the formula for the sum of the first n natural numbers.**
+```pseudocode
+sum = (60 * (60 + 1)) / 2
+```
+
+**Final Answer: The answer is 1930**

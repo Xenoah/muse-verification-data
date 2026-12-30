@@ -1,0 +1,5 @@
+<|im_start|>user
+Answer the following problem with a single number. Output only one line in the form: The answer is <number>
+
+Problem: Compute the sum of all integers from 1 to 60.<|im_end|>
+<|im_start|>assistant
