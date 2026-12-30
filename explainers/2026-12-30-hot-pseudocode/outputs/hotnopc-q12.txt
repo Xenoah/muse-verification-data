@@ -1,0 +1,20 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+1. **How many cartons can the farmer pack?**
+   - The farmer collects 216 eggs and packs them into cartons of 12 eggs each.
+   - To find the number of cartons, we divide the total number of eggs by the number of eggs per carton:
+     \[
+     \text{Number of cartons} = \frac{216}{12} = 18
+     \]
+
+2. **How much money does the farmer earn from selling all the cartons?**
+   - Each carton is sold for 350 yen.
+   - To find the total money earned, we multiply the number of cartons by the price per carton:
+     \[
+     \text{Total money earned} = 18 \times 350 = 6300 \text{ yen}
+     \]
+
+3. **What is the final answer?**
+   - The farmer earns 6300 yen.
+
+The answer is 6300.

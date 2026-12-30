@@ -1,0 +1,25 @@
+**Step 1: Calculate the number of teams**
+
+To find the number of teams, we divide the total number of employees by the number of employees per team:
+
+\[ \text{Number of teams} = \frac{\text{Total number of employees}}{\text{Number of employees per team}} \]
+
+\[ \text{Number of teams} = \frac{128}{8} \]
+
+\[ \text{Number of teams} = 16 \]
+
+**Step 2: Calculate the total number of laptops needed**
+
+Each team needs 3 laptops, so we multiply the number of teams by the number of laptops per team:
+
+\[ \text{Total number of laptops} = \text{Number of teams} \times \text{Number of laptops per team} \]
+
+\[ \text{Total number of laptops} = 16 \times 3 \]
+
+\[ \text{Total number of laptops} = 48 \]
+
+**Step 3: Calculate the final answer**
+
+The final answer is the total number of laptops needed:
+
+\[ \text{The answer is} \, 48 \]

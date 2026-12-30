@@ -1,0 +1,20 @@
+To solve this problem, we need to follow these steps:
+
+1. **Calculate the interest added to the savings account:**
+   The interest rate is 2 percent, and the initial amount is 50000 yen.
+   \[
+   \text{Interest} = 50000 \times 0.02 = 1000 \text{ yen}
+   \]
+
+2. **Add the interest to the initial amount:**
+   \[
+   \text{Total after interest} = 50000 + 1000 = 51000 \text{ yen}
+   \]
+
+3. **Subtract the fee from the total amount:**
+   The fee is 1200 yen.
+   \[
+   \text{Final balance} = 51000 - 1200 = 50000 \text{ yen}
+   \]
+
+Therefore, the final balance in the savings account is 50000 yen.

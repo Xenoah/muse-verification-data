@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: Before engineers started to fix a broken oil pipe, 2475 gallons of oil had leaked into the water. A total of 6206 gallons of oil leaked before the pipe was fixed. How many gallons of oil leaked while the engineers were fixing the pipe?<|im_end|>
+<|im_start|>assistant

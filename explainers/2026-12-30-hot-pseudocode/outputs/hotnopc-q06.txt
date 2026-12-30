@@ -1,0 +1,25 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+**Sub-question 1:** How much does Eliza earn for the first 40 hours she works each week?
+- Eliza's regular hourly rate is $10.
+- For the first 40 hours, she earns $10 per hour.
+- Therefore, her earnings for the first 40 hours are \(40 \times 10 = 400\) dollars.
+
+**Sub-question 2:** How much does Eliza earn for the overtime hours she works?
+- Eliza works 45 hours in total.
+- The overtime hours are \(45 - 40 = 5\) hours.
+- Her overtime hourly rate is \(1.2 \times 10 = 12\) dollars per hour.
+- Therefore, her earnings for the overtime hours are \(5 \times 12 = 60\) dollars.
+
+**Sub-question 3:** What is Eliza's total earnings for the week?
+- Her earnings for the first 40 hours are $400.
+- Her earnings for the overtime hours are $60.
+- Therefore, her total earnings for the week are \(400 + 60 = 460\) dollars.
+
+**Sub-question 4:** How much is Eliza's earnings for this week, in dollars?
+- Eliza's total earnings for the week are $460.
+
+**Sub-question 5:** What is the final answer?
+- The answer is 460.
+
+Therefore, the answer is The answer is 460.

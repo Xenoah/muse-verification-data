@@ -1,0 +1,21 @@
+Step 1: Calculate the price after the first discount.
+Sub-question 1.1: The jacket is discounted by 25 percent. What is the price after the first discount?
+Sub-question 1.2: The price after the first discount is 8000 yen - (8000 yen * 0.25). Calculate the price after the first discount.
+
+Step 2: Calculate the price after the second discount.
+Sub-question 2.1: The price after the first discount is 8000 yen - (8000 yen * 0.25). What is the price after the second discount?
+Sub-question 2.2: The price after the second discount is the result from sub-question 2.1 - 500 yen. Calculate the final price after the second discount.
+
+Step 3: Calculate the final price.
+Sub-question 3.1: The price after the first discount is 8000 yen - (8000 yen * 0.25). What is the price after the second discount?
+Sub-question 3.2: The price after the second discount is the result from sub-question 3.1 - 500 yen. Calculate the final price.
+
+Step 4: Calculate the final price.
+Sub-question 4.1: The price after the first discount is 8000 yen - (8000 yen * 0.25). What is the price after the second discount?
+Sub-question 4.2: The price after the second discount is the result from sub-question 4.1 - 500 yen. Calculate the final price.
+
+Step 5: Calculate the final price.
+Sub-question 5.1: The price after the first discount is 8000 yen - (8000 yen * 0.25). What is the price after the second discount?
+Sub-question 5.2: The price after the second discount is the result from sub-question 5.1 - 500 yen. Calculate the final price.
+
+The answer is 5000.

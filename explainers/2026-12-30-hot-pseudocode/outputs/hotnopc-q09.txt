@@ -1,0 +1,23 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+**Sub-question 1:** How many kilometers does Ken run in one day?
+- Ken runs 3.5 kilometers every morning and 2.5 kilometers every evening.
+- Total kilometers run in one day = 3.5 km + 2.5 km = 6 km
+
+**Sub-question 2:** How many kilometers does Ken run in 14 days?
+- Ken runs 6 kilometers every day.
+- Total kilometers run in 14 days = 6 km/day × 14 days = 84 km
+
+**Sub-question 3:** How many kilometers does Ken run in 14 days?
+- Ken runs 6 kilometers every day.
+- Total kilometers run in 14 days = 6 km/day × 14 days = 84 km
+
+**Sub-question 4:** How many kilometers does Ken run in 14 days?
+- Ken runs 6 kilometers every day.
+- Total kilometers run in 14 days = 6 km/day × 14 days = 84 km
+
+**Sub-question 5:** How many kilometers does Ken run in 14 days?
+- Ken runs 6 kilometers every day.
+- Total kilometers run in 14 days = 6 km/day × 14 days = 84 km
+
+**Final Answer:** The answer is 84.

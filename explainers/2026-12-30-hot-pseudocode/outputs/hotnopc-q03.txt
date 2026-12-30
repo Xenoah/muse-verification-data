@@ -1,0 +1,21 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+**Sub-question 1:** How far does the train travel at 86 kilometers per hour for 4 hours?
+- Distance = Speed × Time
+- Distance = 86 km/h × 4 h = 344 km
+
+**Sub-question 2:** How far does the train travel at 72 kilometers per hour for 3 hours?
+- Distance = Speed × Time
+- Distance = 72 km/h × 3 h = 216 km
+
+**Sub-question 3:** What is the total distance traveled by the train?
+- Total distance = Distance at 86 km/h + Distance at 72 km/h
+- Total distance = 344 km + 216 km = 560 km
+
+**Sub-question 4:** How many kilometers does the train travel in total?
+- Total distance = 560 km
+
+**Sub-question 5:** What is the final answer?
+- The answer is 560
+
+Therefore, the train travels a total of 560 kilometers.

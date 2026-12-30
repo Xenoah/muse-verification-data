@@ -1,0 +1,34 @@
+To solve this problem, let's break it down step by step:
+
+1. **Initial number of bags and marbles:**
+   - Tom has 5 bags.
+   - Each bag contains 14 marbles.
+   - Therefore, the total number of marbles Tom initially has is:
+     \[
+     5 \text{ bags} \times 14 \text{ marbles per bag} = 70 \text{ marbles}
+     \]
+
+2. **Marbles given to his sister:**
+   - Tom gives 9 marbles to his sister.
+   - After giving away these marbles, the number of marbles Tom has left is:
+     \[
+     70 \text{ marbles} - 9 \text{ marbles} = 61 \text{ marbles}
+     \]
+
+3. **Number of new bags bought:**
+   - Tom buys 2 more bags.
+   - Each of these new bags contains 14 marbles.
+   - Therefore, the total number of marbles in the new bags is:
+     \[
+     2 \text{ bags} \times 14 \text{ marbles per bag} = 28 \text{ marbles}
+     \]
+
+4. **Total number of marbles after buying new bags:**
+   - Adding the marbles from the new bags to the marbles Tom has left after giving some away:
+     \[
+     61 \text{ marbles} + 28 \text{ marbles} = 89 \text{ marbles}
+     \]
+
+So, the total number of marbles Tom has now is 89.
+
+The answer is: \boxed{89}

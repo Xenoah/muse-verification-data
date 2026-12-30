@@ -1,0 +1,20 @@
+To solve this problem, let's break it down step by step:
+
+1. **Determine the total number of boxes initially stored:**
+   - Each shelf has 24 boxes.
+   - There are 17 shelves.
+   - Therefore, the total number of boxes initially stored is \( 24 \times 17 \).
+
+2. **Calculate the total number of boxes initially stored:**
+   - \( 24 \times 17 = 408 \) boxes.
+
+3. **Subtract the number of boxes shipped out:**
+   - 58 boxes are shipped out in the morning.
+   - Therefore, the number of boxes remaining is \( 408 - 58 \).
+
+4. **Calculate the number of boxes remaining:**
+   - \( 408 - 58 = 350 \) boxes.
+
+So, the number of boxes remaining is 350.
+
+The answer is 350.

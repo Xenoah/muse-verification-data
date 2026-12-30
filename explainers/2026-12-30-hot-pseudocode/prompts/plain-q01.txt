@@ -1,0 +1,5 @@
+<|im_start|>user
+Answer the following problem with a single number. Output only one line in the form: The answer is <number>
+
+Problem: A warehouse stores 24 boxes on each shelf and has 17 shelves. 58 boxes are shipped out in the morning. How many boxes remain?<|im_end|>
+<|im_start|>assistant

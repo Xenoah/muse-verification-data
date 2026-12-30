@@ -159,6 +159,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-27 | Chen et al. 2022, Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks (arXiv:2211.12588) | https://note.com/xenoah_memo/n/n06d176cc9192 |
 | 2026-12-28 | Lu et al. 2021, Fantastically Ordered Prompts and Where to Find Them: Overcoming Few-Shot Prompt Order Sensitivity (arXiv:2104.08786) | https://note.com/xenoah_memo/n/ncc9f01c30288 |
 | 2026-12-29 | Chen et al. 2023, Teaching Large Language Models to Self-Debug (arXiv:2304.05128) | https://note.com/xenoah_memo/n/n9e297ff398ed |
+| 2026-12-30 | Lei & Deng 2023, Hint of Thought prompting (arXiv:2305.11461) | https://note.com/xenoah_memo/n/n946c16b04483 |
 
 ## ローカルLLM耐久試験の検証データ
 

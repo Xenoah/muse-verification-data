@@ -1,0 +1,5 @@
+<|im_start|>user
+Answer the following problem with a single number. Output only one line in the form: The answer is <number>
+
+Problem: A jacket originally costs 8000 yen. It is discounted by 25 percent, and then a further 500 yen is taken off the discounted price. What is the final price, in yen?<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,12 @@
+To find the total revenue for the two days, we need to calculate the revenue for each day separately and then add them together.
+
+For the first day, the shop sold 47 shirts at 1980 yen each. So, the revenue for the first day is:
+47 shirts * 1980 yen/shirt = 92,860 yen
+
+For the second day, the shop sold 13 shirts at 1980 yen each. So, the revenue for the second day is:
+13 shirts * 1980 yen/shirt = 25,740 yen
+
+Now, to find the total revenue for the two days, we add the revenue from the first day and the revenue from the second day:
+92,860 yen + 25,740 yen = 118,600 yen
+
+Therefore, the total revenue for the two days is 118,600 yen.

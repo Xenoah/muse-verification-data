@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: A train travels 86 kilometers per hour for 4 hours, then 72 kilometers per hour for 3 hours. How many kilometers does it travel in total?<|im_end|>
+<|im_start|>assistant

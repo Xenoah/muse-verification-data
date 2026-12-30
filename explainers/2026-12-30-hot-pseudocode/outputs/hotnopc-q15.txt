@@ -1,0 +1,22 @@
+To solve this problem, let's break it down into five step-by-step sub-questions:
+
+1. **Determine the total amount of oil leaked before the pipe was fixed:**
+   - Total oil leaked before the pipe was fixed: 6206 gallons
+
+2. **Determine the amount of oil leaked after the pipe was fixed:**
+   - Total oil leaked before the pipe was fixed: 2475 gallons
+   - Total oil leaked before the pipe was fixed: 6206 gallons
+   - Oil leaked while fixing the pipe: 6206 - 2475 = 3731 gallons
+
+3. **Determine the amount of oil leaked while the engineers were fixing the pipe:**
+   - Oil leaked while fixing the pipe: 3731 gallons
+
+4. **Determine the amount of oil leaked after the pipe was fixed:**
+   - Total oil leaked before the pipe was fixed: 2475 gallons
+   - Oil leaked while fixing the pipe: 3731 gallons
+   - Oil leaked after the pipe was fixed: 6206 - 3731 = 2475 gallons
+
+5. **Determine the amount of oil leaked while the engineers were fixing the pipe:**
+   - Oil leaked while fixing the pipe: 3731 gallons
+
+The answer is 3731.

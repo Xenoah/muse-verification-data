@@ -1,0 +1,18 @@
+To solve this problem, we need to follow these steps:
+
+1. Determine the number of teams formed.
+2. Calculate the total number of laptops needed for all teams.
+
+Step 1: Determine the number of teams formed.
+The company has 128 employees, and each team consists of 8 people. To find the number of teams, we divide the total number of employees by the number of people per team:
+
+\[ \text{Number of teams} = \frac{128}{8} = 16 \]
+
+Step 2: Calculate the total number of laptops needed for all teams.
+Each team needs 3 laptops. To find the total number of laptops needed, we multiply the number of teams by the number of laptops per team:
+
+\[ \text{Total number of laptops} = 16 \times 3 = 48 \]
+
+Therefore, the total number of laptops needed is 48.
+
+The answer is 48.

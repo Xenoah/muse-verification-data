@@ -1,0 +1,22 @@
+Step 1: Tom starts with 5 bags of marbles.
+Step 2: Each bag contains 14 marbles.
+Step 3: Calculate the total number of marbles Tom initially has:
+```pseudocode
+initial_marbles = 5 * 14
+```
+Step 4: Tom gives 9 marbles to his sister.
+Step 5: Calculate the number of marbles Tom has after giving some away:
+```pseudocode
+remaining_marbles = initial_marbles - 9
+```
+Step 6: Tom buys 2 more bags of marbles.
+Step 7: Each of these new bags contains 14 marbles.
+Step 8: Calculate the total number of marbles Tom has after buying more bags:
+```pseudocode
+new_marbles = 2 * 14
+```
+Step 9: Calculate the final number of marbles Tom has:
+```pseudocode
+final_marbles = remaining_marbles + new_marbles
+```
+Step 10: The final answer is the number of marbles Tom has now.

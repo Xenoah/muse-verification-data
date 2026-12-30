@@ -1,0 +1,22 @@
+**Step 1: Calculate the total number of boxes initially stored in the warehouse.**
+
+- Number of boxes per shelf: 24
+- Number of shelves: 17
+
+Total number of boxes initially stored = 24 boxes/shelf * 17 shelves = 408 boxes
+
+**Step 2: Calculate the number of boxes shipped out in the morning.**
+
+- Number of boxes shipped out: 58
+
+**Step 3: Calculate the number of boxes remaining after the morning shipment.**
+
+Total number of boxes initially stored - Number of boxes shipped out = 408 boxes - 58 boxes = 350 boxes
+
+**Step 4: Calculate the number of boxes remaining after the afternoon shipment.**
+
+Since no additional shipments are mentioned, the number of boxes remaining is the same as the number of boxes remaining after the morning shipment.
+
+**Step 5: Provide the final answer as a numeral.**
+
+The answer is 350 boxes.

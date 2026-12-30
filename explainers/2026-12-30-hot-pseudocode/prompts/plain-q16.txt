@@ -1,0 +1,5 @@
+<|im_start|>user
+Answer the following problem with a single number. Output only one line in the form: The answer is <number>
+
+Problem: A shop sold 47 shirts at 1980 yen each in one day, and 13 shirts at 1980 yen each the next day. What was the total revenue for the two days, in yen?<|im_end|>
+<|im_start|>assistant

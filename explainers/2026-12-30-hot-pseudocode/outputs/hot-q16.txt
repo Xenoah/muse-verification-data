@@ -1,0 +1,27 @@
+**Step 1: Calculate the revenue from the first day.**
+
+- Number of shirts sold: 47
+- Price per shirt: 1980 yen
+
+Revenue from the first day = Number of shirts sold × Price per shirt
+= 47 × 1980
+= 92860 yen
+
+**Step 2: Calculate the revenue from the second day.**
+
+- Number of shirts sold: 13
+- Price per shirt: 1980 yen
+
+Revenue from the second day = Number of shirts sold × Price per shirt
+= 13 × 1980
+= 25740 yen
+
+**Step 3: Calculate the total revenue for the two days.**
+
+Total revenue = Revenue from the first day + Revenue from the second day
+= 92860 + 25740
+= 118600 yen
+
+**Step 4: Provide the final answer.**
+
+The answer is 118600.
