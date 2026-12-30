@@ -169,3 +169,4 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 |---|---|---|
 | 068 | Qwen2.5-1.5B-Instruct | https://note.com/xenoah_memo/n/n0f74c3751408 |
 | 070 | Qwen2.5-3B-Instruct | https://note.com/xenoah_memo/n/ndd520d971c8c |
+| 072 | Qwen3-4B-Instruct-2507 | https://note.com/xenoah_memo/n/n9ce0671fac45 |
