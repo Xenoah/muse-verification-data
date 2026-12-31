@@ -1,0 +1,21 @@
+To solve this problem, we need to determine how many stamps Nina gave to her friend. We know that Nina originally collected 94 stamps and now has 41 stamps. The difference between these two numbers will give us the number of stamps she gave to her friend.
+
+Let's break it down step by step:
+
+1. **Identify the initial number of stamps**: Nina originally had 94 stamps.
+2. **Identify the number of stamps she has now**: She now has 41 stamps.
+3. **Calculate the difference**: To find out how many stamps she gave away, we subtract the number of stamps she has now from the number of stamps she originally had.
+
+\[
+\text{Number of stamps given away} = \text{Initial number of stamps} - \text{Number of stamps now}
+\]
+
+\[
+\text{Number of stamps given away} = 94 - 41
+\]
+
+\[
+\text{Number of stamps given away} = 53
+\]
+
+Therefore, Nina gave 53 stamps to her friend.

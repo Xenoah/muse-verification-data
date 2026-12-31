@@ -1,0 +1,16 @@
+To find the total revenue for the two days, we need to calculate the revenue for each day separately and then add them together.
+
+First, let's calculate the revenue for Saturday:
+- Number of hats sold on Saturday: 38
+- Price per hat on Saturday: 2450 yen
+- Revenue for Saturday: 38 * 2450 = 92900 yen
+
+Next, let's calculate the revenue for Sunday:
+- Number of hats sold on Sunday: 22
+- Price per hat on Sunday: 2450 yen
+- Revenue for Sunday: 22 * 2450 = 53900 yen
+
+Now, let's add the revenues for both days to find the total revenue:
+- Total revenue: 92900 + 53900 = 146800 yen
+
+Therefore, the total revenue for the two days is 146800 yen.

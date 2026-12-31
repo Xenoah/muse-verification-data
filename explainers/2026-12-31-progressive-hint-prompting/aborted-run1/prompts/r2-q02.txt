@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. We know the Answer Hints: 620. With the Answer Hints: 620, we will answer the question. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: Sara bought 4 packs of pencils at 260 yen each and a ruler for 340 yen. She paid with a 2000 yen bill. How much change does she receive, in yen? (Hint: The answer is near to 620).<|im_end|>
+<|im_start|>assistant

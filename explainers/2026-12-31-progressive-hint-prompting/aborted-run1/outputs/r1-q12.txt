@@ -1,0 +1,13 @@
+To solve this problem, we need to follow these steps:
+
+1. **Determine the number of bags**: The baker makes 288 rolls and packs them into bags of 8 rolls each. To find out how many bags he has, we divide the total number of rolls by the number of rolls per bag:
+   \[
+   \text{Number of bags} = \frac{288 \text{ rolls}}{8 \text{ rolls per bag}} = 36 \text{ bags}
+   \]
+
+2. **Calculate the total earnings**: Each bag is sold for 420 yen. To find out how much money the baker earns, we multiply the number of bags by the price per bag:
+   \[
+   \text{Total earnings} = 36 \text{ bags} \times 420 \text{ yen per bag} = 15120 \text{ yen}
+   \]
+
+Therefore, the baker earns 15120 yen.

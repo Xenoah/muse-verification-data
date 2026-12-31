@@ -1,0 +1,10 @@
+First, we calculate the total number of cards Mia initially has:
+\[ 7 \text{ boxes} \times 16 \text{ cards/box} = 112 \text{ cards} \]
+
+Next, we subtract the 25 cards she gives to her brother:
+\[ 112 \text{ cards} - 25 \text{ cards} = 87 \text{ cards} \]
+
+Then, we add the 3 boxes she buys, each containing 16 cards:
+\[ 87 \text{ cards} + 3 \text{ boxes} \times 16 \text{ cards/box} = 87 \text{ cards} + 48 \text{ cards} = 135 \text{ cards} \]
+
+The answer is 135.

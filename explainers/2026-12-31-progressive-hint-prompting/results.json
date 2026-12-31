@@ -1,0 +1,451 @@
+{
+ "problems": {
+  "q01": {
+   "question": "A library has 18 shelves with 36 books on each shelf. 125 books are borrowed. How many books remain in the library?",
+   "gold_expr": "18*36-125",
+   "gold": 523,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 515,
+     "output": "To find out how many books remain in the library, we first need to calculate the total number of books initially in the library. \n\nThe library has 18 shelves with 36 books on each shelf. So, the total number of books initially is:\n\\[ 18 \\times 36 = 648 \\]\n\nNext, we need to subtract the number of books borrowed from the total number of books initially. The number of books borrowed is 125. So, the number of books remaining is:\n\\[ 648 - 125 = 523 \\]\n\nTherefore, the number of books remaining in the library is 523."
+    }
+   ],
+   "interactions": 1,
+   "converged": false,
+   "base_correct": false,
+   "final_correct": false
+  },
+  "q02": {
+   "question": "Sara bought 4 packs of pencils at 260 yen each and a ruler for 340 yen. She paid with a 2000 yen bill. How much change does she receive, in yen?",
+   "gold_expr": "2000-(4*260+340)",
+   "gold": 620,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 538,
+     "output": "To determine the change Sara receives, we need to calculate the total cost of the pencils and the ruler, then subtract this total from the amount she paid.\n\nFirst, calculate the cost of the 4 packs of pencils:\n\\[ 4 \\text{ packs} \\times 260 \\text{ yen/pack} = 1040 \\text{ yen} \\]\n\nNext, add the cost of the ruler:\n\\[ 1040 \\text{ yen} + 340 \\text{ yen} = 1380 \\text{ yen} \\]\n\nNow, subtract the total cost from the amount Sara paid:\n\\[ 2000 \\text{ yen} - 1380 \\text{ yen} = 620 \\text{ yen} \\]\n\nTherefore, the change Sara receives is 620 yen."
+    }
+   ],
+   "interactions": 1,
+   "converged": false,
+   "base_correct": false,
+   "final_correct": false
+  },
+  "q03": {
+   "question": "A bus travels 54 kilometers per hour for 3 hours, then 68 kilometers per hour for 2 hours. How many kilometers does it travel in total?",
+   "gold_expr": "54*3+68*2",
+   "gold": 298,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 298.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 474,
+     "output": "To find the total distance traveled, we need to calculate the distance for each segment of the journey and then add them together.\n\nFirst, for the first segment:\n- Speed: 54 km/h\n- Time: 3 hours\n- Distance: Speed × Time = 54 km/h × 3 hours = 162 km\n\nNext, for the second segment:\n- Speed: 68 km/h\n- Time: 2 hours\n- Distance: Speed × Time = 68 km/h × 2 hours = 136 km\n\nNow, add the distances from both segments:\n- Total distance = 162 km + 136 km = 298 km\n\nThe answer is 298."
+    },
+    {
+     "round": 2,
+     "declared": 298.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 18,
+     "output": "The answer is 298."
+    }
+   ],
+   "interactions": 2,
+   "converged": true,
+   "base_correct": true,
+   "final_correct": true
+  },
+  "q04": {
+   "question": "A coat originally costs 12000 yen. It is discounted by 30 percent, and then a further 600 yen is taken off the discounted price. What is the final price, in yen?",
+   "gold_expr": "12000*0.7-600",
+   "gold": 7800.0,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 7800.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 611,
+     "output": "To find the final price of the coat, we need to follow these steps:\n\n1. Calculate the price after the first discount of 30%.\n2. Subtract the additional 600 yen from the discounted price.\n\nStep 1: Calculate the price after the first discount.\nThe original price of the coat is 12000 yen. A 30% discount means the coat is now priced at 70% of its original price.\n\\[ \\text{Price after first discount} = 12000 \\times (1 - 0.30) = 12000 \\times 0.70 = 8400 \\text{ yen} \\]\n\nStep 2: Subtract the additional 600 yen from the discounted price.\n\\[ \\text{Final price} = 8400 - 600 = 7800 \\text{ yen} \\]\n\nThe answer is 7800."
+    },
+    {
+     "round": 2,
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 668,
+     "output": "To find the final price of the coat, we need to follow these steps:\n\n1. Calculate the price after the first discount of 30%.\n2. Subtract the additional 600 yen from the discounted price.\n3. The final price is the result of these two steps.\n\nLet's start with the first step:\n\n1. The original price of the coat is 12000 yen. A 30% discount means the price is reduced by 30% of 12000 yen.\n   \\[\n   \\text{Discounted price} = 12000 \\times (1 - 0.30) = 12000 \\times 0.70 = 8400 \\text{ yen}\n   \\]\n\n2. Now, we subtract the additional 600 yen from the discounted price:\n   \\[\n   \\text{Final price} = 8400 - 600 = 7800 \\text{ yen}\n   \\]\n\nThe final price of the coat is 7800 yen."
+    }
+   ],
+   "interactions": 2,
+   "converged": false,
+   "base_correct": true,
+   "final_correct": false
+  },
+  "q05": {
+   "question": "Compute the sum of all integers from 1 to 80.",
+   "gold_expr": "80*81//2",
+   "gold": 3240,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 461,
+     "output": "To find the sum of all integers from 1 to 80, we can use the formula for the sum of an arithmetic series. The formula is:\n\n\\[ S = \\frac{n(n + 1)}{2} \\]\n\nwhere \\( S \\) is the sum, \\( n \\) is the number of terms, and the series starts at 1 and ends at 80.\n\nHere, \\( n = 80 \\).\n\nPlugging in the value of \\( n \\):\n\n\\[ S = \\frac{80(80 + 1)}{2} \\]\n\\[ S = \\frac{80 \\times 81}{2} \\]\n\\[ S = \\frac{6480}{2} \\]\n\\[ S = 3240 \\]\n\nThe sum of all integers from 1 to 80 is 3240."
+    }
+   ],
+   "interactions": 1,
+   "converged": false,
+   "base_correct": false,
+   "final_correct": false
+  },
+  "q06": {
+   "question": "A worker earns 12 dollars per hour for the first 40 hours each week, and 1.5 times that rate for overtime hours. If she worked 47 hours this week, how much did she earn, in dollars?",
+   "gold_expr": "40*12+7*12*1.5",
+   "gold": 606.0,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 606.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 739,
+     "output": "To solve this problem, we need to break it down into two parts: the regular hours and the overtime hours.\n\n1. **Regular Hours:**\n   - The worker earns $12 per hour for the first 40 hours.\n   - Since she worked 47 hours, she worked 7 hours of overtime.\n   - Regular hours: 40 hours\n   - Overtime hours: 7 hours\n\n2. **Overtime Hours:**\n   - The overtime rate is 1.5 times the regular rate.\n   - Regular rate: $12 per hour\n   - Overtime rate: 1.5 * $12 = $18 per hour\n\n3. **Calculating Earnings:**\n   - Regular earnings: 40 hours * $12/hour = $480\n   - Overtime earnings: 7 hours * $18/hour = $126\n\n4. **Total Earnings:**\n   - Total earnings = Regular earnings + Overtime earnings\n   - Total earnings = $480 + $126 = $606\n\nThe answer is $606."
+    },
+    {
+     "round": 2,
+     "declared": 606.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 536,
+     "output": "To calculate the total earnings, we need to break it down into two parts: regular hours and overtime hours.\n\n1. For the first 40 hours, the worker earns $12 per hour.\n   - Earnings for regular hours = 40 hours * $12/hour = $480\n\n2. For the overtime hours, the worker earns 1.5 times the regular rate, which is $12 * 1.5 = $18 per hour.\n   - Earnings for overtime hours = 7 hours * $18/hour = $126\n\n3. Total earnings = Earnings for regular hours + Earnings for overtime hours\n   - Total earnings = $480 + $126 = $606\n\nThe answer is $606."
+    }
+   ],
+   "interactions": 2,
+   "converged": true,
+   "base_correct": true,
+   "final_correct": true
+  },
+  "q07": {
+   "question": "Mia has 7 boxes with 16 cards each. She gives 25 cards to her brother and then buys 3 more boxes with 16 cards each. How many cards does she have now?",
+   "gold_expr": "7*16-25+3*16",
+   "gold": 135,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 135.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 416,
+     "output": "Let's break this down step by step:\n\n1. Mia starts with 7 boxes, each containing 16 cards. So, she initially has:\n   \\[\n   7 \\times 16 = 112 \\text{ cards}\n   \\]\n\n2. She gives 25 cards to her brother. So, she now has:\n   \\[\n   112 - 25 = 87 \\text{ cards}\n   \\]\n\n3. Mia then buys 3 more boxes, each containing 16 cards. So, she now has:\n   \\[\n   87 + 3 \\times 16 = 87 + 48 = 135 \\text{ cards}\n   \\]\n\nThe answer is 135."
+    },
+    {
+     "round": 2,
+     "declared": 135.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 463,
+     "output": "First, we calculate the total number of cards Mia initially has:\n\\[ 7 \\text{ boxes} \\times 16 \\text{ cards/box} = 112 \\text{ cards} \\]\n\nNext, we subtract the 25 cards she gives to her brother:\n\\[ 112 \\text{ cards} - 25 \\text{ cards} = 87 \\text{ cards} \\]\n\nThen, we add the 3 boxes she buys, each containing 16 cards:\n\\[ 87 \\text{ cards} + 3 \\text{ boxes} \\times 16 \\text{ cards/box} = 87 \\text{ cards} + 48 \\text{ cards} = 135 \\text{ cards} \\]\n\nThe answer is 135."
+    }
+   ],
+   "interactions": 2,
+   "converged": true,
+   "base_correct": true,
+   "final_correct": true
+  },
+  "q08": {
+   "question": "A tank holds 1500 liters. 40 percent of the water is drained, then 250 liters are added. How many liters are in the tank now?",
+   "gold_expr": "1500*0.6+250",
+   "gold": 1150.0,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 1150.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 477,
+     "output": "Let's break this down step by step:\n\n1. The tank initially holds 1500 liters of water.\n2. 40 percent of the water is drained. This means 40% of 1500 liters is drained:\n   \\[\n   0.40 \\times 1500 = 600 \\text{ liters}\n   \\]\n   So, 600 liters of water are drained, leaving:\n   \\[\n   1500 - 600 = 900 \\text{ liters}\n   \\]\n3. Then, 250 liters are added to the tank. So, the total amount of water in the tank now is:\n   \\[\n   900 + 250 = 1150 \\text{ liters}\n   \\]\n\nThe answer is 1150."
+    },
+    {
+     "round": 2,
+     "declared": 1150.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 19,
+     "output": "The answer is 1150."
+    }
+   ],
+   "interactions": 2,
+   "converged": true,
+   "base_correct": true,
+   "final_correct": true
+  },
+  "q09": {
+   "question": "Leo reads 24 pages every morning and 18 pages every evening. How many pages does he read in 21 days?",
+   "gold_expr": "(24+18)*21",
+   "gold": 882,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 585,
+     "output": "To determine the total number of pages Leo reads in 21 days, we need to calculate the daily reading and then multiply by the number of days.\n\nFirst, let's find the total number of pages Leo reads in one day:\n- Leo reads 24 pages in the morning.\n- Leo reads 18 pages in the evening.\n\nSo, the total number of pages Leo reads in one day is:\n\\[ 24 + 18 = 42 \\text{ pages} \\]\n\nNext, we need to find out how many pages Leo reads in 21 days:\n\\[ 42 \\text{ pages/day} \\times 21 \\text{ days} = 882 \\text{ pages} \\]\n\nTherefore, the total number of pages Leo reads in 21 days is:\n\\[ \\boxed{882} \\]"
+    }
+   ],
+   "interactions": 1,
+   "converged": false,
+   "base_correct": false,
+   "final_correct": false
+  },
+  "q10": {
+   "question": "A school has 216 students. Classes of 24 students are formed, and each class needs 4 microscopes. How many microscopes are needed in total?",
+   "gold_expr": "216//24*4",
+   "gold": 36,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 36.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 618,
+     "output": "To determine the total number of microscopes needed, we start by calculating the number of classes formed. Since each class has 24 students and there are 216 students in total, we divide the total number of students by the number of students per class:\n\n\\[ \\text{Number of classes} = \\frac{216}{24} = 9 \\]\n\nNext, we need to find out how many microscopes are required for each class. Each class needs 4 microscopes, so we multiply the number of classes by the number of microscopes per class:\n\n\\[ \\text{Total microscopes} = 9 \\times 4 = 36 \\]\n\nTherefore, the total number of microscopes needed is 36.\n\nThe answer is 36."
+    },
+    {
+     "round": 2,
+     "declared": 36.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 587,
+     "output": "To determine the total number of microscopes needed, we start by calculating the number of classes. Since each class has 24 students and each class needs 4 microscopes, we can find the number of classes by dividing the total number of students by the number of students per class:\n\n\\[\n\\text{Number of classes} = \\frac{216}{24} = 9\n\\]\n\nNext, we calculate the total number of microscopes needed by multiplying the number of classes by the number of microscopes per class:\n\n\\[\n\\text{Total microscopes} = 9 \\times 4 = 36\n\\]\n\nThus, the total number of microscopes needed is:\n\nThe answer is 36"
+    }
+   ],
+   "interactions": 2,
+   "converged": true,
+   "base_correct": true,
+   "final_correct": true
+  },
+  "q11": {
+   "question": "A machine fills 360 bottles in 15 minutes at a constant speed. How many bottles does it fill in 70 minutes?",
+   "gold_expr": "360//15*70",
+   "gold": 1680,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 1680.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 544,
+     "output": "To solve this problem, we first need to determine the rate at which the machine fills bottles. We know that the machine fills 360 bottles in 15 minutes. \n\nFirst, we calculate the number of bottles filled per minute:\n\\[ \\text{Bottles per minute} = \\frac{360 \\text{ bottles}}{15 \\text{ minutes}} = 24 \\text{ bottles per minute} \\]\n\nNext, we use this rate to find out how many bottles are filled in 70 minutes:\n\\[ \\text{Bottles in 70 minutes} = 24 \\text{ bottles per minute} \\times 70 \\text{ minutes} = 1680 \\text{ bottles} \\]\n\nThe answer is 1680."
+    },
+    {
+     "round": 2,
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 586,
+     "output": "To solve this problem, we first need to determine the rate at which the machine fills bottles. We know that the machine fills 360 bottles in 15 minutes. \n\nFirst, let's find out how many bottles the machine fills per minute:\n\\[ \\text{Bottles per minute} = \\frac{360 \\text{ bottles}}{15 \\text{ minutes}} = 24 \\text{ bottles per minute} \\]\n\nNow, we need to find out how many bottles the machine fills in 70 minutes:\n\\[ \\text{Bottles in 70 minutes} = 24 \\text{ bottles per minute} \\times 70 \\text{ minutes} = 1680 \\text{ bottles} \\]\n\nTherefore, the machine fills 1680 bottles in 70 minutes."
+    }
+   ],
+   "interactions": 2,
+   "converged": false,
+   "base_correct": true,
+   "final_correct": false
+  },
+  "q12": {
+   "question": "A baker makes 288 rolls and packs them into bags of 8 rolls each. He sells each bag for 420 yen. How much money does he earn, in yen?",
+   "gold_expr": "288//8*420",
+   "gold": 15120,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 511,
+     "output": "To determine how much money the baker earns, we need to follow these steps:\n\n1. Calculate the number of bags of rolls.\n2. Determine the total earnings from selling the bags.\n\nFirst, we find the number of bags:\n\\[\n\\text{Number of bags} = \\frac{\\text{Total number of rolls}}{\\text{Number of rolls per bag}} = \\frac{288}{8} = 36\n\\]\n\nNext, we calculate the total earnings:\n\\[\n\\text{Total earnings} = \\text{Number of bags} \\times \\text{Price per bag} = 36 \\times 420 = 15120\n\\]\n\nTherefore, the baker earns 15120 yen."
+    }
+   ],
+   "interactions": 1,
+   "converged": false,
+   "base_correct": false,
+   "final_correct": false
+  },
+  "q13": {
+   "question": "A savings account starts with 80000 yen. Interest of 3 percent is added, then a fee of 1500 yen is charged. What is the final balance, in yen?",
+   "gold_expr": "80000*1.03-1500",
+   "gold": 80900.0,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 80900.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 655,
+     "output": "To find the final balance, we need to follow these steps:\n\n1. Calculate the interest added to the initial amount.\n2. Add the interest to the initial amount.\n3. Subtract the fee from the result of step 2.\n\nLet's go through each step:\n\n1. The interest added is 3% of 80000 yen. This can be calculated as:\n   \\[\n   \\text{Interest} = 80000 \\times \\frac{3}{100} = 80000 \\times 0.03 = 2400 \\text{ yen}\n   \\]\n\n2. Add the interest to the initial amount:\n   \\[\n   \\text{Amount after interest} = 80000 + 2400 = 82400 \\text{ yen}\n   \\]\n\n3. Subtract the fee from the result:\n   \\[\n   \\text{Final balance} = 82400 - 1500 = 80900 \\text{ yen}\n   \\]\n\nThe answer is 80900."
+    },
+    {
+     "round": 2,
+     "declared": 80900.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 20,
+     "output": "The answer is 80900."
+    }
+   ],
+   "interactions": 2,
+   "converged": true,
+   "base_correct": true,
+   "final_correct": true
+  },
+  "q14": {
+   "question": "Nina collected 94 stamps. She gave some to her friend. She now has 41 stamps. How many stamps did she give to her friend?",
+   "gold_expr": "94-41",
+   "gold": 53,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": null,
+     "correct": false,
+     "failure": "format",
+     "output_chars": 226,
+     "output": "To find out how many stamps Nina gave to her friend, we need to subtract the number of stamps she has now from the number of stamps she originally collected. \n\nSo, we calculate: 94 - 41 = 53\n\nNina gave 53 stamps to her friend."
+    }
+   ],
+   "interactions": 1,
+   "converged": false,
+   "base_correct": false,
+   "final_correct": false
+  },
+  "q15": {
+   "question": "Before a pipe was repaired, 1830 liters of water had leaked. In total, 5125 liters leaked before the repair was finished. How many liters leaked while the pipe was being repaired?",
+   "gold_expr": "5125-1830",
+   "gold": 3295,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 3295.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 341,
+     "output": "To find out how many liters leaked while the pipe was being repaired, we need to subtract the amount of water that leaked before the repair was finished from the total amount of water that leaked. \n\nSo, we calculate: 5125 liters (total leaked) - 1830 liters (leaked before repair) = 3295 liters (leaked while repairing).\n\nThe answer is 3295."
+    },
+    {
+     "round": 2,
+     "declared": 1365.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 19,
+     "output": "The answer is 1365."
+    },
+    {
+     "round": 3,
+     "declared": 3295.0,
+     "correct": true,
+     "failure": null,
+     "output_chars": 594,
+     "output": "To solve this problem, let's break it down step by step:\n\n1. We know that 1830 liters of water leaked before the repair was finished.\n2. We also know that 5125 liters leaked in total before the repair was finished.\n3. To find out how many liters leaked while the pipe was being repaired, we need to subtract the amount of water that leaked before the repair was finished from the total amount of water that leaked before the repair was finished.\n\nSo, the calculation is:\n5125 liters (total leaked) - 1830 liters (leaked before repair) = 3295 liters (leaked while repairing)\n\nThe answer is 3295."
+    },
+    {
+     "round": 4,
+     "declared": 1830.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 495,
+     "output": "To solve this problem, let's break it down step by step:\n\n1. We know that before the repair, 1830 liters of water leaked.\n2. After the repair, 5125 liters leaked in total.\n3. The total amount of water leaked before and after the repair is 5125 + 1830 = 6955 liters.\n4. The difference between the total leaked before and after the repair is 6955 - 5125 = 1830 liters.\n5. This 1830 liters is the amount of water that leaked while the pipe was being repaired.\n\nTherefore, the answer is 1830 liters."
+    },
+    {
+     "round": 5,
+     "declared": 1365.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 19,
+     "output": "The answer is 1365."
+    }
+   ],
+   "interactions": 5,
+   "converged": false,
+   "base_correct": true,
+   "final_correct": false
+  },
+  "q16": {
+   "question": "A shop sold 38 hats at 2450 yen each on Saturday, and 22 hats at 2450 yen each on Sunday. What was the total revenue for the two days, in yen?",
+   "gold_expr": "(38+22)*2450",
+   "gold": 147000,
+   "rounds": [
+    {
+     "round": 1,
+     "declared": 146800.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 601,
+     "output": "To find the total revenue for the two days, we need to calculate the revenue for each day separately and then add them together.\n\nFirst, let's calculate the revenue for Saturday:\n- Number of hats sold on Saturday: 38\n- Price per hat on Saturday: 2450 yen\n- Revenue for Saturday: 38 * 2450 = 92900 yen\n\nNext, let's calculate the revenue for Sunday:\n- Number of hats sold on Sunday: 22\n- Price per hat on Sunday: 2450 yen\n- Revenue for Sunday: 22 * 2450 = 53900 yen\n\nNow, let's add the revenues from both days to find the total revenue:\n- Total revenue: 92900 + 53900 = 146800 yen\n\nThe answer is 146800."
+    },
+    {
+     "round": 2,
+     "declared": 146800.0,
+     "correct": false,
+     "failure": "content",
+     "output_chars": 531,
+     "output": "To find the total revenue for the two days, we need to calculate the revenue for each day separately and then add them together.\n\nFirst, let's calculate the revenue for Saturday:\n- Number of hats sold: 38\n- Price per hat: 2450 yen\n- Revenue for Saturday: 38 * 2450 = 92900 yen\n\nNext, let's calculate the revenue for Sunday:\n- Number of hats sold: 22\n- Price per hat: 2450 yen\n- Revenue for Sunday: 22 * 2450 = 53900 yen\n\nNow, let's add the revenues from both days:\n- Total revenue: 92900 + 53900 = 146800 yen\n\nThe answer is 146800."
+    }
+   ],
+   "interactions": 2,
+   "converged": true,
+   "base_correct": false,
+   "final_correct": false
+  }
+ },
+ "aggregate": {
+  "base_correct": 9,
+  "final_correct": 6,
+  "total": 16,
+  "fixed_wrong_to_correct": 0,
+  "broke_correct_to_wrong": 3,
+  "mean_interactions": 1.8125,
+  "interaction_counts": [
+   1,
+   1,
+   2,
+   2,
+   1,
+   2,
+   2,
+   2,
+   1,
+   2,
+   2,
+   1,
+   2,
+   1,
+   5,
+   2
+  ],
+  "unconverged": [
+   "q01",
+   "q02",
+   "q04",
+   "q05",
+   "q09",
+   "q11",
+   "q12",
+   "q14",
+   "q15"
+  ],
+  "final_format_failures": 8,
+  "final_content_failures": 2
+ }
+}

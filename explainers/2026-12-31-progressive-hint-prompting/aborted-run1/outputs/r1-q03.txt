@@ -1,0 +1,15 @@
+To solve this problem, we need to calculate the distance traveled at each speed and then add them together.
+
+First, we calculate the distance traveled at 54 kilometers per hour for 3 hours:
+Distance = Speed × Time
+Distance = 54 km/h × 3 h = 162 km
+
+Next, we calculate the distance traveled at 68 kilometers per hour for 2 hours:
+Distance = Speed × Time
+Distance = 68 km/h × 2 h = 136 km
+
+Finally, we add the two distances together to find the total distance traveled:
+Total Distance = Distance at 54 km/h + Distance at 68 km/h
+Total Distance = 162 km + 136 km = 298 km
+
+Therefore, the answer is 298 kilometers.

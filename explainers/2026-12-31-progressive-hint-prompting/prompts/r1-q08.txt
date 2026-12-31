@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: A tank holds 1500 liters. 40 percent of the water is drained, then 250 liters are added. How many liters are in the tank now?<|im_end|>
+<|im_start|>assistant

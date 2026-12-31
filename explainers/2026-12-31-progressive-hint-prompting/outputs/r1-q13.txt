@@ -1,0 +1,24 @@
+To find the final balance, we need to follow these steps:
+
+1. Calculate the interest added to the initial amount.
+2. Add the interest to the initial amount.
+3. Subtract the fee from the result of step 2.
+
+Let's go through each step:
+
+1. The interest added is 3% of 80000 yen. This can be calculated as:
+   \[
+   \text{Interest} = 80000 \times \frac{3}{100} = 80000 \times 0.03 = 2400 \text{ yen}
+   \]
+
+2. Add the interest to the initial amount:
+   \[
+   \text{Amount after interest} = 80000 + 2400 = 82400 \text{ yen}
+   \]
+
+3. Subtract the fee from the result:
+   \[
+   \text{Final balance} = 82400 - 1500 = 80900 \text{ yen}
+   \]
+
+The answer is 80900.

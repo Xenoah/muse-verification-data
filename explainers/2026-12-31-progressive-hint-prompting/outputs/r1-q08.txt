@@ -1,0 +1,17 @@
+Let's break this down step by step:
+
+1. The tank initially holds 1500 liters of water.
+2. 40 percent of the water is drained. This means 40% of 1500 liters is drained:
+   \[
+   0.40 \times 1500 = 600 \text{ liters}
+   \]
+   So, 600 liters of water are drained, leaving:
+   \[
+   1500 - 600 = 900 \text{ liters}
+   \]
+3. Then, 250 liters are added to the tank. So, the total amount of water in the tank now is:
+   \[
+   900 + 250 = 1150 \text{ liters}
+   \]
+
+The answer is 1150.

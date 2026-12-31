@@ -1,0 +1,15 @@
+To determine the total number of microscopes needed, we start by calculating the number of classes. Since each class has 24 students and each class needs 4 microscopes, we can find the number of classes by dividing the total number of students by the number of students per class:
+
+\[
+\text{Number of classes} = \frac{216}{24} = 9
+\]
+
+Next, we calculate the total number of microscopes needed by multiplying the number of classes by the number of microscopes per class:
+
+\[
+\text{Total microscopes} = 9 \times 4 = 36
+\]
+
+Thus, the total number of microscopes needed is:
+
+The answer is 36

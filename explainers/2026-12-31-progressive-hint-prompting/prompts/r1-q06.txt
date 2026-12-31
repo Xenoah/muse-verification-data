@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: A worker earns 12 dollars per hour for the first 40 hours each week, and 1.5 times that rate for overtime hours. If she worked 47 hours this week, how much did she earn, in dollars?<|im_end|>
+<|im_start|>assistant

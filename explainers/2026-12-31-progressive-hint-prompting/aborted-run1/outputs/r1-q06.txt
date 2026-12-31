@@ -1,0 +1,24 @@
+To solve this problem, we need to break it down into steps. First, we need to determine how many hours of overtime the worker worked. Then, we can calculate the total earnings based on the given rates.
+
+Step 1: Determine the number of overtime hours.
+The worker worked 47 hours in total. Since she earns 12 dollars per hour for the first 40 hours, we can subtract 40 from 47 to find the number of overtime hours.
+47 - 40 = 7 hours of overtime
+
+Step 2: Calculate the earnings for the overtime hours.
+The overtime rate is 1.5 times the regular rate of 12 dollars per hour. So, we multiply 12 by 1.5 to find the overtime rate.
+12 * 1.5 = 18 dollars per hour
+
+Now, we can calculate the total earnings for the overtime hours by multiplying the overtime rate by the number of overtime hours.
+18 * 7 = 126 dollars
+
+Step 3: Calculate the earnings for the regular hours.
+The worker earned 12 dollars per hour for the first 40 hours. We can calculate the earnings for the regular hours by multiplying the regular rate by the number of regular hours.
+12 * 40 = 480 dollars
+
+Step 4: Calculate the total earnings for the week.
+Now, we can add the earnings for the regular hours and the overtime hours to find the total earnings for the week.
+480 + 126 = 606 dollars
+
+Therefore, the worker earned 606 dollars this week.
+
+The answer is 606.

@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: A school has 216 students. Classes of 24 students are formed, and each class needs 4 microscopes. How many microscopes are needed in total?<|im_end|>
+<|im_start|>assistant

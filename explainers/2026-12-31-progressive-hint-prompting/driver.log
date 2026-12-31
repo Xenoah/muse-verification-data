@@ -1,0 +1,50 @@
+round 1: built 16 jobs
+round 1 done
+round 2: built 10 jobs
+round 2 done
+round 3: built 1 jobs
+round 3 done
+round 4: built 1 jobs
+round 4 done
+round 5: built 1 jobs
+round 5 done
+{
+ "base_correct": 9,
+ "final_correct": 6,
+ "total": 16,
+ "fixed_wrong_to_correct": 0,
+ "broke_correct_to_wrong": 3,
+ "mean_interactions": 1.8125,
+ "interaction_counts": [
+  1,
+  1,
+  2,
+  2,
+  1,
+  2,
+  2,
+  2,
+  1,
+  2,
+  2,
+  1,
+  2,
+  1,
+  5,
+  2
+ ],
+ "unconverged": [
+  "q01",
+  "q02",
+  "q04",
+  "q05",
+  "q09",
+  "q11",
+  "q12",
+  "q14",
+  "q15"
+ ],
+ "final_format_failures": 8,
+ "final_content_failures": 2
+}
+ALL_DONE

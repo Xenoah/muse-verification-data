@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. We know the Answer Hints: 3295, 1365. With the Answer Hints: 3295, 1365, we will answer the question. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: Before a pipe was repaired, 1830 liters of water had leaked. In total, 5125 liters leaked before the repair was finished. How many liters leaked while the pipe was being repaired? (Hint: The answer is near to 3295, 1365).<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,12 @@
+To solve this problem, we need to subtract the amount of water that leaked before the repair was finished from the total amount of water that leaked before the repair was finished. This will give us the amount of water that leaked while the pipe was being repaired. Let's do the calculation:
+
+Total amount of water leaked before the repair was finished = 5125 liters
+Amount of water leaked before the repair was finished = 1830 liters
+
+Amount of water leaked while the pipe was being repaired = Total amount of water leaked before the repair was finished - Amount of water leaked before the repair was finished
+
+Amount of water leaked while the pipe was being repaired = 5125 liters - 1830 liters
+
+Amount of water leaked while the pipe was being repaired = 3295 liters
+
+Therefore, the answer is 3295 liters.

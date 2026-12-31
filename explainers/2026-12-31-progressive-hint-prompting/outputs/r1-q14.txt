@@ -1,0 +1,5 @@
+To find out how many stamps Nina gave to her friend, we need to subtract the number of stamps she has now from the number of stamps she originally collected. 
+
+So, we calculate: 94 - 41 = 53
+
+Nina gave 53 stamps to her friend.

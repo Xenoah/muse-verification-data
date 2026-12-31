@@ -1,0 +1,21 @@
+To solve this problem, we need to follow these steps:
+
+1. Calculate the interest added to the savings account.
+2. Add the interest to the initial amount.
+3. Subtract the fee from the total amount after adding the interest.
+
+Let's go through each step:
+
+1. The interest added to the savings account is 3 percent of the initial amount. The initial amount is 80000 yen. To find the interest, we multiply the initial amount by 3 percent (or 0.03 in decimal form):
+
+   Interest = 80000 yen * 0.03 = 2400 yen
+
+2. Now, we add the interest to the initial amount to get the total amount before the fee:
+
+   Total amount before fee = 80000 yen + 2400 yen = 82400 yen
+
+3. Finally, we subtract the fee of 1500 yen from the total amount to get the final balance:
+
+   Final balance = 82400 yen - 1500 yen = 80900 yen
+
+Therefore, the final balance in the savings account is 80900 yen.

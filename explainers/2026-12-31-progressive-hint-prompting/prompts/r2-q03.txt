@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. We know the Answer Hints: 298. With the Answer Hints: 298, we will answer the question. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: A bus travels 54 kilometers per hour for 3 hours, then 68 kilometers per hour for 2 hours. How many kilometers does it travel in total? (Hint: The answer is near to 298).<|im_end|>
+<|im_start|>assistant

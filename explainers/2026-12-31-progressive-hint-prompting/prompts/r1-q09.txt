@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: Leo reads 24 pages every morning and 18 pages every evening. How many pages does he read in 21 days?<|im_end|>
+<|im_start|>assistant

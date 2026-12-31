@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: Leo reads 24 pages every morning and 18 pages every evening. How many pages does he read in 21 days?<|im_end|>
+<|im_start|>assistant

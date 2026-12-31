@@ -1,0 +1,20 @@
+To solve this problem, we need to follow these steps:
+
+1. Calculate the amount of water drained from the tank.
+2. Subtract the drained water from the initial amount.
+3. Add the 250 liters that were added to the tank.
+4. The result will be the final amount of water in the tank.
+
+Step 1: Calculate the amount of water drained from the tank.
+40% of 1500 liters is drained. 
+40% of 1500 = 0.40 * 1500 = 600 liters
+
+Step 2: Subtract the drained water from the initial amount.
+1500 liters - 600 liters = 900 liters
+
+Step 3: Add the 250 liters that were added to the tank.
+900 liters + 250 liters = 1150 liters
+
+Step 4: The final amount of water in the tank is 1150 liters.
+
+The answer is 1150 liters.

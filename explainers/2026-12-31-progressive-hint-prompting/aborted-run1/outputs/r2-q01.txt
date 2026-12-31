@@ -1,0 +1,11 @@
+To solve this problem, let's break it down step by step:
+
+1. First, we need to find out how many books are initially in the library. We know there are 18 shelves with 36 books on each shelf. So, we multiply the number of shelves by the number of books per shelf:
+   18 shelves * 36 books/shelf = 648 books
+
+2. Next, we need to account for the books that were borrowed. We know that 125 books were borrowed. So, we subtract the number of borrowed books from the initial number of books:
+   648 books - 125 books = 523 books
+
+3. The problem states that the answer is near to 523. Since we have calculated 523 books remaining in the library, this matches the given hint.
+
+Therefore, the answer is 523 books remaining in the library.

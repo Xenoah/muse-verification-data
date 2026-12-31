@@ -1,0 +1,12 @@
+To compute the sum of all integers from 1 to 80, we can use the formula for the sum of an arithmetic series. The formula for the sum \( S \) of the first \( n \) integers is given by:
+
+\[ S = \frac{n(n + 1)}{2} \]
+
+Here, \( n = 80 \). Plugging in the value of \( n \):
+
+\[ S = \frac{80(80 + 1)}{2} \]
+\[ S = \frac{80 \times 81}{2} \]
+\[ S = \frac{6480}{2} \]
+\[ S = 3240 \]
+
+Therefore, the sum of all integers from 1 to 80 is 3240.

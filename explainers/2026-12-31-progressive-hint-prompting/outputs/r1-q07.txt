@@ -1,0 +1,18 @@
+Let's break this down step by step:
+
+1. Mia starts with 7 boxes, each containing 16 cards. So, she initially has:
+   \[
+   7 \times 16 = 112 \text{ cards}
+   \]
+
+2. She gives 25 cards to her brother. So, she now has:
+   \[
+   112 - 25 = 87 \text{ cards}
+   \]
+
+3. Mia then buys 3 more boxes, each containing 16 cards. So, she now has:
+   \[
+   87 + 3 \times 16 = 87 + 48 = 135 \text{ cards}
+   \]
+
+The answer is 135.

@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: A savings account starts with 80000 yen. Interest of 3 percent is added, then a fee of 1500 yen is charged. What is the final balance, in yen?<|im_end|>
+<|im_start|>assistant

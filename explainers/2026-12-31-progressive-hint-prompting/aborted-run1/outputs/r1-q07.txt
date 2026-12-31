@@ -1,0 +1,19 @@
+To solve this problem, let's break it down step by step:
+
+1. **Initial number of boxes and cards:**
+   - Mia has 7 boxes with 16 cards each.
+   - Total cards initially = 7 boxes * 16 cards/box = 112 cards.
+
+2. **Cards given to her brother:**
+   - Mia gives 25 cards to her brother.
+   - Cards left after giving to her brother = 112 cards - 25 cards = 87 cards.
+
+3. **Number of boxes bought:**
+   - Mia buys 3 more boxes with 16 cards each.
+   - Total cards from new boxes = 3 boxes * 16 cards/box = 48 cards.
+
+4. **Total cards after buying new boxes:**
+   - Total cards now = Cards left after giving to her brother + Cards from new boxes
+   - Total cards now = 87 cards + 48 cards = 135 cards.
+
+Therefore, Mia now has 135 cards.

@@ -1,0 +1,25 @@
+To solve this problem, we need to calculate the total number of pages Leo reads in 21 days. We can break this down into two parts: the number of pages he reads in the morning and the number of pages he reads in the evening.
+
+1. **Morning Pages:**
+   - Leo reads 24 pages every morning.
+   - There are 21 days in the period we are considering.
+   - Therefore, the total number of pages he reads in the morning over 21 days is:
+     \[
+     24 \text{ pages/day} \times 21 \text{ days} = 504 \text{ pages}
+     \]
+
+2. **Evening Pages:**
+   - Leo reads 18 pages every evening.
+   - There are 21 days in the period we are considering.
+   - Therefore, the total number of pages he reads in the evening over 21 days is:
+     \[
+     18 \text{ pages/day} \times 21 \text{ days} = 378 \text{ pages}
+     \]
+
+3. **Total Pages:**
+   - To find the total number of pages Leo reads in 21 days, we add the morning pages and the evening pages:
+     \[
+     504 \text{ pages} + 378 \text{ pages} = 882 \text{ pages}
+     \]
+
+Therefore, the total number of pages Leo reads in 21 days is 882 pages.

@@ -1,0 +1,19 @@
+To find the final price of the coat, we need to follow these steps:
+
+1. Calculate the price after the first discount of 30%.
+2. Subtract the additional 600 yen from the discounted price.
+3. The final price is the result of these two steps.
+
+Let's start with the first step:
+
+1. The original price of the coat is 12000 yen. A 30% discount means the price is reduced by 30% of 12000 yen.
+   \[
+   \text{Discounted price} = 12000 \times (1 - 0.30) = 12000 \times 0.70 = 8400 \text{ yen}
+   \]
+
+2. Now, we subtract the additional 600 yen from the discounted price:
+   \[
+   \text{Final price} = 8400 - 600 = 7800 \text{ yen}
+   \]
+
+The final price of the coat is 7800 yen.

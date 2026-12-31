@@ -1,0 +1,22 @@
+To solve this problem, we need to break it down into two parts: the regular hours and the overtime hours.
+
+1. **Regular Hours:**
+   - The worker earns $12 per hour for the first 40 hours.
+   - Since she worked 47 hours, she worked 7 hours of overtime.
+   - Regular hours: 40 hours
+   - Overtime hours: 7 hours
+
+2. **Overtime Hours:**
+   - The overtime rate is 1.5 times the regular rate.
+   - Regular rate: $12 per hour
+   - Overtime rate: 1.5 * $12 = $18 per hour
+
+3. **Calculating Earnings:**
+   - Regular earnings: 40 hours * $12/hour = $480
+   - Overtime earnings: 7 hours * $18/hour = $126
+
+4. **Total Earnings:**
+   - Total earnings = Regular earnings + Overtime earnings
+   - Total earnings = $480 + $126 = $606
+
+The answer is $606.

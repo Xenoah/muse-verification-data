@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: A coat originally costs 12000 yen. It is discounted by 30 percent, and then a further 600 yen is taken off the discounted price. What is the final price, in yen?<|im_end|>
+<|im_start|>assistant

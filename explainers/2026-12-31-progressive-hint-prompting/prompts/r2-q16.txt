@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. We know the Answer Hints: 146800. With the Answer Hints: 146800, we will answer the question. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: A shop sold 38 hats at 2450 yen each on Saturday, and 22 hats at 2450 yen each on Sunday. What was the total revenue for the two days, in yen? (Hint: The answer is near to 146800).<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. We know the Answer Hints: 523. With the Answer Hints: 523, we will answer the question. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: A library has 18 shelves with 36 books on each shelf. 125 books are borrowed. How many books remain in the library? (Hint: The answer is near to 523).<|im_end|>
+<|im_start|>assistant

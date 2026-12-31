@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words, then finish with the line: The answer is <number>
+
+Problem: A machine fills 360 bottles in 15 minutes at a constant speed. How many bottles does it fill in 70 minutes?<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: Nina collected 94 stamps. She gave some to her friend. She now has 41 stamps. How many stamps did she give to her friend?<|im_end|>
+<|im_start|>assistant

@@ -1,0 +1,2 @@
+model loaded in 4.4s
+r3-q15 prompt_tokens=165 reused=0 prompt_s=4.7 gen_tokens=150 total_s=18.4 stop=eog

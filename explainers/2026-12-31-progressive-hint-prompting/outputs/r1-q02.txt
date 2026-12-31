@@ -1,0 +1,12 @@
+To determine the change Sara receives, we need to calculate the total cost of the pencils and the ruler, then subtract this total from the amount she paid.
+
+First, calculate the cost of the 4 packs of pencils:
+\[ 4 \text{ packs} \times 260 \text{ yen/pack} = 1040 \text{ yen} \]
+
+Next, add the cost of the ruler:
+\[ 1040 \text{ yen} + 340 \text{ yen} = 1380 \text{ yen} \]
+
+Now, subtract the total cost from the amount Sara paid:
+\[ 2000 \text{ yen} - 1380 \text{ yen} = 620 \text{ yen} \]
+
+Therefore, the change Sara receives is 620 yen.

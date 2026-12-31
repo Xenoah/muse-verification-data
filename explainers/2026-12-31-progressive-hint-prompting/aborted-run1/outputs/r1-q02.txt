@@ -1,0 +1,17 @@
+To solve this problem, we need to calculate the total cost of the pencils and the ruler, then subtract that from the amount Sara paid.
+
+First, let's calculate the total cost of the pencils:
+- Sara bought 4 packs of pencils at 260 yen each.
+- Total cost of pencils = 4 packs * 260 yen/pack = 1040 yen
+
+Next, let's add the cost of the ruler:
+- The ruler costs 340 yen.
+- Total cost of pencils and ruler = 1040 yen + 340 yen = 1380 yen
+
+Now, let's subtract the total cost from the amount Sara paid:
+- Sara paid with a 2000 yen bill.
+- Change = 2000 yen - 1380 yen = 620 yen
+
+Therefore, Sara receives 620 yen in change.
+
+The answer is 620.

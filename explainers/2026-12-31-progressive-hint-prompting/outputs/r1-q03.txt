@@ -1,0 +1,16 @@
+To find the total distance traveled, we need to calculate the distance for each segment of the journey and then add them together.
+
+First, for the first segment:
+- Speed: 54 km/h
+- Time: 3 hours
+- Distance: Speed × Time = 54 km/h × 3 hours = 162 km
+
+Next, for the second segment:
+- Speed: 68 km/h
+- Time: 2 hours
+- Distance: Speed × Time = 68 km/h × 2 hours = 136 km
+
+Now, add the distances from both segments:
+- Total distance = 162 km + 136 km = 298 km
+
+The answer is 298.

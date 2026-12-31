@@ -1,0 +1,13 @@
+To solve this problem, we need to first determine the rate at which the machine fills bottles. We know that the machine fills 360 bottles in 15 minutes. We can use this information to find out how many bottles it fills in 70 minutes.
+
+Step 1: Calculate the rate of filling bottles per minute.
+Since the machine fills 360 bottles in 15 minutes, we can find the rate by dividing the total number of bottles by the total time in minutes:
+\[ \text{Rate} = \frac{360 \text{ bottles}}{15 \text{ minutes}} = 24 \text{ bottles per minute} \]
+
+Step 2: Use the rate to find out how many bottles are filled in 70 minutes.
+Now that we know the machine fills 24 bottles per minute, we can calculate the number of bottles it fills in 70 minutes by multiplying the rate by the time in minutes:
+\[ \text{Number of bottles in 70 minutes} = 24 \text{ bottles per minute} \times 70 \text{ minutes} = 1680 \text{ bottles} \]
+
+Therefore, the machine fills 1680 bottles in 70 minutes.
+
+The answer is 1680.

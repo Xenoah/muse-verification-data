@@ -1,0 +1,16 @@
+To determine how much money the baker earns, we need to follow these steps:
+
+1. Calculate the number of bags of rolls.
+2. Determine the total earnings from selling the bags.
+
+First, we find the number of bags:
+\[
+\text{Number of bags} = \frac{\text{Total number of rolls}}{\text{Number of rolls per bag}} = \frac{288}{8} = 36
+\]
+
+Next, we calculate the total earnings:
+\[
+\text{Total earnings} = \text{Number of bags} \times \text{Price per bag} = 36 \times 420 = 15120
+\]
+
+Therefore, the baker earns 15120 yen.

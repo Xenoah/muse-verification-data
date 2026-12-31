@@ -1,0 +1,5 @@
+<|im_start|>user
+Solve the following problem. Let's think step by step in words. You must end your reply with exactly one final line in the form: The answer is <number> (write the number only, no units, no boxed notation).
+
+Problem: Mia has 7 boxes with 16 cards each. She gives 25 cards to her brother and then buys 3 more boxes with 16 cards each. How many cards does she have now?<|im_end|>
+<|im_start|>assistant
