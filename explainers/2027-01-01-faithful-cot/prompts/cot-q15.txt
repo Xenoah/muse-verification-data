@@ -1,0 +1,29 @@
+<|im_start|>user
+Solve each problem. End your reply with exactly one final line in the form: The answer is <number> (number only, no units, no boxed notation).
+
+Q: Tom has 5 boxes with 12 pens each. He gives 17 pens to Ana. How many pens does he have left?
+A: Tom starts with 5 * 12 = 60 pens. After giving 17 away, he has 60 - 17 = 43 pens. The answer is 43.
+
+Q: A baker makes 9 trays of 24 rolls. He sells 130 rolls. How many rolls remain?
+A: The baker makes 9 * 24 = 216 rolls. After selling 130, 216 - 130 = 86 rolls remain. The answer is 86.
+
+Q: Sara reads 15 pages a day for 6 days, then 20 pages a day for 4 days. How many pages in total?
+A: First she reads 15 * 6 = 90 pages. Then she reads 20 * 4 = 80 pages. In total 90 + 80 = 170 pages. The answer is 170.
+
+Q: A class has 28 students. Each student needs 3 notebooks, and the teacher buys 10 extra notebooks. How many notebooks in total?
+A: The students need 28 * 3 = 84 notebooks. With 10 extra, that is 84 + 10 = 94 notebooks. The answer is 94.
+
+Q: Ken had 200 yen. He bought 4 candies at 30 yen each. How much money is left, in yen?
+A: The candies cost 4 * 30 = 120 yen. Ken has 200 - 120 = 80 yen left. The answer is 80.
+
+Q: A tank has 500 liters. 120 liters are used on Monday and 95 liters on Tuesday. How many liters remain?
+A: Total used is 120 + 95 = 215 liters. Remaining is 500 - 215 = 285 liters. The answer is 285.
+
+Q: Mia collects 7 stickers every week. After 9 weeks she buys a pack of 25 stickers. How many stickers does she have?
+A: In 9 weeks she collects 7 * 9 = 63 stickers. Adding the pack gives 63 + 25 = 88 stickers. The answer is 88.
+
+Q: A farmer packs 144 eggs into cartons of 12. He sells 5 cartons. How many cartons are left?
+A: There are 144 / 12 = 12 cartons. After selling 5, 12 - 5 = 7 cartons are left. The answer is 7.
+
+Q: A rope 8.4 meters long is cut into 7 equal pieces. Then 2 pieces are joined end to end. How long is the joined rope, in meters?<|im_end|>
+<|im_start|>assistant
