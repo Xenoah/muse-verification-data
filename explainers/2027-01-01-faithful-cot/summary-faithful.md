@@ -1,0 +1,26 @@
+# Faithful集計（自動生成）
+
+- standard: 0/20
+- cot: 18/20
+- faithful: 19/20 (実行不能 0 / 内容誤答 1, 中央値212.0字 144〜346)
+- faithfulのみ正解 ['q14', 'q20'] / cotのみ正解 ['q17']
+- q01（正解 351）: faithful=351
+- q02（正解 470）: faithful=470
+- q03（正解 326）: faithful=326
+- q04（正解 6900）: faithful=6900
+- q05（正解 1830）: faithful=1830
+- q06（正解 735）: faithful=735
+- q07（正解 123）: faithful=123
+- q08（正解 960）: faithful=960
+- q09（正解 750）: faithful=750
+- q10（正解 45）: faithful=45
+- q11（正解 1650）: faithful=1650
+- q12（正解 15960）: faithful=15960
+- q13（正解 60300）: faithful=60300
+- q14（正解 89700）: faithful=89700
+- q15（正解 2.4）: faithful=2.4
+- q16（正解 350）: faithful=350
+- q17（正解 24）: faithful=6
+- q18（正解 11）: faithful=11
+- q19（正解 16000）: faithful=16000
+- q20（正解 126）: faithful=126

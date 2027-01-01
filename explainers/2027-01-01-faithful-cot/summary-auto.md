@@ -1,0 +1,25 @@
+# 集計（自動生成）
+
+- standard: 0/20 正解, 中央値18.0字 (16〜21)
+- cot: 18/20 正解, 中央値149.0字 (85〜285)
+- cotのみ正解 ['q01', 'q02', 'q03', 'q04', 'q05', 'q06', 'q07', 'q08', 'q09', 'q10', 'q11', 'q12', 'q13', 'q15', 'q16', 'q17', 'q18', 'q19'] / standardのみ正解 []
+- q01（正解 351）: standard=16 cot=351
+- q02（正解 470）: standard=1010 cot=470
+- q03（正解 326）: standard=287 cot=326
+- q04（正解 6900）: standard=7500 cot=6900
+- q05（正解 1830）: standard=1950 cot=1830
+- q06（正解 735）: standard=745 cot=735
+- q07（正解 123）: standard=167 cot=123
+- q08（正解 960）: standard=1026 cot=960
+- q09（正解 750）: standard=660 cot=750
+- q10（正解 45）: standard=15 cot=45
+- q11（正解 1650）: standard=3150 cot=1650
+- q12（正解 15960）: standard=12600 cot=15960
+- q13（正解 60300）: standard=60900 cot=60300
+- q14（正解 89700）: standard=58050 cot=87300
+- q15（正解 2.4）: standard=10 cot=2.4
+- q16（正解 350）: standard=343 cot=350
+- q17（正解 24）: standard=17 cot=24
+- q18（正解 11）: standard=5 cot=11
+- q19（正解 16000）: standard=11000 cot=16000
+- q20（正解 126）: standard=66 cot=116

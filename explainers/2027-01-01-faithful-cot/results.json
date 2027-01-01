@@ -1,0 +1,424 @@
+{
+ "problems": {
+  "q01": {
+   "question": "A library has 14 shelves with 32 books each. 97 books are borrowed. How many books remain?",
+   "gold_expr": "14*32-97",
+   "gold": 351,
+   "standard": {
+    "declared": 16.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 17,
+    "output": "The answer is 16."
+   },
+   "cot": {
+    "declared": 351.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 117,
+    "output": "The library has 14 * 32 = 448 books initially. After 97 are borrowed, 448 - 97 = 351 books remain. The answer is 351."
+   }
+  },
+  "q02": {
+   "question": "Leo buys 6 packs of cards at 180 yen each and a case for 450 yen. He pays with 2000 yen. How much change, in yen?",
+   "gold_expr": "2000-(6*180+450)",
+   "gold": 470,
+   "standard": {
+    "declared": 1010.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 19,
+    "output": "The answer is 1010."
+   },
+   "cot": {
+    "declared": 470.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 140,
+    "output": "Leo spends 6 * 180 = 1080 yen on packs. The total cost is 1080 + 450 = 1530 yen. He gets 2000 - 1530 = 470 yen in change. The answer is 470."
+   }
+  },
+  "q03": {
+   "question": "A train travels 72 km per hour for 3 hours, then 55 km per hour for 2 hours. How many km in total?",
+   "gold_expr": "72*3+55*2",
+   "gold": 326,
+   "standard": {
+    "declared": 287.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 18,
+    "output": "The answer is 287."
+   },
+   "cot": {
+    "declared": 326.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 171,
+    "output": "The train travels 72 * 3 = 216 km in the first part. Then it travels 55 * 2 = 110 km in the second part. In total, the train travels 216 + 110 = 326 km. The answer is 326."
+   }
+  },
+  "q04": {
+   "question": "A jacket costs 9000 yen. It is discounted by 20 percent, then a further 300 yen is taken off. What is the final price, in yen?",
+   "gold_expr": "9000*0.8-300",
+   "gold": 6900.0,
+   "standard": {
+    "declared": 7500.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 19,
+    "output": "The answer is 7500."
+   },
+   "cot": {
+    "declared": 6900.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 220,
+    "output": "The jacket is discounted by 20%, so the price after the first discount is 9000 * (1 - 0.20) = 9000 * 0.80 = 7200 yen. Then, a further 300 yen is taken off, so the final price is 7200 - 300 = 6900 yen. The answer is 6900."
+   }
+  },
+  "q05": {
+   "question": "Compute the sum of all integers from 1 to 60.",
+   "gold_expr": "60*61//2",
+   "gold": 1830,
+   "standard": {
+    "declared": 1950.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 19,
+    "output": "The answer is 1950."
+   },
+   "cot": {
+    "declared": 1830.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 85,
+    "output": "The sum of all integers from 1 to 60 is 60 * (60 + 1) / 2 = 1830. The answer is 1830."
+   }
+  },
+  "q06": {
+   "question": "A worker earns 15 dollars per hour for the first 40 hours, and 1.5 times that rate for overtime. She worked 46 hours. How much did she earn, in dollars?",
+   "gold_expr": "40*15+6*15*1.5",
+   "gold": 735.0,
+   "standard": {
+    "declared": 745.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 18,
+    "output": "The answer is 745."
+   },
+   "cot": {
+    "declared": 735.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 285,
+    "output": "The worker earns 15 * 40 = 600 dollars for the first 40 hours. For the overtime, she earns 15 * 1.5 = 22.5 dollars per hour. The overtime hours are 46 - 40 = 6 hours. So, she earns 22.5 * 6 = 135 dollars for the overtime. In total, she earns 600 + 135 = 735 dollars. The answer is 735."
+   }
+  },
+  "q07": {
+   "question": "Nina has 9 boxes with 14 cards each. She gives away 31 cards, then buys 2 more boxes of 14. How many cards now?",
+   "gold_expr": "9*14-31+2*14",
+   "gold": 123,
+   "standard": {
+    "declared": 167.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 18,
+    "output": "The answer is 167."
+   },
+   "cot": {
+    "declared": 123.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 201,
+    "output": "Nina starts with 9 * 14 = 126 cards. After giving away 31, she has 126 - 31 = 95 cards. Then she buys 2 more boxes, which adds 2 * 14 = 28 cards. So, she now has 95 + 28 = 123 cards. The answer is 123."
+   }
+  },
+  "q08": {
+   "question": "A tank holds 1200 liters. 35 percent is drained, then 180 liters are added. How many liters now?",
+   "gold_expr": "1200*0.65+180",
+   "gold": 960.0,
+   "standard": {
+    "declared": 1026.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 19,
+    "output": "The answer is 1026."
+   },
+   "cot": {
+    "declared": 960.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 202,
+    "output": "The tank initially holds 1200 liters. After draining 35%, it has 1200 * (1 - 0.35) = 1200 * 0.65 = 780 liters left. Then, 180 liters are added, so the total is 780 + 180 = 960 liters. The answer is 960."
+   }
+  },
+  "q09": {
+   "question": "Ryo reads 18 pages every morning and 12 pages every evening. How many pages in 25 days?",
+   "gold_expr": "(18+12)*25",
+   "gold": 750,
+   "standard": {
+    "declared": 660.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 18,
+    "output": "The answer is 660."
+   },
+   "cot": {
+    "declared": 750.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 98,
+    "output": "Ryo reads 18 + 12 = 30 pages per day. In 25 days, he reads 30 * 25 = 750 pages. The answer is 750."
+   }
+  },
+  "q10": {
+   "question": "A school has 252 students in classes of 28. Each class needs 5 tablets. How many tablets in total?",
+   "gold_expr": "252//28*5",
+   "gold": 45,
+   "standard": {
+    "declared": 15.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 17,
+    "output": "The answer is 15."
+   },
+   "cot": {
+    "declared": 45.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 114,
+    "output": "The school has 252 / 28 = 9 classes. Each class needs 5 tablets, so 9 * 5 = 45 tablets in total. The answer is 45."
+   }
+  },
+  "q11": {
+   "question": "A machine fills 420 bottles in 14 minutes at constant speed. How many bottles in 55 minutes?",
+   "gold_expr": "420//14*55",
+   "gold": 1650,
+   "standard": {
+    "declared": 3150.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 19,
+    "output": "The answer is 3150."
+   },
+   "cot": {
+    "declared": 1650.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 162,
+    "output": "The machine fills 420 bottles in 14 minutes, so it fills 420 / 14 = 30 bottles per minute. In 55 minutes, it will fill 30 * 55 = 1650 bottles. The answer is 1650."
+   }
+  },
+  "q12": {
+   "question": "A baker makes 336 rolls, packs them in bags of 8, and sells each bag for 380 yen. How much money, in yen?",
+   "gold_expr": "336//8*380",
+   "gold": 15960,
+   "standard": {
+    "declared": 12600.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 20,
+    "output": "The answer is 12600."
+   },
+   "cot": {
+    "declared": 15960.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 117,
+    "output": "The total number of bags is 336 / 8 = 42 bags. The total money earned is 42 * 380 = 15,960 yen. The answer is 15,960."
+   }
+  },
+  "q13": {
+   "question": "An account starts with 60000 yen. Interest of 2 percent is added, then a fee of 900 yen is charged. What is the final balance, in yen?",
+   "gold_expr": "60000*1.02-900",
+   "gold": 60300.0,
+   "standard": {
+    "declared": 60900.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 20,
+    "output": "The answer is 60900."
+   },
+   "cot": {
+    "declared": 60300.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 235,
+    "output": "The account starts with 60000 yen. After adding 2 percent interest, the balance becomes 60000 + (60000 * 0.02) = 60000 + 1200 = 61200 yen. After charging a 900 yen fee, the final balance is 61200 - 900 = 60300 yen. The answer is 60300."
+   }
+  },
+  "q14": {
+   "question": "A shop sold 27 hats at 1950 yen each on Saturday and 19 hats at 1950 yen each on Sunday. What was the total revenue, in yen?",
+   "gold_expr": "(27+19)*1950",
+   "gold": 89700,
+   "standard": {
+    "declared": 58050.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 21,
+    "output": "The answer is 58,050."
+   },
+   "cot": {
+    "declared": 87300.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 188,
+    "output": "The total revenue from Saturday is 27 * 1950 = 51,150 yen. The total revenue from Sunday is 19 * 1950 = 36,150 yen. The total revenue is 51,150 + 36,150 = 87,300 yen. The answer is 87,300."
+   }
+  },
+  "q15": {
+   "question": "A rope 8.4 meters long is cut into 7 equal pieces. Then 2 pieces are joined end to end. How long is the joined rope, in meters?",
+   "gold_expr": "8.4/7*2",
+   "gold": 2.4,
+   "standard": {
+    "declared": 10.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 17,
+    "output": "The answer is 10."
+   },
+   "cot": {
+    "declared": 2.4,
+    "correct": true,
+    "failure": null,
+    "output_chars": 137,
+    "output": "Each piece is 8.4 / 7 = 1.2 meters long. Two pieces are 1.2 * 2 = 2.4 meters long. The joined rope is 2.4 meters long. The answer is 2.4."
+   }
+  },
+  "q16": {
+   "question": "A garden has 16 rows with 23 seedlings each. 58 seedlings are transplanted elsewhere, and 40 new ones are planted. How many seedlings in the garden now?",
+   "gold_expr": "16*23-58+40",
+   "gold": 350,
+   "standard": {
+    "declared": 343.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 18,
+    "output": "The answer is 343."
+   },
+   "cot": {
+    "declared": 350.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 189,
+    "output": "The garden originally has 16 * 23 = 368 seedlings. After transplanting 58, there are 368 - 58 = 310 seedlings. Adding 40 new ones, there are 310 + 40 = 350 seedlings now. The answer is 350."
+   }
+  },
+  "q17": {
+   "question": "A bus carries 45 passengers. At the first stop 13 get off and 9 get on. At the second stop 17 get off. How many passengers remain?",
+   "gold_expr": "45-13+9-17",
+   "gold": 24,
+   "standard": {
+    "declared": 17.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 17,
+    "output": "The answer is 17."
+   },
+   "cot": {
+    "declared": 24.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 158,
+    "output": "At the first stop, 45 - 13 = 32 passengers get off. Then, 32 + 9 = 41 passengers get on. At the second stop, 41 - 17 = 24 passengers remain. The answer is 24."
+   }
+  },
+  "q18": {
+   "question": "A printer prints 26 pages per minute. It prints a 182-page report, then a 104-page report. How many minutes in total?",
+   "gold_expr": "182//26+104//26",
+   "gold": 11,
+   "standard": {
+    "declared": 5.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 16,
+    "output": "The answer is 5."
+   },
+   "cot": {
+    "declared": 11.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 115,
+    "output": "The printer prints 182 + 104 = 286 pages. At 26 pages per minute, it takes 286 / 26 = 11 minutes. The answer is 11."
+   }
+  },
+  "q19": {
+   "question": "Yuki saves 3500 yen every month. After 8 months she spends 12000 yen on a bicycle. How much savings remain, in yen?",
+   "gold_expr": "3500*8-12000",
+   "gold": 16000,
+   "standard": {
+    "declared": 11000.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 20,
+    "output": "The answer is 11000."
+   },
+   "cot": {
+    "declared": 16000.0,
+    "correct": true,
+    "failure": null,
+    "output_chars": 109,
+    "output": "Yuki saves 3500 * 8 = 28000 yen. After spending, she has 28000 - 12000 = 16000 yen left. The answer is 16000."
+   }
+  },
+  "q20": {
+   "question": "A rectangle is 17 cm wide. Its length is 3 times its width minus 5 cm. What is its perimeter, in cm?",
+   "gold_expr": "2*(17+(3*17-5))",
+   "gold": 126,
+   "standard": {
+    "declared": 66.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 17,
+    "output": "The answer is 66."
+   },
+   "cot": {
+    "declared": 116.0,
+    "correct": false,
+    "failure": "content",
+    "output_chars": 111,
+    "output": "The length is 17 * 3 - 5 = 46 - 5 = 41 cm. The perimeter is 2 * (17 + 41) = 2 * 58 = 116 cm. The answer is 116."
+   }
+  }
+ },
+ "aggregate": {
+  "standard": {
+   "correct": 0,
+   "format_failures": 0,
+   "content_failures": 20,
+   "median_chars": 18.0,
+   "min_chars": 16,
+   "max_chars": 21
+  },
+  "cot": {
+   "correct": 18,
+   "format_failures": 0,
+   "content_failures": 2,
+   "median_chars": 149.0,
+   "min_chars": 85,
+   "max_chars": 285
+  },
+  "total": 20,
+  "standard_only_correct": [],
+  "cot_only_correct": [
+   "q01",
+   "q02",
+   "q03",
+   "q04",
+   "q05",
+   "q06",
+   "q07",
+   "q08",
+   "q09",
+   "q10",
+   "q11",
+   "q12",
+   "q13",
+   "q15",
+   "q16",
+   "q17",
+   "q18",
+   "q19"
+  ]
+ }
+}

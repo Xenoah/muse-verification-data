@@ -1,0 +1,29 @@
+<|im_start|>user
+Solve each problem. End your reply with exactly one final line in the form: The answer is <number> (number only, no units, no boxed notation).
+
+Q: Tom has 5 boxes with 12 pens each. He gives 17 pens to Ana. How many pens does he have left?
+A: The answer is 43.
+
+Q: A baker makes 9 trays of 24 rolls. He sells 130 rolls. How many rolls remain?
+A: The answer is 86.
+
+Q: Sara reads 15 pages a day for 6 days, then 20 pages a day for 4 days. How many pages in total?
+A: The answer is 170.
+
+Q: A class has 28 students. Each student needs 3 notebooks, and the teacher buys 10 extra notebooks. How many notebooks in total?
+A: The answer is 94.
+
+Q: Ken had 200 yen. He bought 4 candies at 30 yen each. How much money is left, in yen?
+A: The answer is 80.
+
+Q: A tank has 500 liters. 120 liters are used on Monday and 95 liters on Tuesday. How many liters remain?
+A: The answer is 285.
+
+Q: Mia collects 7 stickers every week. After 9 weeks she buys a pack of 25 stickers. How many stickers does she have?
+A: The answer is 88.
+
+Q: A farmer packs 144 eggs into cartons of 12. He sells 5 cartons. How many cartons are left?
+A: The answer is 7.
+
+Q: Leo buys 6 packs of cards at 180 yen each and a case for 450 yen. He pays with 2000 yen. How much change, in yen?<|im_end|>
+<|im_start|>assistant

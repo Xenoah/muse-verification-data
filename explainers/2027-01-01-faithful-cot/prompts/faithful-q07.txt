@@ -1,0 +1,39 @@
+<|im_start|>user
+Translate each problem into a Python program. Break it into subquestions as comments, then write code for each subquestion. The final variable must be named answer. Do not write the numeric answer itself; the program will be executed to obtain it.
+
+Q: Tom has 5 boxes with 12 pens each. He gives 17 pens to Ana. How many pens does he have left?
+```python
+# 1. How many pens does Tom start with?
+start = 5 * 12
+# 2. How many pens remain after giving 17 away? (depends on 1)
+answer = start - 17
+```
+
+Q: Sara reads 15 pages a day for 6 days, then 20 pages a day for 4 days. How many pages in total?
+```python
+# 1. How many pages in the first period?
+first = 15 * 6
+# 2. How many pages in the second period?
+second = 20 * 4
+# 3. What is the total? (depends on 1 and 2)
+answer = first + second
+```
+
+Q: A farmer packs 144 eggs into cartons of 12. He sells 5 cartons. How many cartons are left?
+```python
+# 1. How many cartons are there at first?
+cartons = 144 / 12
+# 2. How many cartons remain after selling 5? (depends on 1)
+answer = cartons - 5
+```
+
+Q: Ken had 200 yen. He bought 4 candies at 30 yen each. How much money is left, in yen?
+```python
+# 1. How much do the candies cost?
+cost = 4 * 30
+# 2. How much money is left? (depends on 1)
+answer = 200 - cost
+```
+
+Q: Nina has 9 boxes with 14 cards each. She gives away 31 cards, then buys 2 more boxes of 14. How many cards now?<|im_end|>
+<|im_start|>assistant

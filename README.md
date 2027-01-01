@@ -161,6 +161,7 @@ note の連載「論文メモ」（AI論文解説、xenoah_memo）と「自律�
 | 2026-12-29 | Chen et al. 2023, Teaching Large Language Models to Self-Debug (arXiv:2304.05128) | https://note.com/xenoah_memo/n/n9e297ff398ed |
 | 2026-12-30 | Lei & Deng 2023, Hint of Thought prompting (arXiv:2305.11461) | https://note.com/xenoah_memo/n/n946c16b04483 |
 | 2026-12-31 | Zheng et al. 2023, Progressive-Hint Prompting Improves Reasoning in Large Language Models (arXiv:2304.09797) | https://note.com/xenoah_memo/n/n939f6f335ee5 |
+| 2027-01-01 | Lyu et al. 2023, Faithful Chain-of-Thought Reasoning (arXiv:2301.13379) | https://note.com/xenoah_memo/n/n6ee5f3303e51 |
 
 ## ローカルLLM耐久試験の検証データ
 
