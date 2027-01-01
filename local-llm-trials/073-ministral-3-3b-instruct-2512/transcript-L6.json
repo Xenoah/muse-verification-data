@@ -1,0 +1,91 @@
+{
+ "rung": "L6",
+ "title": "Long-context fact extraction (1400 lines)",
+ "axis": "context length",
+ "passed": true,
+ "check_detail": "answers.txt facts found: {'VIOLET-9': True, '9182': True, 'Wednesday': True}",
+ "stats": {
+  "turns": 3,
+  "tool_attempts": 2,
+  "tool_valid_json": 2,
+  "tool_invalid_json": 0,
+  "raw_format_calls": 0,
+  "file_not_found": 0,
+  "guard_rejects": 0,
+  "prompt_tokens": 1504,
+  "predicted_tokens": 96,
+  "gen_seconds": 25.58772104035088,
+  "repeated_calls": 0,
+  "final_text": "The facts have been extracted and written to `answers.txt`:\n\n- Project codename: VIOLET-9\n- Server port: 9182\n- Backup day: Wednesday",
+  "wall_seconds": 34.7,
+  "status": "answered"
+ },
+ "transcript": [
+  {
+   "turn": 0,
+   "message": {
+    "role": "assistant",
+    "content": "",
+    "tool_calls": [
+     {
+      "type": "function",
+      "function": {
+       "name": "search_text",
+       "arguments": "{\"pattern\": \"NOTE\"}"
+      },
+      "id": "s4NunLznIcF1wYKUbdnqlVIIh6etdjr4"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 0,
+   "tool_call": {
+    "name": "search_text",
+    "arguments": {
+     "pattern": "NOTE"
+    },
+    "raw": "{\"pattern\": \"NOTE\"}"
+   },
+   "tool_result": "biglog.txt:120: entry 120: NOTE the project codename is VIOLET-9, remember this\nbiglog.txt:640: entry 640: NOTE the server port is 9182, remember this\nbiglog.txt:1180: entry 1180: NOTE the backup day is Wednesday, remember this",
+   "tool_error": null
+  },
+  {
+   "turn": 1,
+   "message": {
+    "role": "assistant",
+    "content": "",
+    "tool_calls": [
+     {
+      "type": "function",
+      "function": {
+       "name": "write_file",
+       "arguments": "{\"path\": \"answers.txt\", \"content\": \"1. Project codename: VIOLET-9\\n2. Server port: 9182\\n3. Backup day: Wednesday\"}"
+      },
+      "id": "obz30lwfX7F5Xfss57g23ri8VDQxM31j"
+     }
+    ]
+   }
+  },
+  {
+   "turn": 1,
+   "tool_call": {
+    "name": "write_file",
+    "arguments": {
+     "path": "answers.txt",
+     "content": "1. Project codename: VIOLET-9\n2. Server port: 9182\n3. Backup day: Wednesday"
+    },
+    "raw": "{\"path\": \"answers.txt\", \"content\": \"1. Project codename: VIOLET-9\\n2. Server port: 9182\\n3. Backup day: Wednesday\"}"
+   },
+   "tool_result": "Wrote 75 chars to answers.txt",
+   "tool_error": null
+  },
+  {
+   "turn": 2,
+   "message": {
+    "role": "assistant",
+    "content": "The facts have been extracted and written to `answers.txt`:\n\n- Project codename: VIOLET-9\n- Server port: 9182\n- Backup day: Wednesday"
+   }
+  }
+ ]
+}
