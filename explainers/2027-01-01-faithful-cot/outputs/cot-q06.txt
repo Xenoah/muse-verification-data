@@ -1,0 +1,1 @@
+The worker earns 15 * 40 = 600 dollars for the first 40 hours. For the overtime, she earns 15 * 1.5 = 22.5 dollars per hour. The overtime hours are 46 - 40 = 6 hours. So, she earns 22.5 * 6 = 135 dollars for the overtime. In total, she earns 600 + 135 = 735 dollars. The answer is 735.

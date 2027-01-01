@@ -1,0 +1,1 @@
+The garden originally has 16 * 23 = 368 seedlings. After transplanting 58, there are 368 - 58 = 310 seedlings. Adding 40 new ones, there are 310 + 40 = 350 seedlings now. The answer is 350.

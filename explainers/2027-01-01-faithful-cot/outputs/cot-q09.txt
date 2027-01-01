@@ -1,0 +1,1 @@
+Ryo reads 18 + 12 = 30 pages per day. In 25 days, he reads 30 * 25 = 750 pages. The answer is 750.

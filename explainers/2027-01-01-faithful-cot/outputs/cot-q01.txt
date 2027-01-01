@@ -1,0 +1,1 @@
+The library has 14 * 32 = 448 books initially. After 97 are borrowed, 448 - 97 = 351 books remain. The answer is 351.

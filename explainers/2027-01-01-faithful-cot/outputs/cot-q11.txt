@@ -1,0 +1,1 @@
+The machine fills 420 bottles in 14 minutes, so it fills 420 / 14 = 30 bottles per minute. In 55 minutes, it will fill 30 * 55 = 1650 bottles. The answer is 1650.

@@ -1,0 +1,8 @@
+```python
+# 1. How many kilometers does the train travel at the first speed?
+first_distance = 72 * 3
+# 2. How many kilometers does the train travel at the second speed?
+second_distance = 55 * 2
+# 3. What is the total distance? (depends on 1 and 2)
+answer = first_distance + second_distance
+```

@@ -1,0 +1,1 @@
+Leo spends 6 * 180 = 1080 yen on packs. The total cost is 1080 + 450 = 1530 yen. He gets 2000 - 1530 = 470 yen in change. The answer is 470.

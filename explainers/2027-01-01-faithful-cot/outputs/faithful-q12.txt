@@ -1,0 +1,6 @@
+```python
+# 1. How much money is made from selling all the bags?
+money = 380 * (336 / 8)
+# 2. What is the total money made? (depends on 1)
+answer = money
+```

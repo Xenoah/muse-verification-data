@@ -1,0 +1,6 @@
+```python
+# 1. How much does Yuki save in 8 months?
+savings = 3500 * 8
+# 2. How much money is left after spending on a bicycle? (depends on 1)
+answer = savings - 12000
+```

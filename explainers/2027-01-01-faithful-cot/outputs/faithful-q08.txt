@@ -1,0 +1,10 @@
+```python
+# 1. How many liters are drained?
+drained = 1200 * 0.35
+# 2. How many liters are left after draining? (depends on 1)
+left_after_drain = 1200 - drained
+# 3. How many liters are added? (depends on 2)
+added = 180
+# 4. What is the total? (depends on 2 and 3)
+answer = left_after_drain + added
+```

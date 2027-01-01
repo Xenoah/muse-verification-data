@@ -1,0 +1,7 @@
+```python
+# 1. How much is the discount?
+discount = 9000 * 0.2
+# 2. How much is the final price after the discount and the additional 300 yen?
+final_price = 9000 - discount - 300
+answer = final_price
+```

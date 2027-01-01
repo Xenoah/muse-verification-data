@@ -1,0 +1,12 @@
+```python
+# 1. How much does one pack of cards cost?
+cost_per_pack = 180
+# 2. How many packs of cards does Leo buy?
+packs = 6
+# 3. How much does the case cost?
+case_cost = 450
+# 4. How much money does Leo pay?
+payment = 2000
+# 5. How much change does Leo get? (depends on 1, 2, 3, and 4)
+answer = payment - (packs * cost_per_pack + case_cost)
+```

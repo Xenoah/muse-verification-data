@@ -1,0 +1,1 @@
+The account starts with 60000 yen. After adding 2 percent interest, the balance becomes 60000 + (60000 * 0.02) = 60000 + 1200 = 61200 yen. After charging a 900 yen fee, the final balance is 61200 - 900 = 60300 yen. The answer is 60300.

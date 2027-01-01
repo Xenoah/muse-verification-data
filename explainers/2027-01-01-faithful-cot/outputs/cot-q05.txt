@@ -1,0 +1,1 @@
+The sum of all integers from 1 to 60 is 60 * (60 + 1) / 2 = 1830. The answer is 1830.

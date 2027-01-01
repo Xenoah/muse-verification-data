@@ -1,0 +1,1 @@
+Each piece is 8.4 / 7 = 1.2 meters long. Two pieces are 1.2 * 2 = 2.4 meters long. The joined rope is 2.4 meters long. The answer is 2.4.

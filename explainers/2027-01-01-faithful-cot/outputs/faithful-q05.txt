@@ -1,0 +1,6 @@
+```python
+# 1. How many integers are there from 1 to 60?
+total = 60
+# 2. What is the sum of all integers from 1 to 60? (depends on 1)
+answer = total * (total + 1) // 2
+```

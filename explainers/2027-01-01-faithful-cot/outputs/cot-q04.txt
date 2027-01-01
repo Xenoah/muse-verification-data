@@ -1,0 +1,1 @@
+The jacket is discounted by 20%, so the price after the first discount is 9000 * (1 - 0.20) = 9000 * 0.80 = 7200 yen. Then, a further 300 yen is taken off, so the final price is 7200 - 300 = 6900 yen. The answer is 6900.

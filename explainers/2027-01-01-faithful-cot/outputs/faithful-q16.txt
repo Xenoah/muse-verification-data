@@ -1,0 +1,8 @@
+```python
+# 1. How many seedlings are there initially?
+initial = 16 * 23
+# 2. How many seedlings are left after transplanting 58? (depends on 1)
+transplanted = initial - 58
+# 3. How many seedlings are there after planting 40? (depends on 2)
+answer = transplanted + 40
+```

@@ -1,0 +1,6 @@
+```python
+# 1. How many classes are there?
+classes = 252 / 28
+# 2. How many tablets are needed in total? (depends on 1)
+answer = classes * 5
+```

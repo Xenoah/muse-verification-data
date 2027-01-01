@@ -1,0 +1,1 @@
+The total revenue from Saturday is 27 * 1950 = 51,150 yen. The total revenue from Sunday is 19 * 1950 = 36,150 yen. The total revenue is 51,150 + 36,150 = 87,300 yen. The answer is 87,300.

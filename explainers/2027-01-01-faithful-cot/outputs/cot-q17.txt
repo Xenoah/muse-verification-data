@@ -1,0 +1,1 @@
+At the first stop, 45 - 13 = 32 passengers get off. Then, 32 + 9 = 41 passengers get on. At the second stop, 41 - 17 = 24 passengers remain. The answer is 24.

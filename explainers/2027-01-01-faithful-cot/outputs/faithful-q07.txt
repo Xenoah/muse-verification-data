@@ -1,0 +1,8 @@
+```python
+# 1. How many cards are there at first?
+first = 9 * 14
+# 2. How many cards are left after giving away 31? (depends on 1)
+second = first - 31
+# 3. How many cards are there now after buying 2 more boxes? (depends on 2)
+answer = second + 2 * 14
+```

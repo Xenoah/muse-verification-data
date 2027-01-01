@@ -1,0 +1,6 @@
+```python
+# 1. How many bottles are filled in 14 minutes?
+bottles = 420
+# 2. How many bottles are filled in 55 minutes? (depends on 1)
+answer = bottles * (55 / 14)
+```

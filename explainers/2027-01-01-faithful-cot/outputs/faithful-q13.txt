@@ -1,0 +1,6 @@
+```python
+# 1. How much is the interest?
+interest = 60000 * 0.02
+# 2. How much is the final balance? (depends on 1)
+answer = 60000 + interest - 900
+```

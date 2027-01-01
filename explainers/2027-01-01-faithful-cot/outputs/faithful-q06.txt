@@ -1,0 +1,8 @@
+```python
+# 1. How much does she earn for the first 40 hours?
+first_40_hours = 40 * 15
+# 2. How much does she earn for overtime?
+overtime = 6 * 15 * 1.5
+# 3. What is the total? (depends on 1 and 2)
+answer = first_40_hours + overtime
+```

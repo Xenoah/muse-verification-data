@@ -1,0 +1,10 @@
+```python
+# 1. How many pages are in the first report?
+first_report = 182
+# 2. How many pages are in the second report?
+second_report = 104
+# 3. How many pages are there in total?
+total_pages = first_report + second_report
+# 4. How many minutes are needed to print the total pages? (depends on 1 and 2)
+answer = total_pages / 26
+```

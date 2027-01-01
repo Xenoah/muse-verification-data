@@ -1,0 +1,1 @@
+The total number of bags is 336 / 8 = 42 bags. The total money earned is 42 * 380 = 15,960 yen. The answer is 15,960.

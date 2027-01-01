@@ -1,0 +1,8 @@
+```python
+# 1. How long is each piece of rope?
+piece_length = 8.4 / 7
+# 2. How long are the two pieces?
+two_pieces = 2 * piece_length
+# 3. What is the total length of the joined rope? (depends on 1 and 2)
+answer = two_pieces
+```

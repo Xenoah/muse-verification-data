@@ -1,0 +1,1 @@
+Nina starts with 9 * 14 = 126 cards. After giving away 31, she has 126 - 31 = 95 cards. Then she buys 2 more boxes, which adds 2 * 14 = 28 cards. So, she now has 95 + 28 = 123 cards. The answer is 123.

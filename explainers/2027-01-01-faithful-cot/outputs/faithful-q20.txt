@@ -1,0 +1,8 @@
+```python
+# 1. How wide is the rectangle?
+width = 17
+# 2. How long is the rectangle?
+length = 3 * width - 5
+# 3. What is the perimeter? (depends on 1 and 2)
+answer = 2 * (width + length)
+```

@@ -1,0 +1,1 @@
+The printer prints 182 + 104 = 286 pages. At 26 pages per minute, it takes 286 / 26 = 11 minutes. The answer is 11.

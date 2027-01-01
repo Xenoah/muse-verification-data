@@ -1,0 +1,8 @@
+```python
+# 1. How much did the hats cost on Saturday?
+saturday = 27 * 1950
+# 2. How much did the hats cost on Sunday?
+sunday = 19 * 1950
+# 3. What is the total revenue? (depends on 1 and 2)
+answer = saturday + sunday
+```

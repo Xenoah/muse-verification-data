@@ -1,0 +1,6 @@
+```python
+# 1. How many pages does Ryo read in a day?
+pages_per_day = 18 + 12
+# 2. How many pages does Ryo read in 25 days?
+answer = pages_per_day * 25
+```
